@@ -1,0 +1,2 @@
+pilot seed12345: 3/6/9/12 accuracy fixed 21/24 43/48 62/72 85/96; static 24/24 48/48 67/72 79/96; rewire 18/24 26/48 37/72 28/96.
+Shared neurons counts fixed 13/46/64/85; static 54/81/108/109; rewire 48/84/110/87.
