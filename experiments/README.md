@@ -12,6 +12,7 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 | DS-E005-D/E | Continual memory | [Screen](DS-E005-D-PROTOCOL.md), [spiking](DS-E005-E-PROTOCOL.md) | Completed; rate meta improves, spiking interference unresolved | [Report D](DS-E005-D/REPORT.ru.md), [Report E](DS-E005-E/REPORT.ru.md) |
 | DS-E005-F | Unsupervised sensory organization | [Protocol](DS-E005-F-PROTOCOL.md) | Completed; controlled stimulus classes | [Report](DS-E005-F/REPORT.ru.md) |
 | DS-E006 | Generalization | [Protocol](DS-E006-PROTOCOL.md), [numerical follow-up](DS-E006-A-PROTOCOL.md) | Partial transfer; preregistered criteria inconclusive | [Report](DS-E006/REPORT.ru.md) |
+| DS-E007 | Scale, hierarchy and fixed-budget reuse | [Scale](DS-E007-PROTOCOL.md), [rewiring](DS-E007-B-PROTOCOL.md), [reuse](DS-E007-C-PROTOCOL.md) | Completed; million-cell workload, no monotonic learning gain | [Report](DS-E007/REPORT.ru.md) |
 
 ## Required per-experiment report
 
