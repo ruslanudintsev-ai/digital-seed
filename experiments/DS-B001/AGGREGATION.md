@@ -166,3 +166,16 @@ for (const [th,a,q] of [
 An independent arithmetic check evaluated a hypothetical 200-point uniform lookup grid from -120 to +100 mV (199 intervals, matching the sodium source's stated TABLE range). For both Na activation rates (opening and closing), no grid point hits the singularity or erroneous fallback interval. The maximum relative numerical difference between literal and stable scalar expressions at these grid points is below 1e-15. Nearest points to the opening singularity and opposite signed fallback point are -58.090452 and +59.095477 mV, respectively, while the actual parameter is ±58.592356 mV. If the simulator uses that grid without direct evaluation, the narrow branch problem may be bypassed. This is not a NEURON runtime replication.
 
 For K activation, the source comments out TABLE, so direct evaluations may be relevant. Exact singularity is at -29.961798 mV for opening, and erroneous fallback interval around +29.961798 mV has half-width 6.59e-6 mV. Given these extremely narrow voltage windows, the error need not occur in a typical time trajectory, even though it exists in the function. Test actual recorded voltage histories and runtime before claiming any study-level impact. No evidence yet that the paper's conclusions are affected. Keep the author inquiry focused on numerical reproducibility, not allegations about biological results.
+
+### Classical HH steady-state comparison (no calibration)
+
+Using the existing Digital Seed hh_rates equations exactly as implemented (squid-origin rates), solve for half of maximal steady-state conductance activation rather than the half point of the elementary gate: m_inf^3=0.5 for Na, n_inf^4=0.5 for K; h_inf=0.5 for Na inactivation. Bisection on [-150,100] mV with 100 iterations and stable expm1 rate arithmetic gives:
+
+| Endpoint | DS classical HH (mV) | Human workbook mean (mV) | DS – human (mV) |
+|---|---:|---:|---:|
+| Na conductance activation half-point | -26.5571 | -32.1251 | +5.5680 |
+| Na inactivation half-point | -62.3075 | -65.3957 | +3.0882 |
+| K conductance activation half-point | -18.8820 | -3.0315 | -15.8505 |
+| K inactivation half-point | not represented | -52.6861 | not applicable |
+
+Human references are unfiltered processed Wilbers Fig. 3/4 data (Na activation/inactivation n=19/19, K n=13/11); the biological voltage-clamp protocols and temperatures differ from the classical HH theoretical steady state, and peak conductance after finite steps is not necessarily the asymptotic value. Thus these are descriptive discrepancies, not established parameter errors or validation tolerances. The K activation difference and missing K inactivation identify concrete candidate mechanisms to investigate after reference confirmation; not a reason to adjust values now. No model changes, fits, holdout scores or network experiments.
