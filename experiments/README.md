@@ -8,7 +8,7 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 | DS-E002 | Synaptic transmission, excitation, inhibition | [Fixed synapses](DS-E002-PROTOCOL.md) | Completed | [Report (Russian)](DS-E002/REPORT.ru.md) |
 | DS-E003 | Recurrent dynamics | [Ring protocol](DS-E003-PROTOCOL.md) | Completed; H2 not supported | [Report (Russian)](DS-E003/REPORT.ru.md) |
 | DS-E004 | Plasticity and acquisition | [Local timing rules](DS-E004-PROTOCOL.md) | Completed; H1–H3 supported | [Report (Russian)](DS-E004/REPORT.ru.md) |
-| DS-E005 | Memory and pattern recall | Future protocol | Await prior stages | Not run |
+| DS-E005 | Memory and pattern recall | [Primary](DS-E005-PROTOCOL.md), [B](DS-E005-B-PROTOCOL.md), [C](DS-E005-C-PROTOCOL.md) | Completed; two patterns recalled, interference remains | [Report (Russian)](DS-E005/REPORT.ru.md) |
 | DS-E006 | Generalization | Future protocol | Await prior stages | Not run |
 
 ## Required per-experiment report

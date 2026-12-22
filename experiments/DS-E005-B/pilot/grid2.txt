@@ -1,0 +1,8 @@
+400 150 15 12 STOP network drive cap
+500 150 15 12 STOP network drive cap
+400 300 15 20 STOP network drive cap
+500 300 15 12 STOP network drive cap
+500 300 15 8 3 [3, 3]
+500 300 30 8 3 [3, 0]
+500 500 30 8 3 [3, 3]
+400 500 30 12 3 [3, 3]

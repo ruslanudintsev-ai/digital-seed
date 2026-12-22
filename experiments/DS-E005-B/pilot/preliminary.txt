@@ -1,0 +1,12 @@
+240 100 15 0 [0, 0]
+240 100 30 ArithmeticError network drive cap
+240 200 15 0 [0, 0]
+240 200 30 ArithmeticError network drive cap
+240 300 15 0 [0, 0]
+240 300 30 ArithmeticError network drive cap
+300 100 15 ArithmeticError network drive cap
+300 100 30 ArithmeticError network drive cap
+300 200 15 ArithmeticError network drive cap
+300 200 30 ArithmeticError network drive cap
+300 300 15 ArithmeticError network drive cap
+300 300 30 ArithmeticError network drive cap
