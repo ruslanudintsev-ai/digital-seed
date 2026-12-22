@@ -50,6 +50,7 @@ class Lab:
         ttk.Button(top,text="Шаг +1 мс",command=self.step_once).pack(side="left",padx=4)
         ttk.Button(top,text="Сброс",command=self.reset).pack(side="left",padx=4)
         ttk.Button(top,text="Экспорт",command=self.export).pack(side="right")
+        ttk.Button(body,text="Два нейрона · связи",command=self.open_synapses).pack(anchor="w",pady=2)
         self.status=ttk.Label(body,style="Small.TLabel");self.status.pack(anchor="w")
         main=ttk.Frame(body);main.pack(fill="both",expand=True,pady=8)
         left=ttk.Frame(main,width=280);left.pack(side="left",fill="y",padx=(0,15))
@@ -84,6 +85,10 @@ class Lab:
         self.refresh()
         root.after(30,self.tick)
         root.protocol("WM_DELETE_WINDOW",self.close)
+
+    def open_synapses(self):
+        from .synapse_lab import SynapseLab
+        SynapseLab(tk.Toplevel(self.root), self.export_root)
 
     def build_params(self):
         for child in self.param_frame.winfo_children():child.destroy()
