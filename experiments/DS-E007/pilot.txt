@@ -1,0 +1,6 @@
+Pilot 12345: 60ms / second gain4.5: one-layer clean by size 0,0,12,32,30 /48; two-layer all 0 (silent).
+60ms / second gain16: two-layer all 0.
+100ms / second gain25, sizes 32,64,128,256,512:
+depth1 clean/noise/missing/both 24/20/13/16; 42/39/26/25; 42/42/28/26; 36/33/23/22; 29/28/18/18.
+depth2 26/21/18/17; 12/11/12/12; 6/2/0/0; 0/0/0/0; 0/0/0/0.
+Sparse pilot 1000 neurons at145pA had zero spikes; 155–175pA gave 484160 and 4841696 nonzero weight updates at 1000 and 10000.
