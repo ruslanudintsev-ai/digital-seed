@@ -3,7 +3,7 @@
 23 December 2026. Frozen archive: https://doi.org/10.48324/dandi.001281/0.251110.1752. Published study: https://doi.org/10.7554/eLife.100390.3.
 
 - 457/457 recordings downloaded, 12,059,214,392 bytes; 98 distinct subject keys (not necessarily 98 distinct patients in the original study).
-- All 457 feature manifests produced; zero ingest errors. Official per-file SHA-256 verification is still running, so complete ingestion is NOT yet complete integrity verification.
+- All 457 feature manifests produced; zero ingest errors. All 457 official SHA-256 checks match the locally computed feature-manifest hashes; zero missing or mismatched entries. See cohort-integrity.json. This confirms byte integrity, not correctness of biological metadata.
 - Frozen donor-level partitions: development 319 recordings / 70 subject keys; pilot excluded 26 / 4; holdout 112 / 24. All seven age groups represented in development and holdout. No holdout response features were generated.
 - Every recording's acquisition metadata has the signature volts, conversion 1e-12, offset 0; 10,303 arrays in total (7,069 development, 627 pilot excluded, 2,607 holdout; metadata only). This is a systematic metadata concern, not four isolated pilot files. Raw-volts interpretation remains provisional; await authoritative clarification.
 - Development: 288 of 319 recordings had accepted sweeps, 31 did not. The distribution may reflect acceptance bias. No series-resistance quality equivalence to the original study established.
@@ -32,4 +32,4 @@ Use the frozen cohort-split.json, downloaded NWB files, and established commands
     python -m digital_seed.dandi_integrity DATA_DIR --workers 2
     python -m digital_seed.dandi_summary DATA_DIR summary.json
 
-The first two commands resume interrupted work; no data should be overwritten based on inferred units. The summary rejects non-development response features. After all hashes are confirmed, preserve an aggregate integrity report; continue biological calibration only after source-unit clarification and a separate protocol/quality review.
+The first two commands resume interrupted work; no data should be overwritten based on inferred units. The summary rejects non-development response features. All hashes are confirmed in cohort-integrity.json; continue biological calibration only after source-unit clarification and a separate protocol/quality review.
