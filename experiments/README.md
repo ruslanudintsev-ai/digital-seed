@@ -10,6 +10,7 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 | DS-E004 | Plasticity and acquisition | [Local timing rules](DS-E004-PROTOCOL.md) | Completed; H1–H3 supported | [Report (Russian)](DS-E004/REPORT.ru.md) |
 | DS-E005 | Memory and pattern recall | [Primary](DS-E005-PROTOCOL.md), [B](DS-E005-B-PROTOCOL.md), [C](DS-E005-C-PROTOCOL.md) | Completed; two patterns recalled, interference remains | [Report (Russian)](DS-E005/REPORT.ru.md) |
 | DS-E005-D/E | Continual memory | [Screen](DS-E005-D-PROTOCOL.md), [spiking](DS-E005-E-PROTOCOL.md) | Completed; rate meta improves, spiking interference unresolved | [Report D](DS-E005-D/REPORT.ru.md), [Report E](DS-E005-E/REPORT.ru.md) |
+| DS-E005-F | Unsupervised sensory organization | [Protocol](DS-E005-F-PROTOCOL.md) | Completed; controlled stimulus classes | [Report](DS-E005-F/REPORT.ru.md) |
 | DS-E006 | Generalization | Future protocol | Await prior stages | Not run |
 
 ## Required per-experiment report

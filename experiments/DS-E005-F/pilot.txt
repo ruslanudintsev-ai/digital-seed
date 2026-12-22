@@ -1,0 +1,11 @@
+fixed initial/AB/ABC correct: 36/36/36
+hebb: 36/0/0
+competition: 34/36/35
+homeostasis: 34/36/36
+meta: 34/36/36
+SPIKE fixed: 19/19/19
+SPIKE hebb: 19/0/0
+SPIKE competition: 19/0/0
+SPIKE homeostasis: 19/12/12
+SPIKE meta: 19/12/36
+Seed 12345, 36 examples per checkpoint; calibration only.
