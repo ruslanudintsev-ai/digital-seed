@@ -213,3 +213,19 @@ Before the official calibration run, resolve missing physiological metadata, fre
 Replayed three fixed sweeps of the known pilot with the unmodified default LIF and HH, preserving the prepulse and main current step. Human detected spikes at -110, 80, 240 pA: 0, 3, 23; LIF model events: 0, 0, 46. HH gives 0, 1, 73 for an illustrative 2000 um2 area and 0, 0, 1 for 10000 um2. Neither area is measured for this cell; the large sensitivity prohibits claiming a calibrated comparison. The passive response and baseline also differ. These are diagnostic results only, not holdout scores and not grounds to select area from the same recording. Source: [Allen pilot replay](allen-pilot-replay.json). Reproduce with python -m digital_seed.allen_pilot_replay PILOT.nwb OUTPUT.json. Existing models unchanged.
 
 Extended the pilot replay to all 10 recognized long steps (5 negative and 5 positive). Negative steps: no spikes in recording or the three model conditions. At 70/80/120/160/240 pA the human detected peaks are 0/3/10/17/23, LIF events 0/0/0/17/46, HH 2000 um2 events 1/1/2/63/73, HH 10000 um2 events 0/0/0/0/1. Mean absolute count errors on the five positive steps are 7.2, 21.4 and 10.4 events respectively. This does not select a best model or effective membrane area; these are unfitted exploratory baselines on one known pilot. The same JSON now contains all ten steps.
+
+### Passive calibration does not solve the firing discrepancy (Allen pilot)
+A separate exploratory run fitted input resistance and membrane time constant jointly to baseline-subtracted voltage during milliseconds 1-100 of the five negative steps. Rest and reset were set to the median pre-step baseline; threshold and refractory period remained at the original defaults. The measured baseline varied from -84.0 to -77.4 mV. Estimated R = 152.39 MOhm, tau = 13.12 ms, baseline median = -82.28 mV; early negative-response RMSE = 0.892 mV. These are effective single-cell parameters, not direct channel measurements.
+
+| Current (pA) | Human peaks | Default LIF | Passive-only LIF |
+|---:|---:|---:|---:|
+| 70 | 0 | 0 | 0 |
+| 80 | 3 | 0 | 0 |
+| 120 | 10 | 0 | 0 |
+| 160 | 17 | 17 | 0 |
+| 240 | 23 | 46 | 33 |
+| Mean absolute error | — | 7.2 | 8.0 |
+
+Positive responses were not used for this fit. A more plausible passive response alone did not improve predicted spike counts. At 240 pA the human mean interspike interval increased from 30.53 to 48.51 ms (first/last three nonoverlapping intervals), whereas both LIF variants retain constant intervals. The active threshold, recovery and adaptation mechanisms remain uncalibrated; a single LIF threshold/reset is not a model of ion-channel adaptation. One known ingestion pilot, not independent donor validation; the main DANDI cohort and simulator defaults remain unchanged.
+
+Reproduce: python -m digital_seed.allen_passive_fit PILOT.nwb OUTPUT.json. [Results](allen-passive-fit.json).
