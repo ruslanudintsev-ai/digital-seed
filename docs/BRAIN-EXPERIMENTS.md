@@ -32,7 +32,11 @@ Use [NeuroBench (2025)](https://doi.org/10.1038/s41467-025-56739-4) principles: 
 
 ## Resource envelope and sequencing
 
-Ryzen 7 5800H, 32 GB RAM, RTX 3060 6 GB. CPU-first 128–512 units; optional 1024 only after gates. Illustrative storage: 1024×32 outgoing synapses ×24 raw bytes ≈0.75 MiB, excluding buffers, object overhead and logs; not a hardware performance measurement. Use sparse representations and deterministic reference ordering first. 1 ms reference tick is simulated time; event-driven optimization requires parity tests. Caps: 24 GiB RSS, 5 GiB VRAM, at most 2 h/run and explicit stop on limit. No paid compute. Existing scientific simulator (e.g. Brian 2) may provide independent reference; no toolchain or implementation until approval.
+Ryzen 7 5800H, 32 GB RAM, RTX 3060 6 GB. CPU-first; neuron count and fanout follow scientific requirements and measured resource profiles. The example below illustrates storage arithmetic only, not a prescribed model size. Illustrative storage: 1024×32 outgoing synapses ×24 raw bytes ≈0.75 MiB, excluding buffers, object overhead and logs; not a hardware performance measurement. Use sparse representations and deterministic reference ordering first. 1 ms reference tick is simulated time; event-driven optimization requires parity tests. Caps: 24 GiB RSS, 5 GiB VRAM, at most 2 h/run and explicit stop on limit. No paid compute. Existing scientific simulator (e.g. Brian 2) may provide independent reference; no toolchain or implementation until approval.
+
+## Model and mechanism selection gate
+
+Before G0, register the comparison of single cell/synapse models described in [NEURON-MODEL-STUDY.md](NEURON-MODEL-STUDY.md). No fixed neuron count or predetermined winning model. Independently assess each mechanism, including optional glia-inspired hypotheses. Owner approval required before implementation.
 
 ## Safety
 
