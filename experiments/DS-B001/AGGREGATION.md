@@ -262,3 +262,18 @@ The default HH equations recover faster at all four voltages (mean absolute tau 
 At -75 mV, an illustrative first-order recovery from full inactivation reaches 43.3% of the recoverable distance to equilibrium after 10 ms using the measured mean tau; the default HH predicts 73.7%. These are derived normalized fractions, not directly measured channel availability or paired-pulse current amplitudes. The independently measured data motivate investigating human-specific rates separately from slow cumulative inactivation and whole-cell firing adaptation. Extended -70/-65/-60 mV rows have reduced n and are outside the original plotting range; do not use them as verified replication or tuning targets.
 
 Source: https://doi.org/10.1126/sciadv.ade3300, https://doi.org/10.34894/L5J0SD. Reproduce: python -m digital_seed.na_recovery_reference DATA_DIR OUTPUT.json. [Results](na-recovery-reference.json). No core model change.
+
+### Isolated sodium gate replay during observed repeated firing
+
+Used the exact 240 pA Allen pilot membrane voltage trace (23 observed spikes) as an imposed voltage command, including the pre-step history. Compared the default HH rates, the intended published human activation rates alone, human inactivation rates alone, and both together. No fitting. For each time step, exactly evolve m and h for piecewise constant voltage; use a shared illustrative sodium reversal of +53 mV and dimensionless conductance-scaled inward current proxy m^3*h*(53-V). Human rates use the source temperature scaling at 34 C; the original HH rates remain unscaled, so hybrid controls are mathematical diagnostic comparisons, not physiologically matched channel models.
+
+| Model | Mean of final 3 peak currents relative to first | Max change on halving dt |
+|---|---:|---:|
+| Classical HH | 29.72% | 0.032 pp |
+| Human activation only | 35.78% | 0.270 pp |
+| Human inactivation only | 79.77% | 0.241 pp |
+| Both human gate rates | 54.36% | 0.398 pp |
+
+Peak proxy is measured within +/-2 ms of each observed voltage peak; first peak normalized to 1, no reset between APs. The full human kinetic reference preserves substantially more predicted current than the classical HH rates in this waveform, although replacing only inactivation gives the highest ratio. This does not establish the best model: the current was never measured in the Allen file under this imposed waveform, and voltage was imposed rather than predicted. The observed reduction in real AP rise speed cannot be equated with the computed decrease in sodium current. The authors' separate AP-clamp waveform needs to be downloaded and matched against measured currents before claiming reproduction, especially because the available experimental curve uses Hnarrow while their model script uses H_wide. No claimed improvement in biological fidelity or change to the simulator.
+
+Reproduce: python -m digital_seed.allen_na_clamp PILOT.nwb OUTPUT.json. [Full results](allen-na-clamp.json). Source of human rates https://doi.org/10.34894/L5J0SD, source study https://doi.org/10.1126/sciadv.ade3300.
