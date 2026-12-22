@@ -5,7 +5,7 @@ SEEDS=(20270431,20270432,20270433,20270434,20270435,20270436)
 MODES=('fixed','stdp','hebb')
 N=12
 @njit(cache=True,fastmath=False)
-def simulate(events,w,meta,mode,dt):
+def simulate(events,w,meta,mode,dt,gain=1.):
     # Event ports are generic sensory cells; no class labels, output lookup or teacher signal.
     steps=len(events);v=np.zeros(N,np.float32);ref=np.zeros(N,np.int16);trace=np.zeros(N,np.float32)
     ring=np.zeros((round(35/dt)+1,N),np.float32);delay=round(35/dt)
@@ -15,7 +15,7 @@ def simulate(events,w,meta,mode,dt):
         for j in range(N):
             drive=np.float32(0)
             for i in range(N):drive+=w[j,i]*arrival[i]
-            cur[j]=cur[j]*b+drive
+            cur[j]=cur[j]*b+drive*gain
             v[j]=v[j]*a+(1-a)*(cur[j]+events[t,j])
             if ref[j]>0:v[j]=0;ref[j]-=1
             if v[j]>=1:sp[t,j]=1;v[j]=0;ref[j]=round(8/dt)
@@ -38,11 +38,11 @@ def events(seq,dt,spacing=40.,duration=250.):
         s=round(t/dt);x[s:s+round(5/dt),c]=8.
     return x
 class SequenceNet:
-    def __init__(self,seed,mode):
+    def __init__(self,seed,mode,gain=1.):
         r=np.random.default_rng(seed+111);self.w=r.uniform(.02,.08,(N,N)).astype(np.float32);np.fill_diagonal(self.w,0)
-        self.meta=np.zeros_like(self.w);self.mode=mode
+        self.meta=np.zeros_like(self.w);self.mode=mode;self.gain=gain
     def run(self,seq,dt=1.,learn=False,spacing=40.,duration=250.):
-        return simulate(events(seq,dt,spacing,duration),self.w,self.meta,0 if not learn or self.mode=='fixed' else (1 if self.mode=='stdp' else 2),dt)
+        return simulate(events(seq,dt,spacing,duration),self.w,self.meta,0 if not learn or self.mode=='fixed' else (1 if self.mode=='stdp' else 2),dt,self.gain)
 def choose(sp,ports,dt,lo,hi):
     # External observer reads actual spontaneous spikes, before the omitted event would arrive.
     v=sp[round(lo/dt):round(hi/dt),ports].sum(axis=0);m=v.max()
@@ -56,8 +56,8 @@ def probe(net,pairs,dt):
             rows.append(dict(cue=int(a),expected=int(b),prediction=pred,spacing=spacing,spikes=np.argwhere(sp).tolist(),silent=not bool(sp[round(30/dt):round(80/dt),ports].any())))
     return rows
 def score(rows):return dict(correct=sum(r['prediction']==r['expected'] for r in rows),total=len(rows),silent=sum(r['silent'] for r in rows))
-def trial(seed,mode,dt):
-    rng=np.random.default_rng(seed);p=rng.permutation(N);pairs=list(zip(p[:4],p[4:8]));new=list(zip(p[8:10],p[10:12]));net=SequenceNet(seed,mode)
+def trial(seed,mode,dt,gain=1.):
+    rng=np.random.default_rng(seed);p=rng.permutation(N);pairs=list(zip(p[:4],p[4:8]));new=list(zip(p[8:10],p[10:12]));net=SequenceNet(seed,mode,gain)
     out=[];training=[]
     for stage in range(3):
         if stage:
