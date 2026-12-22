@@ -15,6 +15,7 @@ class Lab:
         self.root=root
         self.export_root=export_root
         self.kind=tk.StringVar(value="lif")
+        self.mode=tk.StringVar(value="Простой")
         self.running=False
         self.hold=0.0
         self.remaining=0
@@ -42,6 +43,9 @@ class Lab:
         self.model=ttk.Combobox(top,state="readonly",values=[v.title for v in SPECS.values()],width=26)
         self.model.current(0);self.model.pack(side="left",padx=8)
         self.model.bind("<<ComboboxSelected>>",lambda _: self.switch())
+        mode=ttk.Combobox(top,state="readonly",values=["Простой","Научный"],textvariable=self.mode,width=10)
+        mode.pack(side="left",padx=4)
+        mode.bind("<<ComboboxSelected>>",lambda _: self.refresh())
         self.runbutton=ttk.Button(top,text="Запустить",command=self.toggle);self.runbutton.pack(side="left",padx=4)
         ttk.Button(top,text="Шаг +1 мс",command=self.step_once).pack(side="left",padx=4)
         ttk.Button(top,text="Сброс",command=self.reset).pack(side="left",padx=4)
@@ -63,11 +67,14 @@ class Lab:
         ttk.Button(controls,text="− Гиперполяризация",command=lambda:self.pulse(-1)).pack(fill="x",pady=2)
         ttk.Button(controls,text="Постоянный ток",command=self.constant).pack(fill="x",pady=2)
         ttk.Button(controls,text="Отключить ток",command=self.zero).pack(fill="x",pady=2)
-        ttk.Label(left,text="Параметры модели",font=("Segoe UI Semibold",13)).pack(anchor="w",pady=(10,4))
-        self.param_frame=ttk.Frame(left);self.param_frame.pack(fill="x")
-        ttk.Button(left,text="Применить параметры",command=self.apply_params).pack(fill="x",pady=4)
-        self.detail=ttk.Label(left,wraplength=255,style="Small.TLabel")
+        self.advanced=ttk.Frame(left)
+        ttk.Label(self.advanced,text="Параметры модели",font=("Segoe UI Semibold",13)).pack(anchor="w",pady=(10,4))
+        self.param_frame=ttk.Frame(self.advanced);self.param_frame.pack(fill="x")
+        ttk.Button(self.advanced,text="Применить параметры",command=self.apply_params).pack(fill="x",pady=4)
+        self.detail=ttk.Label(self.advanced,wraplength=255,style="Small.TLabel")
         self.detail.pack(anchor="w",pady=4)
+        self.explainer=ttk.Label(left,wraplength=250,style="Small.TLabel")
+        self.explainer.pack(anchor="w",pady=12)
         self.canvas=tk.Canvas(main,bg="#142338",highlightthickness=0)
         self.canvas.pack(side="right",fill="both",expand=True)
         self.canvas.bind("<Configure>",lambda _: self.draw())
@@ -190,13 +197,23 @@ class Lab:
     def refresh(self):
         s=self.session.cell.sample(self.hold)
         extra=("  ·  m/h/n: "+" / ".join(f"{s[k]:.3f}" for k in ("m","h","n"))) if "m" in s else (f"  ·  u: {s['u']:.3f}" if "u" in s else f"  ·  рефрактерность {s['refractory_ms']:.2f} мс")
-        self.status.configure(text=f"t = {s['t_ms']:.2f} мс   ·   V = {s['voltage_mv']:.2f} мВ   ·   Импульсы: {s['spike_count']}"+extra)
+        simple=self.mode.get()=="Простой"
+        if simple:
+            self.advanced.pack_forget()
+            self.explainer.configure(text="1. Нажми «+ Возбуждение», чтобы подать ток.\n2. Смотри на изменение напряжения клетки.\n3. Золотой свет отмечает реально рассчитанный импульс.\n\nСвязей с другими клетками пока нет.")
+            self.status.configure(text=f"Прошло {s['t_ms']:.1f} мс · напряжение {s['voltage_mv']:.1f} мВ · импульсов {s['spike_count']}")
+        else:
+            if not self.advanced.winfo_manager():self.advanced.pack(fill="x",before=self.explainer)
+            self.explainer.configure(text="")
+            self.status.configure(text=f"t = {s['t_ms']:.2f} мс   ·   V = {s['voltage_mv']:.2f} мВ   ·   Импульсы: {s['spike_count']}"+extra)
         self.draw()
 
     def draw(self):
         c=self.canvas;c.delete("all")
         width=c.winfo_width();height=c.winfo_height()
         if width<100 or height<100:return
+        if self.mode.get()=="Простой":
+            self.draw_simple(width,height);return
         last=self.trace[-1]["t_ms"];lo=max(0.,last-180);hi=max(180.,last)
         points=[p for p in self.trace if p["t_ms"]>=lo]
         if not points:return
@@ -238,6 +255,53 @@ class Lab:
         else:chart(top,top+h*.72,["refractory_ms"],["ref"],["#78a7fa"],"Рефрактерность · мс",(0,max(2.,self.session.cell.params["refractory"])))
         c.create_text(x0,height-15,text=f"{lo:.0f} мс",fill="#a5b8cb",anchor="w")
         c.create_text(x1,height-15,text=f"{hi:.0f} мс",fill="#a5b8cb",anchor="e")
+
+
+    def draw_simple(self,w,h):
+        c=self.canvas
+        current=self.trace[-1];t=current["t_ms"];v=current["voltage_mv"]
+        last_spike=next((x for r in reversed(self.trace) for x in reversed(r["spikes_ms"])),None)
+        recent=last_spike is not None and 0<=t-last_spike<=20
+        signal=current["input"]
+        cx,cy=w*.47,h*.35
+        r=min(w*.115,h*.16)
+        wire="#78a7fa" if signal>0 else "#e799b0" if signal<0 else "#51667c"
+        # Schematic only: arrows are illustrative, not additional simulated cells/synapses.
+        for dy in (-40,0,40):
+            c.create_line(28,cy+dy,cx-r,cy,fill=wire,width=3,smooth=True,arrow="last")
+        c.create_text(30,cy-70,text="Входной ток",anchor="w",fill="#b7c9df",font=("Segoe UI",12))
+        c.create_text(30,cy+62,text=f"{signal:g} {self.session.cell.spec.current_unit}",anchor="w",fill=wire,font=("Segoe UI",12))
+        intensity=max(0,min(1,(v+80)/100))
+        red=int(28+25*intensity);green=int(69+115*intensity);blue=int(83+65*intensity)
+        fill=f"#{red:02x}{green:02x}{blue:02x}"
+        c.create_oval(cx-r,cy-r,cx+r,cy+r,fill=fill,outline="#ffcc66" if recent else "#50d9b2",width=5 if recent else 2)
+        c.create_text(cx,cy-11,text="Нейрон",fill="#fff",font=("Segoe UI Semibold",15))
+        c.create_text(cx,cy+16,text=f"{v:.1f} мВ",fill="#fff",font=("Segoe UI",14))
+        end=w-35;c.create_line(cx+r,cy,end,cy,width=4,fill="#51667c",arrow="last")
+        if recent:
+            frac=min(1,(t-last_spike)/20);px=cx+r+frac*(end-cx-r)
+            c.create_oval(px-8,cy-8,px+8,cy+8,fill="#ffcc66",outline="")
+        c.create_text(end,cy-43,text="Выходной импульс",fill="#b7c9df",anchor="e",font=("Segoe UI",12))
+        c.create_text(end,cy+47,text=str(current["spike_count"])+" всего",fill="#ffcc66" if recent else "#b7c9df",anchor="e",font=("Segoe UI",12))
+        text="Нейрон в покое; входной ток отключён."
+        if signal>0:text="Положительный ток воздействует на мембрану."
+        elif signal<0:text="Отрицательный ток гиперполяризует клетку."
+        if recent:text="Нейрон недавно сгенерировал импульс. Это реальное событие расчёта."
+        elif "refractory_ms" in current and current["refractory_ms"]>0:text="Клетка восстанавливается после импульса."
+        elif signal==0 and abs(v-self.session.cell.params.get("rest",-65))>=2:text="Ток отключён; внутреннее состояние ещё меняется."
+        c.create_text(w/2,h*.08,text=text,fill="#edf6fa",width=w-35,font=("Segoe UI",13))
+        c.create_text(w/2,h*.59,text="Схема одной клетки · движение метки замедлено для наблюдения",fill="#a5b8cb",font=("Segoe UI",10))
+        top=h*.69;bottom=h-26;lo=max(0,t-120);hi=max(120,t)
+        points=[p for p in self.trace if p["t_ms"]>=lo]
+        vals=[p["voltage_mv"] for p in points];low=min(-85,min(vals));high=max(40,max(vals))
+        x=lambda t:30+(t-lo)/(hi-lo)*(w-60);y=lambda v:bottom-(v-low)/(high-low)*(bottom-top)
+        c.create_rectangle(30,top,w-30,bottom,outline="#2b3b50")
+        c.create_text(30,top-10,text="Напряжение во времени (реальный график)",fill="#dfe9f4",anchor="sw",font=("Segoe UI",11))
+        line=[q for p in points[::max(1,len(points)//1500)] for q in (x(p["t_ms"]),y(p["voltage_mv"]))]
+        if len(line)>=4:c.create_line(*line,fill="#50d9b2",width=2)
+        for p in points:
+            for spike in p["spikes_ms"]:
+                if lo<=spike<=hi:c.create_line(x(spike),top,x(spike),top+10,fill="#ffcc66",width=2)
 
 
 def main():

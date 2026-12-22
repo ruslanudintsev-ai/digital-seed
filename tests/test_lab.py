@@ -9,12 +9,16 @@ class LabUITest(unittest.TestCase):
     def test_live_controls_and_export(self):
         root=tk.Tk()
         try:
-            root.withdraw()
+            root.geometry("1000x700");root.update()
             with tempfile.TemporaryDirectory() as td:
                 lab=Lab(root,Path(td)/"lab")
-                lab.pulse(1);lab.pause()
+                root.update();self.assertEqual(lab.mode.get(),"Простой");self.assertFalse(lab.advanced.winfo_manager());lab.pulse(1);lab.pause()
                 for _ in range(30):lab.step_once()
                 self.assertGreater(lab.session.cell.spikes,0)
+                self.assertGreater(len(lab.canvas.find_all()),5)
+                lab.mode.set("Научный");lab.refresh();root.update()
+                self.assertTrue(lab.advanced.winfo_manager())
+                self.assertGreater(len(lab.canvas.find_all()),5)
                 self.assertFalse(lab.running)
                 self.assertEqual(replay(lab.session.snapshot()).samples,lab.session.samples)
                 lab.model.current(3);lab.switch()
