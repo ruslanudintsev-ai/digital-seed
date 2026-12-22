@@ -70,7 +70,7 @@ Public API `https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10
 | File | ID | Bytes | SHA-1 | Status |
 |---|---:|---:|---|---|
 | Figure1/data_fig1.xlsx | 318665 | 2543679 | 1dcc78336acaba23dffe5db8631006bebee71234 | downloaded, hash verified |
-| Figure2/Na_data_fig2.xlsx | 318668 | 548562 | cd702d7f1ca65b0b88a2565f289740546902e36b | pending verification |
+| Figure2/Na_data_fig2.xlsx | 318668 | 548562 | cd702d7f1ca65b0b88a2565f289740546902e36b | downloaded, hash verified |
 | Figure2/K_data_fig2.xlsx | 318669 | 302011 | 287720f8db3b20b167edd9e639dd67b0a1194def | pending verification |
 | Figure3/data_fig3.xlsx | 318666 | 179094 | 2cb734a19306dadbb3db051d3a55b18b08c86639 | pending verification |
 | Figure4/data_fig4.xlsx | 318667 | 108029 | 30ba48520d8d27a7f4db8aaa6abc7ae0f80ba7d3 | pending verification |
@@ -86,3 +86,5 @@ Published Figure 1 workbook has 340 data rows, including 180 human rows and 36 u
 | 70 | 367.83 | 84.38 |
 
 This is derived from the authors' processed workbook, not an independent extraction from raw traces and not an estimate of donor count. The fall in upstroke speed across repeated pulses supplies a quantitative candidate benchmark for sustained firing; its protocol differs from DS-B001's 800 ms steps. No fit and no claim of physiological validation. The archive additionally contains model source scripts and binaries; do not run downloaded binaries or scripts without inspection. Initial attempts at several files failed at the data-server redirects/transport; checksums must pass before interpretation.
+
+The verified Na Figure 2 workbook contains 16 human and 33 mouse recording rows. Following the source workbook's column definitions and inspecting (not executing) the hash-verified plotting script, the Hnarrow waveform recordings give the following mean normalized Na current amplitudes (relative to the first imposed action-potential waveform): human AP2 0.7467, AP20 0.7952, AP50 0.7960, AP100 0.7669, AP200 0.7487 (n=16 throughout; AP200 sample SD 0.1211); mouse AP200 0.5167 (n=33, SD 0.0883). The paired-pulse current is a mechanistic assay, not a count of spontaneously generated spikes. These results independently summarize the authors' processed data; no inference of unique channel kinetics, raw-trace replication or biological validation yet. Keep the exact imposed stimulus waveform and protocol as prerequisites for quantitative comparison. The potassium and kinetics workbooks remain pending.
