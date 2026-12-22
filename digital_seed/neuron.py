@@ -28,6 +28,7 @@ SPECS = {
                {"C": (.3, 3), "gNa": (60, 180), "gK": (15, 60), "gL": (.1, 1),
                 "ENa": (30, 70), "EK": (-100, -60), "EL": (-70, -40)})
 }
+RESEARCH_MAX_DT = {"lif": .1, "izh_rs": .2, "izh_ib": .2, "hh": .02}
 DRIVE_LIMITS = {"lif": 2000., "izh_rs": 40., "izh_ib": 40., "hh": 50.}
 
 
@@ -97,8 +98,8 @@ class Cell:
         self.kind, self.spec = kind, SPECS[kind]
         self.params = validate(kind, self.spec.params if params is None else params)
         self.dt = self.spec.dt if dt is None else float(dt)
-        if not isfinite(self.dt) or not .0001 <= self.dt <= self.spec.dt:
-            raise ValueError("Unsupported dt; must be positive and no greater than reference step")
+        if not isfinite(self.dt) or not .0001 <= self.dt <= RESEARCH_MAX_DT[kind]:
+            raise ValueError("Unsupported dt; must be positive and no greater than research maximum step")
         self.y = initial_state(kind, self.params)
         self.time = 0.
         self.spikes = 0
@@ -138,8 +139,13 @@ class Cell:
         p = self.params
         y = self.y
         # A bracketed native reset event within one step, then integrate remainder.
+        if y[0] >= 30:
+            raise ArithmeticError("IZH invalid pre-step state; reset event not processed")
+        mid = rk4(izh_rhs,y,current,p,dt/2)
         end = rk4(izh_rhs,y,current,p,dt)
-        if y[0] >= 30 or end[0] >= 30:
+        if mid[0] >=30 > end[0]:
+            raise ArithmeticError("IZH ambiguous interior crossing; reduce dt")
+        if end[0] >= 30:
             lo, hi = 0., dt
             for _ in range(28):
                 mid = (lo+hi)/2
@@ -160,6 +166,9 @@ class Cell:
         y = self.y
         end = rk4(hh_rhs,y,current,p,dt)
         events = []
+        mid = rk4(hh_rhs,y,current,p,dt/2)
+        if y[0] < 0 and mid[0] >= 0 > end[0]:
+            raise ArithmeticError("HH ambiguous interior crossing; reduce dt")
         if y[0] < 0 <= end[0]:
             lo,hi=0.,dt
             for _ in range(28):
