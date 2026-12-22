@@ -4,8 +4,12 @@ No controlled scientific experiment has been run. A private exploratory exact-pa
 
 | ID | Hypothesis | Protocol | Status | Results |
 |---|---|---|---|---|
-| DS-E001 | Single-unit and synapse invariants (G0) | [Draft brain-inspired protocol v0.2](../docs/BRAIN-EXPERIMENTS.md) | Proposed; awaiting architecture approval | Not run |
-| DS-E002 | Stable self-organizing neural dynamics (G1) | [Draft brain-inspired protocol v0.2](../docs/BRAIN-EXPERIMENTS.md) | Proposed; gated by G0 | Not run |
+| DS-E001 | Single-neuron HH, Izhikevich and LIF comparison | [Detailed protocol, draft](DS-E001-PROTOCOL.md) | Direction preliminarily approved; detailed protocol awaiting review | Not run |
+| DS-E002 | Synaptic transmission, excitation, inhibition | Future protocol | Await DS-E001 and approval | Not run |
+| DS-E003 | Recurrent dynamics | Future protocol | Await prior stages | Not run |
+| DS-E004 | Plasticity and acquisition | Future protocol | Await prior stages | Not run |
+| DS-E005 | Memory and pattern recall | Future protocol | Await prior stages | Not run |
+| DS-E006 | Generalization | Future protocol | Await prior stages | Not run |
 
 ## Required per-experiment report
 
