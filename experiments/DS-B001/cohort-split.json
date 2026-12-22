@@ -1,0 +1,2850 @@
+{
+  "dataset": "001281",
+  "version": "0.251110.1752",
+  "seed": "DS-B001-v1",
+  "algorithm": "pilot donors excluded; sorted SHA256(seed+colon+subject), first round(0.25*n) holdout",
+  "subjects": {
+    "sub-131008": "pilot_excluded",
+    "sub-131113": "pilot_excluded",
+    "sub-140202": "pilot_excluded",
+    "sub-140207": "pilot_excluded",
+    "sub-140218": "development",
+    "sub-140304": "development",
+    "sub-140312": "development",
+    "sub-140408": "development",
+    "sub-140410": "holdout",
+    "sub-140416": "development",
+    "sub-140429": "development",
+    "sub-141029": "development",
+    "sub-141128": "development",
+    "sub-150319": "holdout",
+    "sub-150403": "development",
+    "sub-150414": "holdout",
+    "sub-150415": "development",
+    "sub-150623": "development",
+    "sub-150625": "holdout",
+    "sub-150630": "development",
+    "sub-150915": "development",
+    "sub-150917": "holdout",
+    "sub-151015": "development",
+    "sub-160303": "holdout",
+    "sub-160304": "development",
+    "sub-160811": "holdout",
+    "sub-160812": "development",
+    "sub-160825": "development",
+    "sub-161202": "holdout",
+    "sub-170516": "development",
+    "sub-170823": "holdout",
+    "sub-170915": "holdout",
+    "sub-171102": "development",
+    "sub-171215": "holdout",
+    "sub-180214": "development",
+    "sub-180216": "development",
+    "sub-180822": "development",
+    "sub-180928": "development",
+    "sub-181017": "holdout",
+    "sub-181109": "development",
+    "sub-181214": "development",
+    "sub-190329": "holdout",
+    "sub-190813": "development",
+    "sub-190904": "development",
+    "sub-191016": "holdout",
+    "sub-191128": "development",
+    "sub-191129": "development",
+    "sub-191206": "holdout",
+    "sub-191212": "development",
+    "sub-191213": "holdout",
+    "sub-200122": "development",
+    "sub-200123": "holdout",
+    "sub-200211": "holdout",
+    "sub-200218": "development",
+    "sub-200219": "development",
+    "sub-200227": "development",
+    "sub-200303": "development",
+    "sub-200520": "holdout",
+    "sub-200521": "development",
+    "sub-200603": "development",
+    "sub-200604": "development",
+    "sub-200609": "development",
+    "sub-200619": "development",
+    "sub-200625": "development",
+    "sub-200702": "holdout",
+    "sub-200703": "development",
+    "sub-200708": "development",
+    "sub-200729": "development",
+    "sub-200825": "development",
+    "sub-200828": "development",
+    "sub-200925": "development",
+    "sub-201007": "development",
+    "sub-201009": "development",
+    "sub-201013": "development",
+    "sub-201016": "development",
+    "sub-201201": "development",
+    "sub-201202": "holdout",
+    "sub-210115": "development",
+    "sub-210210": "development",
+    "sub-210512": "development",
+    "sub-210609": "development",
+    "sub-210615": "holdout",
+    "sub-210827": "development",
+    "sub-211021": "development",
+    "sub-211214": "holdout",
+    "sub-220125": "development",
+    "sub-220218": "holdout",
+    "sub-220303": "development",
+    "sub-220505": "development",
+    "sub-220512": "development",
+    "sub-220622": "development",
+    "sub-220812": "development",
+    "sub-220830": "development",
+    "sub-230125": "development",
+    "sub-230418": "development",
+    "sub-230420": "development",
+    "sub-230817": "development",
+    "sub-230822": "development"
+  },
+  "catalog": [
+    {
+      "asset_id": "e2368028-435a-495f-8f9b-b95d199103d9",
+      "path": "sub-131008/sub-131008_ses-1310081kg-1-1-4_icephys.nwb",
+      "size": 17854448,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "7dcc3a7d-5231-4d0a-bd22-d83b7afe2550",
+      "path": "sub-131008/sub-131008_ses-1310081kg-4-1-3_icephys.nwb",
+      "size": 32569944,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "862ebbf7-d4c4-47d8-95b4-0d2dd4bd91d3",
+      "path": "sub-131008/sub-131008_ses-1310083mg-2-1-2_icephys.nwb",
+      "size": 3861496,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "193d239b-0c18-4dfc-84ab-a50fe0dc3295",
+      "path": "sub-131008/sub-131008_ses-1310084mg-2-1-2_icephys.nwb",
+      "size": 4788104,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "d32faae9-f188-4f58-bb79-97cf59097a76",
+      "path": "sub-131113/sub-131113_ses-1311131ls-2-1-1_icephys.nwb",
+      "size": 13385592,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "87b30072-62dd-429d-9e04-168308be4933",
+      "path": "sub-131113/sub-131113_ses-1311131ls-4-1-1_icephys.nwb",
+      "size": 16382936,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "23ee416a-4dbf-4122-bd3f-af761f227599",
+      "path": "sub-131113/sub-131113_ses-1311131ls-5-1-1_icephys.nwb",
+      "size": 10380240,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "b383f7a1-274e-42c1-a5a4-114ee6d918ad",
+      "path": "sub-131113/sub-131113_ses-1311131mg-4-1-1_icephys.nwb",
+      "size": 4328160,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "c934c0d6-d2e1-405f-93a2-9dfd87e3f32b",
+      "path": "sub-131113/sub-131113_ses-1311132ls-4-1-1_icephys.nwb",
+      "size": 23568960,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "2f42cf55-1c47-42a8-9003-74ba7fdec661",
+      "path": "sub-131113/sub-131113_ses-1311133ls-1-2-1_icephys.nwb",
+      "size": 9190176,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "51ef9564-2a20-449c-8b33-c48d56040f65",
+      "path": "sub-131113/sub-131113_ses-1311133ls-2-1-1_icephys.nwb",
+      "size": 12786872,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "2b835fd1-b7a4-46a7-b7fd-25cfd6bcda79",
+      "path": "sub-131113/sub-131113_ses-1311134ls-2-2-2_icephys.nwb",
+      "size": 46567752,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "ec5685d6-7dc4-4f7c-ba2f-ccbbb674fda4",
+      "path": "sub-140202/sub-140202_ses-1402023ls-1-1-1_icephys.nwb",
+      "size": 39433592,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "9c3ca870-76e8-4480-813d-62516fb09839",
+      "path": "sub-140207/sub-140207_ses-1402071ls-1-1-1_icephys.nwb",
+      "size": 48350936,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "a33c38eb-5f66-43fd-826a-41616b61a9c2",
+      "path": "sub-140207/sub-140207_ses-1402071ls-3-1-1_icephys.nwb",
+      "size": 48350936,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "fd0c5bb9-3ed0-473e-8c6c-95f8f28e49ee",
+      "path": "sub-140207/sub-140207_ses-1402071pi-1-1-1_icephys.nwb",
+      "size": 7452104,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "77374d5f-7116-4369-92f7-60556f6a5a5e",
+      "path": "sub-140207/sub-140207_ses-1402071pi-2-4-2_icephys.nwb",
+      "size": 6354640,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "b73ae71c-8783-4ad6-8ab7-fbb1e3551d95",
+      "path": "sub-140207/sub-140207_ses-1402071pi-3-3-2_icephys.nwb",
+      "size": 11077064,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "cab86e4a-bb06-4ef4-85da-a8457ca5f828",
+      "path": "sub-140207/sub-140207_ses-1402071pi-4-2-2_icephys.nwb",
+      "size": 5992696,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "a0f2068f-443b-4dc8-b0c0-52d787e86f03",
+      "path": "sub-140207/sub-140207_ses-1402072ls-1-1-1_icephys.nwb",
+      "size": 59052328,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "67d13c5a-fc95-490e-a747-4e427b37e2a4",
+      "path": "sub-140207/sub-140207_ses-1402072ls-2-1-1_icephys.nwb",
+      "size": 64402128,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "e9e82bf0-195d-4bc3-9dd7-8b3097b3b0cc",
+      "path": "sub-140207/sub-140207_ses-1402072mg-3-2-2_icephys.nwb",
+      "size": 10296248,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "482a93f7-45b6-4858-8e82-77771410a490",
+      "path": "sub-140207/sub-140207_ses-1402072pi-1-1-2_icephys.nwb",
+      "size": 5992696,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "fe600cc5-141f-43fe-af64-39704b3ca965",
+      "path": "sub-140207/sub-140207_ses-1402072pi-4-2-2_icephys.nwb",
+      "size": 8539664,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "f78546df-d5f8-4ac3-a3c7-f574a319d6e6",
+      "path": "sub-140207/sub-140207_ses-1402073ls-1-1-1_icephys.nwb",
+      "size": 64402128,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "69d9e967-842e-4b0b-a607-644eb26ff9ec",
+      "path": "sub-140207/sub-140207_ses-1402074ls-2-1-1_icephys.nwb",
+      "size": 44784984,
+      "partition": "pilot_excluded"
+    },
+    {
+      "asset_id": "fe7c0784-59a2-487f-ae7e-44fd6c292325",
+      "path": "sub-140218/sub-140218_ses-1402181mg-2-2-4_icephys.nwb",
+      "size": 3640176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "93ca1c91-b7b4-46e8-8da5-c692c24c6672",
+      "path": "sub-140218/sub-140218_ses-1402181mg-2-7-4_icephys.nwb",
+      "size": 2950448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "0f203d17-cdc4-491c-8874-9789779a97a0",
+      "path": "sub-140218/sub-140218_ses-1402181mg-3-1-4_icephys.nwb",
+      "size": 5934984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9a4fbd66-4681-43d1-85e1-d6a4a7df459a",
+      "path": "sub-140218/sub-140218_ses-1402181pi-3-1-2_icephys.nwb",
+      "size": 13973240,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a2f14f4e-6ba0-4ed7-b6b3-3bf0847f11b4",
+      "path": "sub-140218/sub-140218_ses-1402181pi-4-1-2_icephys.nwb",
+      "size": 9264984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "aed43138-fb76-48b9-9f89-bfa3fae1a9ec",
+      "path": "sub-140218/sub-140218_ses-1402181pi-6-1-2_icephys.nwb",
+      "size": 12889552,
+      "partition": "development"
+    },
+    {
+      "asset_id": "37da29c4-3ab9-486f-b7a1-2154786c8b0a",
+      "path": "sub-140218/sub-140218_ses-1402182mg-7-1-2_icephys.nwb",
+      "size": 5476064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ac87001d-d490-4e46-b3c4-e9e4f01d4b1c",
+      "path": "sub-140218/sub-140218_ses-1402182mg-8-1-2_icephys.nwb",
+      "size": 5476064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e08518ab-3459-4c33-933d-e107a6ceb498",
+      "path": "sub-140218/sub-140218_ses-1402182pi-4-1-2_icephys.nwb",
+      "size": 12165928,
+      "partition": "development"
+    },
+    {
+      "asset_id": "52c92577-8959-46fc-bb3a-c7f2197edb39",
+      "path": "sub-140218/sub-140218_ses-1402182rm-9-1-3_icephys.nwb",
+      "size": 34042432,
+      "partition": "development"
+    },
+    {
+      "asset_id": "49f815e4-a3ac-4f0d-9f24-17dc9b10f694",
+      "path": "sub-140218/sub-140218_ses-1402183ls-2-5-1_icephys.nwb",
+      "size": 44784984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c7ac17a8-7d22-4ec5-a675-52b3cf713813",
+      "path": "sub-140304/sub-140304_ses-1403041mg-2-1-2_icephys.nwb",
+      "size": 9138960,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4ad3021b-eecf-41b8-8f49-4c343e8b2212",
+      "path": "sub-140304/sub-140304_ses-1403041mg-4-1-2_icephys.nwb",
+      "size": 7312640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9a990d2d-acb2-4025-a640-27550bded4e3",
+      "path": "sub-140304/sub-140304_ses-1403041rm-1-1-3_icephys.nwb",
+      "size": 35515024,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ba8ccb99-8c59-4d7b-a5bf-ccd9eef82344",
+      "path": "sub-140304/sub-140304_ses-1403041rm-4-1-3_icephys.nwb",
+      "size": 45815136,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5f4300b8-88c9-4b75-b366-12e4c973f84e",
+      "path": "sub-140304/sub-140304_ses-1403042mg-1-1-2_icephys.nwb",
+      "size": 6852496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3316cfd9-8cba-4d76-8f76-f8b001fa532f",
+      "path": "sub-140304/sub-140304_ses-1403042mg-3-1-2_icephys.nwb",
+      "size": 7081064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "80c0b277-0341-4583-ac38-3fc515fb1f0c",
+      "path": "sub-140304/sub-140304_ses-1403042mg-4-1-2_icephys.nwb",
+      "size": 7081064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "079ce1b3-b824-431c-8476-a84dead734f9",
+      "path": "sub-140304/sub-140304_ses-1403042rm-4-1-3_icephys.nwb",
+      "size": 23733752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "267cdf60-1ec9-44a6-98a6-84a411c38b8f",
+      "path": "sub-140304/sub-140304_ses-1403042rm-6-2-3_icephys.nwb",
+      "size": 28155640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9f3d8780-452f-4d0b-b72a-5548c42d9e2d",
+      "path": "sub-140312/sub-140312_ses-1403121ls-2-1-1_icephys.nwb",
+      "size": 48350936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4ad1a9a1-f3cc-48e5-a71e-95f608b901b7",
+      "path": "sub-140312/sub-140312_ses-1403121ls-3-1-1_icephys.nwb",
+      "size": 34083336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f20eabab-4538-4c30-8e65-2a41d9d38802",
+      "path": "sub-140312/sub-140312_ses-1403121pi-5-1-2_icephys.nwb",
+      "size": 10353256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "906a9890-1df0-4a1a-9423-81b1f671413b",
+      "path": "sub-140312/sub-140312_ses-1403122pi-1-2-2_icephys.nwb",
+      "size": 7452104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6d3fc111-410b-4571-a80d-7bee6a3221bf",
+      "path": "sub-140312/sub-140312_ses-1403122pi-2-1-2_icephys.nwb",
+      "size": 7814072,
+      "partition": "development"
+    },
+    {
+      "asset_id": "879d1225-1fee-4eb6-90c5-30e44feda62d",
+      "path": "sub-140312/sub-140312_ses-1403123pi-1-2-2_icephys.nwb",
+      "size": 6725760,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a83cd334-1a57-4322-8bcc-372e12a8c496",
+      "path": "sub-140312/sub-140312_ses-1403123pi-2-2-1_icephys.nwb",
+      "size": 8903440,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ccfa61be-7dc7-4935-9578-ad7b098a8144",
+      "path": "sub-140312/sub-140312_ses-1403124pi-1-1-2_icephys.nwb",
+      "size": 8175992,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3cc80282-c836-4a78-bf0c-53276cb29b27",
+      "path": "sub-140408/sub-140408_ses-1404081ls-2-1-1_icephys.nwb",
+      "size": 55486640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "934221cf-b4ce-4fdc-8f55-6c8402db4a8f",
+      "path": "sub-140408/sub-140408_ses-1404082ls-3-1-1_icephys.nwb",
+      "size": 78672248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e1dcb3a4-72f0-41e3-acfe-ff77dda31288",
+      "path": "sub-140410/sub-140410_ses-1404101ls-1-2-1_icephys.nwb",
+      "size": 101856672,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "ebb79471-8ca2-4998-bec0-32aa87828d47",
+      "path": "sub-140410/sub-140410_ses-1404101ls-2-1-1_icephys.nwb",
+      "size": 51918496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "93219352-2728-40ce-9dc2-a3e3c7d4592c",
+      "path": "sub-140410/sub-140410_ses-1404101mg-2-2-2_icephys.nwb",
+      "size": 3407936,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "8317ae17-6636-4f23-9497-516a5b4c8aaa",
+      "path": "sub-140410/sub-140410_ses-1404102ls-1-1-1_icephys.nwb",
+      "size": 37650872,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "3b80ac06-68ff-4cbd-9d3d-3d3e9cafe67b",
+      "path": "sub-140410/sub-140410_ses-1404102mg-1-2-2_icephys.nwb",
+      "size": 2491392,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "50e3d3b9-c498-46c6-8015-71e5cb54adb2",
+      "path": "sub-140410/sub-140410_ses-1404103mg-3-1-2_icephys.nwb",
+      "size": 7541328,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "03dbf263-b7cf-436c-a807-da47dd8bfacf",
+      "path": "sub-140416/sub-140416_ses-1404162mg-3-1-2_icephys.nwb",
+      "size": 3407936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2d339934-cd70-46d1-a07f-ddab553dcd1e",
+      "path": "sub-140416/sub-140416_ses-1404164mg-4-3-4_icephys.nwb",
+      "size": 6163752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4349e4ba-b575-49ca-857d-52bc311e5d43",
+      "path": "sub-140429/sub-140429_ses-1404291ls-2-1-2_icephys.nwb",
+      "size": 44784984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "95e9a3df-2af3-4a86-af8b-6e566446e766",
+      "path": "sub-141029/sub-141029_ses-1410292kb-1-3-2_icephys.nwb",
+      "size": 55486640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d6bf4edd-75fa-4e7d-9bb3-78aa49caf735",
+      "path": "sub-141029/sub-141029_ses-1410293kb-1-2-2_icephys.nwb",
+      "size": 66185584,
+      "partition": "development"
+    },
+    {
+      "asset_id": "dcb7afb0-2ab5-4fb9-be3c-28235fefd52b",
+      "path": "sub-141029/sub-141029_ses-1410294kb-1-1-2_icephys.nwb",
+      "size": 57269328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a946582d-19b5-4412-9e2f-7c107aaf8e98",
+      "path": "sub-141128/sub-141128_ses-1411281mg-2-1-4_icephys.nwb",
+      "size": 28155336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3525815f-df6f-4369-9bfe-b11b82dd7377",
+      "path": "sub-141128/sub-141128_ses-1411281rm-1-5-3_icephys.nwb",
+      "size": 39927368,
+      "partition": "development"
+    },
+    {
+      "asset_id": "31438e4a-8d37-47be-ac3f-a617fbddd086",
+      "path": "sub-141128/sub-141128_ses-1411281rm-2-1-3_icephys.nwb",
+      "size": 25204512,
+      "partition": "development"
+    },
+    {
+      "asset_id": "54a386a4-b52c-4575-81d8-327da4b2c528",
+      "path": "sub-141128/sub-141128_ses-1411282mg-2-1-2_icephys.nwb",
+      "size": 9809216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1c2c6e44-1737-4f40-a6ce-396681fd3d84",
+      "path": "sub-141128/sub-141128_ses-1411282oa-1-1-1_icephys.nwb",
+      "size": 16466296,
+      "partition": "development"
+    },
+    {
+      "asset_id": "cefa8451-aeda-4b93-a390-e896648124c9",
+      "path": "sub-141128/sub-141128_ses-1411282og-1-2-2_icephys.nwb",
+      "size": 18684984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e7127bdd-6c9b-4b49-b847-1eb6edee5456",
+      "path": "sub-141128/sub-141128_ses-1411284og-1-1-2_icephys.nwb",
+      "size": 14988104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5e97748f-6d51-4dbe-9b85-a7ebda4ada35",
+      "path": "sub-150319/sub-150319_ses-1503191mg-1-2-1_icephys.nwb",
+      "size": 12760784,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c04d6b60-505a-4f9e-a4da-baf5c5e5d565",
+      "path": "sub-150403/sub-150403_ses-1504031mg-1-1-1_icephys.nwb",
+      "size": 14988744,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f218cb84-67f7-411e-bd46-e197e71a5c9e",
+      "path": "sub-150414/sub-150414_ses-1504141mg-1-1-2_icephys.nwb",
+      "size": 21642496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "0fccff7f-81ca-493a-93bf-18d185e5d456",
+      "path": "sub-150414/sub-150414_ses-1504141mg-1-3-1_icephys.nwb",
+      "size": 13508736,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "07dede6f-c4d2-4721-992e-153504d4756f",
+      "path": "sub-150414/sub-150414_ses-1504141mg-2-1-1_icephys.nwb",
+      "size": 26819280,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "6409e006-4578-4345-bc88-3030f9d1def0",
+      "path": "sub-150414/sub-150414_ses-1504141mg-3-1-1_icephys.nwb",
+      "size": 29030208,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "3ca559a2-3c56-4bdf-bcf5-481bb778ea27",
+      "path": "sub-150414/sub-150414_ses-1504141rm-1-1-4_icephys.nwb",
+      "size": 67714064,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "2a6897a8-a2b3-4025-b718-29e29c4efcfb",
+      "path": "sub-150414/sub-150414_ses-1504141rm-3-1-4_icephys.nwb",
+      "size": 85326496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "1e787424-f704-403a-bd27-a30b071fc369",
+      "path": "sub-150414/sub-150414_ses-1504142mg-1-1-1_icephys.nwb",
+      "size": 21643424,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "cab5f980-fb24-490f-85b4-33453532cfe6",
+      "path": "sub-150414/sub-150414_ses-1504142mg-2-1-1_icephys.nwb",
+      "size": 26078672,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "83e47338-6227-43ec-b125-1bbabc93862d",
+      "path": "sub-150415/sub-150415_ses-1504151mg-3-3-1_icephys.nwb",
+      "size": 24601384,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9d907db4-a598-4a9b-bfa6-31ee8ca73408",
+      "path": "sub-150415/sub-150415_ses-1504151oa-1-3-2_icephys.nwb",
+      "size": 15726872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "b4c5af23-102a-456b-8b35-a9c4dcc9b323",
+      "path": "sub-150415/sub-150415_ses-1504151rm-1-2-4_icephys.nwb",
+      "size": 105874128,
+      "partition": "development"
+    },
+    {
+      "asset_id": "82a151f8-ac17-47b4-ad34-16a59aebf14b",
+      "path": "sub-150415/sub-150415_ses-1504151rm-2-1-4_icephys.nwb",
+      "size": 76519752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "cf682e1a-488c-4055-967c-d04a8ffbbaa6",
+      "path": "sub-150415/sub-150415_ses-1504151rm-3-2-4_icephys.nwb",
+      "size": 73584984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3b4fd434-050a-4f38-9006-8bd68a6b77b9",
+      "path": "sub-150415/sub-150415_ses-1504152rm-3-3-2_icephys.nwb",
+      "size": 14247336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "75d6677c-7d1e-41c6-b6f4-b5e5701ec907",
+      "path": "sub-150415/sub-150415_ses-1504153mg-1-3-1_icephys.nwb",
+      "size": 19424584,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ee25a622-8ba8-490c-b427-5220be65b3d1",
+      "path": "sub-150623/sub-150623_ses-1506231mg-1-1-1_icephys.nwb",
+      "size": 16466296,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bdcf8b72-3d4a-4b46-aafa-30e417d610bf",
+      "path": "sub-150623/sub-150623_ses-1506232mg-1-2-1_icephys.nwb",
+      "size": 27558768,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2afebd60-3a74-4e95-ad64-c0313399d227",
+      "path": "sub-150623/sub-150623_ses-1506233mg-2-4-1_icephys.nwb",
+      "size": 23862352,
+      "partition": "development"
+    },
+    {
+      "asset_id": "60b5fe94-3064-49e5-bbcf-5bb6feaeb0b1",
+      "path": "sub-150623/sub-150623_ses-1506233mg-3-2-1_icephys.nwb",
+      "size": 9809632,
+      "partition": "development"
+    },
+    {
+      "asset_id": "78f30505-dbfd-4c4d-83f1-12b162f258f6",
+      "path": "sub-150625/sub-150625_ses-1506251mg-1-1-1_icephys.nwb",
+      "size": 8330216,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "aedcd9ef-4b1a-401d-bfb5-410d50605f1d",
+      "path": "sub-150625/sub-150625_ses-1506251og-1-5-2_icephys.nwb",
+      "size": 17206064,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "bd821756-89e4-4588-97b7-65913ec7d146",
+      "path": "sub-150625/sub-150625_ses-1506252mg-5-2-1_icephys.nwb",
+      "size": 27558768,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "f3e56b15-e61e-4212-be7e-9aca05e5f255",
+      "path": "sub-150625/sub-150625_ses-1506252og-1-7-4_icephys.nwb",
+      "size": 61999480,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "d124ebf7-55b8-49b7-b817-202b91674e03",
+      "path": "sub-150625/sub-150625_ses-1506253mg-1-2-1_icephys.nwb",
+      "size": 29030208,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "69af8d92-6bdc-4926-bf85-95ba3c80495f",
+      "path": "sub-150630/sub-150630_ses-1506301og-1-4-2_icephys.nwb",
+      "size": 14988104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a216760c-d759-412f-8ebc-e32110812e1e",
+      "path": "sub-150915/sub-150915_ses-1509151mg-2-2-1_icephys.nwb",
+      "size": 18685784,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bcc59d7f-d3b9-4670-9333-f3ab55eda73d",
+      "path": "sub-150917/sub-150917_ses-1509172mg-1-1-1_icephys.nwb",
+      "size": 26078672,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "73d97f34-71ad-496e-af89-36b0844b0768",
+      "path": "sub-150917/sub-150917_ses-1509172mg-2-2-1_icephys.nwb",
+      "size": 15727544,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "662c3262-1034-4ccd-86f0-1301fe5681b7",
+      "path": "sub-150917/sub-150917_ses-1509173mg-1-2-2_icephys.nwb",
+      "size": 21642496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c4947e37-ef3e-4fd9-a020-fff0a8659373",
+      "path": "sub-151015/sub-151015_ses-1510151og-2-5-4_icephys.nwb",
+      "size": 23733496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e121d2ea-a552-4406-87ce-686b388853cf",
+      "path": "sub-151015/sub-151015_ses-1510151og-3-2-4_icephys.nwb",
+      "size": 29628104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "32618d1b-ef54-4560-98ea-c2f35e75d16f",
+      "path": "sub-151015/sub-151015_ses-1510152mg-1-1-2_icephys.nwb",
+      "size": 33475720,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9e7af956-bb04-40ed-9aa8-d02107e13c7b",
+      "path": "sub-151015/sub-151015_ses-1510153mg-2-6-1_icephys.nwb",
+      "size": 35696272,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1e3cbdb7-2212-4a48-a44a-163b1367a7b9",
+      "path": "sub-160303/sub-160303_ses-1603031oa-1-4-1_icephys.nwb",
+      "size": 12201216,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "3f4d8c32-0425-4029-be48-3dcb1ceade7e",
+      "path": "sub-160303/sub-160303_ses-1603032mg-2-2-1_icephys.nwb",
+      "size": 18685784,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "cac927d5-732e-4c9a-ab74-8bd842f8bb2b",
+      "path": "sub-160303/sub-160303_ses-1603033mg-1-1-2_icephys.nwb",
+      "size": 9809216,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c3a5160b-9b0f-4a5f-a4f0-4c541591d6aa",
+      "path": "sub-160304/sub-160304_ses-1603041oa-5-2-1_icephys.nwb",
+      "size": 28826640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c2834837-479d-4ac5-8ae7-29fe46ecaca5",
+      "path": "sub-160304/sub-160304_ses-1603041og-3-1-2_icephys.nwb",
+      "size": 31995616,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c14c8e13-af5f-47a5-95c4-83685c260b60",
+      "path": "sub-160811/sub-160811_ses-1608111mg-1-1-2_icephys.nwb",
+      "size": 12021496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "19a2cf1f-4499-4db3-9a87-e8f65a14e583",
+      "path": "sub-160811/sub-160811_ses-1608111rm-3-1-4_icephys.nwb",
+      "size": 14911392,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "08510f48-b52e-4680-a56d-abb61c930f16",
+      "path": "sub-160811/sub-160811_ses-1608112og-2-1-1_icephys.nwb",
+      "size": 28156552,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "d1bb0a4f-f88e-4f8e-97ee-22f6ac25902e",
+      "path": "sub-160811/sub-160811_ses-1608112og-5-2-1_icephys.nwb",
+      "size": 19326048,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "f87547a3-31a6-49a7-9dc4-a3f10d9f9101",
+      "path": "sub-160811/sub-160811_ses-1608112og-6-1-1_icephys.nwb",
+      "size": 17855216,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b3911009-8a67-416e-a914-8ec304ffc2ed",
+      "path": "sub-160812/sub-160812_ses-1608121oa-4-13-1_icephys.nwb",
+      "size": 12007840,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f261b7c6-e0e5-4227-b1b1-41daa1b23b03",
+      "path": "sub-160812/sub-160812_ses-1608123oa-1-1-1_icephys.nwb",
+      "size": 6402872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "debda750-7d46-450b-9cdb-ef42702a9121",
+      "path": "sub-160825/sub-160825_ses-1608251mg-2-3-2_icephys.nwb",
+      "size": 12021496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "343e3a3a-a727-433c-918b-63e9393025c4",
+      "path": "sub-160825/sub-160825_ses-1608251mg-9-4-2_icephys.nwb",
+      "size": 10547936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6c7e3ea5-0590-4819-9c60-a844796c19f7",
+      "path": "sub-160825/sub-160825_ses-1608253rm-10-1-4_icephys.nwb",
+      "size": 39926936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "82e1da8e-e261-4fe9-ae0c-eb41be46b420",
+      "path": "sub-160825/sub-160825_ses-1608253rm-14-1-3_icephys.nwb",
+      "size": 50227352,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e4275d9d-ddc7-4ca5-99fc-e9b655285c60",
+      "path": "sub-160825/sub-160825_ses-1608253rm-4-1-4_icephys.nwb",
+      "size": 32569592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f430de4c-e035-40a2-a867-9f190845ff5f",
+      "path": "sub-160825/sub-160825_ses-1608253rm-5-2-4_icephys.nwb",
+      "size": 41399656,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6ac9b6ea-4ad2-4143-85a3-8deffb5341bd",
+      "path": "sub-161202/sub-161202_ses-1612022rm-6-1-4_icephys.nwb",
+      "size": 57576960,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "5a269e60-e32d-4fb4-be91-40c3db40fb99",
+      "path": "sub-170516/sub-170516_ses-1705161kb-1-2-2_icephys.nwb",
+      "size": 14247336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "285674a2-a1cb-4b78-aa99-11d0925d03b2",
+      "path": "sub-170516/sub-170516_ses-1705161kb-1-8-2_icephys.nwb",
+      "size": 15726872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6553a31b-91b9-48e1-86fc-09d72b248230",
+      "path": "sub-170823/sub-170823_ses-1708232og-7-3-2_icephys.nwb",
+      "size": 29132160,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "5a6c6352-e03c-41ce-9112-571a1673f26c",
+      "path": "sub-170915/sub-170915_ses-1709151og-3-1-2_icephys.nwb",
+      "size": 25909496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "584b509f-0429-4793-abdb-405db537d60c",
+      "path": "sub-170915/sub-170915_ses-1709151og-4-4-2_icephys.nwb",
+      "size": 29132160,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "4b724249-9ff8-444f-bd0c-28dba9fa923c",
+      "path": "sub-171102/sub-171102_ses-1711021lr-2-2-2_icephys.nwb",
+      "size": 24189936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "b41e9c58-69f0-46a8-b6d4-100ba826f22c",
+      "path": "sub-171102/sub-171102_ses-1711021lr-3-2-2_icephys.nwb",
+      "size": 20989008,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bc65625d-9c4a-4544-9c42-5e11feb14429",
+      "path": "sub-171102/sub-171102_ses-1711021og-2-1-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7dca615c-2c91-472b-bc32-b55ad8edc95e",
+      "path": "sub-171102/sub-171102_ses-1711021og-3-4-1_icephys.nwb",
+      "size": 28988160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ee9a28a3-68c2-4c84-b16f-e6d664293272",
+      "path": "sub-171215/sub-171215_ses-1712151og-2-2-1_icephys.nwb",
+      "size": 38586640,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "0eba8fd2-0704-4584-8264-766a2bcb96f5",
+      "path": "sub-180214/sub-180214_ses-1802141rm-13-4-1_icephys.nwb",
+      "size": 23862352,
+      "partition": "development"
+    },
+    {
+      "asset_id": "78678f32-f441-4815-ba70-7e82f418a4e7",
+      "path": "sub-180214/sub-180214_ses-1802141rm-14-1-1_icephys.nwb",
+      "size": 25339896,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f61bcd4a-d7cf-464c-ac6d-0463ee26bc0f",
+      "path": "sub-180214/sub-180214_ses-1802141rm-15-2-1_icephys.nwb",
+      "size": 23123632,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4b840b4c-38f8-4627-9d2e-e4f03b910660",
+      "path": "sub-180214/sub-180214_ses-1802141rm-3-3-1_icephys.nwb",
+      "size": 47285328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "970134f9-ba8a-4d5c-a066-4a0a33cf437a",
+      "path": "sub-180214/sub-180214_ses-1802142og-1-4-1_icephys.nwb",
+      "size": 28988160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1989316a-399b-43ff-8af2-4b47ddf23ef9",
+      "path": "sub-180216/sub-180216_ses-1802161oa-2-1-1_icephys.nwb",
+      "size": 10379936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6fa6a74d-4518-4957-9e7a-3c385be1dd6e",
+      "path": "sub-180822/sub-180822_ses-1808221fs-3-1-1_icephys.nwb",
+      "size": 25781496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f4e96bc6-ecad-495c-a529-a91e1bec98f9",
+      "path": "sub-180822/sub-180822_ses-1808223lr-1-1-2_icephys.nwb",
+      "size": 17789688,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1c866cd0-02ec-4de5-8201-b8620a0d21fa",
+      "path": "sub-180822/sub-180822_ses-1808223lr-3-1-2_icephys.nwb",
+      "size": 65768064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "af515ef1-4c60-45e0-9747-5bf6631a66bd",
+      "path": "sub-180928/sub-180928_ses-1809282lr-3-1-2_icephys.nwb",
+      "size": 41783336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f988ced6-e674-4fb6-aa20-8464327aeaa7",
+      "path": "sub-181017/sub-181017_ses-1810171lr-2-2-2_icephys.nwb",
+      "size": 33786536,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "859dedb1-b7d1-4e75-b5d7-1b79de63b382",
+      "path": "sub-181017/sub-181017_ses-1810172fs-4-1-2_icephys.nwb",
+      "size": 14988104,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c5a0afa6-efe3-43ff-8fba-3845750196d9",
+      "path": "sub-181109/sub-181109_ses-1811091lr-2-1-2_icephys.nwb",
+      "size": 33786536,
+      "partition": "development"
+    },
+    {
+      "asset_id": "fcf3c537-9d98-4dcc-a06e-f002cce6b415",
+      "path": "sub-181109/sub-181109_ses-1811091lr-4-2-2_icephys.nwb",
+      "size": 20989008,
+      "partition": "development"
+    },
+    {
+      "asset_id": "cc8f0c07-a306-4db5-bb74-493c24f716d3",
+      "path": "sub-181109/sub-181109_ses-1811091og-1-1-2_icephys.nwb",
+      "size": 20989008,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c2616eed-5118-4876-9f4d-d812434741e1",
+      "path": "sub-181109/sub-181109_ses-1811091og-2-2-2_icephys.nwb",
+      "size": 24189936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8cdfc764-c846-4f3e-a9e9-adb9e8619eba",
+      "path": "sub-181109/sub-181109_ses-1811092lr-1-2-2_icephys.nwb",
+      "size": 17789688,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ee8801c0-98f8-4df9-b048-01754e6a8876",
+      "path": "sub-181214/sub-181214_ses-1812141mg-1-2-1_icephys.nwb",
+      "size": 24430176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "fae4a760-e5a5-4d54-a97a-d95268355688",
+      "path": "sub-190329/sub-190329_ses-1903291mg-1-2-1_icephys.nwb",
+      "size": 17877864,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "5c2179af-3b56-4cf8-b848-3234d2363cf0",
+      "path": "sub-190329/sub-190329_ses-1903291mg-2-3-2_icephys.nwb",
+      "size": 9038936,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "8d7ae55d-ca1c-41f3-9fae-5fa6a55ce028",
+      "path": "sub-190813/sub-190813_ses-1908131tm-1-3-2_icephys.nwb",
+      "size": 10641216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7060cd7b-9e4b-4036-936e-c112835a4afc",
+      "path": "sub-190813/sub-190813_ses-1908132tm-2-4-2_icephys.nwb",
+      "size": 25106640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3bea9237-919b-43c8-ad6b-cfe7886c8234",
+      "path": "sub-190904/sub-190904_ses-1909041fs-4-2-2_icephys.nwb",
+      "size": 24190176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3444ce1c-7879-49c6-9939-6f4b85d29468",
+      "path": "sub-190904/sub-190904_ses-1909041tm-2-1-2_icephys.nwb",
+      "size": 21890936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f4fc62dc-1ab5-4291-a02a-84ec3f3bcbd1",
+      "path": "sub-190904/sub-190904_ses-1909041tm-4-1-2_icephys.nwb",
+      "size": 19482640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7a51258f-9485-45c8-9942-95f06a6561d8",
+      "path": "sub-190904/sub-190904_ses-1909041tm-5-1-2_icephys.nwb",
+      "size": 10641216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "98721326-da84-4deb-93fd-0d48d3c36bc7",
+      "path": "sub-190904/sub-190904_ses-1909041tm-6-1-2_icephys.nwb",
+      "size": 8231392,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c83e69d3-9576-4d71-871d-4b424539f53e",
+      "path": "sub-191016/sub-191016_ses-1910162tm-1-3-1_icephys.nwb",
+      "size": 28988160,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "ce2122a0-4534-4d4d-af97-a7ac24391875",
+      "path": "sub-191128/sub-191128_ses-1911281lr-1-1-2_icephys.nwb",
+      "size": 30587032,
+      "partition": "development"
+    },
+    {
+      "asset_id": "b729d3d1-7ea2-4163-926d-ffbca544360f",
+      "path": "sub-191128/sub-191128_ses-1911281lr-2-2-2_icephys.nwb",
+      "size": 28987872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e5287c5e-67e6-4847-aa42-a4914028e8cc",
+      "path": "sub-191129/sub-191129_ses-1911291mg-1-2-2_icephys.nwb",
+      "size": 32187784,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4b36f2e3-f634-46e8-af83-03881f860659",
+      "path": "sub-191129/sub-191129_ses-1911291mg-2-1-2_icephys.nwb",
+      "size": 32187784,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e303d237-2641-4cee-974d-350285af5b37",
+      "path": "sub-191129/sub-191129_ses-1911291mg-4-1-2_icephys.nwb",
+      "size": 32187784,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f8cf0f9d-fab0-4d7e-8603-a1969c0ad672",
+      "path": "sub-191129/sub-191129_ses-1911291mg-5-1-2_icephys.nwb",
+      "size": 40184584,
+      "partition": "development"
+    },
+    {
+      "asset_id": "36f1e20d-2087-4e95-973d-a9a912edadcd",
+      "path": "sub-191129/sub-191129_ses-1911291oa-1-1-1_icephys.nwb",
+      "size": 16348104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c8eff5ae-ee1a-4bc5-bc23-6165a0300269",
+      "path": "sub-191129/sub-191129_ses-1911291tm-6-1-1_icephys.nwb",
+      "size": 35385592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e4a7aae8-99bd-4a2f-8d43-b32cc5aa9aab",
+      "path": "sub-191129/sub-191129_ses-1911292lr-2-1-4_icephys.nwb",
+      "size": 23349496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c46a4aa8-6d14-4117-a0c1-5d1e21dfbc2b",
+      "path": "sub-191129/sub-191129_ses-1911292lr-5-2-4_icephys.nwb",
+      "size": 23349496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "270fd197-2529-42b4-ab96-602a90dc7575",
+      "path": "sub-191129/sub-191129_ses-1911292lr-6-3-4_icephys.nwb",
+      "size": 19013216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "560e24fb-235c-46bf-ab5d-4f81cc520dee",
+      "path": "sub-191129/sub-191129_ses-1911292mg-2-1-2_icephys.nwb",
+      "size": 19390256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ee4f05e5-3a5c-45a9-baf8-e875c08ad954",
+      "path": "sub-191129/sub-191129_ses-1911292oa-1-2-3_icephys.nwb",
+      "size": 16348104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e99609ad-5461-48c3-b069-b839f2ed8683",
+      "path": "sub-191129/sub-191129_ses-1911292oa-2-1-1_icephys.nwb",
+      "size": 21998936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "78ec3dbe-c2e4-41b2-ba4c-f3910240f778",
+      "path": "sub-191129/sub-191129_ses-1911292oa-3-3-3_icephys.nwb",
+      "size": 20384984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ba9b344b-da0a-4516-a4a0-66c295a049cc",
+      "path": "sub-191206/sub-191206_ses-1912061og-1-2-2_icephys.nwb",
+      "size": 20989008,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "167f8fe7-51d2-4906-bcbd-d23c04435214",
+      "path": "sub-191206/sub-191206_ses-1912061og-2-2-2_icephys.nwb",
+      "size": 80171480,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b361205d-41df-4ff5-9cf5-4d972a799836",
+      "path": "sub-191206/sub-191206_ses-1912061si-1-1-1_icephys.nwb",
+      "size": 17154872,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "16c1c9c0-e163-4648-8f9b-0ac13596821e",
+      "path": "sub-191206/sub-191206_ses-1912062og-1-1-2_icephys.nwb",
+      "size": 33786536,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "100eff70-baf6-4851-bcd1-5ced408a1538",
+      "path": "sub-191206/sub-191206_ses-1912062si-1-1-1_icephys.nwb",
+      "size": 9886448,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "7eaafac3-6fc9-483d-9be6-1e95098178b3",
+      "path": "sub-191206/sub-191206_ses-1912063og-1-2-2_icephys.nwb",
+      "size": 40384984,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "205d91a4-1249-4b73-8525-f8aa47a3c333",
+      "path": "sub-191206/sub-191206_ses-1912064fs-1-2-2_icephys.nwb",
+      "size": 46582496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "a5963ea4-8ca5-49f9-a6e8-87cb26638124",
+      "path": "sub-191206/sub-191206_ses-1912064og-2-1-2_icephys.nwb",
+      "size": 41991752,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "5d43de87-6e0b-4e59-aa5a-f1433f82cf2c",
+      "path": "sub-191206/sub-191206_ses-1912065fs-2-3-2_icephys.nwb",
+      "size": 43382936,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "3cbb502f-3f8d-404f-9ac5-11c316544608",
+      "path": "sub-191212/sub-191212_ses-1912121lr-1-1-2_icephys.nwb",
+      "size": 16191232,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1e8bb730-ceb6-4826-851e-ace3328f8855",
+      "path": "sub-191213/sub-191213_ses-1912131og-1-2-2_icephys.nwb",
+      "size": 50030640,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "4839f1ed-2796-4ded-a0b8-3ff109079595",
+      "path": "sub-191213/sub-191213_ses-1912131tm-1-3-2_icephys.nwb",
+      "size": 17873592,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "8604e793-a2a5-426b-b834-76a5d6505eb5",
+      "path": "sub-191213/sub-191213_ses-1912131tm-4-2-2_icephys.nwb",
+      "size": 13045496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "9430d7da-1b65-4c57-8caa-e714865a93f7",
+      "path": "sub-191213/sub-191213_ses-1912132tm-4-1-2_icephys.nwb",
+      "size": 21890936,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "31e7766c-40fa-4fc8-acad-b7fd72836e11",
+      "path": "sub-191213/sub-191213_ses-1912132tm-6-2-1_icephys.nwb",
+      "size": 57778128,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "1ddd845e-0766-4cb4-99db-e8e449e682a9",
+      "path": "sub-191213/sub-191213_ses-1912133og-2-1-2_icephys.nwb",
+      "size": 40384984,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "6e29b5cc-d51d-43d9-9367-fb975c7382fb",
+      "path": "sub-200122/sub-200122_ses-2001221tm-1-1-1_icephys.nwb",
+      "size": 34021064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "28ee0e75-e4a1-46a6-8065-f342efc60870",
+      "path": "sub-200122/sub-200122_ses-2001221tm-2-3-1_icephys.nwb",
+      "size": 19390448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "949a27e9-bad0-412e-a9be-62a8da7c7fb7",
+      "path": "sub-200123/sub-200123_ses-2001231lr-3-2-2_icephys.nwb",
+      "size": 16191232,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "1d21c04a-38af-40f8-bc0e-7e14bf161238",
+      "path": "sub-200123/sub-200123_ses-2001231tm-3-1-1_icephys.nwb",
+      "size": 15463336,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "ccdb935b-24aa-4244-b8da-31015dfef494",
+      "path": "sub-200123/sub-200123_ses-2001231tm-4-1-1_icephys.nwb",
+      "size": 24301064,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "632cc47d-5df7-43aa-9a03-a41e77dfa27f",
+      "path": "sub-200123/sub-200123_ses-2001231tm-5-1-1_icephys.nwb",
+      "size": 25909328,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "cc44f2e5-a1b9-4595-8400-7c3ab068b2eb",
+      "path": "sub-200123/sub-200123_ses-2001231tm-5-3-2_icephys.nwb",
+      "size": 17070872,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b2b490d2-0594-4430-a187-f783ce1eb95d",
+      "path": "sub-200123/sub-200123_ses-2001231tm-6-2-2_icephys.nwb",
+      "size": 15463336,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "a5ddf87e-d702-44c6-b9ae-b89a5ef43a23",
+      "path": "sub-200123/sub-200123_ses-2001232fs-1-2-2_icephys.nwb",
+      "size": 40184984,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "5954ef3e-85bd-4b93-b5c6-c461975499f6",
+      "path": "sub-200211/sub-200211_ses-2002111og-1-1-2_icephys.nwb",
+      "size": 38778640,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "9cb68cb3-6aac-4d32-8be7-4bd6ae21ba60",
+      "path": "sub-200211/sub-200211_ses-2002111og-2-1-2_icephys.nwb",
+      "size": 56457552,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "09f4b018-57dd-47d1-b664-089081b0237b",
+      "path": "sub-200211/sub-200211_ses-2002112og-1-1-2_icephys.nwb",
+      "size": 48421064,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "ecc8d16e-f517-4674-b71f-da0870bb50b9",
+      "path": "sub-200211/sub-200211_ses-2002112og-2-1-2_icephys.nwb",
+      "size": 53244328,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "2758b923-1165-41cd-b226-921f9470598f",
+      "path": "sub-200211/sub-200211_ses-2002114fs-5-1-2_icephys.nwb",
+      "size": 17612160,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "3a3937d4-0484-4317-b13f-4d9ab0354a85",
+      "path": "sub-200218/sub-200218_ses-2002184fs-1-2-2_icephys.nwb",
+      "size": 9077864,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bce1edee-6355-4733-92e7-bf2f77b15e59",
+      "path": "sub-200219/sub-200219_ses-2002191og-1-2-2_icephys.nwb",
+      "size": 19486448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "85eec19f-0af9-4370-81e3-0c411f3d4a4a",
+      "path": "sub-200219/sub-200219_ses-2002191tm-1-1-1_icephys.nwb",
+      "size": 49782640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "20fbc4c0-77cf-488c-a58c-660e047f4e52",
+      "path": "sub-200219/sub-200219_ses-2002192lr-3-1-2_icephys.nwb",
+      "size": 43598936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d3f67acf-db78-4f20-96e5-fa7b35613f2c",
+      "path": "sub-200219/sub-200219_ses-2002193og-1-6-1_icephys.nwb",
+      "size": 26844328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f12eb561-473e-431d-8a5d-709546572766",
+      "path": "sub-200219/sub-200219_ses-2002193og-2-1-3_icephys.nwb",
+      "size": 30073584,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d64e423f-d0cf-4ca1-80e6-7b46f3d34583",
+      "path": "sub-200219/sub-200219_ses-2002193og-3-1-3_icephys.nwb",
+      "size": 34111480,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ef38e297-e1f0-412e-8f41-b2fbea494bd8",
+      "path": "sub-200219/sub-200219_ses-2002194fs-3-1-2_icephys.nwb",
+      "size": 14710176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "81db62ec-bac7-4b53-b192-9108be02bb68",
+      "path": "sub-200219/sub-200219_ses-2002194fs-6-2-2_icephys.nwb",
+      "size": 17612160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f96d4c00-967e-4606-93b6-75420ab7717e",
+      "path": "sub-200227/sub-200227_ses-2002271mg-4-1-2_icephys.nwb",
+      "size": 56176992,
+      "partition": "development"
+    },
+    {
+      "asset_id": "06b5e373-670f-4447-bdef-bf9f1572c594",
+      "path": "sub-200227/sub-200227_ses-2002271tm-1-2-1_icephys.nwb",
+      "size": 19390448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d3123133-63ac-4b42-a34d-3ee51c4fb74f",
+      "path": "sub-200227/sub-200227_ses-2002271tm-2-1-1_icephys.nwb",
+      "size": 19390448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "74178cfc-54d6-495d-aa78-2d9af0707d5e",
+      "path": "sub-200227/sub-200227_ses-2002272fs-1-2-1_icephys.nwb",
+      "size": 24190176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "af8287cc-99b5-4a14-933c-b9947ab450be",
+      "path": "sub-200303/sub-200303_ses-2003031og-2-1-2_icephys.nwb",
+      "size": 33954872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6ed6932f-5a5e-4926-a687-abd456782704",
+      "path": "sub-200303/sub-200303_ses-2003031tm-4-1-1_icephys.nwb",
+      "size": 22587936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2e40bf15-5241-4409-a787-af9e51f48d73",
+      "path": "sub-200520/sub-200520_ses-2005201lr-1-1-4_icephys.nwb",
+      "size": 42174496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "45add728-8ee0-45f2-982c-29a7a1ab7d37",
+      "path": "sub-200520/sub-200520_ses-2005201lr-2-1-4_icephys.nwb",
+      "size": 58087840,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "33b7bb68-3a4c-48dc-9f67-4e3e34a08fba",
+      "path": "sub-200520/sub-200520_ses-2005201mg-1-2-2_icephys.nwb",
+      "size": 36985696,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "3a5233a0-2080-434f-a44c-8e878397f790",
+      "path": "sub-200521/sub-200521_ses-2005211mg-1-1-2_icephys.nwb",
+      "size": 17789688,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2c059fae-16db-4a65-890b-4a693a950be4",
+      "path": "sub-200521/sub-200521_ses-2005211mg-2-2-2_icephys.nwb",
+      "size": 28987872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "49ec60df-4325-47f0-9f36-768244f7852a",
+      "path": "sub-200603/sub-200603_ses-2006031mg-2-2-2_icephys.nwb",
+      "size": 38586256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "37565f0d-da88-413f-817c-1b3156090cbc",
+      "path": "sub-200603/sub-200603_ses-2006031si-1-1-3_icephys.nwb",
+      "size": 22807656,
+      "partition": "development"
+    },
+    {
+      "asset_id": "31fbfebf-7633-43d7-b989-e8d91063926a",
+      "path": "sub-200603/sub-200603_ses-2006032sj-2-1-2_icephys.nwb",
+      "size": 22699936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "772057dc-0381-4774-ae1b-964987dacb09",
+      "path": "sub-200603/sub-200603_ses-2006032sj-3-1-1_icephys.nwb",
+      "size": 41991752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e60f2c82-83d0-46af-b5b2-c28e51d04d96",
+      "path": "sub-200604/sub-200604_ses-2006041mg-1-1-2_icephys.nwb",
+      "size": 20989008,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7788f4f5-1b20-4273-90a8-7f6ac539aaf1",
+      "path": "sub-200604/sub-200604_ses-2006041si-2-1-4_icephys.nwb",
+      "size": 17658640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "20975066-4a7a-4bef-a2c7-aff6f7cbe4a2",
+      "path": "sub-200604/sub-200604_ses-2006041si-3-2-4_icephys.nwb",
+      "size": 16930064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a2d36980-a4e2-42c0-95cd-826e9ce55f00",
+      "path": "sub-200609/sub-200609_ses-2006091si-1-2-4_icephys.nwb",
+      "size": 21294496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e65f237b-876c-4c06-a0c6-14cc903ad16a",
+      "path": "sub-200609/sub-200609_ses-2006091si-2-1-4_icephys.nwb",
+      "size": 24204328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "abd9f6ff-386c-400f-bbd4-e4786a7f4278",
+      "path": "sub-200609/sub-200609_ses-2006091si-5-2-4_icephys.nwb",
+      "size": 24204328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8569e57e-80a1-4392-a838-3a70ced1a7e8",
+      "path": "sub-200609/sub-200609_ses-2006092si-1-1-4_icephys.nwb",
+      "size": 17658640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a9ae40d9-5245-451c-9d93-2e9cc06702ec",
+      "path": "sub-200609/sub-200609_ses-2006092si-2-1-4_icephys.nwb",
+      "size": 16201592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "264cb3b6-f21e-49e7-8c5e-ec7a1ff33c91",
+      "path": "sub-200619/sub-200619_ses-2006191mg-1-1-2_icephys.nwb",
+      "size": 25781240,
+      "partition": "development"
+    },
+    {
+      "asset_id": "98267c9b-444e-4f0d-ad35-42000eeaa08a",
+      "path": "sub-200619/sub-200619_ses-2006191mg-2-2-2_icephys.nwb",
+      "size": 24189936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "50eb5fb6-051c-4f12-bfa5-8635e457d7d6",
+      "path": "sub-200619/sub-200619_ses-2006191oa-1-2-1_icephys.nwb",
+      "size": 11806448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8c7793c0-bd0e-4df9-a31e-26dd79850b84",
+      "path": "sub-200619/sub-200619_ses-2006191oa-2-1-1_icephys.nwb",
+      "size": 21481592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "42a36792-bb28-4fbe-af36-d7f3250d8c54",
+      "path": "sub-200619/sub-200619_ses-2006192mg-1-1-2_icephys.nwb",
+      "size": 30587032,
+      "partition": "development"
+    },
+    {
+      "asset_id": "429dc5c1-8ca6-412b-bbd2-c6341fc00f6c",
+      "path": "sub-200625/sub-200625_ses-2006251mg-1-33-1_icephys.nwb",
+      "size": 25909496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "35e2ba99-a53c-49ea-87e0-5219e0b107e8",
+      "path": "sub-200625/sub-200625_ses-2006251mg-1-6-1_icephys.nwb",
+      "size": 24310176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ff68e998-f8b9-4bd3-ae7e-127505caca94",
+      "path": "sub-200625/sub-200625_ses-2006251mg-2-1-2_icephys.nwb",
+      "size": 28987872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "25397da5-c4a3-4cee-89b5-b939f88d27a3",
+      "path": "sub-200625/sub-200625_ses-2006252mg-2-2-1_icephys.nwb",
+      "size": 19486448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4550d162-b23f-4a45-85eb-daba41eacc60",
+      "path": "sub-200702/sub-200702_ses-2007021si-3-1-3_icephys.nwb",
+      "size": 13916240,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "ef535e16-79bf-4084-8549-3cbe27604088",
+      "path": "sub-200702/sub-200702_ses-2007022tm-1-1-1_icephys.nwb",
+      "size": 27380240,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c7a474fd-4c93-4de0-a29e-4a19a2a8a135",
+      "path": "sub-200703/sub-200703_ses-2007031mg-2-4-1_icephys.nwb",
+      "size": 24310176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "696a1629-656e-4aaa-9e46-c20681fccf4f",
+      "path": "sub-200703/sub-200703_ses-2007032si-2-1-3_icephys.nwb",
+      "size": 11499936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "27cf068f-651b-44e4-bf5f-45e90094717e",
+      "path": "sub-200703/sub-200703_ses-200703si-1-1-3_icephys.nwb",
+      "size": 17154872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "13f94db6-a37e-4c43-aae0-a54c8780cb80",
+      "path": "sub-200708/sub-200708_ses-2007081tm-2-1-1_icephys.nwb",
+      "size": 24190176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "749e8937-4dfa-44dc-98af-e939ba7f8f36",
+      "path": "sub-200708/sub-200708_ses-2007081tm-4-1-1_icephys.nwb",
+      "size": 40184984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "224103c0-2b4c-41a3-8895-19f9107a150a",
+      "path": "sub-200708/sub-200708_ses-2007081tm-4-2-2_icephys.nwb",
+      "size": 14660160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "0951af27-6374-4828-a6bd-81e4edf39d15",
+      "path": "sub-200708/sub-200708_ses-200708mg-2-2-2_icephys.nwb",
+      "size": 36985696,
+      "partition": "development"
+    },
+    {
+      "asset_id": "41621791-9b87-46f0-8d15-93059027be23",
+      "path": "sub-200729/sub-200729_ses-2007291sj-6-1-1_icephys.nwb",
+      "size": 33954872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "28c092db-ea3c-4f82-b390-d9611544b6c5",
+      "path": "sub-200729/sub-200729_ses-2007292si-1-1-3_icephys.nwb",
+      "size": 10693216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "cb1e3838-0d04-4708-aec6-a168d76ffc65",
+      "path": "sub-200825/sub-200825_ses-2008251oa-3-1-2_icephys.nwb",
+      "size": 17070872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f9b2f7aa-7ee0-4763-8b46-bd24d15d4434",
+      "path": "sub-200825/sub-200825_ses-2008251oa-4-2-1_icephys.nwb",
+      "size": 11443936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "272c509f-94d2-4b55-a0b1-a583dcbf6366",
+      "path": "sub-200828/sub-200828_ses-2008281si-3-2-3_icephys.nwb",
+      "size": 9077864,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6e80a598-4143-4ab5-bf1b-eabd61c2bd02",
+      "path": "sub-200828/sub-200828_ses-2008281si-4-1-3_icephys.nwb",
+      "size": 10693216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "49cba6e4-4ae4-4efe-b598-a3c8699383bc",
+      "path": "sub-200828/sub-200828_ses-2008281sj-3-3-2_icephys.nwb",
+      "size": 30739336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "288bda7d-5e9e-4432-a43c-ec054c11b15d",
+      "path": "sub-200828/sub-200828_ses-2008281tm-1-2-1_icephys.nwb",
+      "size": 8231392,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5cccd63a-6a76-4b46-8272-d4024be8e6a1",
+      "path": "sub-200828/sub-200828_ses-2008282mg-1-6-1_icephys.nwb",
+      "size": 37170064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "99f1f49d-5d1e-4f0a-b89f-a20407989fe3",
+      "path": "sub-200828/sub-200828_ses-2008282si-3-1-3_icephys.nwb",
+      "size": 12310176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6c105633-285b-4d90-8afe-d0b74668de17",
+      "path": "sub-200828/sub-200828_ses-2008282tm-1-2-1_icephys.nwb",
+      "size": 7428952,
+      "partition": "development"
+    },
+    {
+      "asset_id": "b317921d-e579-4027-b920-7e5276c24eb3",
+      "path": "sub-200828/sub-200828_ses-2008283si-3-5-3_icephys.nwb",
+      "size": 10693216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3b924e43-d2eb-4298-85b2-c7322a2a8bc5",
+      "path": "sub-200828/sub-200828_ses-2008284si-3-1-3_icephys.nwb",
+      "size": 14732160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "465d4c8b-2af2-46e7-9bd3-76613b954a1c",
+      "path": "sub-200925/sub-200925_ses-2009251mg-2-4-2_icephys.nwb",
+      "size": 32187784,
+      "partition": "development"
+    },
+    {
+      "asset_id": "866a92a3-9d5c-4933-b6a1-157d54445eda",
+      "path": "sub-201007/sub-201007_ses-2010071fs-1-3-1_icephys.nwb",
+      "size": 35387000,
+      "partition": "development"
+    },
+    {
+      "asset_id": "cd94e40a-a22b-4dc1-9584-710e4e198130",
+      "path": "sub-201007/sub-201007_ses-2010071fs-2-3-1_icephys.nwb",
+      "size": 57780432,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ea2801ce-3b92-4155-90b7-60cf0fd02c91",
+      "path": "sub-201007/sub-201007_ses-2010071fs-3-1-2_icephys.nwb",
+      "size": 40184984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "73330f5f-40ac-4520-9284-23902e190438",
+      "path": "sub-201007/sub-201007_ses-2010071si-1-1-3_icephys.nwb",
+      "size": 11499936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e0ed00c0-48e9-46f4-a82b-0126ce08df58",
+      "path": "sub-201007/sub-201007_ses-2010071tm-2-1-1_icephys.nwb",
+      "size": 10641216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3616310c-0595-4517-8632-95b5a7c3e975",
+      "path": "sub-201007/sub-201007_ses-2010072sj-2-1-1_icephys.nwb",
+      "size": 33954872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5f4298dc-4a64-42a7-b7ba-4385f08110ee",
+      "path": "sub-201007/sub-201007_ses-2010073fs-2-1-1_icephys.nwb",
+      "size": 67378168,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9a13e313-fc43-4b11-9057-4f98f4aaa81f",
+      "path": "sub-201007/sub-201007_ses-2010073fs-2-2-2_icephys.nwb",
+      "size": 27380240,
+      "partition": "development"
+    },
+    {
+      "asset_id": "0fed7cda-bff1-402c-9008-e9da769d2a3f",
+      "path": "sub-201007/sub-201007_ses-2010073fs-3-1-2_icephys.nwb",
+      "size": 35385592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8c76fa57-cedb-473a-a594-8d0b008c64b1",
+      "path": "sub-201007/sub-201007_ses-2010073si-2-1-3_icephys.nwb",
+      "size": 19578640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ec853243-34fa-42dc-83bb-a16343cd2d50",
+      "path": "sub-201009/sub-201009_ses-2010091si-3-1-1_icephys.nwb",
+      "size": 12332256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "23ef945c-b5bc-48a5-8a79-3979e3031971",
+      "path": "sub-201009/sub-201009_ses-2010092tm-3-1-1_icephys.nwb",
+      "size": 7464952,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5ebed510-c602-415b-8310-d04398e1d539",
+      "path": "sub-201009/sub-201009_ses-2010093si-1-1-1_icephys.nwb",
+      "size": 9633344,
+      "partition": "development"
+    },
+    {
+      "asset_id": "242b3e00-84d8-4704-a706-e56da31e3a43",
+      "path": "sub-201009/sub-201009_ses-2010093si-2-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bf590a99-c87e-43e1-9297-0c5dab7746d2",
+      "path": "sub-201009/sub-201009_ses-2010093si-3-1-1_icephys.nwb",
+      "size": 15028376,
+      "partition": "development"
+    },
+    {
+      "asset_id": "22aa9a76-5729-4bcc-82e9-2d4aac86df39",
+      "path": "sub-201009/sub-201009_ses-2010093si-4-1-1_icephys.nwb",
+      "size": 10976248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4bd14e88-e48b-4d28-ab4d-4dc2576d7f8b",
+      "path": "sub-201013/sub-201013_ses-2010131si-1-1-1_icephys.nwb",
+      "size": 19074472,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bbfd20e8-a947-471f-9398-9cc7daacb4a5",
+      "path": "sub-201013/sub-201013_ses-2010131si-2-1-1_icephys.nwb",
+      "size": 20421224,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5f4cf59f-0242-47d0-ab3f-0c77c0a9ea97",
+      "path": "sub-201013/sub-201013_ses-2010131si-4-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8fccbc5a-62d7-4e7e-9966-86cc86f59860",
+      "path": "sub-201013/sub-201013_ses-2010131si-5-1-1_icephys.nwb",
+      "size": 14354984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c3718a50-88cb-43ff-b7ad-c27c55a1204f",
+      "path": "sub-201016/sub-201016_ses-2010162si-1-1-1_icephys.nwb",
+      "size": 8286512,
+      "partition": "development"
+    },
+    {
+      "asset_id": "295d6a5c-0889-4f84-95bb-02e248488425",
+      "path": "sub-201016/sub-201016_ses-2010163fs-1-2-2_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "aba6d84d-bf1f-4c8b-9684-fc3844ae49dc",
+      "path": "sub-201016/sub-201016_ses-2010163fs-3-1-2_icephys.nwb",
+      "size": 20989216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3365129d-6ff4-4e88-81a0-b9259d2b2266",
+      "path": "sub-201201/sub-201201_ses-2012011tm-4-3-1_icephys.nwb",
+      "size": 10693216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6e4246cc-30ed-4b5a-957f-25d5114d55fa",
+      "path": "sub-201202/sub-201202_ses-2012021si-5-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "8a09bf88-3b05-433a-acca-7702443fd846",
+      "path": "sub-201202/sub-201202_ses-2012022si-1-2-1_icephys.nwb",
+      "size": 14354984,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "1a977057-93c9-469d-87b1-b1adf9a2eab3",
+      "path": "sub-201202/sub-201202_ses-2012022si-2-1-1_icephys.nwb",
+      "size": 9633344,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "58aed55b-88bc-4c78-82be-446352765f03",
+      "path": "sub-201202/sub-201202_ses-2012022si-3-1-1_icephys.nwb",
+      "size": 9633344,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "76b7d580-1c06-4428-bb75-facec12a35cd",
+      "path": "sub-201202/sub-201202_ses-2012022tm-1-1-1_icephys.nwb",
+      "size": 8271392,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b8caa350-e577-40b6-93e5-087b1aeca62d",
+      "path": "sub-201202/sub-201202_ses-2012023si-2-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "92245df5-0c7b-467e-9df8-69187897c71f",
+      "path": "sub-201202/sub-201202_ses-2012023si-3-1-1_icephys.nwb",
+      "size": 13681544,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "1fce6fd0-0636-4631-8850-000cc5818523",
+      "path": "sub-201202/sub-201202_ses-2012023si-4-1-1_icephys.nwb",
+      "size": 8286512,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "cb37b06f-868b-4d56-a3c0-e443a5959643",
+      "path": "sub-210115/sub-210115_ses-2101151si-1-1-1_icephys.nwb",
+      "size": 11649664,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9d6d7862-8104-4fc4-b1ab-1ded920ba6e2",
+      "path": "sub-210115/sub-210115_ses-2101151si-3-1-1_icephys.nwb",
+      "size": 18399080,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7a10b34b-b9a7-46c8-9bae-18cd190880fc",
+      "path": "sub-210115/sub-210115_ses-2101152si-1-1-1_icephys.nwb",
+      "size": 13681544,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c9f11b98-34c7-4642-83cc-99475e876d86",
+      "path": "sub-210115/sub-210115_ses-2101152si-2-1-1_icephys.nwb",
+      "size": 13681544,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d75a36c9-72d6-4151-ad9e-9d6859c4a947",
+      "path": "sub-210115/sub-210115_ses-2101153si-1-1-1_icephys.nwb",
+      "size": 12332256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bb532416-b15c-465a-b687-91d4a46dbc92",
+      "path": "sub-210115/sub-210115_ses-2101153si-3-1-1_icephys.nwb",
+      "size": 16378768,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5afe5ed1-a3fb-419c-bcc0-ebf341fb9c97",
+      "path": "sub-210210/sub-210210_ses-2102101si-2-1-1_icephys.nwb",
+      "size": 10976248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "83696e46-86ea-4eeb-a61f-cb085c5bcf4a",
+      "path": "sub-210210/sub-210210_ses-2102101tm-4-1-1_icephys.nwb",
+      "size": 7464952,
+      "partition": "development"
+    },
+    {
+      "asset_id": "db95bdac-f719-49cf-b592-90559e1f8717",
+      "path": "sub-210210/sub-210210_ses-2102102si-1-1-1_icephys.nwb",
+      "size": 12332256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bb791c33-e122-4ddb-b1c6-36ae75ec0377",
+      "path": "sub-210210/sub-210210_ses-2102102si-2-1-1_icephys.nwb",
+      "size": 8286512,
+      "partition": "development"
+    },
+    {
+      "asset_id": "b0c12206-b649-41ea-a08b-43d4eac7a000",
+      "path": "sub-210210/sub-210210_ses-2102102si-3-1-1_icephys.nwb",
+      "size": 11649664,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4be59625-fe94-4697-9ab3-dc2f6ce7740f",
+      "path": "sub-210210/sub-210210_ses-2102102si-4-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3c071238-3e4f-4afd-bb91-4051f33d2e41",
+      "path": "sub-210210/sub-210210_ses-2102103si-1-1-1_icephys.nwb",
+      "size": 8959952,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2b0e8b55-cc8f-4c67-8273-2805752e9611",
+      "path": "sub-210210/sub-210210_ses-2102104si-3-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "005cf691-43e9-44ae-94cd-d971c21ef7ce",
+      "path": "sub-210512/sub-210512_ses-2105121si-1-2-1_icephys.nwb",
+      "size": 11649664,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9e06a3a2-cb61-419f-a92b-dfbd174d7748",
+      "path": "sub-210512/sub-210512_ses-2105121si-2-1-1_icephys.nwb",
+      "size": 8959952,
+      "partition": "development"
+    },
+    {
+      "asset_id": "951e3244-cb9e-49ef-af36-d1cc41df253c",
+      "path": "sub-210512/sub-210512_ses-2105121si-2-3-1_icephys.nwb",
+      "size": 13681544,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ae07ada1-e830-4e4d-a493-e620e2e4149e",
+      "path": "sub-210512/sub-210512_ses-2105121si-5-2-1_icephys.nwb",
+      "size": 19074472,
+      "partition": "development"
+    },
+    {
+      "asset_id": "96ab4690-773b-4a90-bcc8-35b3e8611656",
+      "path": "sub-210512/sub-210512_ses-2105121tm-1-2-1_icephys.nwb",
+      "size": 9077864,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7b625060-09e8-4cf2-b996-27461f60b8e9",
+      "path": "sub-210609/sub-210609_ses-2106091mg-1-1-2_icephys.nwb",
+      "size": 53244328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4dc5e373-c847-4b5e-9842-9c47be4164b1",
+      "path": "sub-210609/sub-210609_ses-2106091si-1-1-1_icephys.nwb",
+      "size": 9633344,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a8778a86-1077-4cf2-b274-20f701679fc2",
+      "path": "sub-210609/sub-210609_ses-2106091si-3-1-1_icephys.nwb",
+      "size": 14354984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bcc3352d-193c-4e5f-8a0e-e07892f93d7c",
+      "path": "sub-210609/sub-210609_ses-2106092si-5-1-1_icephys.nwb",
+      "size": 8286512,
+      "partition": "development"
+    },
+    {
+      "asset_id": "0960e8ff-4bf3-4399-8377-b1145f7d9fc6",
+      "path": "sub-210609/sub-210609_ses-2106092sj-4-1-1_icephys.nwb",
+      "size": 24310176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "828f1114-a1ea-4b16-baf3-ffbd4387bb91",
+      "path": "sub-210615/sub-210615_ses-2106151si-1-1-1_icephys.nwb",
+      "size": 12332256,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "96098f5b-02c9-4fc3-afcc-ec5a89af88d6",
+      "path": "sub-210615/sub-210615_ses-2106151si-2-1-1_icephys.nwb",
+      "size": 8959952,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "80c44543-55c6-4c38-83ce-774b75dcbd32",
+      "path": "sub-210615/sub-210615_ses-2106151si-3-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b7f43885-87a3-4d24-888b-983846e74984",
+      "path": "sub-210827/sub-210827_ses-2108271mg-1-1-2_icephys.nwb",
+      "size": 15703520,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1362a644-8f3d-4cce-a26f-2a01d3ebd1bd",
+      "path": "sub-210827/sub-210827_ses-2108271mg-3-1-2_icephys.nwb",
+      "size": 15463336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "46ffa253-c5c1-4b1b-9f36-f07a2dbe16c3",
+      "path": "sub-211021/sub-211021_ses-2110211lr-2-1-4_icephys.nwb",
+      "size": 23349496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "7d62fa89-965a-47be-b4fc-36d9faf319dc",
+      "path": "sub-211021/sub-211021_ses-2110211si-3-2-1_icephys.nwb",
+      "size": 10976248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "cebd921e-786b-42ad-b534-8ad975d27476",
+      "path": "sub-211021/sub-211021_ses-2110211sj-7-1-2_icephys.nwb",
+      "size": 22699936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ff51ce82-828a-44bd-a252-5bcf4ba415fb",
+      "path": "sub-211021/sub-211021_ses-2110211sj-8-3-1_icephys.nwb",
+      "size": 17877864,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c07a4dbf-0289-413a-b736-c0d69d332785",
+      "path": "sub-211214/sub-211214_ses-2112141lr-1-1-4_icephys.nwb",
+      "size": 32041592,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c0dc5a5b-fc01-4e1a-bd1e-fcf753a2ff57",
+      "path": "sub-211214/sub-211214_ses-2112141si-1-1-1_icephys.nwb",
+      "size": 13681544,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "916b2bc3-9976-4f9b-82ef-9b5ae0774330",
+      "path": "sub-211214/sub-211214_ses-2112141si-4-2-1_icephys.nwb",
+      "size": 11649664,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "c2bf9a7a-369d-49bd-8ff8-7647e4104013",
+      "path": "sub-211214/sub-211214_ses-2112141tm-4-1-1_icephys.nwb",
+      "size": 9809632,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "a204d0c5-c9e3-451c-af5d-3020cdc3f1c8",
+      "path": "sub-211214/sub-211214_ses-2112142sj-1-1-2_icephys.nwb",
+      "size": 24310176,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "672d5481-b2fb-43ba-b306-918a0c2d7250",
+      "path": "sub-220125/sub-220125_ses-2201251si-2-1-1_icephys.nwb",
+      "size": 10310256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "dcde164d-1fec-4398-be54-32b8996ab680",
+      "path": "sub-220218/sub-220218_ses-2202181pz-10-1-3_icephys.nwb",
+      "size": 26712328,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "de2e7b5d-3d42-4bce-b60a-75d96c187d28",
+      "path": "sub-220218/sub-220218_ses-2202181pz-3-1-3_icephys.nwb",
+      "size": 33943480,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "1e4759a0-9ee5-4513-aeae-338291be766d",
+      "path": "sub-220218/sub-220218_ses-2202181pz-6-1-3_icephys.nwb",
+      "size": 22695656,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "139ceaf0-6f07-46b3-8240-5ba42e369960",
+      "path": "sub-220218/sub-220218_ses-2202181pz-7-1-3_icephys.nwb",
+      "size": 24301064,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b250c37e-5fcb-4619-9649-47bb6b1610cc",
+      "path": "sub-220218/sub-220218_ses-2202181pz-9-1-3_icephys.nwb",
+      "size": 24301064,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "13b4273e-215f-4775-8236-032dcaf39abc",
+      "path": "sub-220218/sub-220218_ses-2202181si-10-1-1_icephys.nwb",
+      "size": 27380512,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b3dfd48e-a98c-42da-8dc0-33e8aa333bef",
+      "path": "sub-220218/sub-220218_ses-2202181si-12-1-1_icephys.nwb",
+      "size": 36986432,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "19d54095-0b07-44cf-8229-4278f59da78c",
+      "path": "sub-220218/sub-220218_ses-2202181si-13-1-1_icephys.nwb",
+      "size": 27380512,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "fe71a471-a2a4-4a2b-a40b-eaafbd1440aa",
+      "path": "sub-220218/sub-220218_ses-2202181si-2-2-1_icephys.nwb",
+      "size": 25781752,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "fb6a547e-3b47-4605-84a4-0e85113bc358",
+      "path": "sub-220218/sub-220218_ses-2202181si-4-1-1_icephys.nwb",
+      "size": 32188424,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "56ff9ab6-2743-4e94-af15-e21874acc889",
+      "path": "sub-220218/sub-220218_ses-2202181si-5-1-1_icephys.nwb",
+      "size": 40185384,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "0b497d3a-40ba-41c8-acad-d8ae701a2b86",
+      "path": "sub-220218/sub-220218_ses-2202181si-6-5-1_icephys.nwb",
+      "size": 25781752,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "6fe8ed62-544b-447e-872e-fe4d50c44884",
+      "path": "sub-220218/sub-220218_ses-2202181si-7-1-1_icephys.nwb",
+      "size": 40185384,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "b00cdb9b-87e8-498f-abb3-43703f796141",
+      "path": "sub-220218/sub-220218_ses-2202181sj-1-1-1_icephys.nwb",
+      "size": 80172280,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "f71b86d5-01c3-4d65-aef2-22f12bed082a",
+      "path": "sub-220218/sub-220218_ses-2202181sj-3-1-1_icephys.nwb",
+      "size": 52980328,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "8f5a29d0-dd66-4de4-9368-cbb816606ba2",
+      "path": "sub-220218/sub-220218_ses-2202181sj-4-2-1_icephys.nwb",
+      "size": 28988160,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "25c45c55-d0a0-4ef8-896a-da5376af7fd9",
+      "path": "sub-220218/sub-220218_ses-2202181tm-1-2-1_icephys.nwb",
+      "size": 30587336,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "d357e9df-cbbf-4b6d-b09d-d4a879b65f8c",
+      "path": "sub-220218/sub-220218_ses-2202181tm-10-1-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "64c49607-d90d-40b6-86d7-293aa33103d5",
+      "path": "sub-220218/sub-220218_ses-2202181tm-2-1-1_icephys.nwb",
+      "size": 22587936,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "45127606-2451-416f-941b-6d0b0cf98927",
+      "path": "sub-220218/sub-220218_ses-2202181tm-3-1-1_icephys.nwb",
+      "size": 27380240,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "4c3b924d-50c6-4bb6-903d-10ab97a2eb74",
+      "path": "sub-220218/sub-220218_ses-2202181tm-5-1-1_icephys.nwb",
+      "size": 25781496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "fa827db3-3fe6-42a2-a9cd-a1f3a3e28430",
+      "path": "sub-220218/sub-220218_ses-2202181tm-8-1-1_icephys.nwb",
+      "size": 25781496,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "69d7c3f1-58b8-4d02-a881-55f9f330e8fa",
+      "path": "sub-220218/sub-220218_ses-2202182sj-1-2-1_icephys.nwb",
+      "size": 57778128,
+      "partition": "holdout"
+    },
+    {
+      "asset_id": "bc9e9bc7-d590-4d24-878d-bf2120b1c377",
+      "path": "sub-220303/sub-220303_ses-2203031si-3-1-1_icephys.nwb",
+      "size": 15028376,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f81064ab-58e0-467e-808a-3fb21c73e1f4",
+      "path": "sub-220303/sub-220303_ses-2203032si-3-1-1_icephys.nwb",
+      "size": 9633344,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4325f402-8627-44c3-9fac-40f39cffa5fd",
+      "path": "sub-220505/sub-220505_ses-2205051pz-1-1-1_icephys.nwb",
+      "size": 25230640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2259196f-9056-42b6-8e85-4155f48eb1bd",
+      "path": "sub-220505/sub-220505_ses-2205051pz-3-3-1_icephys.nwb",
+      "size": 24421064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "fe688511-e741-41cc-a470-932927338a41",
+      "path": "sub-220505/sub-220505_ses-2205051pz-4-2-1_icephys.nwb",
+      "size": 31680960,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1106a13e-9066-4ccd-ad66-5c86a0a425f9",
+      "path": "sub-220505/sub-220505_ses-2205051tm-2-4-1_icephys.nwb",
+      "size": 10693216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "08a5e431-5e0c-4201-b0e3-703c63786b36",
+      "path": "sub-220505/sub-220505_ses-2205051tm-3-1-1_icephys.nwb",
+      "size": 16348104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "662046bf-b1fd-4dd7-9fcf-27ae6981b452",
+      "path": "sub-220505/sub-220505_ses-2205051tm-4-1-1_icephys.nwb",
+      "size": 10693216,
+      "partition": "development"
+    },
+    {
+      "asset_id": "42afd922-c923-45a3-b4f2-412588d44ae3",
+      "path": "sub-220505/sub-220505_ses-2205051tm-6-2-1_icephys.nwb",
+      "size": 12310176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c7b028d4-3cd0-412f-ab55-386faa8efc29",
+      "path": "sub-220505/sub-220505_ses-2205051tm-7-1-1_icephys.nwb",
+      "size": 17154872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6fcbc2ed-9c39-4202-becb-21b9290d7a20",
+      "path": "sub-220512/sub-220512_ses-2205121pz-5-2-1_icephys.nwb",
+      "size": 24421064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "dfc0fa36-d0b7-44eb-a9a8-d4f985ae77ac",
+      "path": "sub-220512/sub-220512_ses-2205121pz-6-1-1_icephys.nwb",
+      "size": 41379040,
+      "partition": "development"
+    },
+    {
+      "asset_id": "748e586e-67f1-47a1-8745-0e91accee5ef",
+      "path": "sub-220512/sub-220512_ses-2205121si-10-2-1_icephys.nwb",
+      "size": 52980856,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d1cf5027-5d63-4123-9699-f804911f79f9",
+      "path": "sub-220512/sub-220512_ses-2205121si-3-1-1_icephys.nwb",
+      "size": 80173080,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3ce82f6d-4d79-4580-a925-e1dfb74e6063",
+      "path": "sub-220512/sub-220512_ses-2205121si-4-1-1_icephys.nwb",
+      "size": 60972248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "30cb987c-3674-4d74-9f60-9ee7b2c721e7",
+      "path": "sub-220512/sub-220512_ses-2205121si-6-1-2_icephys.nwb",
+      "size": 35728248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9e312197-f8df-4089-8043-1aa5c8411234",
+      "path": "sub-220512/sub-220512_ses-2205121si-6-2-1_icephys.nwb",
+      "size": 35385944,
+      "partition": "development"
+    },
+    {
+      "asset_id": "0d16d6e5-7d96-4648-8d3f-195a0a8d5449",
+      "path": "sub-220512/sub-220512_ses-2205121si-7-1-2_icephys.nwb",
+      "size": 33296720,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8dcd47c9-e3bc-4d20-8328-24b39eeb508d",
+      "path": "sub-220512/sub-220512_ses-2205121si-7-3-1_icephys.nwb",
+      "size": 56178112,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3d7e61ef-ad2f-483f-a4ea-5ea3abc6d75e",
+      "path": "sub-220512/sub-220512_ses-2205121tm-3-1-1_icephys.nwb",
+      "size": 54850832,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6ab7927b-3b8c-4869-9bae-f65f3df2ae3f",
+      "path": "sub-220512/sub-220512_ses-2205121tm-4-1-2_icephys.nwb",
+      "size": 9038936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "00f6609e-9daf-4fba-a2b0-e72bdb9f8991",
+      "path": "sub-220512/sub-220512_ses-2205121tm-5-1-1_icephys.nwb",
+      "size": 41991752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "97de21de-bc97-4911-832a-66b5954b25f7",
+      "path": "sub-220512/sub-220512_ses-2205121tm-6-1-1_icephys.nwb",
+      "size": 64487840,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4260caf7-5fa9-4dfe-a327-968362a5b25a",
+      "path": "sub-220512/sub-220512_ses-2205122si-3-1-1_icephys.nwb",
+      "size": 80173080,
+      "partition": "development"
+    },
+    {
+      "asset_id": "bc9ac59e-b955-47dc-a6a4-0ecc7a9cc8c2",
+      "path": "sub-220622/sub-220622_ses-2206221si-1-2-1_icephys.nwb",
+      "size": 10976248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "793ca352-0fc6-43b0-95af-a24ab5c8781c",
+      "path": "sub-220622/sub-220622_ses-2206221si-3-3-1_icephys.nwb",
+      "size": 14354984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e79b7fa4-5e88-4b85-8039-25f454887bce",
+      "path": "sub-220812/sub-220812_ses-2208121si-1-1-1_icephys.nwb",
+      "size": 7611256,
+      "partition": "development"
+    },
+    {
+      "asset_id": "31fdf637-63cb-4314-b1be-ddbeb66ce68c",
+      "path": "sub-220812/sub-220812_ses-2208121si-2-2-2_icephys.nwb",
+      "size": 14732160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6c996fc5-4982-49cd-8411-241a20808a3a",
+      "path": "sub-220812/sub-220812_ses-2208121si-2-4-1_icephys.nwb",
+      "size": 32188424,
+      "partition": "development"
+    },
+    {
+      "asset_id": "6594cd13-1c6a-4691-8dd5-3c66abe233f9",
+      "path": "sub-220812/sub-220812_ses-2208121si-5-1-2_icephys.nwb",
+      "size": 15539336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "991e9d41-e488-478d-9466-173548c04f74",
+      "path": "sub-220812/sub-220812_ses-2208121si-7-6-1_icephys.nwb",
+      "size": 27380512,
+      "partition": "development"
+    },
+    {
+      "asset_id": "652c31de-940a-49e7-88c8-eaae4d938c94",
+      "path": "sub-220812/sub-220812_ses-2208121si-8-3-1_icephys.nwb",
+      "size": 51381840,
+      "partition": "development"
+    },
+    {
+      "asset_id": "66c09722-06f1-4abc-8713-971e8290e2ef",
+      "path": "sub-220812/sub-220812_ses-2208122si-1-2-2_icephys.nwb",
+      "size": 17961592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "75551d59-2ec2-442f-9576-59fe52b7b3a1",
+      "path": "sub-220812/sub-220812_ses-2208122si-1-4-1_icephys.nwb",
+      "size": 35385944,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5db8b2cd-f5a3-4805-82a8-4c8bdf2be09d",
+      "path": "sub-220812/sub-220812_ses-2208122si-3-2-1_icephys.nwb",
+      "size": 43383368,
+      "partition": "development"
+    },
+    {
+      "asset_id": "2f16af06-3e1c-4d4e-85a6-bc18dfdbd946",
+      "path": "sub-220812/sub-220812_ses-2208122si-4-1-2_icephys.nwb",
+      "size": 14732160,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9def6fe8-812a-410d-864b-72e300219046",
+      "path": "sub-220812/sub-220812_ses-2208122si-5-1-1_icephys.nwb",
+      "size": 35385944,
+      "partition": "development"
+    },
+    {
+      "asset_id": "3ebe09d7-49b4-4bad-be69-1765a2fac730",
+      "path": "sub-220812/sub-220812_ses-2208122si-8-1-1_icephys.nwb",
+      "size": 32188424,
+      "partition": "development"
+    },
+    {
+      "asset_id": "17eceec6-7334-4f89-b8e6-5197e2767b60",
+      "path": "sub-220812/sub-220812_ses-2208123si-1-1-1_icephys.nwb",
+      "size": 27380512,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9c87dfc1-cc6a-4990-9386-6deb5268d3a9",
+      "path": "sub-220812/sub-220812_ses-2208123si-2-1-1_icephys.nwb",
+      "size": 30587640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4c42b0bf-2736-49e0-8e7d-7047925a2d61",
+      "path": "sub-220812/sub-220812_ses-2208123si-3-2-1_icephys.nwb",
+      "size": 32188424,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4190a720-e977-4b25-9bca-0fb113268dbe",
+      "path": "sub-220812/sub-220812_ses-2208123si-4-1-1_icephys.nwb",
+      "size": 30587640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "5462183a-a462-4efa-a8e4-3c98218c4803",
+      "path": "sub-220830/sub-220830_ses-2208301tm-7-1-1_icephys.nwb",
+      "size": 10548384,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e6e90db5-382a-4d18-90ca-b275d4ce1d9a",
+      "path": "sub-220830/sub-220830_ses-2208302tm-5-1-1_icephys.nwb",
+      "size": 17947408,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e589b927-a027-4484-b8e7-49d884698f18",
+      "path": "sub-230125/sub-230125_ses-2301251si-2-1-1_icephys.nwb",
+      "size": 14354984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4213b965-c03d-4508-834f-2ce49389db7e",
+      "path": "sub-230125/sub-230125_ses-2301251si-4-1-1_icephys.nwb",
+      "size": 14354984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "90d84f58-3a4e-481b-b777-b0788eeb9d48",
+      "path": "sub-230418/sub-230418_ses-2304181si-2-1-1_icephys.nwb",
+      "size": 10976248,
+      "partition": "development"
+    },
+    {
+      "asset_id": "873241a8-204c-4d09-ad8c-63e74f556415",
+      "path": "sub-230418/sub-230418_ses-2304181si-3-1-1_icephys.nwb",
+      "size": 44983656,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4e48a7d1-937f-4b9a-b545-5142605ed8d1",
+      "path": "sub-230418/sub-230418_ses-2304181si-5-1-1_icephys.nwb",
+      "size": 41783752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "eacc082b-1b05-4895-8313-090c4350ea1c",
+      "path": "sub-230418/sub-230418_ses-2304181si-6-1-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "b10019d3-f47b-43bf-8fa8-6433e0ce0f0b",
+      "path": "sub-230418/sub-230418_ses-2304181si-8-2-1_icephys.nwb",
+      "size": 30587336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "42a14624-84fc-4504-afac-6d689cdc453b",
+      "path": "sub-230418/sub-230418_ses-2304181si-9-1-1_icephys.nwb",
+      "size": 27380240,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4d57a7a7-82dd-453b-9e1d-d8194f46b97b",
+      "path": "sub-230418/sub-230418_ses-2304182si-1-1-1_icephys.nwb",
+      "size": 44983656,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4133a11e-89fe-4641-a305-d8d0b46075aa",
+      "path": "sub-230418/sub-230418_ses-2304182si-3-1-1_icephys.nwb",
+      "size": 24190176,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1e457709-1af5-4862-a886-557311948e81",
+      "path": "sub-230418/sub-230418_ses-2304182si-4-1-1_icephys.nwb",
+      "size": 25781496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "777cf2a3-e255-46d4-ae54-e87259359ff2",
+      "path": "sub-230418/sub-230418_ses-2304182si-5-1-1_icephys.nwb",
+      "size": 32188104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "fef29026-aab8-4a93-818c-17ff56f2b6d0",
+      "path": "sub-230418/sub-230418_ses-2304182si-6-1-1_icephys.nwb",
+      "size": 41783752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4adb2fd9-84f0-4d0d-805f-1f1fca60ef3d",
+      "path": "sub-230420/sub-230420_ses-2304201si-1-2-1_icephys.nwb",
+      "size": 44983656,
+      "partition": "development"
+    },
+    {
+      "asset_id": "fa2ad991-0b5a-47e5-9953-2bd30184cea3",
+      "path": "sub-230420/sub-230420_ses-2304201si-2-2-1_icephys.nwb",
+      "size": 19390448,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1a54eeff-3562-478d-a5cd-0c0deefd136e",
+      "path": "sub-230420/sub-230420_ses-2304201si-3-1-1_icephys.nwb",
+      "size": 25781496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "788dc537-2fd4-4642-8ee6-26821bbcfe09",
+      "path": "sub-230420/sub-230420_ses-2304201si-4-1-1_icephys.nwb",
+      "size": 27380240,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8852cc19-0624-4f24-bda0-8dd1622cc941",
+      "path": "sub-230420/sub-230420_ses-2304201si-5-1-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e4a018e2-734c-4318-a0c9-930653f9be0b",
+      "path": "sub-230420/sub-230420_ses-2304201si-6-1-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "58cd4de8-b463-49fa-8e0b-2edba84a8785",
+      "path": "sub-230817/sub-230817_ses-2308171si-2-2-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "69a103c8-dcdd-41d4-9d5f-0503f3e93313",
+      "path": "sub-230817/sub-230817_ses-2308171si-3-1-1_icephys.nwb",
+      "size": 41783752,
+      "partition": "development"
+    },
+    {
+      "asset_id": "59445938-419a-4184-aad2-5e07e8b80675",
+      "path": "sub-230817/sub-230817_ses-2308171si-4-10-1_icephys.nwb",
+      "size": 44983656,
+      "partition": "development"
+    },
+    {
+      "asset_id": "291f581e-d20c-4dd4-9360-429562f469d4",
+      "path": "sub-230817/sub-230817_ses-2308171si-6-10-1_icephys.nwb",
+      "size": 35385592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "8bff53f0-b02c-43f5-883e-00d404657f2c",
+      "path": "sub-230817/sub-230817_ses-2308171si-7-2-1_icephys.nwb",
+      "size": 48181064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "c8a9dcb3-f150-4df3-8d5f-355f02337bd2",
+      "path": "sub-230817/sub-230817_ses-2308171si-8-2-1_icephys.nwb",
+      "size": 56177552,
+      "partition": "development"
+    },
+    {
+      "asset_id": "17469bb6-d622-452d-aaf5-f1b51aec16eb",
+      "path": "sub-230817/sub-230817_ses-2308171si-9-11-1_icephys.nwb",
+      "size": 43382936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "44f33a03-5f44-4879-b727-9057cdfc2fd0",
+      "path": "sub-230817/sub-230817_ses-2308172si-2-2-1_icephys.nwb",
+      "size": 46582496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "691979f4-703a-4b13-8e53-de3c99c0379c",
+      "path": "sub-230817/sub-230817_ses-2308172si-3-2-1_icephys.nwb",
+      "size": 33786872,
+      "partition": "development"
+    },
+    {
+      "asset_id": "ad58197b-3ab3-43fc-93e6-24f42b5b5f8e",
+      "path": "sub-230817/sub-230817_ses-2308172si-4-1-1_icephys.nwb",
+      "size": 60970592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "a947f139-a8ba-47c2-9ac2-4127ca5eea7b",
+      "path": "sub-230817/sub-230817_ses-2308172si-5-9-1_icephys.nwb",
+      "size": 36986064,
+      "partition": "development"
+    },
+    {
+      "asset_id": "d9f86cc6-9a04-4801-ae7d-ea3dd2a3e35c",
+      "path": "sub-230817/sub-230817_ses-2308172si-6-11-1_icephys.nwb",
+      "size": 46582496,
+      "partition": "development"
+    },
+    {
+      "asset_id": "67e48fc6-bd87-41b2-89bf-08f8e6aad790",
+      "path": "sub-230817/sub-230817_ses-2308172si-7-2-1_icephys.nwb",
+      "size": 40184984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "4be0d464-6f2a-438a-8a90-57f067c8173b",
+      "path": "sub-230822/sub-230822_ses-2308221si-1-3-1_icephys.nwb",
+      "size": 27380240,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9b466aa2-333d-4f25-a7e3-4cb8d8012db9",
+      "path": "sub-230822/sub-230822_ses-2308221si-2-1-1_icephys.nwb",
+      "size": 38586640,
+      "partition": "development"
+    },
+    {
+      "asset_id": "20909ac7-307b-40fe-a96d-2c4d51bd5505",
+      "path": "sub-230822/sub-230822_ses-2308221si-3-2-1_icephys.nwb",
+      "size": 32188104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "437364a9-c092-4060-ab48-96703c718b30",
+      "path": "sub-230822/sub-230822_ses-2308221si-4-2-1_icephys.nwb",
+      "size": 32188104,
+      "partition": "development"
+    },
+    {
+      "asset_id": "e27d4f06-0e48-499f-8ee2-46820f8e15e7",
+      "path": "sub-230822/sub-230822_ses-2308221si-5-1-1_icephys.nwb",
+      "size": 22587936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "060b45e8-6da4-41dc-8ea4-607a4ce9187c",
+      "path": "sub-230822/sub-230822_ses-2308221si-6-2-1_icephys.nwb",
+      "size": 30587336,
+      "partition": "development"
+    },
+    {
+      "asset_id": "f850384a-631b-4b48-b1e4-86bc3e1ef267",
+      "path": "sub-230822/sub-230822_ses-2308221si-7-2-1_icephys.nwb",
+      "size": 35385592,
+      "partition": "development"
+    },
+    {
+      "asset_id": "953ef347-de13-43c3-ae14-0c721f367975",
+      "path": "sub-230822/sub-230822_ses-2308221si-8-1-1_icephys.nwb",
+      "size": 40184984,
+      "partition": "development"
+    },
+    {
+      "asset_id": "66ef17c6-3e7c-4707-991c-cb4a7f7db5e6",
+      "path": "sub-230822/sub-230822_ses-2308222si-2-1-1_icephys.nwb",
+      "size": 43382936,
+      "partition": "development"
+    },
+    {
+      "asset_id": "1ea62a0c-a65c-451b-b587-cff2587754f7",
+      "path": "sub-230822/sub-230822_ses-2308222si-3-11-1_icephys.nwb",
+      "size": 51381328,
+      "partition": "development"
+    },
+    {
+      "asset_id": "9b25ee87-1200-42eb-bd37-0bdfbc1c0c0d",
+      "path": "sub-230822/sub-230822_ses-2308222si-5-9-1_icephys.nwb",
+      "size": 28988160,
+      "partition": "development"
+    }
+  ]
+}
