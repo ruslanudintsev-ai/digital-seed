@@ -55,6 +55,7 @@ class Lab:
         ttk.Button(links,text="Кольцо нейронов",command=self.open_ring).pack(side="left",padx=5)
         ttk.Button(links,text="Пластичность",command=self.open_plastic).pack(side="left",padx=5)
         ttk.Button(links,text="Память",command=self.open_memory).pack(side="left",padx=5)
+        ttk.Button(links,text="Самоорганизация",command=self.open_organization).pack(side="left",padx=5)
         self.status=ttk.Label(body,style="Small.TLabel");self.status.pack(anchor="w")
         main=ttk.Frame(body);main.pack(fill="both",expand=True,pady=8)
         left=ttk.Frame(main,width=280);left.pack(side="left",fill="y",padx=(0,15))
@@ -89,6 +90,10 @@ class Lab:
         self.refresh()
         root.after(30,self.tick)
         root.protocol("WM_DELETE_WINDOW",self.close)
+
+    def open_organization(self):
+        from .organization_lab import OrganizationLab
+        OrganizationLab(tk.Toplevel(self.root), self.export_root)
 
     def open_memory(self):
         from .memory_lab import MemoryLab
