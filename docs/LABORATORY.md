@@ -28,3 +28,7 @@ Models: [LIF historical source](https://doi.org/10.1007/s00422-007-0190-0), [Izh
 ## Two-neuron laboratory (DS-E002)
 
 Open “Два нейрона · связи” in the single-cell window or run `python -m digital_seed.synapse_lab`. Pulses and moving indicators use real queued delays, actual voltage and event counts. “Пример: A вызывает импульс B” reproduces the strong fixed connection control. Toggle excitation, inhibition and disconnected control; use the 190 pA background to see firing-rate changes. Scientific mode exposes weight, delay and decay; no plasticity or recurrence yet. Exploratory traces are saved separately. [Report](../experiments/DS-E002/REPORT.ru.md).
+
+## Ring laboratory (DS-E003)
+
+Select “Кольцо нейронов” or run `python -m digital_seed.ring_lab`. Default is the DS-E003-B measured 6-cell, 500 pA, 5 ms configuration with additional inhibitory current edges of −50 pA. Inhibition can be set from 0 to 300 pA in the closed topology. Compare open, closed and inhibitory rings with a single 12 ms external input. Moving dots are real queued events, not pre-scripted animation. Voltage, spike counts and currents are calculated by the common core. Stops are displayed and exploratory data exported separately. [Report](../experiments/DS-E003/REPORT.ru.md). No learning or weight changes.

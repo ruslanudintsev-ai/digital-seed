@@ -1,4 +1,4 @@
-"""Feed-forward, fixed current-based exponential synapses. No plasticity/learning."""
+"""Fixed current-based exponential synapses; recurrence is opt-in. No plasticity/learning."""
 from dataclasses import dataclass
 from math import exp, expm1, isfinite
 import heapq
@@ -20,13 +20,15 @@ class Network:
     Current is held at its integral mean during each segment; membrane coupling
     is a convergent approximation, not exact continuous synaptic integration.
     """
-    def __init__(self, n, edges, dt=.05):
+    def __init__(self, n, edges, dt=.05, *, recurrent=False):
         if not 2 <= n <= 16 or not isfinite(dt) or not .001 <= dt <= .1:
             raise ValueError('Network size or step outside research bounds')
-        self.edges=tuple(edges); self.dt=dt;self.n=n
+        self.edges=tuple(edges); self.dt=dt;self.n=n;self.recurrent=recurrent
+        if len(self.edges)>n*(n-1):raise ValueError("too many edges")
         for e in self.edges:
-            if not 0<=e.source<e.target<n or not all(isfinite(x) for x in (e.weight_pa,e.delay_ms,e.tau_ms)) or not -500<=e.weight_pa<=500 or not dt<=e.delay_ms<=100 or not .5<=e.tau_ms<=100:
-                raise ValueError('Only bounded forward synapses with delay >= dt')
+            if not (0<=e.source<n and 0<=e.target<n and e.source!=e.target and (recurrent or e.source<e.target)) or not all(isfinite(x) for x in (e.weight_pa,e.delay_ms,e.tau_ms)) or not -500<=e.weight_pa<=500 or not dt<=e.delay_ms<=100 or not .5<=e.tau_ms<=100:
+                raise ValueError('Only bounded synapses with delay >= dt; recurrence must be explicit')
+        if len({(e.source,e.target) for e in self.edges})!=len(self.edges):raise ValueError('Duplicate edge')
         self.cells=[Cell('lif',dt=dt) for _ in range(n)]
         self.time=0.;self.currents=[0.]*len(self.edges);self.pending=[];self.events=[];self.spikes=[[] for _ in range(n)]
         self.rows=[self.sample()];self.inputs=[]
@@ -51,6 +53,7 @@ class Network:
             for j,e in enumerate(self.edges):
                 mean=self.currents[j]*(-expm1(-h/e.tau_ms))*e.tau_ms/h
                 drive[e.target]+=mean
+            if len(self.pending)>10000 or len(self.events)>1_000_000:raise ArithmeticError("event cap")
             if any(abs(x)>2000 or not isfinite(x) for x in drive):raise ArithmeticError('network drive cap')
             for idx,cell in enumerate(self.cells):
                 cell.time=self.time
@@ -74,4 +77,4 @@ class Network:
 
     def snapshot(self):
         from dataclasses import asdict
-        return {'n':self.n,'dt_ms':self.dt,'edges':[asdict(e) for e in self.edges], 'rows':self.rows,'spikes_ms':self.spikes,'events':self.events,'pending':self.pending,'external_pa':self.inputs}
+        return {'n':self.n,'dt_ms':self.dt,'recurrent':self.recurrent,'edges':[asdict(e) for e in self.edges], 'rows':self.rows,'spikes_ms':self.spikes,'events':self.events,'pending':self.pending,'external_pa':self.inputs}
