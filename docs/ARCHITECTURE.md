@@ -2,6 +2,10 @@
 
 **Development paused pending owner review (2026-12-22).** Updated scope: [neuron model and mechanism study](NEURON-MODEL-STUDY.md). No neuronal model or number of neurons is predetermined. This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
 
+## Fundamental research principle
+
+Complex functional behavior must, where possible, arise from the interaction and adaptation of elementary mechanisms, rather than from hard-coded algorithms for the desired intelligent behavior. Declare all inductive priors, distinguish built-in properties from acquired changes, use independent controls, and publish negative results. The first experiment is strictly a single-neuron comparison, not a learning demonstration. [DS-E001 protocol](../experiments/DS-E001-PROTOCOL.md) is awaiting joint review. The six-stage sequence is recorded in the [experiment register](../experiments/README.md).
+
 ## Scientific objective
 
 Investigate whether initially untrained, plastic neural circuits acquire useful internal representations, memories, behavioral adaptation and abstraction through their own interaction with a controlled environment. The architecture must be independent of language or input format. No pretrained weights, hand-authored semantic memories, language parser, learned tokenizer, external knowledge access or LLM teacher. No promise of human-level intelligence. The biological evidence and limits are documented in [BRAIN-FOUNDATIONS.md](BRAIN-FOUNDATIONS.md).
