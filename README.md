@@ -2,40 +2,28 @@
 
 [Русская версия](README.ru.md)
 
-**Open research proposal — Phase 0, architectural review. No implementation or experimental results yet.**
+**Research phase 0 — revised architecture v0.2; implementation paused pending approval.**
 
-Can an artificial learner acquire useful, persistent knowledge from a genuinely empty learned state through interaction and its own experience? Digital Seed investigates this question under strict, reproducible constraints, beginning with a text chat and a small controlled textual environment.
+Digital Seed is an open investigation of whether an initially untrained artificial nervous system can acquire functional representations, memories, adaptation and abstractions through experience. The reference is the human brain, not a language model or chatbot. No claim of consciousness, intelligence or experimental success has been established.
 
-## Research contract
+## Research principles
 
-- No pretrained models, embeddings, learned tokenizers, dictionaries, external retrieval, or preloaded world/language facts in the learner.
-- All learned state starts empty or randomly initialized. Generic byte encoding, learning rules and a documented interaction protocol are explicit inductive biases, not acquired knowledge.
-- The learner updates only from experience after launch; prediction precedes feedback and learning.
-- Investigate associations, concepts, memory, correction, retention, transfer and active learning rather than assume intelligence emerges.
-- Safety, bounded compute, transparent logs, repeatability, and publication of failures are mandatory.
-- Human chat is the initial interface; controlled synthetic text interaction is the scientific measurement environment. Neither proves real-world semantic understanding.
+- No pretrained models, learned tokenizers, embeddings or preloaded semantic/factual knowledge; initial generic topology and learning mechanisms are explicit.
+- Modality-independent sensory and action events, recurrent neural dynamics, plasticity, homeostasis, memory and feedback.
+- Text chat is a possible sensory/action channel, not the architecture or objective. Start with nonlinguistic stimuli and simple controlled environment.
+- Test mechanisms independently; compare controls, retain negative results and publish reproducible evidence.
+- CPU-first; Ryzen 7 5800H, RTX 3060 6 GB, 32 GB RAM. No paid resources without permission.
 
-## Proposed first experiment
+## Research documents
 
-A small learner with online association estimates and bounded episodic memory competes against random, frequency, retrieval and a tiny randomly initialized neural baseline. It receives arbitrary symbols, proposes replies, receives independently scored feedback and learns. We test new combinations, corrections and retention only after establishing basic acquisition.
+- [Neuroscience and neuromorphic evidence](docs/BRAIN-FOUNDATIONS.md)
+- [Architecture proposal v0.2](docs/ARCHITECTURE.md)
+- [Falsifiable brain-inspired experiments](docs/BRAIN-EXPERIMENTS.md)
+- [Safety and reproducibility](docs/REPRODUCIBILITY.md)
+- [Experiment register](experiments/README.md)
 
-CPU-first on a consumer laptop (RTX 3060 6 GB, 32 GB RAM); optional GPU for a small neural baseline. No paid compute without explicit approval. No autonomous external actions.
+Earlier [learning literature](docs/LITERATURE.md) and [text-first protocol](docs/EXPERIMENT-PROTOCOL.md) are historical/control material. The exact-pair chat demo on an unmerged draft is only a retrieval baseline, not the target system.
 
-## Documents
+Next: agree architecture and first neuron/synapse validation experiment, then implement only the approved stage. No code development while awaiting review.
 
-- [Research background and precedents](docs/LITERATURE.md)
-- [Proposed minimal architecture](docs/ARCHITECTURE.md)
-- [Hypotheses, protocol and evaluation](docs/EXPERIMENT-PROTOCOL.md)
-- [Reproducibility and safety](docs/REPRODUCIBILITY.md)
-- [Experiment register — currently empty](experiments/README.md)
-
-## Milestones
-
-1. Phase 0: literature, definitions, falsifiable hypotheses and architecture review (current).
-2. Phase 1: after approval, minimal deterministic text environment, interaction loop and matched baselines.
-3. Phase 2: controlled correction, retention and compositional transfer.
-4. Phase 3: only if justified by the evidence, more open-ended human chat and richer environments.
-
-This is not a claim of AGI, consciousness, or a novel learning algorithm. The intended contribution is an empirical comparison under a strict, auditably interaction-only regime. Architecture and experiment thresholds are proposals, not established results.
-
-License: [Apache License 2.0](LICENSE).
+License: [Apache 2.0](LICENSE).
