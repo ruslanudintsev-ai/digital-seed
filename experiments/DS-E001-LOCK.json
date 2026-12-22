@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "id": "DS-E001",
+  "protocol": "v0.2",
+  "scope": "H1 primary S1; H2/H3 secondary, S0-S5 exploratory descriptive, H4 benchmark descriptive, H5 NOT RUN no biological cohort, H6 secondary",
+  "approved": "2026-12-22",
+  "models": {
+    "lif": {
+      "unit": "pA",
+      "params": {
+        "rest": -65,
+        "reset": -65,
+        "threshold": -50,
+        "tau": 20,
+        "R": 100,
+        "refractory": 2
+      },
+      "dt": [
+        0.1,
+        0.05,
+        0.025
+      ],
+      "grid": {
+        "start": 0,
+        "stop": 500,
+        "step": 5
+      }
+    },
+    "izh_rs": {
+      "unit": "model units",
+      "params": {
+        "a": 0.02,
+        "b": 0.2,
+        "c": -65,
+        "d": 8
+      },
+      "dt": [
+        0.2,
+        0.1,
+        0.05,
+        0.025
+      ],
+      "grid": {
+        "start": 0,
+        "stop": 20,
+        "step": 0.25
+      }
+    },
+    "izh_ib": {
+      "unit": "model units",
+      "params": {
+        "a": 0.02,
+        "b": 0.2,
+        "c": -55,
+        "d": 4
+      },
+      "dt": [
+        0.2,
+        0.1,
+        0.05,
+        0.025
+      ],
+      "grid": {
+        "start": 0,
+        "stop": 20,
+        "step": 0.25
+      }
+    },
+    "hh": {
+      "unit": "µA/cm²",
+      "params": {
+        "C": 1,
+        "gNa": 120,
+        "gK": 36,
+        "gL": 0.3,
+        "ENa": 50,
+        "EK": -77,
+        "EL": -54.387
+      },
+      "dt": [
+        0.02,
+        0.01,
+        0.005
+      ],
+      "grid": {
+        "start": 0,
+        "stop": 25,
+        "step": 0.25
+      }
+    }
+  },
+  "settle": {
+    "ms": 500,
+    "extra_ms": 500,
+    "max_ms": 2000,
+    "delta_voltage_mv": 0.05,
+    "delta_other": 0.01,
+    "check_interval_ms": 50
+  },
+  "s1": {
+    "duration_ms": 1000,
+    "recovery_ms": 300,
+    "relative": [
+      0,
+      0.5,
+      0.9,
+      1.05,
+      1.25,
+      1.5,
+      2
+    ],
+    "calibration_last_ms": 500,
+    "calibration_min_spikes": 3
+  },
+  "s0": {
+    "duration_ms": 100,
+    "pulse_ms": 10,
+    "relative": 0.5
+  },
+  "s2": {
+    "pulse_duration_ms": 5,
+    "relative": [
+      0.5,
+      1,
+      2,
+      3,
+      4
+    ],
+    "intervals_ms": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "recovery_ms": 100
+  },
+  "s3": {
+    "relative": -1,
+    "duration_ms": 100,
+    "recovery_ms": 300
+  },
+  "s4": {
+    "relative_max": 2,
+    "up_ms": 500,
+    "down_ms": 500,
+    "sample_ms": 1
+  },
+  "s5": {
+    "duration_ms": 1000,
+    "sample_ms": 5,
+    "relative_mean": 1.25,
+    "relative_sd": 0.2,
+    "filter": "recursive lowpass y=.8*y+.2*normal",
+    "seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ]
+  },
+  "h1": {
+    "intervals_first": 3,
+    "intervals_last": 3,
+    "min_spikes": 7,
+    "rs_min": 1.25,
+    "lif_min": 0.95,
+    "lif_max": 1.05,
+    "adjacent": 2
+  },
+  "h2": {
+    "burst_first": 3,
+    "max_isi_ms": 10,
+    "following_gap_ms": 20
+  },
+  "convergence": {
+    "spike_median_ms": 0.1,
+    "rate_relative": 0.05,
+    "rate_abs_near_zero_hz": 1,
+    "hh_rms_mv": 0.1,
+    "hh_gating_epsilon": 1e-8
+  },
+  "robustness": {
+    "relative": [
+      -0.2,
+      -0.1,
+      0.1,
+      0.2
+    ],
+    "izh_c_mv": [
+      -4,
+      -2,
+      2,
+      4
+    ],
+    "h1_preserve_fraction": 0.8,
+    "multivariate_dev_only": true
+  },
+  "benchmark": {
+    "warmups": 2,
+    "repeats": 5,
+    "horizon_ms": 1000,
+    "common_dt_ms": 0.01,
+    "batch": 1,
+    "energy": "NOT MEASURED"
+  },
+  "notes": [
+    "Single-neuron only. H1 uses only stimulus spikes [0,1000). First and last three ISIs cannot overlap. Calibration picks first ascending grid result on finest dt with at least 3 spikes in last 500 ms; numerical failures retained, do not infer continuity. S2 choose first relative amplitude giving exactly one spike during pulse + 100 ms recovery, otherwise NOT CALIBRATED. For H6 one-factor variation at nominal 1.25 I_rh (descriptive); planned multivariate holdout not run; no confirmatory H6 claim."
+  ]
+}

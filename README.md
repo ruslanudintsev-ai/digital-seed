@@ -2,9 +2,9 @@
 
 [Русская версия](README.ru.md)
 
-**Research phase 0 — revised architecture v0.2; implementation paused pending approval.**
+**Research phase 1 — fixed synaptic transmission (DS-E002), completed.**
 
-Digital Seed is an open investigation of whether an initially untrained artificial nervous system can acquire functional representations, memories, adaptation and abstractions through experience. The reference is the human brain, not a language model or chatbot. No claim of consciousness, intelligence or experimental success has been established.
+Digital Seed is an open investigation of whether an initially untrained artificial nervous system can acquire functional representations, memories, adaptation and abstractions through experience. The reference is the human brain, not a language model or chatbot. No claim of consciousness or intelligence has been established.
 
 ## Research principles
 
@@ -24,6 +24,6 @@ Digital Seed is an open investigation of whether an initially untrained artifici
 
 Earlier [learning literature](docs/LITERATURE.md) and [text-first protocol](docs/EXPERIMENT-PROTOCOL.md) are historical/control material. The exact-pair chat demo on an unmerged draft is only a retrieval baseline, not the target system.
 
-Next: agree architecture and first neuron/synapse validation experiment, then implement only the approved stage. No code development while awaiting review.
+[Single-neuron laboratory](docs/LABORATORY.md) · [DS-E001 report](experiments/DS-E001/REPORT.ru.md) (Russian). Start the exploratory laboratory with `python -m digital_seed.laboratory`. The official results are separate from interactive sessions. [DS-E002 report](experiments/DS-E002/REPORT.ru.md). Recurrent networks await review of DS-E002.
 
 License: [Apache 2.0](LICENSE).

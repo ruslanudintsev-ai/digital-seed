@@ -1,11 +1,11 @@
 # Experiment register
 
-No controlled scientific experiment has been run. A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific evidence. This register must include every locked run, positive or negative.
+A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific evidence. This register must include every locked run, positive or negative.
 
 | ID | Hypothesis | Protocol | Status | Results |
 |---|---|---|---|---|
-| DS-E001 | Single-neuron HH, Izhikevich and LIF comparison | [Detailed protocol, draft](DS-E001-PROTOCOL.md) | Direction preliminarily approved; detailed protocol awaiting review | Not run |
-| DS-E002 | Synaptic transmission, excitation, inhibition | Future protocol | Await DS-E001 and approval | Not run |
+| DS-E001 | Single-neuron HH, Izhikevich and LIF comparison | [Detailed protocol, draft](DS-E001-PROTOCOL.md) | Completed; single-neuron validation | [Report (Russian)](DS-E001/REPORT.ru.md) |
+| DS-E002 | Synaptic transmission, excitation, inhibition | [Fixed synapses](DS-E002-PROTOCOL.md) | Completed | [Report (Russian)](DS-E002/REPORT.ru.md) |
 | DS-E003 | Recurrent dynamics | Future protocol | Await prior stages | Not run |
 | DS-E004 | Plasticity and acquisition | Future protocol | Await prior stages | Not run |
 | DS-E005 | Memory and pattern recall | Future protocol | Await prior stages | Not run |
@@ -15,4 +15,4 @@ No controlled scientific experiment has been run. A private exploratory exact-pa
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
 
-No experimental claims yet.
+No evidence of learning or intelligence is claimed from single-neuron dynamics.
