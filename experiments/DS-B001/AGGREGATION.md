@@ -277,3 +277,18 @@ Used the exact 240 pA Allen pilot membrane voltage trace (23 observed spikes) as
 Peak proxy is measured within +/-2 ms of each observed voltage peak; first peak normalized to 1, no reset between APs. The full human kinetic reference preserves substantially more predicted current than the classical HH rates in this waveform, although replacing only inactivation gives the highest ratio. This does not establish the best model: the current was never measured in the Allen file under this imposed waveform, and voltage was imposed rather than predicted. The observed reduction in real AP rise speed cannot be equated with the computed decrease in sodium current. The authors' separate AP-clamp waveform needs to be downloaded and matched against measured currents before claiming reproduction, especially because the available experimental curve uses Hnarrow while their model script uses H_wide. No claimed improvement in biological fidelity or change to the simulator.
 
 Reproduce: python -m digital_seed.allen_na_clamp PILOT.nwb OUTPUT.json. [Full results](allen-na-clamp.json). Source of human rates https://doi.org/10.34894/L5J0SD, source study https://doi.org/10.1126/sciadv.ade3300.
+
+### Archived Hwide AP-clamp replay: exploratory matched-waveform result
+
+Verified H_wide.csv (15,095,411 bytes, SHA-1 e209550ce746483de580459f7d8e40de91ec3667) against the archive. It contains 240 voltage peaks; used the first 200, starting at 199 ms as in the authors' first-five script, 125 kHz sampling, -10 mV liquid-junction adjustment, and 34 C human kinetics. The published script compares measurements in amps_na.csv, whose means exactly match Hnarrow columns, despite simulating H_wide.csv. To avoid that mismatch, used the workbook Hwide columns for the actual human comparator (16 recordings; mean AP200/AP1 73.27%). No source binaries or scripts executed. This is our independent ideal voltage command implementation, not an exact NEURON simulation. The paper reports sodium reversal +53 mV (current-clamp solution), while the APclamp helper sets +141 mV. We report both as explicit sensitivity conditions, not a claim that either reproduces the actual NEURON runtime.
+
+| Gate configuration | AP200/AP1 at +53 mV | MAE, 200 APs | AP200/AP1 at +141 mV | MAE, 200 APs |
+|---|---:|---:|---:|---:|
+| HH default | 82.57% | 6.65 pp | 87.20% | 11.11 pp |
+| Human activation | 97.01% | 18.96 pp | 91.61% | 14.69 pp |
+| Human inactivation | 109.99% | 26.75 pp | 94.96% | 15.79 pp |
+| Both human gates | 93.60% | 15.09 pp | 89.37% | 11.66 pp |
+
+At the same +53 mV reversal, default HH has lower error for this specific waveform despite its worse human recovery time constant in the previous comparison. At +141 mV the default and human reference errors are close, and both human gates retain more current than measured. Refinement dt=.008 to .004 ms on first five APs changes ratios by at most 0.21 percentage points. The mismatch is not explained by that numerical resolution alone. Do not infer a superior biological model from this result: the classical rates are not temperature matched; the source measurement and simulation may differ in exact protocol; the native clamp and table interpolation have not been reproduced. Preserve the negative result, no parameter changes. This closes the exploratory sodium replay for today; potassium kinetics and native reference reproduction remain future work.
+
+Reproduce: python -m digital_seed.wilbers_na_clamp DATA_DIR OUTPUT.json. [Full results](wilbers-na-clamp.json).
