@@ -32,3 +32,7 @@ Open “Два нейрона · связи” in the single-cell window or run 
 ## Ring laboratory (DS-E003)
 
 Select “Кольцо нейронов” or run `python -m digital_seed.ring_lab`. Default is the DS-E003-B measured 6-cell, 500 pA, 5 ms configuration with additional inhibitory current edges of −50 pA. Inhibition can be set from 0 to 300 pA in the closed topology. Compare open, closed and inhibitory rings with a single 12 ms external input. Moving dots are real queued events, not pre-scripted animation. Voltage, spike counts and currents are calculated by the common core. Stops are displayed and exploratory data exported separately. [Report](../experiments/DS-E003/REPORT.ru.md). No learning or weight changes.
+
+## Plasticity laboratory (DS-E004)
+
+Select “Пластичность” or `python -m digital_seed.plastic_lab`. The edge thickness and graph use the actual computed weight. Run identical causal or anti-causal stimuli under STDP, Hebb or fixed controls. “Проверить реакцию” uses fresh zero-state networks with the initial and measured weights, and does not update them. Exploratory records are separate. [Report](../experiments/DS-E004/REPORT.ru.md).

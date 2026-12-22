@@ -1,4 +1,4 @@
-"""Fixed current-based exponential synapses; recurrence is opt-in. No plasticity/learning."""
+"""Fixed current-based exponential synapses; recurrence is opt-in. Optional plasticity is provided by a subclass."""
 from dataclasses import dataclass
 from math import exp, expm1, isfinite
 import heapq
@@ -36,10 +36,24 @@ class Network:
     def sample(self):
         return {'t_ms':self.time,'voltage_mv':[c.y[0] for c in self.cells], 'synapse_pa':list(self.currents), 'spike_count':[len(x) for x in self.spikes]}
 
+    def _weight(self, idx):
+        return self.edges[idx].weight_pa
+
+    def _transmits(self, idx):
+        return self._weight(idx)!=0
+
+    def _pre(self, idx, time):
+        pass
+
+    def _posts(self, events):
+        pass
+
     def _deliver(self):
         while self.pending and self.pending[0][0]<=self.time+1e-10:
             arrival,idx,origin=heapq.heappop(self.pending)
-            self.currents[idx]+=self.edges[idx].weight_pa
+            weight=self._weight(idx)
+            self.currents[idx]+=weight
+            self._pre(idx,arrival)
             self.events.append({'edge':idx,'sent_ms':origin,'arrival_ms':arrival,'delivered_ms':self.time,'current_pa':self.currents[idx]})
 
     def step(self,external):
@@ -55,16 +69,19 @@ class Network:
                 drive[e.target]+=mean
             if len(self.pending)>10000 or len(self.events)>1_000_000:raise ArithmeticError("event cap")
             if any(abs(x)>2000 or not isfinite(x) for x in drive):raise ArithmeticError('network drive cap')
+            post_events=[]
             for idx,cell in enumerate(self.cells):
                 cell.time=self.time
                 result=cell.step(drive[idx],min(h,self.dt))
                 for t in result['spikes_ms']:
                     self.spikes[idx].append(t)
+                    post_events.append((t,idx))
                     for j,e in enumerate(self.edges):
-                        if e.source==idx and e.weight_pa!=0:
+                        if e.source==idx and self._transmits(j):
                             arrival=t+e.delay_ms
                             if arrival<stop-1e-9:raise ArithmeticError('causal scheduler violation')
                             heapq.heappush(self.pending,(arrival,j,t))
+            self._posts(sorted(post_events))
             for j,e in enumerate(self.edges):self.currents[j]*=exp(-h/e.tau_ms)
             self.time=stop;self._deliver()
         row=self.sample();self.rows.append(row);return row

@@ -53,6 +53,7 @@ class Lab:
         links=ttk.Frame(body);links.pack(anchor="w",pady=2)
         ttk.Button(links,text="Два нейрона · связи",command=self.open_synapses).pack(side="left")
         ttk.Button(links,text="Кольцо нейронов",command=self.open_ring).pack(side="left",padx=5)
+        ttk.Button(links,text="Пластичность",command=self.open_plastic).pack(side="left",padx=5)
         self.status=ttk.Label(body,style="Small.TLabel");self.status.pack(anchor="w")
         main=ttk.Frame(body);main.pack(fill="both",expand=True,pady=8)
         left=ttk.Frame(main,width=280);left.pack(side="left",fill="y",padx=(0,15))
@@ -87,6 +88,10 @@ class Lab:
         self.refresh()
         root.after(30,self.tick)
         root.protocol("WM_DELETE_WINDOW",self.close)
+
+    def open_plastic(self):
+        from .plastic_lab import PlasticLab
+        PlasticLab(tk.Toplevel(self.root), self.export_root)
 
     def open_ring(self):
         from .ring_lab import RingLab
