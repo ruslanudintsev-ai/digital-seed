@@ -1,0 +1,2489 @@
+{
+  "commit": "1477b0de4c330a3c3fe62a7252db60551c847997",
+  "protocol_sha256": "33d1a32a53a94f5d4ced45ef16918f0a5afea64e1722082dedb29b7dfa10e235",
+  "wall_s": 432.2204966999998,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "pillow": "12.3.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "font_sha256": {
+    "arial.ttf": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+    "times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+    "cour.ttf": "e4a66a0259718d0c8f4b6e14319b4803ced45afbddf3abba8b8c3e2006856206",
+    "calibri.ttf": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+    "georgia.ttf": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+    "verdana.ttf": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105"
+  },
+  "rows": [
+    {
+      "name": "20270321-fixed-1.0",
+      "seed": 20270321,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 36.6392521999951,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.12122395833333334,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.12708333333333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1636284722222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 35,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 17,
+            "mean_osi": 0.20191387080062823
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.12122395833333334,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.12708333333333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1636284722222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 35,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 17,
+            "mean_osi": 0.20191387080062823
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.12122395833333334,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.12708333333333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1636284722222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 35,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 17,
+            "mean_osi": 0.20191387080062823
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.12122395833333334,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.12708333333333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1636284722222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 35,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 17,
+            "mean_osi": 0.20191387080062823
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.12122395833333334,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.12708333333333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1636284722222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 35,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 17,
+            "mean_osi": 0.20191387080062823
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 33,
+            "total": 48,
+            "old": 33,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 24,
+            "total": 48,
+            "old": 24,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 28,
+            "total": 72,
+            "old": 23,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 29,
+            "total": 72,
+            "old": 22,
+            "old_total": 48,
+            "new": 10,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270321-plastic-1.0",
+      "seed": 20270321,
+      "mode": "plastic",
+      "dt": 1.0,
+      "wall_s": 38.68039259998477,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.12122395833333334,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.12708333333333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1636284722222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 35,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 17,
+            "mean_osi": 0.20191387080062823
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 25,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.13828125,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.13782552083333333,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 25,
+              "total": 72,
+              "active": 0.19325086805555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.17762586805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 22,
+            "mean_osi": 0.22847070023579566
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.144921875,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 31,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1474609375,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.2019314236111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.18858506944444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 22,
+            "mean_osi": 0.22471204987771445
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 30,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.14733072916666667,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 29,
+              "total": 120,
+              "active": 0.14791666666666667,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 32,
+              "frozen": 21,
+              "total": 72,
+              "active": 0.20789930555555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 27,
+              "total": 72,
+              "active": 0.18836805555555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 22,
+            "mean_osi": 0.22885423669852364
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 34,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.14798177083333333,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 22,
+              "total": 120,
+              "active": 0.14817708333333332,
+              "silent": 4
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 27,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.2124565972222222,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.1941189236111111,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 26,
+            "mean_osi": 0.23497358305414906
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 33,
+            "total": 48,
+            "old": 33,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 25,
+            "total": 48,
+            "old": 25,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 29,
+            "total": 72,
+            "old": 23,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 28,
+            "total": 72,
+            "old": 17,
+            "old_total": 48,
+            "new": 10,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270322-fixed-1.0",
+      "seed": 20270322,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 36.12512879999122,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.15403645833333332,
+              "silent": 10
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1359375,
+              "silent": 8
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1657986111111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.16612413194444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.20812568568970108
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.15403645833333332,
+              "silent": 10
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1359375,
+              "silent": 8
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1657986111111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.16612413194444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.20812568568970108
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.15403645833333332,
+              "silent": 10
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1359375,
+              "silent": 8
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1657986111111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.16612413194444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.20812568568970108
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.15403645833333332,
+              "silent": 10
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1359375,
+              "silent": 8
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1657986111111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.16612413194444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.20812568568970108
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.15403645833333332,
+              "silent": 10
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1359375,
+              "silent": 8
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1657986111111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.16612413194444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.20812568568970108
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 21,
+            "total": 48,
+            "old": 21,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 24,
+            "total": 48,
+            "old": 24,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 34,
+            "total": 72,
+            "old": 17,
+            "old_total": 48,
+            "new": 13,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 28,
+            "total": 72,
+            "old": 13,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270322-plastic-1.0",
+      "seed": 20270322,
+      "mode": "plastic",
+      "dt": 1.0,
+      "wall_s": 36.56590499999584,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.15403645833333332,
+              "silent": 10
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.1359375,
+              "silent": 8
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1657986111111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.16612413194444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.20812568568970108
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 26,
+              "frozen": 13,
+              "total": 120,
+              "active": 0.1654296875,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 31,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.15071614583333334,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 33,
+              "total": 72,
+              "active": 0.1931423611111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 27,
+              "frozen": 38,
+              "total": 72,
+              "active": 0.1965060763888889,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 23,
+            "mean_osi": 0.23282016751937962
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.17454427083333332,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.15807291666666667,
+              "silent": 4
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 24,
+              "total": 72,
+              "active": 0.21354166666666666,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 33,
+              "total": 72,
+              "active": 0.2173394097222222,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 19,
+            "mean_osi": 0.2277778965579861
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 25,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1771484375,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 24,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1591796875,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 26,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.212890625,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 36,
+              "total": 72,
+              "active": 0.2124565972222222,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 126,
+            "selective": 22,
+            "mean_osi": 0.23736563319897727
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 30,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.17779947916666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.15716145833333334,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 28,
+              "frozen": 33,
+              "total": 72,
+              "active": 0.2123480902777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.21082899305555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 22,
+            "mean_osi": 0.22744056141754493
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 25,
+            "total": 48,
+            "old": 25,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 23,
+            "total": 48,
+            "old": 23,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 27,
+            "total": 72,
+            "old": 18,
+            "old_total": 48,
+            "new": 8,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 23,
+            "total": 72,
+            "old": 13,
+            "old_total": 48,
+            "new": 7,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270323-fixed-1.0",
+      "seed": 20270323,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 36.059054900018964,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12760416666666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.129296875,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1527777777777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15028211805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.21973450439920925
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12760416666666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.129296875,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1527777777777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15028211805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.21973450439920925
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12760416666666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.129296875,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1527777777777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15028211805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.21973450439920925
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12760416666666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.129296875,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1527777777777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15028211805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.21973450439920925
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12760416666666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.129296875,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1527777777777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15028211805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.21973450439920925
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 30,
+            "total": 48,
+            "old": 30,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 30,
+            "total": 48,
+            "old": 30,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 30,
+            "total": 72,
+            "old": 16,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 26,
+            "total": 72,
+            "old": 13,
+            "old_total": 48,
+            "new": 8,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270323-plastic-1.0",
+      "seed": 20270323,
+      "mode": "plastic",
+      "dt": 1.0,
+      "wall_s": 35.985536199994385,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12760416666666666,
+              "silent": 7
+            },
+            "stress": {
+              "correct": 21,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.129296875,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1527777777777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15028211805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.21973450439920925
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 25,
+              "frozen": 22,
+              "total": 120,
+              "active": 0.14381510416666668,
+              "silent": 2
+            },
+            "stress": {
+              "correct": 19,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.14368489583333333,
+              "silent": 6
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 35,
+              "frozen": 33,
+              "total": 72,
+              "active": 0.1962890625,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.1896701388888889,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 24,
+            "mean_osi": 0.23461467367274205
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 32,
+              "frozen": 22,
+              "total": 120,
+              "active": 0.14733072916666667,
+              "silent": 2
+            },
+            "stress": {
+              "correct": 24,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.148046875,
+              "silent": 4
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.2006293402777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.19249131944444445,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 19,
+            "mean_osi": 0.22681699791808405
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 33,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.15084635416666667,
+              "silent": 1
+            },
+            "stress": {
+              "correct": 17,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.15345052083333333,
+              "silent": 4
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 33,
+              "frozen": 27,
+              "total": 72,
+              "active": 0.19715711805555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.189453125,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22963149225563273
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.15703125,
+              "silent": 1
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.15319010416666667,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.20399305555555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 31,
+              "frozen": 33,
+              "total": 72,
+              "active": 0.19813368055555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 22,
+            "mean_osi": 0.22739657371826652
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 27,
+            "total": 48,
+            "old": 27,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 28,
+            "total": 48,
+            "old": 28,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 25,
+            "total": 72,
+            "old": 20,
+            "old_total": 48,
+            "new": 7,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 25,
+            "total": 72,
+            "old": 12,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270324-fixed-1.0",
+      "seed": 20270324,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 35.25236099999165,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 16,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1224609375,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12473958333333333,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.16634114583333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15266927083333334,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 15,
+            "mean_osi": 0.20119779852072173
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 16,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1224609375,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12473958333333333,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.16634114583333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15266927083333334,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 15,
+            "mean_osi": 0.20119779852072173
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 16,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1224609375,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12473958333333333,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.16634114583333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15266927083333334,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 15,
+            "mean_osi": 0.20119779852072173
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 16,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1224609375,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12473958333333333,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.16634114583333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15266927083333334,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 15,
+            "mean_osi": 0.20119779852072173
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 16,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1224609375,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12473958333333333,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.16634114583333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15266927083333334,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 15,
+            "mean_osi": 0.20119779852072173
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 28,
+            "total": 48,
+            "old": 28,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 25,
+            "total": 48,
+            "old": 25,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 36,
+            "total": 72,
+            "old": 19,
+            "old_total": 48,
+            "new": 13,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 24,
+            "total": 72,
+            "old": 14,
+            "old_total": 48,
+            "new": 10,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270324-plastic-1.0",
+      "seed": 20270324,
+      "mode": "plastic",
+      "dt": 1.0,
+      "wall_s": 35.641173700016225,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 16,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.1224609375,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.12473958333333333,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.16634114583333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 32,
+              "total": 72,
+              "active": 0.15266927083333334,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 15,
+            "mean_osi": 0.20119779852072173
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 22,
+              "frozen": 20,
+              "total": 120,
+              "active": 0.13235677083333333,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.1375,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 38,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.19346788194444445,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 27,
+              "total": 72,
+              "active": 0.17371961805555555,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 21,
+            "mean_osi": 0.21740792885621282
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 30,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.14049479166666667,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.14270833333333333,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 37,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.2009548611111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.1884765625,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 23,
+            "mean_osi": 0.2287553317263119
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 19,
+              "total": 120,
+              "active": 0.14270833333333333,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 33,
+              "total": 120,
+              "active": 0.148828125,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 33,
+              "frozen": 33,
+              "total": 72,
+              "active": 0.2064887152777778,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 33,
+              "frozen": 21,
+              "total": 72,
+              "active": 0.1928168402777778,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 26,
+            "mean_osi": 0.24887339578841378
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 33,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.1439453125,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 37,
+              "frozen": 32,
+              "total": 120,
+              "active": 0.14817708333333332,
+              "silent": 0
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 36,
+              "frozen": 38,
+              "total": 72,
+              "active": 0.21082899305555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 27,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.1923828125,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 26,
+            "mean_osi": 0.23115352013188634
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 26,
+            "total": 48,
+            "old": 26,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 27,
+            "total": 48,
+            "old": 27,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 36,
+            "total": 72,
+            "old": 17,
+            "old_total": 48,
+            "new": 14,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 31,
+            "total": 72,
+            "old": 15,
+            "old_total": 48,
+            "new": 11,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270321-fixed-0.5",
+      "seed": 20270321,
+      "mode": "fixed",
+      "dt": 0.5,
+      "wall_s": 68.81672380000236,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1162109375,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.12063802083333333,
+              "silent": 10
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1574435763888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1435546875,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22406155475520934
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1162109375,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.12063802083333333,
+              "silent": 10
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1574435763888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1435546875,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22406155475520934
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1162109375,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.12063802083333333,
+              "silent": 10
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1574435763888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1435546875,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22406155475520934
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1162109375,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.12063802083333333,
+              "silent": 10
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1574435763888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1435546875,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22406155475520934
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1162109375,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.12063802083333333,
+              "silent": 10
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1574435763888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1435546875,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22406155475520934
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 33,
+            "total": 48,
+            "old": 33,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 24,
+            "total": 48,
+            "old": 24,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 28,
+            "total": 72,
+            "old": 20,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 29,
+            "total": 72,
+            "old": 19,
+            "old_total": 48,
+            "new": 10,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270321-plastic-0.5",
+      "seed": 20270321,
+      "mode": "plastic",
+      "dt": 0.5,
+      "wall_s": 72.44659860001411,
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.1162109375,
+              "silent": 6
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 30,
+              "total": 120,
+              "active": 0.12063802083333333,
+              "silent": 10
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1574435763888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.1435546875,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.22406155475520934
+          }
+        },
+        {
+          "experience": 144,
+          "shape": {
+            "clean": {
+              "correct": 37,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.13450520833333332,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 31,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.13404947916666668,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 30,
+              "frozen": 27,
+              "total": 72,
+              "active": 0.1884765625,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.1730685763888889,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 24,
+            "mean_osi": 0.22895749549328942
+          }
+        },
+        {
+          "experience": 512,
+          "shape": {
+            "clean": {
+              "correct": 30,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.14225260416666666,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 29,
+              "total": 120,
+              "active": 0.14153645833333334,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 36,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.19737413194444445,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.1857638888888889,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 20,
+            "mean_osi": 0.21605391006412608
+          }
+        },
+        {
+          "experience": 2048,
+          "shape": {
+            "clean": {
+              "correct": 31,
+              "frozen": 32,
+              "total": 120,
+              "active": 0.14127604166666666,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 20,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.14264322916666666,
+              "silent": 4
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 33,
+              "frozen": 26,
+              "total": 72,
+              "active": 0.2021484375,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 23,
+              "total": 72,
+              "active": 0.1841362847222222,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 27,
+            "mean_osi": 0.24287915716291764
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 30,
+              "frozen": 33,
+              "total": 120,
+              "active": 0.142578125,
+              "silent": 3
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.14544270833333334,
+              "silent": 5
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.20442708333333334,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.18717447916666666,
+              "silent": 0
+            }
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 18,
+            "mean_osi": 0.22090721172166777
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 30,
+            "total": 48,
+            "old": 30,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 25,
+            "total": 48,
+            "old": 25,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 28,
+            "total": 72,
+            "old": 23,
+            "old_total": 48,
+            "new": 9,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 28,
+            "total": 72,
+            "old": 20,
+            "old_total": 48,
+            "new": 10,
+            "new_total": 24
+          }
+        }
+      ]
+    }
+  ]
+}
