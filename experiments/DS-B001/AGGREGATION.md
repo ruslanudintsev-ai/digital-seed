@@ -208,3 +208,6 @@ The three fidelity levels must be evaluated separately. DS-B001 remains blocked 
 
 ### Approval gate
 Before the official calibration run, resolve missing physiological metadata, freeze exact measurement and QC definitions, numerical thresholds, development and evaluation protocol, and record the commit/data hashes. If required evidence is unavailable, report unresolved rather than inventing a tolerance. Collective validation requires separate paired-cell/tissue benchmarks and is outside DS-B001.
+
+### Practical Allen pilot replay (no fitting)
+Replayed three fixed sweeps of the known pilot with the unmodified default LIF and HH, preserving the prepulse and main current step. Human detected spikes at -110, 80, 240 pA: 0, 3, 23; LIF model events: 0, 0, 46. HH gives 0, 1, 73 for an illustrative 2000 um2 area and 0, 0, 1 for 10000 um2. Neither area is measured for this cell; the large sensitivity prohibits claiming a calibrated comparison. The passive response and baseline also differ. These are diagnostic results only, not holdout scores and not grounds to select area from the same recording. Source: [Allen pilot replay](allen-pilot-replay.json). Reproduce with python -m digital_seed.allen_pilot_replay PILOT.nwb OUTPUT.json. Existing models unchanged.

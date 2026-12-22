@@ -1,0 +1,166 @@
+{
+  "scope": "one known ingestion pilot; exploratory; no fits or validation",
+  "source_sha256": "1dbb96d916233e9971910ac60f378b6d4cfb8fc902820acecba50d4a490b46a8",
+  "area_assumptions_um2": [
+    2000,
+    10000
+  ],
+  "rows": [
+    {
+      "sweep": 4,
+      "current_pA": -109.99999956046169,
+      "human": {
+        "baseline_mv": -83.96875398830161,
+        "end_mv": -99.00000470224768,
+        "delta_mv": -15.031250713946065,
+        "detected_peaks": 0,
+        "first_peak_ms": null
+      },
+      "models": [
+        {
+          "model": "lif",
+          "area_um2": null,
+          "dt_ms": 0.05,
+          "observations": {
+            "baseline_mv": -64.99999999999716,
+            "end_mv": -75.99999995604333,
+            "delta_mv": -10.999999956046167,
+            "detected_peaks": 0,
+            "first_peak_ms": null,
+            "spikes": 0
+          }
+        },
+        {
+          "model": "hh",
+          "area_um2": 2000.0,
+          "dt_ms": 0.02,
+          "observations": {
+            "baseline_mv": -64.99637933119205,
+            "end_mv": -73.19358573449304,
+            "delta_mv": -8.197206403300996,
+            "detected_peaks": 0,
+            "first_peak_ms": null,
+            "spikes": 0
+          }
+        },
+        {
+          "model": "hh",
+          "area_um2": 10000.0,
+          "dt_ms": 0.02,
+          "observations": {
+            "baseline_mv": -64.99637933119205,
+            "end_mv": -66.0186704057822,
+            "delta_mv": -1.0222910745901572,
+            "detected_peaks": 0,
+            "first_peak_ms": null,
+            "spikes": 0
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 11,
+      "current_pA": 79.99999968033578,
+      "human": {
+        "baseline_mv": -82.62500392447691,
+        "end_mv": -59.06250280531822,
+        "delta_mv": 23.562501119158696,
+        "detected_peaks": 3,
+        "first_peak_ms": 113.26
+      },
+      "models": [
+        {
+          "model": "lif",
+          "area_um2": null,
+          "dt_ms": 0.05,
+          "observations": {
+            "baseline_mv": -64.99999999999716,
+            "end_mv": -57.00000003196784,
+            "delta_mv": 7.999999968029314,
+            "detected_peaks": 0,
+            "first_peak_ms": null,
+            "spikes": 0
+          }
+        },
+        {
+          "model": "hh",
+          "area_um2": 2000.0,
+          "dt_ms": 0.02,
+          "observations": {
+            "baseline_mv": -64.99637933119205,
+            "end_mv": -62.263325682108594,
+            "delta_mv": 2.733053649083452,
+            "detected_peaks": 1,
+            "first_peak_ms": 3.7800000000000002,
+            "spikes": 1
+          }
+        },
+        {
+          "model": "hh",
+          "area_um2": 10000.0,
+          "dt_ms": 0.02,
+          "observations": {
+            "baseline_mv": -64.99637933119205,
+            "end_mv": -64.34604629108347,
+            "delta_mv": 0.6503330401085776,
+            "detected_peaks": 0,
+            "first_peak_ms": null,
+            "spikes": 0
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 14,
+      "current_pA": 239.99999904100733,
+      "human": {
+        "baseline_mv": -86.53125411001383,
+        "end_mv": -52.687502502521966,
+        "delta_mv": 33.84375160749187,
+        "detected_peaks": 23,
+        "first_peak_ms": 23.76
+      },
+      "models": [
+        {
+          "model": "lif",
+          "area_um2": null,
+          "dt_ms": 0.05,
+          "observations": {
+            "baseline_mv": -64.99999999999716,
+            "end_mv": -55.829542399692016,
+            "delta_mv": 9.170457600305141,
+            "detected_peaks": 0,
+            "first_peak_ms": null,
+            "spikes": 46
+          }
+        },
+        {
+          "model": "hh",
+          "area_um2": 2000.0,
+          "dt_ms": 0.02,
+          "observations": {
+            "baseline_mv": -64.99637933119205,
+            "end_mv": -64.4962605028264,
+            "delta_mv": 0.5001188283656433,
+            "detected_peaks": 73,
+            "first_peak_ms": 1.94,
+            "spikes": 73
+          }
+        },
+        {
+          "model": "hh",
+          "area_um2": 10000.0,
+          "dt_ms": 0.02,
+          "observations": {
+            "baseline_mv": -64.99637933119205,
+            "end_mv": -63.219102736665945,
+            "delta_mv": 1.7772765945261,
+            "detected_peaks": 1,
+            "first_peak_ms": 6.640000000000001,
+            "spikes": 1
+          }
+        }
+      ]
+    }
+  ]
+}
