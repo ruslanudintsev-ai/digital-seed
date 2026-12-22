@@ -26,6 +26,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 | DS-E008-F | Isolated spatial factors | [Protocol](DS-E008-F-PROTOCOL.md) | Completed; centered patterns separable, spatial transfer fails | [Report](DS-E008-F/REPORT.ru.md) |
 
+| DS-E008-G | Two-level visual hierarchy | [Protocol](DS-E008-G-PROTOCOL.md) | Completed; no convincing spatial invariance | [Report](DS-E008-G/REPORT.ru.md) |
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
