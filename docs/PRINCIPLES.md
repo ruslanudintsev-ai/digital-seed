@@ -25,3 +25,6 @@ Approved research direction, 2026-12-22.
 
 ## Development and evolution
 See [Learning, development and evolution](DEVELOPMENT-AND-EVOLUTION.md). Evolution is deferred pending characterization of individual cell mechanisms.
+
+## Biological reference methodology (2026-12-22)
+[Biology-first research programme](BIOLOGY-FIRST.md) supersedes task-accuracy-driven mechanism selection. Earlier experimental results remain valid within their stated scope.
