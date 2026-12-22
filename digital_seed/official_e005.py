@@ -46,9 +46,9 @@ def condition(seed,mode,dt,out):
     detail={'seed':seed,'mode':mode,'dt':dt,'status':status,'error':error,
             'patterns':patterns,'edges':[e.__dict__ for e in edges],
             'checkpoints':records,'training_spikes':net.spikes,'training_deliveries':net.events,
-            'updates':[r.log if r is not None else [] for r in net.rules],'end_ms':net.time}
+            'updates':[r.log if r is not None else [] for r in net.rules],'scaling':getattr(net,'scaling',[]),'end_ms':net.time}
     (path/'detail.json').write_text(json.dumps(detail,allow_nan=False),encoding='utf8')
-    return {k:v for k,v in detail.items() if k not in ('training_spikes','training_deliveries','updates','edges')}
+    return {k:v for k,v in detail.items() if k not in ('training_spikes','training_deliveries','updates','scaling','edges')}
 
 def hits(r,stage,p):
     check=next(x for x in r['checkpoints'] if x['label']==stage)
