@@ -1,0 +1,2 @@
+# DS-E006-A — numerical follow-up only
+Original DS-E006 verdict remains inconclusive: one fixed seed differs by one missing-cue decision at .1 vs .05 ms. New independent locked calculation evaluates the same seed 20270112 at .025 ms for fixed and adapted, comparing per-stress exact counts with prior .05 and .1 values. No parameter adjustment, no reevaluation of original criteria. This is numerical diagnostic not a new seed or new hypothesis.
