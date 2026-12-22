@@ -1,0 +1,108 @@
+{
+  "commit": "1986573d7f7ff1d43e4263397624a8569c93e984",
+  "wall_s": 132.2036698999873,
+  "rows": [
+    {
+      "mode": "fixed",
+      "dt": 0.025,
+      "metrics": {
+        "clean": {
+          "gap": 0.0025085508491894393,
+          "correct": 12,
+          "total": 36,
+          "new_correct": 9,
+          "new_total": 12,
+          "old_frozen": 9,
+          "old_total": 24,
+          "silent": 11,
+          "active": 0.6111111111111112
+        },
+        "noise": {
+          "gap": 0.010086063132359047,
+          "correct": 9,
+          "total": 36,
+          "new_correct": 9,
+          "new_total": 12,
+          "old_frozen": 7,
+          "old_total": 24,
+          "silent": 13,
+          "active": 0.5787037037037037
+        },
+        "missing": {
+          "gap": null,
+          "correct": 10,
+          "total": 36,
+          "new_correct": 5,
+          "new_total": 12,
+          "old_frozen": 6,
+          "old_total": 24,
+          "silent": 23,
+          "active": 0.30092592592592593
+        },
+        "noise_missing": {
+          "gap": null,
+          "correct": 8,
+          "total": 36,
+          "new_correct": 3,
+          "new_total": 12,
+          "old_frozen": 8,
+          "old_total": 24,
+          "silent": 21,
+          "active": 0.3194444444444444
+        }
+      },
+      "sha256": "ec87a3cdb27a29105ae527609487be8e9bf0f31edbdbb039d42d151df5a51b03"
+    },
+    {
+      "mode": "adapted",
+      "dt": 0.025,
+      "metrics": {
+        "clean": {
+          "gap": 0.19322948267501294,
+          "correct": 17,
+          "total": 36,
+          "new_correct": 12,
+          "new_total": 12,
+          "old_frozen": 8,
+          "old_total": 24,
+          "silent": 9,
+          "active": 0.5509259259259259
+        },
+        "noise": {
+          "gap": 0.040860197052109304,
+          "correct": 16,
+          "total": 36,
+          "new_correct": 12,
+          "new_total": 12,
+          "old_frozen": 3,
+          "old_total": 24,
+          "silent": 5,
+          "active": 0.6296296296296297
+        },
+        "missing": {
+          "gap": null,
+          "correct": 6,
+          "total": 36,
+          "new_correct": 5,
+          "new_total": 12,
+          "old_frozen": 1,
+          "old_total": 24,
+          "silent": 24,
+          "active": 0.1574074074074074
+        },
+        "noise_missing": {
+          "gap": 0.5177050983124841,
+          "correct": 9,
+          "total": 36,
+          "new_correct": 9,
+          "new_total": 12,
+          "old_frozen": 0,
+          "old_total": 24,
+          "silent": 17,
+          "active": 0.18055555555555555
+        }
+      },
+      "sha256": "99c7c2f27467f806b7030f9b9eb14c5e5ba90fc50edf449f6dc5c50e248f2543"
+    }
+  ]
+}

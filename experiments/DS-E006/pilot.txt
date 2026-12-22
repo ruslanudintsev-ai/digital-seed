@@ -1,0 +1,4 @@
+Pilot seed 12345; first five rate arms and five LIF arms measured before preregistration. Clean/noise/missing/noise+missing exact counts out of 36:
+rate fixed 27/22/15/19; hebb 0/0/0/0; competition 36/29/24/24; homeostasis 11/7/2/6; meta 23/23/6/8.
+LIF fixed 16/14/7/6; competition 16/14/15/13; homeostasis 9/10/2/4; meta 12/10/5/5; adapted 21/21/8/11.
+Adapted candidate added after pilot results, with positive local trace learning rate and lower threshold adaptation. Its pilot is not validation; no successful result assumed.

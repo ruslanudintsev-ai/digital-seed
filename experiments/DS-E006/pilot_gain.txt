@@ -1,0 +1,5 @@
+fixed 1600 0 [('clean', 17, 18, 4, 3), ('noise', 11, 11, 3, 1), ('missing', 9, 9, 1, 14), ('noise_missing', 15, 12, 3, 9)]
+adapted 1600 6 [('clean', 0, 0, 0, 0), ('noise', 0, 0, 0, 0), ('missing', 0, 0, 0, 8), ('noise_missing', 0, 0, 0, 6)]
+adapted 1750 6 [('clean', 2, 0, 0, 0), ('noise', 2, 0, 0, 0), ('missing', 6, 0, 0, 6), ('noise_missing', 6, 0, 0, 4)]
+adapted 1600 12 [('clean', 18, 0, 12, 0), ('noise', 20, 0, 11, 1), ('missing', 14, 0, 8, 16), ('noise_missing', 19, 0, 11, 11)]
+homeostasis 1600 6 [('clean', 0, 7, 0, 8), ('noise', 0, 10, 0, 5), ('missing', 0, 0, 0, 23), ('noise_missing', 0, 0, 0, 24)]
