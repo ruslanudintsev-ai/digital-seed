@@ -22,6 +22,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 | DS-E008-D | Temporal ordering and long exposure | [Protocol](DS-E008-D-PROTOCOL.md) | Completed; no transfer or object invariance advantage | [Report](DS-E008-D/REPORT.ru.md) |
 
+| DS-E008-E | Continuous state and local temporal traces | [Protocol](DS-E008-E-PROTOCOL.md) | Completed; decay validated, four learning hypotheses unsupported | [Report](DS-E008-E/REPORT.ru.md) |
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
