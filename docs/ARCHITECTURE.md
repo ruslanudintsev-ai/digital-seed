@@ -1,10 +1,12 @@
 # Digital Seed — architecture proposal v0.2
 
-**Development paused pending owner review (2026-12-22).** Updated scope: [neuron model and mechanism study](NEURON-MODEL-STUDY.md). No neuronal model or number of neurons is predetermined. This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
+**Current research: local experiments are authorized; major new directions, paid resources and irreversible actions require owner approval.** Updated scope: [neuron model and mechanism study](NEURON-MODEL-STUDY.md). No neuronal model or number of neurons is predetermined. This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
 
 ## Fundamental research principle
 
-Complex functional behavior must, where possible, arise from the interaction and adaptation of elementary mechanisms, rather than from hard-coded algorithms for the desired intelligent behavior. Declare all inductive priors, distinguish built-in properties from acquired changes, use independent controls, and publish negative results. The first experiment is strictly a single-neuron comparison, not a learning demonstration. [DS-E001 protocol](../experiments/DS-E001-PROTOCOL.md) is awaiting joint review. The six-stage sequence is recorded in the [experiment register](../experiments/README.md).
+[Fundamental principles and review checklist (EN/RU)](PRINCIPLES.md) govern current work.
+
+Complex functional behavior must, where possible, arise from the interaction and adaptation of elementary mechanisms, rather than from hard-coded algorithms for the desired intelligent behavior. Declare all inductive priors, distinguish built-in properties from acquired changes, use independent controls, and publish negative results. The first experiment was strictly a single-neuron comparison, not a learning demonstration. [DS-E001 protocol](../experiments/DS-E001-PROTOCOL.md) is complete. The six-stage sequence is recorded in the [experiment register](../experiments/README.md).
 
 ## Scientific objective
 
@@ -57,7 +59,7 @@ Detailed falsifiable hypotheses, controls and safety gates: [BRAIN-EXPERIMENTS.m
 
 ## Approval gate
 
-All implementation is paused. Review the functional properties and comparison protocol for LIF, Izhikevich and Hodgkin–Huxley before choosing neuronal dynamics; evaluate optional glia-inspired mechanisms separately. Review strict definitions, external environment, baselines and G0/G1 criteria. Authorize only the smallest validated experiment, not an entire artificial brain. No claim of verified results before actual measurements.
+Historical initial gate (completed for the approved stages). Review the functional properties and comparison protocol for LIF, Izhikevich and Hodgkin–Huxley before choosing neuronal dynamics; evaluate optional glia-inspired mechanisms separately. Review strict definitions, external environment, baselines and G0/G1 criteria. Authorize only the smallest validated experiment, not an entire artificial brain. No claim of verified results before actual measurements.
 
 ## Implementation-language study (open decision)
 

@@ -14,6 +14,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 | DS-E006 | Generalization | [Protocol](DS-E006-PROTOCOL.md), [numerical follow-up](DS-E006-A-PROTOCOL.md) | Partial transfer; preregistered criteria inconclusive | [Report](DS-E006/REPORT.ru.md) |
 | DS-E007 | Scale, hierarchy and fixed-budget reuse | [Scale](DS-E007-PROTOCOL.md), [rewiring](DS-E007-B-PROTOCOL.md), [reuse](DS-E007-C-PROTOCOL.md) | Completed; million-cell workload, no monotonic learning gain | [Report](DS-E007/REPORT.ru.md) |
 
+| DS-E008 | Unlabelled visual glyphs A, Б, В | [Protocol](DS-E008-PROTOCOL.md) | Completed; learning not above fixed control | [Report](DS-E008/REPORT.ru.md) |
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
