@@ -16,6 +16,9 @@ NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 SOURCE = {
     "data_fig1.xlsx": (2543679, "1dcc78336acaba23dffe5db8631006bebee71234"),
     "Na_data_fig2.xlsx": (548562, "cd702d7f1ca65b0b88a2565f289740546902e36b"),
+    "K_data_fig2.xlsx": (302011, "287720f8db3b20b167edd9e639dd67b0a1194def"),
+    "data_fig3.xlsx": (179094, "2cb734a19306dadbb3db051d3a55b18b08c86639"),
+    "data_fig4.xlsx": (108029, "30ba48520d8d27a7f4db8aaa6abc7ae0f80ba7d3"),
 }
 
 def verified_rows(path):
@@ -91,6 +94,20 @@ def na_summary(rows):
                    str(n): summary(number(r.get(f"relative_amp_Hnarrow_{n}")) for r in g)
                    for n in (1,2,20,50,100,200)}} for s,g in sorted(groups.items())}
 
+def k_summary(rows):
+    return {s: {"recordings": sum(r.get("species")==s for r in rows),
+                "relative_current": {str(n): summary(number(r.get(f"amp_h_n_{n}"))
+                    for r in rows if r.get("species")==s) for n in (1,2,20,50,100,200)}}
+            for s in ("H","M")}
+
+def kinetics_summary(rows, kind):
+    # Figure 3 workbook has no source-script exclude column, so these are
+    # explicitly unfiltered descriptive statistics rather than reproduced QC.
+    def species(r):
+        return r.get("Filename","")[:1] if kind=="Na" else r.get("Species","")[:1]
+    return {s: {key: summary(number(r.get(key)) for r in rows if species(r)==s)
+                for key in ("Vhalf_act","Vhalf_inact")} for s in ("H","M")}
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("directory", type=Path)
@@ -98,7 +115,9 @@ def main():
     args = p.parse_args()
     report = {"source": "10.34894/L5J0SD v3.0", "status":"processed_reference_only",
               "ap":ap_summary(verified_rows(args.directory/"data_fig1.xlsx")),
-              "sodium":na_summary(verified_rows(args.directory/"Na_data_fig2.xlsx"))}
+              "sodium":na_summary(verified_rows(args.directory/"Na_data_fig2.xlsx")),
+              "potassium":k_summary(verified_rows(args.directory/"K_data_fig2.xlsx")),
+              "kinetics_unfiltered": {k:kinetics_summary(verified_rows(args.directory/f),k) for k,f in (("Na","data_fig3.xlsx"),("K","data_fig4.xlsx"))}}
     args.output.write_text(json.dumps(report, indent=2, allow_nan=False)+"\n", encoding="utf8")
 
 if __name__ == "__main__":

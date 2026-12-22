@@ -71,9 +71,9 @@ Public API `https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10
 |---|---:|---:|---|---|
 | Figure1/data_fig1.xlsx | 318665 | 2543679 | 1dcc78336acaba23dffe5db8631006bebee71234 | downloaded, hash verified |
 | Figure2/Na_data_fig2.xlsx | 318668 | 548562 | cd702d7f1ca65b0b88a2565f289740546902e36b | downloaded, hash verified |
-| Figure2/K_data_fig2.xlsx | 318669 | 302011 | 287720f8db3b20b167edd9e639dd67b0a1194def | pending verification |
-| Figure3/data_fig3.xlsx | 318666 | 179094 | 2cb734a19306dadbb3db051d3a55b18b08c86639 | pending verification |
-| Figure4/data_fig4.xlsx | 318667 | 108029 | 30ba48520d8d27a7f4db8aaa6abc7ae0f80ba7d3 | pending verification |
+| Figure2/K_data_fig2.xlsx | 318669 | 302011 | 287720f8db3b20b167edd9e639dd67b0a1194def | downloaded, hash verified |
+| Figure3/data_fig3.xlsx | 318666 | 179094 | 2cb734a19306dadbb3db051d3a55b18b08c86639 | downloaded, hash verified |
+| Figure4/data_fig4.xlsx | 318667 | 108029 | 30ba48520d8d27a7f4db8aaa6abc7ae0f80ba7d3 | downloaded, hash verified |
 
 Published Figure 1 workbook has 340 data rows, including 180 human rows and 36 unique human recording identifiers, five repeated frequencies. Read XLSX as XML (no macros/external code executed). Independent descriptive aggregation of all human rows per frequency (36 paired recordings at each, not 180 independent cells):
 
@@ -90,3 +90,18 @@ This is derived from the authors' processed workbook, not an independent extract
 The verified Na Figure 2 workbook contains 16 human and 33 mouse recording rows. Following the source workbook's column definitions and inspecting (not executing) the hash-verified plotting script, the Hnarrow waveform recordings give the following mean normalized Na current amplitudes (relative to the first imposed action-potential waveform): human AP2 0.7467, AP20 0.7952, AP50 0.7960, AP100 0.7669, AP200 0.7487 (n=16 throughout; AP200 sample SD 0.1211); mouse AP200 0.5167 (n=33, SD 0.0883). The paired-pulse current is a mechanistic assay, not a count of spontaneously generated spikes. These results independently summarize the authors' processed data; no inference of unique channel kinetics, raw-trace replication or biological validation yet. Keep the exact imposed stimulus waveform and protocol as prerequisites for quantitative comparison. The potassium and kinetics workbooks remain pending.
 
 Reproduce the verified Figure 1 and Na Figure 2 summaries (including sample SD and missing-data counts) with `python -m digital_seed.ion_reference /path/to/digital-seed-ion-reference summary.json`. The checked-in [ion-reference-summary.json](ion-reference-summary.json) contains only derived aggregate statistics, not individual records. The reader verifies archive size and SHA-1 before parsing XLSX as XML and rejects duplicate recording/frequency rows.
+
+### Remaining channel workbooks verified
+
+All five selected workbooks now match archive byte sizes and SHA-1. Potassium Figure 2 has 14 human and 11 mouse recording IDs. Under the imposed human AP waveform, AP200/AP1 mean normalized K current is 0.42745 (SD 0.12022, n=14) in human cells and 0.27362 (SD 0.07663, n=11) in mouse cells. This does not mean a corresponding reduction in total firing or in every K-channel subtype.
+
+The voltage-clamp workbooks provide fitted half-activation and half-inactivation voltages (mV). The following are unfiltered descriptive means (sample counts in parentheses), rather than an exact replication of paper QC:
+
+| Channel | Species | Half-activation | Half-inactivation |
+|---|---|---:|---:|
+| Na | Human | -32.13 (19) | -65.40 (19) |
+| Na | Mouse | -37.88 (15) | -74.82 (15) |
+| K | Human | -3.03 (13) | -52.69 (11) |
+| K | Mouse | -7.91 (29) | -64.81 (28) |
+
+In Figure 3, the authors' plotting script references an exclude field absent in the downloaded workbook, so exact filtering cannot be reproduced from the current archive as-is. Do not silently infer exclusion flags. In Figure 4, missing values are excluded per metric. The JSON produced by ion_reference.py now includes all five verified workbooks and per-metric n and SD; report these as independent aggregation of processed source tables, not raw trace reproduction, causal proof or a calibration result.
