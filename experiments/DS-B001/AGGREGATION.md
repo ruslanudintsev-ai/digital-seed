@@ -245,3 +245,20 @@ At 240 pA, upstroke speed fell 22.3%. The threshold shifts and slower upstrokes 
 Mechanistic rationale: [Wilbers et al., Science Advances 2023](https://doi.org/10.1126/sciadv.ade3300) measured differences in human and mouse Na/K kinetics and their contributions to repeated action potential dynamics. [Long-term inactivation of sodium channels as a mechanism of adaptation in CA1 pyramidal neurons](https://pmc.ncbi.nlm.nih.gov/articles/PMC9087813/) provides experimental evidence for a possible mechanism in a different preparation, not a human cortical parameter reference. Calcium-activated and voltage-dependent potassium currents are competing hypotheses; separate voltage-clamp availability/recovery and current-clamp adaptation measurements are needed to distinguish them.
 
 Reproduce: python -m digital_seed.allen_adaptation PILOT.nwb OUTPUT.json. [Per-spike observations and sensitivity](allen-adaptation.json). One known pilot, no new biological validation or core model changes.
+
+### Sodium recovery under fixed membrane voltage
+
+Used the verified Wilbers Fig. 3 workbook (Dataverse v3), whose sodium kinetic measurements were taken at 25 C (paper Methods). Recovery time constants were grouped by actual ia_volt, retaining RsComp > 50 and recovery fit goodness > 0.90. The supplied workbook lacks the plotting script's additional exclude field, so results are descriptive partial-QC summaries, not exact reproduction of the published statistics. Seven voltages are present; the primary comparison uses the four within the source plotting script's <= -75 mV range (19 human and 15 mouse records each).
+
+| Recovery voltage (mV) | Human mean tau (ms) | Mouse mean tau (ms) | DS classical HH tau (ms) | Published human fit tau (ms) |
+|---:|---:|---:|---:|---:|
+| -90 | 5.97 | 8.88 | 4.03 | 6.00 |
+| -85 | 8.44 | 13.18 | 5.08 | 8.35 |
+| -80 | 11.85 | 18.36 | 6.28 | 12.15 |
+| -75 | 17.65 | 23.42 | 7.50 | 17.56 |
+
+The default HH equations recover faster at all four voltages (mean absolute tau discrepancy 5.26 ms). The intended continuous human rate equations from 318629-na_human.mod match the same-data means closely (0.13 ms); no new fitting was done. This evaluates an analytic reference using the removable singularity's correct limit, NOT the actual third-party NMODL executable or its interpolation. The original squid-based DS HH has no explicit temperature handling: values are the raw implemented default and are not temperature-matched human comparisons. Do not claim human HH kinetics are validated by this exercise.
+
+At -75 mV, an illustrative first-order recovery from full inactivation reaches 43.3% of the recoverable distance to equilibrium after 10 ms using the measured mean tau; the default HH predicts 73.7%. These are derived normalized fractions, not directly measured channel availability or paired-pulse current amplitudes. The independently measured data motivate investigating human-specific rates separately from slow cumulative inactivation and whole-cell firing adaptation. Extended -70/-65/-60 mV rows have reduced n and are outside the original plotting range; do not use them as verified replication or tuning targets.
+
+Source: https://doi.org/10.1126/sciadv.ade3300, https://doi.org/10.34894/L5J0SD. Reproduce: python -m digital_seed.na_recovery_reference DATA_DIR OUTPUT.json. [Results](na-recovery-reference.json). No core model change.

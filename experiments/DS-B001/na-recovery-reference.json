@@ -1,0 +1,312 @@
+{
+  "source": "10.34894/L5J0SD v3.0; Wilbers et al. 2023 Fig. 3 recovery; measured at 25 C",
+  "scope": "descriptive processed reference; missing author exclude field; same-data human fit, not independent validation",
+  "numeric_qc": "RsComp > 50 and fit goodness > 0.90; unknown author exclusions not applied",
+  "mean_absolute_tau_error_ms": {
+    "hh_default": 5.257977815215149,
+    "published_human_25c": 0.1318574773201977
+  },
+  "rows": [
+    {
+      "voltage_mv": -90.0,
+      "within_original_plot_voltage_range": true,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 19,
+            "mean": 5.965129484758476,
+            "sd": 2.292211171478969
+          },
+          "numeric_qc": {
+            "n": 19,
+            "mean": 5.965129484758476,
+            "sd": 2.292211171478969
+          }
+        },
+        "M": {
+          "all": {
+            "n": 15,
+            "mean": 8.88441927896912,
+            "sd": 2.4263443364621358
+          },
+          "numeric_qc": {
+            "n": 15,
+            "mean": 8.88441927896912,
+            "sd": 2.4263443364621358
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 4.025859792523971,
+        "available_inf": 0.9836141962195385
+      },
+      "published_human_25c": {
+        "tau_ms": 6.00409188252303,
+        "available_inf": 0.910176301388476
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.8129556536700999,
+        "hh": 0.9165861943030421,
+        "published_human": 0.810909739145883
+      }
+    },
+    {
+      "voltage_mv": -85.0,
+      "within_original_plot_voltage_range": true,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 19,
+            "mean": 8.444719401476544,
+            "sd": 3.3966758384225555
+          },
+          "numeric_qc": {
+            "n": 19,
+            "mean": 8.444719401476544,
+            "sd": 3.3966758384225555
+          }
+        },
+        "M": {
+          "all": {
+            "n": 15,
+            "mean": 13.182492414764672,
+            "sd": 4.385150648981295
+          },
+          "numeric_qc": {
+            "n": 15,
+            "mean": 13.182492414764672,
+            "sd": 4.385150648981295
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 5.076848795406863,
+        "available_inf": 0.9660214078472068
+      },
+      "published_human_25c": {
+        "tau_ms": 8.34945366639663,
+        "available_inf": 0.8655379206100237
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.694000548295334,
+        "hh": 0.8605048979603753,
+        "published_human": 0.6981071584379188
+      }
+    },
+    {
+      "voltage_mv": -80.0,
+      "within_original_plot_voltage_range": true,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 19,
+            "mean": 11.854356253164632,
+            "sd": 4.6518656973713
+          },
+          "numeric_qc": {
+            "n": 19,
+            "mean": 11.854356253164632,
+            "sd": 4.6518656973713
+          }
+        },
+        "M": {
+          "all": {
+            "n": 15,
+            "mean": 18.36232063694571,
+            "sd": 6.034654608374508
+          },
+          "numeric_qc": {
+            "n": 15,
+            "mean": 18.36232063694571,
+            "sd": 6.034654608374508
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 6.282316874342187,
+        "available_inf": 0.9309765449143949
+      },
+      "published_human_25c": {
+        "tau_ms": 12.153505695120689,
+        "available_inf": 0.8035053213125112
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.5698286863570383,
+        "hh": 0.7964349029308435,
+        "published_human": 0.560803280892852
+      }
+    },
+    {
+      "voltage_mv": -75.0,
+      "within_original_plot_voltage_range": true,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 19,
+            "mean": 17.649168963090926,
+            "sd": 7.958397699116578
+          },
+          "numeric_qc": {
+            "n": 19,
+            "mean": 17.649168963090926,
+            "sd": 7.958397699116578
+          }
+        },
+        "M": {
+          "all": {
+            "n": 15,
+            "mean": 23.42390281790062,
+            "sd": 4.975037113851191
+          },
+          "numeric_qc": {
+            "n": 15,
+            "mean": 23.42390281790062,
+            "sd": 4.975037113851191
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 7.49643737935696,
+        "available_inf": 0.8651675033272144
+      },
+      "published_human_25c": {
+        "tau_ms": 17.55511662861066,
+        "available_inf": 0.7220449428914437
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.432547887156728,
+        "hh": 0.7365698388252793,
+        "published_human": 0.4342678212930996
+      }
+    },
+    {
+      "voltage_mv": -70.0,
+      "within_original_plot_voltage_range": false,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 17,
+            "mean": 25.228914762330742,
+            "sd": 11.512804281740781
+          },
+          "numeric_qc": {
+            "n": 17,
+            "mean": 25.228914762330742,
+            "sd": 11.512804281740781
+          }
+        },
+        "M": {
+          "all": {
+            "n": 13,
+            "mean": 26.384977247257865,
+            "sd": 4.510824580309338
+          },
+          "numeric_qc": {
+            "n": 12,
+            "mean": 26.540436885357813,
+            "sd": 4.674887452954261
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 8.38968334629722,
+        "available_inf": 0.7540796658225246
+      },
+      "published_human_25c": {
+        "tau_ms": 22.031382754505287,
+        "available_inf": 0.6226725594997515
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.32724267195454043,
+        "hh": 0.6963683831907717,
+        "published_human": 0.3648524685931007
+      }
+    },
+    {
+      "voltage_mv": -65.0,
+      "within_original_plot_voltage_range": false,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 14,
+            "mean": 29.10378945373718,
+            "sd": 8.93930105661568
+          },
+          "numeric_qc": {
+            "n": 14,
+            "mean": 29.10378945373718,
+            "sd": 8.93930105661568
+          }
+        },
+        "M": {
+          "all": {
+            "n": 10,
+            "mean": 30.035599555813473,
+            "sd": 7.735280520189777
+          },
+          "numeric_qc": {
+            "n": 10,
+            "mean": 30.035599555813473,
+            "sd": 7.735280520189777
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 8.516010764406575,
+        "available_inf": 0.5961207535084603
+      },
+      "published_human_25c": {
+        "tau_ms": 20.85803055221985,
+        "available_inf": 0.5117945448092441
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.29078593144342274,
+        "hh": 0.6909520177495914,
+        "published_human": 0.3808648225929931
+      }
+    },
+    {
+      "voltage_mv": -60.0,
+      "within_original_plot_voltage_range": false,
+      "measured": {
+        "H": {
+          "all": {
+            "n": 8,
+            "mean": 32.737477777561026,
+            "sd": 9.938140439341096
+          },
+          "numeric_qc": {
+            "n": 8,
+            "mean": 32.737477777561026,
+            "sd": 9.938140439341096
+          }
+        },
+        "M": {
+          "all": {
+            "n": 5,
+            "mean": 29.64612020835393,
+            "sd": 6.286764760674511
+          },
+          "numeric_qc": {
+            "n": 4,
+            "mean": 27.699607979783778,
+            "sd": 5.238175493584654
+          }
+        }
+      },
+      "hh_default": {
+        "tau_ms": 7.670227182971098,
+        "available_inf": 0.41815052555034277
+      },
+      "published_human_25c": {
+        "tau_ms": 15.375260869242014,
+        "available_inf": 0.3997435952901299
+      },
+      "normalized_recovered_fraction_10ms": {
+        "human_mean_tau": 0.2632158502999547,
+        "hh": 0.7284862098265777,
+        "published_human": 0.4781606352053993
+      }
+    }
+  ]
+}
