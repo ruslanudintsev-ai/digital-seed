@@ -11,4 +11,5 @@ python -m digital_seed --status
 ```
 Send one JSON object to stdin for each subsequent call: `{"observation":"..."}` or `{"feedback":"..."}`. The file `.seed-state/session.json` is private and ignored by Git. Single-writer use only; do not reset or publish it without permission.
 
+Direct desktop chat: python -m digital_seed.desktop (Tkinter, local only). Send submits an observation. Type a demonstration and click Teach; Confirm repeats the actual predicted response as feedback. The window reads and writes the same private journal; only one writer should be active. Close it to use the CLI. The UI does not add facts to the learner.
 DS-E001 still requires its locked controlled experiment, paired baselines and test seeds. No claim of general intelligence, energy savings or scientific discovery.
