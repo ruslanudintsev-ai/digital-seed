@@ -1,77 +1,59 @@
-# Architecture proposal v0.1 — not approved
+# Digital Seed — architecture proposal v0.2
 
-## Definitions and boundary
+**Development paused pending owner review (2026-12-22).** This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
 
-"From scratch" means no transferred learned state (random/zero trainable parameters, empty persistent memory) and no preloaded facts. Computation itself necessarily requires inductive bias. Explicitly declare all priors: byte alphabet (UTF-8 transport), turn delimiters, action interface, learning/selection rules, random generator and memory capacity. No built-in language parsing, semantic operators, learned tokenization or world model. A program with an embedded answer key is an oracle, not a compliant learner.
+## Scientific objective
+
+Investigate whether initially untrained, plastic neural circuits acquire useful internal representations, memories, behavioral adaptation and abstraction through their own interaction with a controlled environment. The architecture must be independent of language or input format. No pretrained weights, hand-authored semantic memories, language parser, learned tokenizer, external knowledge access or LLM teacher. No promise of human-level intelligence. The biological evidence and limits are documented in [BRAIN-FOUNDATIONS.md](BRAIN-FOUNDATIONS.md).
+
+"From zero" means no acquired knowledge, not no structure. Declare generic initial topology, dynamics, connectivity, sensory/action interface, local learning rules, resource limits and random init. Biological newborns also have prior structure and experience; this project is an abstraction, not a newborn simulator.
+
+## Modality-independent architecture
 
 ```mermaid
 flowchart LR
-  H[Human / deterministic text environment] -->|observation bytes| P[Predict or reply]
-  P -->|action bytes| H
-  H -->|authenticated feedback / next observation| U[Online update]
-  U --> M[Bounded episodic memory]
-  U --> A[Association / prediction estimates]
-  M --> P
-  A --> P
-  U --> L[Append-only experiment ledger]
-  P --> L
+ E[External world / human] --> S[Sensory adapter]
+ S --> N[Sparse recurrent E/I circuit]
+ N --> A[Bounded action readout]
+ A --> E
+ E --> O[Observed consequences / explicit feedback]
+ O --> M[Bounded modulatory signals]
+ M --> N
+ N --> T[Fast episodic traces]
+ T --> C[Slow consolidation / replay]
+ C --> N
+ N --> H[Activity homeostasis]
+ H --> N
+ N --> L[External observability and checkpoints]
 ```
 
-Teacher and evaluator are separate processes, never callable by arbitrary chat text. Only the harness exposes observations, allowed action interface, feedback and turn boundaries. The evaluation generator/latent labels are not readable by the learner. The safety supervisor is external and does not supply semantic answers.
+The environment and evaluator operate outside the learner. Adapters translate sensors/actions into generic events (timestamp, channel, magnitude) and back. A text adapter can eventually handle byte events and decode output, but the network has no built-in language semantics. The first test can use a pulse or pattern stream instead of text. Language acquisition is not the first objective. Prediction is one useful learning signal, not a definition of intelligence.
 
-## Revised research direction: brain-inspired learning (2026-12-22)
+## Proposed neural substrate
 
-The owner clarified that the human brain, not a question–answer dictionary, is the reference. The existing exact-pair chat implementation is a **negative/control baseline only**, not the intended Digital Seed architecture. Do not expand that lookup table into the product. The architecture below is a research proposal requiring review; it does not claim to reproduce the human brain.
+- **Unit dynamics:** LIF or threshold model. A leak-integrator accumulates signed synaptic currents, emits a discrete spike at threshold, resets and has a refractory period. Generic equations, not task answers. Compare detailed Hodgkin–Huxley single-cell reference only for mechanistic cases; no molecule-level simulation of the whole brain.
+- **Synapses:** sparse directed excitatory/inhibitory edges, strength, delay, local pre/post traces. Begin with fixed random topology and untrained weights. Local timing-dependent learning adjusts connections. Later evaluate bounded connection growth/pruning at equal edge count; no arbitrary self-modification.
+- **Temporal state:** recurrent loops carry recent context; seeded spontaneous events are optional separate experimental condition. Measure whether they improve representation vs no background activity.
+- **Stability:** homeostatic thresholds, normalization and inhibitory feedback keep activity and resources bounded. Avoid assuming all spiking networks are efficient.
+- **Learning from outcome:** optional three-factor update: local eligibility trace multiplied by bounded external consequence/modulatory signal. Compare delayed reward, non-reward sensory regularity and shuffled feedback. Do not equate this abstraction with biochemical dopamine.
+- **Perception and attention:** later compare competition/selective gain with uniform processing, on streams containing relevant events and distractors.
+- **Memory and consolidation:** fast transient states and sparse episode traces, slower distributed generalization over experiences. Optional offline replay is bounded and does not insert facts.
+- **Concept formation:** no hardcoded category IDs or rules. Evaluate invariance across nuisance variation, retrieval from partial cues, behavior on unseen combinations and novel contexts. Representation probes are evaluator-only; high probe score does not prove understanding.
+- **Action:** small finite set of generic effectors in a synthetic world. Learned action readout, not an oracle. A human-facing text channel will be implemented only once there is evidence that appropriate interaction mechanisms exist.
 
-### Mechanisms to compare
+## Sequence of research
 
-| Biological inspiration | Proposed computational abstraction | Evidence / caveat |
-|---|---|---|
-| Experience-dependent synaptic plasticity | Sparse recurrent units with plastic synaptic weights; compare local activity-dependent updates with conventional online gradient updates | [Bi & Poo (1998)](https://pubmed.ncbi.nlm.nih.gov/9852584/): timing-dependent changes in cultured neurons. This does not establish that STDP alone learns language. |
-| Distributed, recurrent activity | Internal state persists across input and encodes temporal context without mapping entire utterances to replies | [Maass et al. (2002)](https://pubmed.ncbi.nlm.nih.gov/12433288/): recurrent dynamics as computational substrate; not a model of a whole human brain. |
-| Fast and slow memory | Recent episodic traces plus slower distributed learned representations, bounded replay | [McClelland et al. (1995)](https://pubmed.ncbi.nlm.nih.gov/7624455/): complementary learning systems theory. |
-| Predictive processing | Predict the next observation; update from discrepancy between prediction and actual input | [Rao & Ballard (1999)](https://doi.org/10.1038/4580): visual predictive coding model, not proof of universal cortical implementation. |
-| Infant statistical language learning | Detect recurrent byte/chunk regularities in conversational streams, without a learned tokenizer or supplied dictionary | [Saffran et al. (1996)](https://doi.org/10.1126/science.274.5294.1926); infants also have evolved structure and rich sensory experience. |
-| Cross-situational association | Infer latent representations across multiple independently ambiguous situations; later connect a symbol to simulated sensory/action consequences | [Smith & Yu (2008)](https://doi.org/10.1016/j.cognition.2007.06.010). Text alone cannot establish physical-world referents. |
+1. Validate single-unit equations and synapses against analytical cases or an established simulator; document numerical tolerances (G0).
+2. Compare stable sparse circuits with fixed reservoir and SORN-style plasticity/homeostasis (G1). SORN is a reference threshold network, not a complete spiking brain.
+3. Controlled nonlinguistic conditioning, memory delays and feedback learning (G2–G3). Add mechanisms one at a time with ablations.
+4. Only if evidence supports it: consolidation, rewiring, selective perception and transfer (G4–G5).
+5. Later adapt to additional modalities including chat; energy benchmark at matched learning capability (G6).
 
-### Proposed next neural candidate
+Detailed falsifiable hypotheses, controls and safety gates: [BRAIN-EXPERIMENTS.md](BRAIN-EXPERIMENTS.md). CPU-first on Ryzen 7 5800H/32 GB, optional RTX 3060 6 GB; 128–512 units initially. No large development, paid compute, external autonomy or speculative scale promises.
 
-Start with an independently seeded, small recurrent network, byte input/output (256 byte symbols plus turn markers), no pretrained parameters, no meanings hardcoded. Shared learned weights, not exact message keys. State evolves as each byte arrives. Predict the next byte before it arrives; update only using observed experience, including ordinary text without a manually entered answer. Optional human feedback is a separate event. A context-sensitive generation head can later attempt a response; early incoherent output or abstention is expected. Keep the prediction pathway separate from evaluation and any episodic retrieval.
+## Approval gate
 
-Compare (1) exact-pair baseline, (2) online byte n-gram, (3) randomly initialized recurrent neural learner, (4) experimental sparse recurrent learner with local plasticity. Use the same controlled interaction stream, sample budget and held-out sequences. Aim first to measure predictive improvement and transfer, not to generate convincing chat. Random connectivity, initialization, unit update, loss, memory and output decoder are documented inductive priors. Do not introduce semantic rules or an LLM teacher. The architecture is intentionally small enough to prototype on CPU (e.g., 128–512 hidden units as a development range, not final tuning).
-
-### Acceptance before expansion
-
-1. Ordinary input alone changes predictive state after the prediction, not before. Unseen strings do not require a manually recorded response.
-2. Measure next-byte negative log likelihood / bits per byte on frozen heldout text, compare with n-gram and exact-pair controls at equal budget. Guard against train/test leakage and repeated-dialogue memorization.
-3. Test unseen combinations and controlled symbol–action–outcome mappings; use frozen tests, negative controls and correction/retention tests from the existing proposed protocol.
-4. Compare local plasticity and gradient baselines; log state hashes, wall time, memory and energy if measured. Negative results are valid. No claim that the candidate understands language or is a brain simulation.
-5. Only after approval, implement and test a small neural candidate. Do not train on or publish personal chat without separate consent.
-
-The following initial plan is retained as a historical proposal and control design; it does not take precedence over the revised neural research direction.
-
-## Initial control candidate (historical Phase 1 proposal)
-
-1. **Transport:** local CLI chat, bytes and turn boundaries. A human can send text and explicit feedback; at first outputs are arbitrary candidate strings or abstention, not fluent natural-language answers. The benchmark teacher uses nonce tokens and randomized targets.
-2. **Working state:** bounded recent turns, candidate scores, confidence and uncertainty. No hidden pretrained components.
-3. **Episodic memory:** fixed-capacity records (observation, action, outcome, timestamp, provenance), initialized empty. FIFO and reservoir retention are comparable policies, not both assumed optimal.
-4. **Associative learner:** sparse byte context counts / action estimates updated incrementally; predict a candidate distribution, update with observed target or scalar feedback (same protocol for baselines). Distinguish feedback revealing the target from bandit-only rewards; report separately. Start with exact retrieval and byte-context generalization, not hard-coded meanings.
-5. **Prediction and concept candidate:** contexts that repeatedly predict equivalent consequences can acquire learned clusters or reusable chunks. No preloaded relation templates. First ablation asks whether induced equivalence improves withheld combinations over simple retrieval. A more complex learned latent representation is optional after H1.
-6. **Exploration:** optional bounded choice of question/example by change in held-out-of-training *online* prediction error over recent episodes, compared with random/passive choices; never query the frozen test set.
-7. **Checkpointing:** atomically save seeds, counters, parameters and memory. Resume from exact state and replay logged experience. Evaluate a clone without updates.
-
-## Mechanisms and measurements
-
-| Mechanism | Candidate implementation | Diagnostic |
-|---|---|---|
-| Association | sparse counts and incremental estimates | learning curve and exact/balanced accuracy |
-| Episodic memory | bounded stored experience | retention and interference |
-| Error correction | update after corrective demonstration or reward | adaptation latency, unrelated items |
-| Concept formation | induced predictive equivalence/chunking | unseen combination generalization |
-| Exploration | progress-based query selection | interactions and cost to criterion |
-| Consolidation | optional replay at fixed budget | backward transfer and forgetting |
-
-Prefer Python standard library/NumPy for deterministic CPU experiments; optional small random-init GRU for matched neural control (1–5M parameters, subword vocabulary not allowed). Freeze exact dependency versions when implementation is approved. CPU first. No distributed training, external APIs, general chatbot, self-modification or large-scale neural training at this stage.
+All implementation is paused. Review strict definitions, neural substrate, external environment, baseline and first G0/G1 acceptance criteria. Authorize only the smallest validated experiment, not an entire artificial brain. No claim of verified results before actual measurements.
 
 ## Implementation-language study (open decision)
 
@@ -92,8 +74,7 @@ Primary technical references: [CPython native extensions](https://docs.python.or
 
 По-русски: Python для первых научных экспериментов и анализа, Rust как возможное вычислительное ядро, Mojo и C++ как альтернативы. Не выбираем язык и не пишем ядро до согласования механизмов и измерения реальных узких мест. Производительность, качество обучения, память и энергия сравниваются на одинаковом опыте.
 
-## Approval gate
 
-Approve or revise: strict zero definition; first controlled chat environment and feedback protocol; association+memory learner vs controls; resource caps and predeclared acceptance thresholds. After approval, implement a minimal harness + Phase 1 only. Every expansion depends on observed evidence.
+## Резюме по-русски
 
-По-русски: начинаем не с «искусственного мозга», а с маленькой проверяемой системы. Память пуста. После каждого сообщения она делает предположение, получает независимое подтверждение или исправление и обновляет состояние. Понятия должны возникать из подтверждённых закономерностей, а не из прописанных правил языка.
+Текст — только один из будущих каналов восприятия. Ядро: нейронная активность, изменяемые связи, обратная связь, память и самоорганизация. Сначала проверяем физически осмысленные программные аналоги отдельных механизмов, затем учим систему простым действиям в независимой среде без языка. Не знаем заранее, приведёт ли это к формированию понятий. Именно это и проверяем. Разработка остановлена до согласования.
