@@ -3,21 +3,21 @@ import tkinter as tk
 from tkinter import ttk
 from pathlib import Path
 import json,time
-from .memory_b import *
+from .memory_c import *
 
 class MemoryLab:
     def __init__(self,root,export_root=None):
         self.root=root;self.export_root=export_root or Path(__file__).resolve().parents[1]/'.lab-runs'
         self.net=None;self.timer=None;self.records=[];self.probes=[];self.trained=0;self.running=False
-        self.mode=tk.StringVar(value='Хебб');self.pattern=tk.StringVar(value='A')
+        self.mode=tk.StringVar(value='Хебб + стабилизация');self.pattern=tk.StringVar(value='A')
         root.title('Digital Seed · Память');root.geometry('1000x730');root.minsize(760,620)
         body=ttk.Frame(root,padding=14);body.pack(fill='both',expand=True)
         ttk.Label(body,text='Память нескольких паттернов',font=('Segoe UI',20,'bold')).pack(anchor='w')
         ttk.Label(body,text='Сеть получает сигналы. При обучении меняются только связи. При проверке веса заморожены.').pack(anchor='w',pady=5)
         bar=ttk.Frame(body);bar.pack(fill='x')
-        for title,var,vals in [('Правило',self.mode,['Хебб','Без пластичности','По одному']),('Паттерн',self.pattern,['A','B','C'])]:
+        for title,var,vals in [('Правило',self.mode,['Хебб + стабилизация','Хебб','Без пластичности','По одному']),('Паттерн',self.pattern,['A','B','C'])]:
             ttk.Label(bar,text=title).pack(side='left',padx=5)
-            cb=ttk.Combobox(bar,textvariable=var,values=vals,state='readonly',width=20);cb.pack(side='left')
+            cb=ttk.Combobox(bar,textvariable=var,values=vals,state='readonly',width=23);cb.pack(side='left')
             if var==self.mode:cb.bind('<<ComboboxSelected>>',lambda _:self.reset())
         bar=ttk.Frame(body);bar.pack(fill='x',pady=8)
         for label,fn in [('1 повтор',lambda:self.train(1)),('40 повторов',lambda:self.train(40)),('Пауза',self.pause),('Проверить 3 подсказки',self.test),('1 с тишины',self.rest),('Сброс',self.reset),('Сохранить',self.export)]:
@@ -31,8 +31,11 @@ class MemoryLab:
     def reset(self):
         self.pause()
         if self.net and self.records:self.export()
-        self.net=build_b(SEEDS_B[0],{'Хебб':'hebb','Без пластичности':'fixed','По одному':'sequential'}[self.mode.get()],.05)
-        self.patterns,_=design_b(SEEDS_B[0]);self.records=[];self.probes=[];self.trained=0;self.stopped=False
+        self.active_mode=self.mode.get()
+        self.scaled=self.active_mode=='Хебб + стабилизация'
+        self.seed=SEEDS_C[0] if self.scaled else SEEDS_B[0]
+        self.net=build_c(self.seed,'hebb',.05) if self.scaled else build_b(self.seed,{'Хебб':'hebb','Без пластичности':'fixed','По одному':'sequential'}[self.mode.get()],.05)
+        self.patterns,_=design_b(self.seed);self.records=[];self.probes=[];self.trained=0;self.stopped=False
         self.note.configure(text='Выберите A или B, обучите сеть, затем проверьте неполный сигнал. C пересекается с A и B.')
         self.draw()
     def train(self,count):
@@ -43,7 +46,7 @@ class MemoryLab:
         self.timer=None
         if not self.running or self.remaining<=0:self.pause();return
         try:
-            p=self.learning_pattern;exposure_b(self.net,self.patterns[p],self.mode.get()=='По одному')
+            p=self.learning_pattern;(exposure_c if self.scaled else exposure_b)(self.net,self.patterns[p],self.mode.get()=='По одному')
             self.trained+=1;self.remaining-=1;self.records.append({'type':'train','pattern':p,'time':self.net.time,'weights':weights(self.net)})
             self.net.rows=[self.net.sample()];self.net.inputs.clear()
             self.note.configure(text=f'Обучение: {p}, всего повторов {self.trained}. Вес — реальное состояние синапса.');self.draw()
@@ -78,7 +81,7 @@ class MemoryLab:
         for i in range(6):
             c.create_text(x+(i+.5)*s,y-12,text=f'{i+1}',fill='#b5c9e0');c.create_text(x-12,y+(i+.5)*s,text=f'{i+1}',fill='#b5c9e0')
             for j in range(6):
-                v=lookup.get((i,j),0);g=int(40+v/500*175);color=f'#204{0:x}{0:x}' if i==j else f'#1c{g:02x}{int(70+v/500*100):02x}'
+                v=lookup.get((i,j),0);g=int(40+v/500*175);color=f'#1c{g:02x}{int(70+v/500*100):02x}'
                 if i==j:color='#223242'
                 c.create_rectangle(x+j*s,y+i*s,x+(j+1)*s-1,y+(i+1)*s-1,fill=color,outline='')
                 c.create_text(x+(j+.5)*s,y+(i+.5)*s,text=f'{v:.0f}' if i!=j else '—',fill='white')
@@ -103,7 +106,7 @@ class MemoryLab:
         if not self.records:return
         self.export_root.mkdir(parents=True,exist_ok=True)
         p=self.export_root/f'memory-explore-{time.time_ns()}.json'
-        p.write_text(json.dumps({'mode':'exploratory','rule':self.mode.get(),'patterns':self.patterns,'records':self.records,'spikes':self.net.spikes,'events':self.net.events},ensure_ascii=False),encoding='utf8')
+        p.write_text(json.dumps({'mode':'exploratory','rule':self.active_mode,'seed':self.seed,'patterns':self.patterns,'records':self.records,'spikes':self.net.spikes,'events':self.net.events,'scaling':getattr(self.net,'scaling',[])},ensure_ascii=False),encoding='utf8')
         self.note.configure(text=f'Сохранено: {p.name}')
     def close(self):
         self.pause();self.export();self.root.destroy()
