@@ -1,10 +1,11 @@
 # Experiment register
 
-No experiment has been run. This register must include every locked run, positive or negative.
+No controlled scientific experiment has been run. A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific evidence. This register must include every locked run, positive or negative.
 
 | ID | Hypothesis | Protocol | Status | Results |
 |---|---|---|---|---|
-| DS-E001 | H1 associative acquisition | [Draft protocol v0.1](../docs/EXPERIMENT-PROTOCOL.md) | Proposed; awaiting architecture approval | Not run |
+| DS-E001 | Single-unit and synapse invariants (G0) | [Draft brain-inspired protocol v0.2](../docs/BRAIN-EXPERIMENTS.md) | Proposed; awaiting architecture approval | Not run |
+| DS-E002 | Stable self-organizing neural dynamics (G1) | [Draft brain-inspired protocol v0.2](../docs/BRAIN-EXPERIMENTS.md) | Proposed; gated by G0 | Not run |
 
 ## Required per-experiment report
 
