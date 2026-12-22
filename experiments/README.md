@@ -5,7 +5,7 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 | ID | Hypothesis | Protocol | Status | Results |
 |---|---|---|---|---|
 | DS-E001 | Single-neuron HH, Izhikevich and LIF comparison | [Detailed protocol, draft](DS-E001-PROTOCOL.md) | Completed; single-neuron validation | [Report (Russian)](DS-E001/REPORT.ru.md) |
-| DS-E002 | Synaptic transmission, excitation, inhibition | Future protocol | Await DS-E001 and approval | Not run |
+| DS-E002 | Synaptic transmission, excitation, inhibition | [Fixed synapses](DS-E002-PROTOCOL.md) | Completed | [Report (Russian)](DS-E002/REPORT.ru.md) |
 | DS-E003 | Recurrent dynamics | Future protocol | Await prior stages | Not run |
 | DS-E004 | Plasticity and acquisition | Future protocol | Await prior stages | Not run |
 | DS-E005 | Memory and pattern recall | Future protocol | Await prior stages | Not run |

@@ -24,3 +24,7 @@ Preparation-only tests: exact LIF analytic decay/crossing/refractory, HH singula
 The [full protocol](../experiments/DS-E001-PROTOCOL.md), parameter table and H1 were approved on 22 December. The frozen [manifest](../experiments/DS-E001-LOCK.json) governs the official run. Native and calibrated input comparisons are separate. See the separately published report for actual results. No paid resources.
 
 Models: [LIF historical source](https://doi.org/10.1007/s00422-007-0190-0), [Izhikevich (2003)](https://doi.org/10.1109/TNN.2003.820440), [HH (1952)](https://doi.org/10.1113/jphysiol.1952.sp004764).
+
+## Two-neuron laboratory (DS-E002)
+
+Open “Два нейрона · связи” in the single-cell window or run `python -m digital_seed.synapse_lab`. Pulses and moving indicators use real queued delays, actual voltage and event counts. “Пример: A вызывает импульс B” reproduces the strong fixed connection control. Toggle excitation, inhibition and disconnected control; use the 190 pA background to see firing-rate changes. Scientific mode exposes weight, delay and decay; no plasticity or recurrence yet. Exploratory traces are saved separately. [Report](../experiments/DS-E002/REPORT.ru.md).

@@ -16,7 +16,9 @@ class SynapseLab:
         ttk.Label(b,text='A получает сигнал → передаёт его через синапс → B реагирует. Это вычисления, не анимация мозга.').pack(anchor='w',pady=6)
         bar=ttk.Frame(b);bar.pack(fill='x');cb=ttk.Combobox(bar,state='readonly',textvariable=self.kind,values=['Возбуждение','Торможение','Без связи'],width=16);cb.pack(side='left');cb.bind('<<ComboboxSelected>>',lambda _:self.reset())
         ttk.Button(bar,text='Подать импульс A',command=self.pulse).pack(side='left',padx=4);ttk.Button(bar,text='Постоянный сигнал A',command=self.constant).pack(side='left',padx=4);ttk.Button(bar,text='Стоп',command=self.pause).pack(side='left',padx=4);ttk.Button(bar,text='Сброс',command=self.reset).pack(side='left',padx=4)
-        ttk.Checkbutton(b,text='Фоновый ток B (190 пА): увидеть торможение частоты',command=self.toggle_background).pack(anchor='w',pady=4)
+        ttk.Button(b,text='Пример: A вызывает импульс B',command=self.strong_example).pack(anchor='w',pady=3)
+        self.bg_var=tk.BooleanVar(value=False)
+        ttk.Checkbutton(b,text='Фоновый ток B (190 пА): увидеть торможение частоты',variable=self.bg_var,command=self.toggle_background).pack(anchor='w',pady=4)
         ttk.Checkbutton(b,text='Научный режим',variable=self.science,command=self.toggle_science).pack(anchor='w')
         self.params=ttk.Frame(b)
         for label,var in [('Вес, пА',self.weight),('Задержка, мс',self.delay),('Затухание τ, мс',self.tau)]:
@@ -25,7 +27,9 @@ class SynapseLab:
         self.note=ttk.Label(b,wraplength=850);self.note.pack(anchor='w',pady=5)
         self.canvas=tk.Canvas(b,bg='#101c2c',highlightthickness=0);self.canvas.pack(fill='both',expand=True);self.canvas.bind('<Configure>',lambda _:self.draw())
         self.net=None;self.timer=None;self.reset();self.timer=root.after(30,self.tick);root.protocol('WM_DELETE_WINDOW',self.close)
-    def toggle_background(self):self.background=not self.background
+    def strong_example(self):
+        self.kind.set('Возбуждение');self.weight.set('500');self.delay.set('5');self.tau.set('20');self.background=False;self.bg_var.set(False);self.reset();self.pulse()
+    def toggle_background(self):self.background=self.bg_var.get()
     def toggle_science(self):
         if self.science.get():self.params.pack(before=self.note,fill='x',pady=4)
         else:self.params.pack_forget()
