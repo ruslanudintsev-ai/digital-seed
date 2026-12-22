@@ -28,6 +28,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 | DS-E008-G | Two-level visual hierarchy | [Protocol](DS-E008-G-PROTOCOL.md) | Completed; no convincing spatial invariance | [Report](DS-E008-G/REPORT.ru.md) |
 
+| DS-E009/A | Modality-independent sequence learning | [Protocol](DS-E009-PROTOCOL.md), [gain diagnostic](DS-E009-A-PROTOCOL.md) | Completed; baseline silent, acquired directional association after gain change | [Report](DS-E009-A/REPORT.ru.md) |
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.

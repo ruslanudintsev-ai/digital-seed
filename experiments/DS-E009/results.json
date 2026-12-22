@@ -1,0 +1,1163 @@
+{
+  "commit": "19f5dfcebf7273b173a9c7009159f19998ff0778",
+  "protocol_sha256": "52ddeca8b794f20be46571ea6964b76a8777fd0d68c4b505ae6c5038ddaad277",
+  "wall_s": 2.253360300004715,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "numba": "0.68.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rows": [
+    {
+      "name": "20270431-fixed-1.0",
+      "seed": 20270431,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 0.5631337000231724,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270431-stdp-1.0",
+      "seed": 20270431,
+      "mode": "stdp",
+      "dt": 1.0,
+      "wall_s": 0.06897459999890998,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270431-hebb-1.0",
+      "seed": 20270431,
+      "mode": "hebb",
+      "dt": 1.0,
+      "wall_s": 0.0678092000016477,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270432-fixed-1.0",
+      "seed": 20270432,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 0.03441369999200106,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270432-stdp-1.0",
+      "seed": 20270432,
+      "mode": "stdp",
+      "dt": 1.0,
+      "wall_s": 0.06774050000240095,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270432-hebb-1.0",
+      "seed": 20270432,
+      "mode": "hebb",
+      "dt": 1.0,
+      "wall_s": 0.0658621999900788,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270433-fixed-1.0",
+      "seed": 20270433,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 0.033523399994010106,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270433-stdp-1.0",
+      "seed": 20270433,
+      "mode": "stdp",
+      "dt": 1.0,
+      "wall_s": 0.09159550000913441,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270433-hebb-1.0",
+      "seed": 20270433,
+      "mode": "hebb",
+      "dt": 1.0,
+      "wall_s": 0.06717870000284165,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270434-fixed-1.0",
+      "seed": 20270434,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 0.03313349999370985,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270434-stdp-1.0",
+      "seed": 20270434,
+      "mode": "stdp",
+      "dt": 1.0,
+      "wall_s": 0.07805469998857006,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270434-hebb-1.0",
+      "seed": 20270434,
+      "mode": "hebb",
+      "dt": 1.0,
+      "wall_s": 0.09510259999660775,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270435-fixed-1.0",
+      "seed": 20270435,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 0.03642680001212284,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270435-stdp-1.0",
+      "seed": 20270435,
+      "mode": "stdp",
+      "dt": 1.0,
+      "wall_s": 0.07229889999143779,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270435-hebb-1.0",
+      "seed": 20270435,
+      "mode": "hebb",
+      "dt": 1.0,
+      "wall_s": 0.07307349998154677,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270436-fixed-1.0",
+      "seed": 20270436,
+      "mode": "fixed",
+      "dt": 1.0,
+      "wall_s": 0.035809799999697134,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270436-stdp-1.0",
+      "seed": 20270436,
+      "mode": "stdp",
+      "dt": 1.0,
+      "wall_s": 0.0733106000116095,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270436-hebb-1.0",
+      "seed": 20270436,
+      "mode": "hebb",
+      "dt": 1.0,
+      "wall_s": 0.07853170001180843,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270431-fixed-0.5",
+      "seed": 20270431,
+      "mode": "fixed",
+      "dt": 0.5,
+      "wall_s": 0.056784700020216405,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270431-stdp-0.5",
+      "seed": 20270431,
+      "mode": "stdp",
+      "dt": 0.5,
+      "wall_s": 0.12572980002732947,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270431-hebb-0.5",
+      "seed": 20270431,
+      "mode": "hebb",
+      "dt": 0.5,
+      "wall_s": 0.12158619999536313,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270432-fixed-0.5",
+      "seed": 20270432,
+      "mode": "fixed",
+      "dt": 0.5,
+      "wall_s": 0.05687770000076853,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270432-stdp-0.5",
+      "seed": 20270432,
+      "mode": "stdp",
+      "dt": 0.5,
+      "wall_s": 0.12768020000657998,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270432-hebb-0.5",
+      "seed": 20270432,
+      "mode": "hebb",
+      "dt": 0.5,
+      "wall_s": 0.12148960001650266,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    }
+  ]
+}

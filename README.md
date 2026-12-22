@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-**Current research: DS-E008 visual glyph lesson completed; learning did not outperform the fixed control.**
+**Current research: modality-independent event sequences (DS-E009/A).**
 
 Digital Seed is an open investigation of whether an initially untrained artificial nervous system can acquire functional representations, memories, adaptation and abstractions through experience. The reference is the human brain, not a language model or chatbot. No claim of consciousness or intelligence has been established.
 
