@@ -27,7 +27,7 @@ def observe(v,rate,start,end):
 def execute(path):
     import h5py
     protocol=audit(path) # frozen known pilot, checksum required
-    chosen=[x for x in protocol["sweeps"] if x["sweep"] in (4,11,14)]
+    chosen=[x for x in protocol["sweeps"] if x["classification"]=="recognized" and x["phases"]["main"]["duration_ms"]==1000]
     rows=[]
     with h5py.File(path) as f:
         acq={int(g.attrs["sweep_number"]):g for g in f["acquisition"].values()}
