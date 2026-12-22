@@ -1,0 +1,2299 @@
+{
+  "commit": "0f4df6be72c03b05f9dc12328fa0924ccb41343b",
+  "protocol_sha256": "f6cf5acd51ed5c20a051b78554d869e037da92c32256b6762289145815ca2e32",
+  "wall_s": 104.22733029999654,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "pillow": "12.3.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "font_sha256": {
+    "arial.ttf": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+    "times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+    "cour.ttf": "e4a66a0259718d0c8f4b6e14319b4803ced45afbddf3abba8b8c3e2006856206",
+    "calibri.ttf": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+    "georgia.ttf": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+    "verdana.ttf": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105"
+  },
+  "rows": [
+    {
+      "name": "20270311-diffuse-fixed-1.0",
+      "mode": "diffuse-fixed",
+      "seed": 20270311,
+      "dt": 1.0,
+      "wall_s": 2.354411300009815,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.013311929448475266
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.43212890625
+            },
+            "stress": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.42138671875
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.013311929448475266
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 25,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4563802083333333
+            },
+            "stress": {
+              "correct": 30,
+              "total": 72,
+              "old": 18,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4490017361111111
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.013311929448475266
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-fixed-1.0",
+      "mode": "local-fixed",
+      "seed": 20270311,
+      "dt": 1.0,
+      "wall_s": 2.3834086999995634,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011993429320237708
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.41650390625
+            },
+            "stress": {
+              "correct": 26,
+              "total": 48,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4080403645833333
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011993429320237708
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4326171875
+            },
+            "stress": {
+              "correct": 30,
+              "total": 72,
+              "old": 22,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4241536458333333
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011993429320237708
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-hebb-1.0",
+      "mode": "local-hebb",
+      "seed": 20270311,
+      "dt": 1.0,
+      "wall_s": 2.555950500012841,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011993429320237708
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 28,
+              "total": 48,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.583984375
+            },
+            "stress": {
+              "correct": 27,
+              "total": 48,
+              "old": 27,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5774739583333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.023562123998531852
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 14,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6077473958333334
+            },
+            "stress": {
+              "correct": 29,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.5919053819444444
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.026638878442828418
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-inhibit-1.0",
+      "mode": "local-inhibit",
+      "seed": 20270311,
+      "dt": 1.0,
+      "wall_s": 2.920161099988036,
+      "initial": {
+        "responsive": 127,
+        "selective": 15,
+        "mean_osi": 0.20809742018400604
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.17887369791666666
+            },
+            "stress": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.17366536458333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 125,
+            "selective": 26,
+            "mean_osi": 0.23817815131007297
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 26,
+              "total": 72,
+              "old": 22,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1943359375
+            },
+            "stress": {
+              "correct": 25,
+              "total": 72,
+              "old": 18,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.18663194444444445
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 125,
+            "selective": 23,
+            "mean_osi": 0.24592072293690093
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-adapt-1.0",
+      "mode": "local-adapt",
+      "seed": 20270311,
+      "dt": 1.0,
+      "wall_s": 2.905615099996794,
+      "initial": {
+        "responsive": 127,
+        "selective": 15,
+        "mean_osi": 0.20809742018400604
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18863932291666666
+            },
+            "stress": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18424479166666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 116,
+            "selective": 19,
+            "mean_osi": 0.21139427337918956
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1953125
+            },
+            "stress": {
+              "correct": 25,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 3,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1875
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 112,
+            "selective": 14,
+            "mean_osi": 0.19655084060913836
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-diffuse-fixed-1.0",
+      "mode": "diffuse-fixed",
+      "seed": 20270312,
+      "dt": 1.0,
+      "wall_s": 2.4009777999890503,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011180036061840952
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 34,
+              "total": 48,
+              "old": 34,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.46240234375
+            },
+            "stress": {
+              "correct": 34,
+              "total": 48,
+              "old": 34,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4129231770833333
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011180036061840952
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 37,
+              "total": 72,
+              "old": 32,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4951171875
+            },
+            "stress": {
+              "correct": 33,
+              "total": 72,
+              "old": 22,
+              "old_total": 48,
+              "new": 11,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4538845486111111
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011180036061840952
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-fixed-1.0",
+      "mode": "local-fixed",
+      "seed": 20270312,
+      "dt": 1.0,
+      "wall_s": 2.3619819000014104,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.01088347224007424
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4474283854166667
+            },
+            "stress": {
+              "correct": 38,
+              "total": 48,
+              "old": 38,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4220377604166667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.01088347224007424
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 72,
+              "old": 28,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4676649305555556
+            },
+            "stress": {
+              "correct": 33,
+              "total": 72,
+              "old": 23,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4471571180555556
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.01088347224007424
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-hebb-1.0",
+      "mode": "local-hebb",
+      "seed": 20270312,
+      "dt": 1.0,
+      "wall_s": 2.47974839998642,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.01088347224007424
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.6267903645833334
+            },
+            "stress": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5880533854166666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.02788982098923424
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 72,
+              "old": 25,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6497395833333334
+            },
+            "stress": {
+              "correct": 31,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6200086805555556
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.028416123821949003
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-inhibit-1.0",
+      "mode": "local-inhibit",
+      "seed": 20270312,
+      "dt": 1.0,
+      "wall_s": 2.9809070999908727,
+      "initial": {
+        "responsive": 128,
+        "selective": 14,
+        "mean_osi": 0.20869202670177528
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.1953125
+            },
+            "stress": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18131510416666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 120,
+            "selective": 22,
+            "mean_osi": 0.21080984928163538
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 28,
+              "total": 72,
+              "old": 22,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.2092013888888889
+            },
+            "stress": {
+              "correct": 25,
+              "total": 72,
+              "old": 12,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.19921875
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 123,
+            "selective": 21,
+            "mean_osi": 0.2307785401773182
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-adapt-1.0",
+      "mode": "local-adapt",
+      "seed": 20270312,
+      "dt": 1.0,
+      "wall_s": 2.9481273999845143,
+      "initial": {
+        "responsive": 128,
+        "selective": 14,
+        "mean_osi": 0.20869202670177528
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.21695963541666666
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.20182291666666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 122,
+            "selective": 22,
+            "mean_osi": 0.21248188824508651
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 27,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 3,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.2234157986111111
+            },
+            "stress": {
+              "correct": 23,
+              "total": 72,
+              "old": 12,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.21256510416666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 115,
+            "selective": 14,
+            "mean_osi": 0.20172049319268132
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270313-diffuse-fixed-1.0",
+      "mode": "diffuse-fixed",
+      "seed": 20270313,
+      "dt": 1.0,
+      "wall_s": 2.3347275000123773,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.013854276517839693
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 25,
+              "total": 48,
+              "old": 25,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4822591145833333
+            },
+            "stress": {
+              "correct": 21,
+              "total": 48,
+              "old": 21,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4871419270833333
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.013854276517839693
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 15,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.5066189236111112
+            },
+            "stress": {
+              "correct": 27,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4879557291666667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.013854276517839693
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270313-local-fixed-1.0",
+      "mode": "local-fixed",
+      "seed": 20270313,
+      "dt": 1.0,
+      "wall_s": 2.370141399995191,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011863145074592648
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 48,
+              "old": 36,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.453125
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4449869791666667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011863145074592648
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4672309027777778
+            },
+            "stress": {
+              "correct": 25,
+              "total": 72,
+              "old": 15,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4499782986111111
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011863145074592648
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270313-local-hebb-1.0",
+      "mode": "local-hebb",
+      "seed": 20270313,
+      "dt": 1.0,
+      "wall_s": 2.454447900003288,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011863145074592648
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 48,
+              "old": 32,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.599609375
+            },
+            "stress": {
+              "correct": 26,
+              "total": 48,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5725911458333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.025641061652364495
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6282552083333334
+            },
+            "stress": {
+              "correct": 23,
+              "total": 72,
+              "old": 16,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.5975477430555556
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.027644718770775997
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270313-local-inhibit-1.0",
+      "mode": "local-inhibit",
+      "seed": 20270313,
+      "dt": 1.0,
+      "wall_s": 2.975839199993061,
+      "initial": {
+        "responsive": 127,
+        "selective": 12,
+        "mean_osi": 0.21525585437960806
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 28,
+              "total": 48,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.19612630208333334
+            },
+            "stress": {
+              "correct": 24,
+              "total": 48,
+              "old": 24,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.1884765625
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 121,
+            "selective": 15,
+            "mean_osi": 0.20140083671947787
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 28,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.20540364583333334
+            },
+            "stress": {
+              "correct": 23,
+              "total": 72,
+              "old": 13,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.19542100694444445
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 126,
+            "selective": 24,
+            "mean_osi": 0.21600073439215406
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270313-local-adapt-1.0",
+      "mode": "local-adapt",
+      "seed": 20270313,
+      "dt": 1.0,
+      "wall_s": 2.9199635999975726,
+      "initial": {
+        "responsive": 127,
+        "selective": 12,
+        "mean_osi": 0.21525585437960806
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.19873046875
+            },
+            "stress": {
+              "correct": 24,
+              "total": 48,
+              "old": 24,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.1962890625
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 117,
+            "selective": 14,
+            "mean_osi": 0.2109204642227212
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 28,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.20670572916666666
+            },
+            "stress": {
+              "correct": 32,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.19856770833333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 113,
+            "selective": 14,
+            "mean_osi": 0.19899541152295164
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270314-diffuse-fixed-1.0",
+      "mode": "diffuse-fixed",
+      "seed": 20270314,
+      "dt": 1.0,
+      "wall_s": 2.379316500009736,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.014019563015296645
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4109700520833333
+            },
+            "stress": {
+              "correct": 23,
+              "total": 48,
+              "old": 23,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4420572916666667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.014019563015296645
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 72,
+              "old": 25,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4561631944444444
+            },
+            "stress": {
+              "correct": 27,
+              "total": 72,
+              "old": 15,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4652777777777778
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.014019563015296645
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270314-local-fixed-1.0",
+      "mode": "local-fixed",
+      "seed": 20270314,
+      "dt": 1.0,
+      "wall_s": 2.4200014999951236,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011862522538647564
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4127604166666667
+            },
+            "stress": {
+              "correct": 26,
+              "total": 48,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4518229166666667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011862522538647564
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4390190972222222
+            },
+            "stress": {
+              "correct": 31,
+              "total": 72,
+              "old": 21,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4606119791666667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011862522538647564
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270314-local-hebb-1.0",
+      "mode": "local-hebb",
+      "seed": 20270314,
+      "dt": 1.0,
+      "wall_s": 2.5422695000015665,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011862522538647564
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5965169270833334
+            },
+            "stress": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5865885416666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.025651457161715092
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 37,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 14,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6284722222222222
+            },
+            "stress": {
+              "correct": 32,
+              "total": 72,
+              "old": 18,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6298828125
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.025592293219015367
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270314-local-inhibit-1.0",
+      "mode": "local-inhibit",
+      "seed": 20270314,
+      "dt": 1.0,
+      "wall_s": 3.001282099983655,
+      "initial": {
+        "responsive": 127,
+        "selective": 9,
+        "mean_osi": 0.1854116340879045
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18473307291666666
+            },
+            "stress": {
+              "correct": 26,
+              "total": 48,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18245442708333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 123,
+            "selective": 9,
+            "mean_osi": 0.19193702197087886
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 39,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.19227430555555555
+            },
+            "stress": {
+              "correct": 34,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 11,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1899956597222222
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 121,
+            "selective": 11,
+            "mean_osi": 0.19810670210397535
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270314-local-adapt-1.0",
+      "mode": "local-adapt",
+      "seed": 20270314,
+      "dt": 1.0,
+      "wall_s": 3.5061835999949835,
+      "initial": {
+        "responsive": 127,
+        "selective": 9,
+        "mean_osi": 0.1854116340879045
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.19270833333333334
+            },
+            "stress": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18994140625
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 115,
+            "selective": 13,
+            "mean_osi": 0.19295327787576944
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 14,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.19694010416666666
+            },
+            "stress": {
+              "correct": 32,
+              "total": 72,
+              "old": 14,
+              "old_total": 48,
+              "new": 13,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1939019097222222
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 108,
+            "selective": 10,
+            "mean_osi": 0.18336129085002503
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-diffuse-fixed-0.5",
+      "mode": "diffuse-fixed",
+      "seed": 20270311,
+      "dt": 0.5,
+      "wall_s": 4.694611000013538,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.01387982683391529
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4241536458333333
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.412109375
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.01387982683391529
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 25,
+              "total": 72,
+              "old": 18,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4469401041666667
+            },
+            "stress": {
+              "correct": 28,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 11,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4407552083333333
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.01387982683391529
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-fixed-0.5",
+      "mode": "local-fixed",
+      "seed": 20270311,
+      "dt": 0.5,
+      "wall_s": 4.778050400025677,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011553143982018474
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4132486979166667
+            },
+            "stress": {
+              "correct": 25,
+              "total": 48,
+              "old": 25,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4020182291666667
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011553143982018474
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4294704861111111
+            },
+            "stress": {
+              "correct": 27,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4187282986111111
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011553143982018474
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-hebb-0.5",
+      "mode": "local-hebb",
+      "seed": 20270311,
+      "dt": 0.5,
+      "wall_s": 4.782178299996303,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011553143982018474
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5838216145833334
+            },
+            "stress": {
+              "correct": 26,
+              "total": 48,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.57763671875
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.023928628429937447
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 15,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6097005208333334
+            },
+            "stress": {
+              "correct": 28,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.5935329861111112
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.026700141629938043
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-inhibit-0.5",
+      "mode": "local-inhibit",
+      "seed": 20270311,
+      "dt": 0.5,
+      "wall_s": 5.63988679999602,
+      "initial": {
+        "responsive": 127,
+        "selective": 20,
+        "mean_osi": 0.21631858761660658
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 48,
+              "old": 32,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.17643229166666666
+            },
+            "stress": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.17220052083333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 124,
+            "selective": 23,
+            "mean_osi": 0.23863802829426947
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 72,
+              "old": 17,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1899956597222222
+            },
+            "stress": {
+              "correct": 25,
+              "total": 72,
+              "old": 18,
+              "old_total": 48,
+              "new": 4,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.18522135416666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 124,
+            "selective": 26,
+            "mean_osi": 0.23919927599819277
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270311-local-adapt-0.5",
+      "mode": "local-adapt",
+      "seed": 20270311,
+      "dt": 0.5,
+      "wall_s": 5.786824200011324,
+      "initial": {
+        "responsive": 127,
+        "selective": 20,
+        "mean_osi": 0.21631858761660658
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18180338541666666
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.17838541666666666
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 116,
+            "selective": 14,
+            "mean_osi": 0.20310747522243766
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 72,
+              "old": 21,
+              "old_total": 48,
+              "new": 3,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1899956597222222
+            },
+            "stress": {
+              "correct": 26,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 4,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.18077256944444445
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 108,
+            "selective": 14,
+            "mean_osi": 0.2005613265837604
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-diffuse-fixed-0.5",
+      "mode": "diffuse-fixed",
+      "seed": 20270312,
+      "dt": 0.5,
+      "wall_s": 4.564958099974319,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011535599864994016
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 48,
+              "old": 32,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4549153645833333
+            },
+            "stress": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4046223958333333
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011535599864994016
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 72,
+              "old": 27,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4864366319444444
+            },
+            "stress": {
+              "correct": 33,
+              "total": 72,
+              "old": 22,
+              "old_total": 48,
+              "new": 11,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4457465277777778
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011535599864994016
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-fixed-0.5",
+      "mode": "local-fixed",
+      "seed": 20270312,
+      "dt": 0.5,
+      "wall_s": 4.605812800000422,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011157959740565205
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 48,
+              "old": 33,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4425455729166667
+            },
+            "stress": {
+              "correct": 37,
+              "total": 48,
+              "old": 37,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.4169921875
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011157959740565205
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 72,
+              "old": 28,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4633246527777778
+            },
+            "stress": {
+              "correct": 33,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.4422743055555556
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.011157959740565205
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-hebb-0.5",
+      "mode": "local-hebb",
+      "seed": 20270312,
+      "dt": 0.5,
+      "wall_s": 4.768342700001085,
+      "initial": {
+        "responsive": 128,
+        "selective": 0,
+        "mean_osi": 0.011157959740565205
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.6282552083333334
+            },
+            "stress": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.5872395833333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.02832164517122856
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6486545138888888
+            },
+            "stress": {
+              "correct": 31,
+              "total": 72,
+              "old": 23,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.6184895833333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 128,
+            "selective": 0,
+            "mean_osi": 0.028775639008029662
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-inhibit-0.5",
+      "mode": "local-inhibit",
+      "seed": 20270312,
+      "dt": 0.5,
+      "wall_s": 5.623326400003862,
+      "initial": {
+        "responsive": 128,
+        "selective": 16,
+        "mean_osi": 0.21838700918699724
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.193359375
+            },
+            "stress": {
+              "correct": 29,
+              "total": 48,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.18001302083333334
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 121,
+            "selective": 15,
+            "mean_osi": 0.2127401841122955
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 72,
+              "old": 24,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.2064887152777778
+            },
+            "stress": {
+              "correct": 27,
+              "total": 72,
+              "old": 19,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.1941189236111111
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 121,
+            "selective": 20,
+            "mean_osi": 0.23377651105183184
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270312-local-adapt-0.5",
+      "mode": "local-adapt",
+      "seed": 20270312,
+      "dt": 0.5,
+      "wall_s": 5.777866200020071,
+      "initial": {
+        "responsive": 128,
+        "selective": 16,
+        "mean_osi": 0.21838700918699724
+      },
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 48,
+              "old": 31,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.2138671875
+            },
+            "stress": {
+              "correct": 27,
+              "total": 48,
+              "old": 27,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0,
+              "active": 0.193359375
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 122,
+            "selective": 18,
+            "mean_osi": 0.2195367401036016
+          }
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 29,
+              "total": 72,
+              "old": 20,
+              "old_total": 48,
+              "new": 5,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.2185329861111111
+            },
+            "stress": {
+              "correct": 21,
+              "total": 72,
+              "old": 11,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0,
+              "active": 0.2103949652777778
+            }
+          },
+          "edges": 4096,
+          "tuning": {
+            "responsive": 118,
+            "selective": 12,
+            "mean_osi": 0.20605860868209716
+          }
+        }
+      ]
+    }
+  ]
+}
