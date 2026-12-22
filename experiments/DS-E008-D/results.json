@@ -1,0 +1,1012 @@
+{
+  "commit": "e8a689c5981963cd68b9003e191751c886c26200",
+  "protocol_sha256": "27c6490caab4d9ac65c13ea40eb46244183522d00d1c66af4ba42255721224d4",
+  "wall_s": 119.01896790001774,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "numba": "0.68.1",
+  "pillow": "12.3.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "font_sha256": {
+    "arial.ttf": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+    "times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+    "cour.ttf": "e4a66a0259718d0c8f4b6e14319b4803ced45afbddf3abba8b8c3e2006856206",
+    "calibri.ttf": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+    "georgia.ttf": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+    "verdana.ttf": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105"
+  },
+  "rows": [
+    {
+      "name": "20270331-ordered-1.0",
+      "seed": 20270331,
+      "mode": "ordered",
+      "wall_s": 29.267642399994656,
+      "stream_sha256": [
+        "4ddb9a61fb9ccfab6f94162967eac7ca9a2f9cb67d93664be6847861161ea4fc",
+        "e8f433eee093461123dd1ee8d2cb8dd77212b34695150c8e0a60d0bb3fb5b207",
+        "68797f2d4e4bd0496dd434ec5341b201d53efcd4d397cbffb8e7359075951647",
+        "4f14ae2217623c7c34b0d1560c863de7540c08ec40faee91061b7619cc17889b",
+        "27fab2f7b4fb98b50fd1d5dffd5fc654b6dd818419f6cb1eca03dd913a85e2aa",
+        "3370c8c6eaecd925d145d6a0b986e225a8b965c3cdcad158a6a96f2aef635e26",
+        "b66dea3f790bb30384b207a0bcf434534ec9f586bcee32154a80090635e0e324",
+        "8c9d506393d2cc6261a3590dc13e0d46c42a3c4b57f87684fbb8b2bf4144d70f",
+        "f4ed58712cfd9e4edce853a4f82879cef1e0b44a0c30a406a5a93646e098b9d7",
+        "ff17339094cd2a96f484bd1b0a13096e1ff38db4cedb281f6cf85870d50012dd",
+        "0cdd1c4ec5c44b1f49e18afd82cc93e3faa3d443a3bcd3d3d2f63cb850a9557f",
+        "97d32688a72ead181a8af292983076184c8921b7d464c2290585b9512fb328b2",
+        "60bd52f0e69932f8e81f9a23481c81c0f98bf9752d6537c399b7e8f8b36bdf30",
+        "f5ec7d6c88060633fd835fa4b9ba1c2f1dd3fba7dc8904d0d8f9b70f04b9a39a",
+        "0bc3ee97ec749ba26a5b624cbdf1399def64b735a598442510745a05f4131818",
+        "627ac5ebf0cd3cb53a91b04150e293e211c51cc989dceef9612da5cf22853660"
+      ],
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.12233072916666667,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 17,
+              "frozen": 17,
+              "total": 120,
+              "active": 0.12278645833333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 72,
+              "active": 0.16102430555555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.16718631775196022,
+            "different": 0.08501624044341345,
+            "same_family": 0.11679753880404557,
+            "margin": 0.05038877894791464
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 19,
+            "mean_osi": 0.2121916089725654
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 19,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.15807291666666667,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 24,
+              "frozen": 15,
+              "total": 120,
+              "active": 0.15904947916666667,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 26,
+              "frozen": 19,
+              "total": 72,
+              "active": 0.2345920138888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 27,
+              "frozen": 19,
+              "total": 72,
+              "active": 0.2263454861111111,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.17537141758172461,
+            "different": 0.1150100347197925,
+            "same_family": 0.13745251493916535,
+            "margin": 0.03791890264255926
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 14,
+            "mean_osi": 0.215346919553268
+          }
+        },
+        {
+          "experience": 16384,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 32,
+              "total": 120,
+              "active": 0.159375,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.1572265625,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 27,
+              "frozen": 30,
+              "total": 72,
+              "active": 0.2312282986111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.2234157986111111,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.12068480387582288,
+            "different": 0.12640698306495324,
+            "same_family": 0.14996626218392825,
+            "margin": -0.029281458308105357
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 28,
+            "mean_osi": 0.2291184115517698
+          }
+        },
+        {
+          "experience": 65536,
+          "shape": {
+            "clean": {
+              "correct": 21,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.1556640625,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.15579427083333333,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 25,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.220703125,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 24,
+              "frozen": 23,
+              "total": 72,
+              "active": 0.2084418402777778,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.1365104242383192,
+            "different": 0.11190491598002457,
+            "same_family": 0.14044363329109424,
+            "margin": -0.003933209052775055
+          },
+          "tuning": {
+            "responsive": 126,
+            "selective": 23,
+            "mean_osi": 0.22081580876507825
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 27,
+            "total": 48,
+            "old": 27,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 29,
+            "total": 48,
+            "old": 29,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 22,
+            "total": 72,
+            "old": 18,
+            "old_total": 48,
+            "new": 7,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 24,
+            "total": 72,
+            "old": 19,
+            "old_total": 48,
+            "new": 7,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270331-shuffled-1.0",
+      "seed": 20270331,
+      "mode": "shuffled",
+      "wall_s": 30.699148899991997,
+      "stream_sha256": [
+        "4ddb9a61fb9ccfab6f94162967eac7ca9a2f9cb67d93664be6847861161ea4fc",
+        "e8f433eee093461123dd1ee8d2cb8dd77212b34695150c8e0a60d0bb3fb5b207",
+        "68797f2d4e4bd0496dd434ec5341b201d53efcd4d397cbffb8e7359075951647",
+        "4f14ae2217623c7c34b0d1560c863de7540c08ec40faee91061b7619cc17889b",
+        "27fab2f7b4fb98b50fd1d5dffd5fc654b6dd818419f6cb1eca03dd913a85e2aa",
+        "3370c8c6eaecd925d145d6a0b986e225a8b965c3cdcad158a6a96f2aef635e26",
+        "b66dea3f790bb30384b207a0bcf434534ec9f586bcee32154a80090635e0e324",
+        "8c9d506393d2cc6261a3590dc13e0d46c42a3c4b57f87684fbb8b2bf4144d70f",
+        "f4ed58712cfd9e4edce853a4f82879cef1e0b44a0c30a406a5a93646e098b9d7",
+        "ff17339094cd2a96f484bd1b0a13096e1ff38db4cedb281f6cf85870d50012dd",
+        "0cdd1c4ec5c44b1f49e18afd82cc93e3faa3d443a3bcd3d3d2f63cb850a9557f",
+        "97d32688a72ead181a8af292983076184c8921b7d464c2290585b9512fb328b2",
+        "60bd52f0e69932f8e81f9a23481c81c0f98bf9752d6537c399b7e8f8b36bdf30",
+        "f5ec7d6c88060633fd835fa4b9ba1c2f1dd3fba7dc8904d0d8f9b70f04b9a39a",
+        "0bc3ee97ec749ba26a5b624cbdf1399def64b735a598442510745a05f4131818",
+        "627ac5ebf0cd3cb53a91b04150e293e211c51cc989dceef9612da5cf22853660"
+      ],
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 27,
+              "total": 120,
+              "active": 0.12233072916666667,
+              "silent": 8
+            },
+            "stress": {
+              "correct": 17,
+              "frozen": 17,
+              "total": 120,
+              "active": 0.12278645833333333,
+              "silent": 9
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 72,
+              "active": 0.16102430555555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.150390625,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.16718631775196022,
+            "different": 0.08501624044341345,
+            "same_family": 0.11679753880404557,
+            "margin": 0.05038877894791464
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 19,
+            "mean_osi": 0.2121916089725654
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 20,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.15533854166666666,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 16,
+              "total": 120,
+              "active": 0.153125,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 23,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.2333984375,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 24,
+              "total": 72,
+              "active": 0.22471788194444445,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.17927384469658136,
+            "different": 0.10544985074860354,
+            "same_family": 0.11971197983560462,
+            "margin": 0.05956186486097673
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 28,
+            "mean_osi": 0.23901840104423625
+          }
+        },
+        {
+          "experience": 16384,
+          "shape": {
+            "clean": {
+              "correct": 24,
+              "frozen": 32,
+              "total": 120,
+              "active": 0.15944010416666668,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 22,
+              "frozen": 22,
+              "total": 120,
+              "active": 0.15651041666666668,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 26,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.2463107638888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 24,
+              "total": 72,
+              "active": 0.23133680555555555,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.13931397304016477,
+            "different": 0.10287167258017386,
+            "same_family": 0.13324961551309875,
+            "margin": 0.006064357527066022
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 31,
+            "mean_osi": 0.22664930447645443
+          }
+        },
+        {
+          "experience": 65536,
+          "shape": {
+            "clean": {
+              "correct": 25,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.15970052083333333,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.1548828125,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 20,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.2429470486111111,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 23,
+              "total": 72,
+              "active": 0.2336154513888889,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.15287295014907917,
+            "different": 0.10629553045146167,
+            "same_family": 0.13800676431856118,
+            "margin": 0.014866185830517983
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 21,
+            "mean_osi": 0.23044505485157368
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 30,
+            "total": 48,
+            "old": 30,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 27,
+            "total": 48,
+            "old": 27,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 27,
+            "total": 72,
+            "old": 19,
+            "old_total": 48,
+            "new": 7,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 28,
+            "total": 72,
+            "old": 20,
+            "old_total": 48,
+            "new": 6,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270332-ordered-1.0",
+      "seed": 20270332,
+      "mode": "ordered",
+      "wall_s": 29.02587830001721,
+      "stream_sha256": [
+        "e8f433eee093461123dd1ee8d2cb8dd77212b34695150c8e0a60d0bb3fb5b207",
+        "68797f2d4e4bd0496dd434ec5341b201d53efcd4d397cbffb8e7359075951647",
+        "4f14ae2217623c7c34b0d1560c863de7540c08ec40faee91061b7619cc17889b",
+        "27fab2f7b4fb98b50fd1d5dffd5fc654b6dd818419f6cb1eca03dd913a85e2aa",
+        "3370c8c6eaecd925d145d6a0b986e225a8b965c3cdcad158a6a96f2aef635e26",
+        "b66dea3f790bb30384b207a0bcf434534ec9f586bcee32154a80090635e0e324",
+        "8c9d506393d2cc6261a3590dc13e0d46c42a3c4b57f87684fbb8b2bf4144d70f",
+        "f4ed58712cfd9e4edce853a4f82879cef1e0b44a0c30a406a5a93646e098b9d7",
+        "ff17339094cd2a96f484bd1b0a13096e1ff38db4cedb281f6cf85870d50012dd",
+        "0cdd1c4ec5c44b1f49e18afd82cc93e3faa3d443a3bcd3d3d2f63cb850a9557f",
+        "97d32688a72ead181a8af292983076184c8921b7d464c2290585b9512fb328b2",
+        "60bd52f0e69932f8e81f9a23481c81c0f98bf9752d6537c399b7e8f8b36bdf30",
+        "f5ec7d6c88060633fd835fa4b9ba1c2f1dd3fba7dc8904d0d8f9b70f04b9a39a",
+        "0bc3ee97ec749ba26a5b624cbdf1399def64b735a598442510745a05f4131818",
+        "627ac5ebf0cd3cb53a91b04150e293e211c51cc989dceef9612da5cf22853660",
+        "579283bfc8588fb42b761aed812cfaef1122a1542cb4ace6ed3ffff0d1e608f9"
+      ],
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 24,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.12350260416666667,
+              "silent": 11
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.13463541666666667,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 25,
+              "frozen": 25,
+              "total": 72,
+              "active": 0.16590711805555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.16004774305555555,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.11643502562462042,
+            "different": 0.09306114628755797,
+            "same_family": 0.10460536985192448,
+            "margin": 0.011829655772695938
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 20,
+            "mean_osi": 0.21054227059868083
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 29,
+              "frozen": 28,
+              "total": 120,
+              "active": 0.16432291666666668,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 26,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.1697265625,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 35,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.240234375,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 22,
+              "total": 72,
+              "active": 0.2339409722222222,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.09157611932217453,
+            "different": 0.12364573245091985,
+            "same_family": 0.13593375645965958,
+            "margin": -0.04435763713748505
+          },
+          "tuning": {
+            "responsive": 126,
+            "selective": 25,
+            "mean_osi": 0.2349066529333964
+          }
+        },
+        {
+          "experience": 16384,
+          "shape": {
+            "clean": {
+              "correct": 29,
+              "frozen": 21,
+              "total": 120,
+              "active": 0.16334635416666668,
+              "silent": 5
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.16907552083333333,
+              "silent": 0
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 35,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.2333984375,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 33,
+              "frozen": 18,
+              "total": 72,
+              "active": 0.2224392361111111,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.1338412252565225,
+            "different": 0.12672791189591712,
+            "same_family": 0.1315074085141532,
+            "margin": 0.0023338167423692844
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 25,
+            "mean_osi": 0.22973983579554202
+          }
+        },
+        {
+          "experience": 65536,
+          "shape": {
+            "clean": {
+              "correct": 26,
+              "frozen": 17,
+              "total": 120,
+              "active": 0.16497395833333334,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 27,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.16953125,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 31,
+              "frozen": 26,
+              "total": 72,
+              "active": 0.2316623263888889,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 22,
+              "total": 72,
+              "active": 0.2294921875,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.11334304122525889,
+            "different": 0.10858562817641844,
+            "same_family": 0.13961625299028432,
+            "margin": -0.026273211765025433
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 26,
+            "mean_osi": 0.2413432966875218
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 26,
+            "total": 48,
+            "old": 26,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 29,
+            "total": 48,
+            "old": 29,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 31,
+            "total": 72,
+            "old": 17,
+            "old_total": 48,
+            "new": 15,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 35,
+            "total": 72,
+            "old": 22,
+            "old_total": 48,
+            "new": 10,
+            "new_total": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270332-shuffled-1.0",
+      "seed": 20270332,
+      "mode": "shuffled",
+      "wall_s": 30.020187500020256,
+      "stream_sha256": [
+        "e8f433eee093461123dd1ee8d2cb8dd77212b34695150c8e0a60d0bb3fb5b207",
+        "68797f2d4e4bd0496dd434ec5341b201d53efcd4d397cbffb8e7359075951647",
+        "4f14ae2217623c7c34b0d1560c863de7540c08ec40faee91061b7619cc17889b",
+        "27fab2f7b4fb98b50fd1d5dffd5fc654b6dd818419f6cb1eca03dd913a85e2aa",
+        "3370c8c6eaecd925d145d6a0b986e225a8b965c3cdcad158a6a96f2aef635e26",
+        "b66dea3f790bb30384b207a0bcf434534ec9f586bcee32154a80090635e0e324",
+        "8c9d506393d2cc6261a3590dc13e0d46c42a3c4b57f87684fbb8b2bf4144d70f",
+        "f4ed58712cfd9e4edce853a4f82879cef1e0b44a0c30a406a5a93646e098b9d7",
+        "ff17339094cd2a96f484bd1b0a13096e1ff38db4cedb281f6cf85870d50012dd",
+        "0cdd1c4ec5c44b1f49e18afd82cc93e3faa3d443a3bcd3d3d2f63cb850a9557f",
+        "97d32688a72ead181a8af292983076184c8921b7d464c2290585b9512fb328b2",
+        "60bd52f0e69932f8e81f9a23481c81c0f98bf9752d6537c399b7e8f8b36bdf30",
+        "f5ec7d6c88060633fd835fa4b9ba1c2f1dd3fba7dc8904d0d8f9b70f04b9a39a",
+        "0bc3ee97ec749ba26a5b624cbdf1399def64b735a598442510745a05f4131818",
+        "627ac5ebf0cd3cb53a91b04150e293e211c51cc989dceef9612da5cf22853660",
+        "579283bfc8588fb42b761aed812cfaef1122a1542cb4ace6ed3ffff0d1e608f9"
+      ],
+      "checkpoints": [
+        {
+          "experience": 0,
+          "shape": {
+            "clean": {
+              "correct": 24,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.12350260416666667,
+              "silent": 11
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 25,
+              "total": 120,
+              "active": 0.13463541666666667,
+              "silent": 3
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 25,
+              "frozen": 25,
+              "total": 72,
+              "active": 0.16590711805555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "frozen": 28,
+              "total": 72,
+              "active": 0.16004774305555555,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.11643502562462042,
+            "different": 0.09306114628755797,
+            "same_family": 0.10460536985192448,
+            "margin": 0.011829655772695938
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 20,
+            "mean_osi": 0.21054227059868083
+          }
+        },
+        {
+          "experience": 4096,
+          "shape": {
+            "clean": {
+              "correct": 28,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.162109375,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 25,
+              "frozen": 26,
+              "total": 120,
+              "active": 0.16946614583333333,
+              "silent": 2
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 35,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.23426649305555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.2300347222222222,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.1336138950427994,
+            "different": 0.0975428766347856,
+            "same_family": 0.13603387682815082,
+            "margin": -0.0024199817853514105
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 29,
+            "mean_osi": 0.23795875739576272
+          }
+        },
+        {
+          "experience": 16384,
+          "shape": {
+            "clean": {
+              "correct": 26,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.16100260416666667,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 23,
+              "total": 120,
+              "active": 0.16627604166666668,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 37,
+              "frozen": 34,
+              "total": 72,
+              "active": 0.23838975694444445,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 29,
+              "total": 72,
+              "active": 0.23133680555555555,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.09856685446963336,
+            "different": 0.1001547943596961,
+            "same_family": 0.13128478435100988,
+            "margin": -0.03271792988137653
+          },
+          "tuning": {
+            "responsive": 127,
+            "selective": 23,
+            "mean_osi": 0.22139655565231212
+          }
+        },
+        {
+          "experience": 65536,
+          "shape": {
+            "clean": {
+              "correct": 27,
+              "frozen": 24,
+              "total": 120,
+              "active": 0.16002604166666667,
+              "silent": 4
+            },
+            "stress": {
+              "correct": 23,
+              "frozen": 20,
+              "total": 120,
+              "active": 0.16796875,
+              "silent": 1
+            }
+          },
+          "glyph": {
+            "clean": {
+              "correct": 32,
+              "frozen": 31,
+              "total": 72,
+              "active": 0.23524305555555555,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "frozen": 27,
+              "total": 72,
+              "active": 0.2319878472222222,
+              "silent": 0
+            }
+          },
+          "stability": {
+            "same": 0.1314511329449791,
+            "different": 0.11665705808748801,
+            "same_family": 0.1360591093058853,
+            "margin": -0.004607976360906226
+          },
+          "tuning": {
+            "responsive": 128,
+            "selective": 24,
+            "mean_osi": 0.23524706102751647
+          }
+        }
+      ],
+      "lesson": [
+        {
+          "clean": {
+            "correct": 30,
+            "total": 48,
+            "old": 30,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          },
+          "stress": {
+            "correct": 31,
+            "total": 48,
+            "old": 31,
+            "old_total": 48,
+            "new": 0,
+            "new_total": 0
+          }
+        },
+        {
+          "clean": {
+            "correct": 34,
+            "total": 72,
+            "old": 19,
+            "old_total": 48,
+            "new": 14,
+            "new_total": 24
+          },
+          "stress": {
+            "correct": 30,
+            "total": 72,
+            "old": 22,
+            "old_total": 48,
+            "new": 8,
+            "new_total": 24
+          }
+        }
+      ]
+    }
+  ]
+}
