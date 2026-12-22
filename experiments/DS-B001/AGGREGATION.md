@@ -160,3 +160,9 @@ for (const [th,a,q] of [
 ]) for (const v of [th-1e-6,th,th+1e-6,-th])
   console.log(v,continuous(v,th,a,q),literal(v,th,a,q));
 ```
+
+### Likely scope of the scalar rate issue — lookup-table sensitivity
+
+An independent arithmetic check evaluated a hypothetical 200-point uniform lookup grid from -120 to +100 mV (199 intervals, matching the sodium source's stated TABLE range). For both Na activation rates (opening and closing), no grid point hits the singularity or erroneous fallback interval. The maximum relative numerical difference between literal and stable scalar expressions at these grid points is below 1e-15. Nearest points to the opening singularity and opposite signed fallback point are -58.090452 and +59.095477 mV, respectively, while the actual parameter is ±58.592356 mV. If the simulator uses that grid without direct evaluation, the narrow branch problem may be bypassed. This is not a NEURON runtime replication.
+
+For K activation, the source comments out TABLE, so direct evaluations may be relevant. Exact singularity is at -29.961798 mV for opening, and erroneous fallback interval around +29.961798 mV has half-width 6.59e-6 mV. Given these extremely narrow voltage windows, the error need not occur in a typical time trajectory, even though it exists in the function. Test actual recorded voltage histories and runtime before claiming any study-level impact. No evidence yet that the paper's conclusions are affected. Keep the author inquiry focused on numerical reproducibility, not allegations about biological results.
