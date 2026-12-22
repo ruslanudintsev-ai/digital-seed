@@ -1,0 +1,8 @@
+# DS-E009-F - stability of continual context learning
+
+The E009-E threshold condition peaked at 512 and degraded by 1024. Compare matched 24 cells / 288 contacts, unchanged stimuli, generic competitive dynamics and local learning. Independent 12 seeds 20270631..42, paired first three at dt=.5. Four checkpoints 128/512/1024/2048 plus initial zero. Each condition sees the same randomized balanced outcomes and training gaps 35/40/45. Probes at 25/30/40/50/55; no early output; single-event controls and shuffled-outcome control. No weight freezing, selected winners, replaying patterns, or labels in neuron updates.
+
+Modes: existing threshold baseline; slower intrinsic threshold change (step .00875 and leak .99875, same equilibrium); metaplastic output synapses (EMA of bounded local absolute weight change per presentation, bounded nonzero rate multiplier 1/(1+4m)); consolidation (slow synaptic state tracks local weight, weight gently relaxes toward that state per exposure, not a frozen snapshot); meta+consolidation; slow threshold+meta; shuffled slow+meta control. Meta and consolidation are algorithmic analogues, not biological proof. State is reset between presentations as in E; spontaneous replay is not claimed in this feedforward coincidence design, which lacks self-sustaining recurrent hidden dynamics. Evaluate separately later.
+
+H1: at 2048 at least one active condition >=75% strict correct, >=15pp above threshold and no >10pp decline from 512. H2: at least 9/12 full coverage and >=3 seeds more than threshold; H3: single cues unique <=25% and shuffled strict <=25%. Report every condition, paired .5ms sensitivity and all checkpoints, no best-seed claim. Same budget per trajectory; CPU only.
+
