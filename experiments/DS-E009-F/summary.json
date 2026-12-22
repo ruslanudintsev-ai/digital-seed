@@ -1,0 +1,216 @@
+{
+  "1.0": {
+    "threshold": {
+      "counts": [
+        0,
+        0,
+        167,
+        152,
+        82
+      ],
+      "total": 240,
+      "full": 0,
+      "n": 12,
+      "unique": 82,
+      "early": 0,
+      "single": 0
+    },
+    "slow": {
+      "counts": [
+        0,
+        24,
+        164,
+        173,
+        108
+      ],
+      "total": 240,
+      "full": 1,
+      "n": 12,
+      "unique": 108,
+      "early": 0,
+      "single": 0
+    },
+    "meta": {
+      "counts": [
+        0,
+        0,
+        167,
+        163,
+        95
+      ],
+      "total": 240,
+      "full": 0,
+      "n": 12,
+      "unique": 95,
+      "early": 0,
+      "single": 0
+    },
+    "consolidation": {
+      "counts": [
+        0,
+        0,
+        165,
+        162,
+        118
+      ],
+      "total": 240,
+      "full": 0,
+      "n": 12,
+      "unique": 119,
+      "early": 0,
+      "single": 0
+    },
+    "meta_consolidation": {
+      "counts": [
+        0,
+        0,
+        170,
+        167,
+        132
+      ],
+      "total": 240,
+      "full": 1,
+      "n": 12,
+      "unique": 134,
+      "early": 0,
+      "single": 0
+    },
+    "slow_meta": {
+      "counts": [
+        0,
+        0,
+        167,
+        170,
+        122
+      ],
+      "total": 240,
+      "full": 1,
+      "n": 12,
+      "unique": 125,
+      "early": 0,
+      "single": 0
+    },
+    "shuffled": {
+      "counts": [
+        0,
+        0,
+        25,
+        15,
+        8
+      ],
+      "total": 240,
+      "full": 0,
+      "n": 12,
+      "unique": 9,
+      "early": 0,
+      "single": 0
+    }
+  },
+  "0.5": {
+    "threshold": {
+      "counts": [
+        0,
+        0,
+        48,
+        35,
+        22
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 22,
+      "early": 0,
+      "single": 0
+    },
+    "slow": {
+      "counts": [
+        0,
+        4,
+        49,
+        46,
+        38
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 38,
+      "early": 0,
+      "single": 0
+    },
+    "meta": {
+      "counts": [
+        0,
+        0,
+        49,
+        41,
+        27
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 27,
+      "early": 0,
+      "single": 0
+    },
+    "consolidation": {
+      "counts": [
+        0,
+        0,
+        48,
+        42,
+        28
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 30,
+      "early": 0,
+      "single": 0
+    },
+    "meta_consolidation": {
+      "counts": [
+        0,
+        0,
+        40,
+        46,
+        34
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 42,
+      "early": 0,
+      "single": 0
+    },
+    "slow_meta": {
+      "counts": [
+        0,
+        0,
+        45,
+        47,
+        38
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 38,
+      "early": 0,
+      "single": 0
+    },
+    "shuffled": {
+      "counts": [
+        0,
+        0,
+        12,
+        5,
+        0
+      ],
+      "total": 60,
+      "full": 0,
+      "n": 3,
+      "unique": 0,
+      "early": 0,
+      "single": 0
+    }
+  }
+}
