@@ -1,0 +1,43 @@
+# Biological foundations / Биологические основы (22 December 2026)
+
+**Status: research review, not implementation or experimental evidence from Digital Seed.** The objective is to investigate the functional principles of nervous systems, not to manufacture a chatbot. Sources include experiments on animals, cultured cells, humans and computational models; do not transfer findings across these levels without qualification.
+
+## 1. What is known and what can be modeled
+
+| Mechanism | Primary evidence | Candidate abstraction | Scientific boundary |
+|---|---|---|---|
+| Electrical excitation | [Hodgkin & Huxley (1952)](https://doi.org/10.1113/jphysiol.1952.sp004764): measured squid axon currents and modeled action potentials | Membrane voltage, leak, integration, threshold, reset, refractory period; compare a detailed neuron model with a simple leaky integrate-and-fire (LIF) unit | Single-cell electrical behavior is much better understood than cognition. |
+| Chemical transmission | [Fatt & Katz (1952)](https://pubmed.ncbi.nlm.nih.gov/14946732/): observations underlying quantal chemical transmission at neuromuscular junctions | Excitatory/inhibitory synaptic currents, decay and delay; a separate slower modulatory signal | Release, receptors, dendritic computation, glia, and molecular cascades are omitted in the first abstraction. Not all synapses are chemical. |
+| Functional plasticity | [Bliss & Lømo (1973)](https://doi.org/10.1113/jphysiol.1973.sp010273): persistent potentiation; [Bi & Poo (1998)](https://pubmed.ncbi.nlm.nih.gov/9852584/): timing-dependent synaptic changes | Local activity-dependent learning, LTP/LTD or spike-timing-dependent plasticity (STDP), with bounded weights | Timing, cell types and state matter; STDP is not a universal learning law or proof of cognition. |
+| Structural plasticity | [Xu et al. (2009)](https://doi.org/10.1038/nature08389): learning-associated formation and stabilization of mouse dendritic spines | Later test bounded growth/pruning among candidate connections versus fixed topology | Spines are not one-to-one memories. Rules for complex developmental reorganization are unresolved. |
+| Homeostasis | [Turrigiano et al. (1998)](https://doi.org/10.1038/36103): compensatory synaptic scaling | Slow activity homeostasis, normalization, adaptive thresholds; excitatory/inhibitory balance | Simplified regulation can stabilize a model, not reproduce biological homeostasis. |
+| Spontaneous activity | [Meister et al. (1991)](https://doi.org/10.1126/science.2035024): structured retinal waves before vision; [Kenet et al. (2003)](https://doi.org/10.1038/nature02078): spontaneous cortical activity patterns | Seeded background events and recurrent internal activity; compare with no endogenous drive | Noise alone does not generate knowledge; early spontaneous structure has biological developmental causes. |
+| Memory | [Scoville & Milner (1957)](https://doi.org/10.1136/jnnp.20.1.11): selective deficits following medial temporal injury; [McClelland et al. (1995)](https://pubmed.ncbi.nlm.nih.gov/7624455/) complementary learning systems model | Transient recurrent state; fast sparse episode traces; slower overlapping representation | Many memory systems exist; simple fast/slow division is a model, not complete brain anatomy. |
+| Consolidation | [Wilson & McNaughton (1994)](https://doi.org/10.1126/science.8036517): sleep reactivation; [Girardeau et al. (2009)](https://doi.org/10.1038/nn.2384): disruption of ripples impaired rat spatial learning | Bounded internal replay of acquired experience; compare shuffled/no replay | Natural sleep, replay selection and semantic integration not solved. |
+| Modulation and learning from outcomes | [Schultz et al. (1997)](https://pubmed.ncbi.nlm.nih.gov/9054347/); [Yagishita et al. (2014)](https://pubmed.ncbi.nlm.nih.gov/25258080/) | Local eligibility traces with delayed, bounded feedback modulation | Dopamine has multiple roles; feedback is not a simulation of emotion or reward physiology. |
+| Attention/perception | [Moran & Desimone (1985)](https://doi.org/10.1126/science.4023713): attention changes macaque visual unit responses | Competition, selective gain, prioritization of sensory streams; fixed uniform-gain control | Simplification; perception includes active sampling and recurrent processing. |
+| Abstraction/generalization | [Freedman et al. (2001)](https://doi.org/10.1126/science.291.5502.312): learned category representations in monkey PFC; [Quian Quiroga et al. (2005)](https://doi.org/10.1038/nature03687): invariant responses in human medial temporal neurons | Learned distributed states invariant to nuisance changes, evaluated on new instances and combinations | Invariant activity alone does not establish abstract reasoning, a concept neuron, or understanding. |
+| Energy | [Attwell & Laughlin (2001)](https://doi.org/10.1097/00004647-200110000-00001): signaling energy budget estimated from rodent physiological data | Sparse activity, local state, minimize communication and updates | Biological energy use is not convertible into laptop FLOPS or guaranteed efficiency of simulated spikes. |
+
+The human brain is not a blank program. [DeCasper & Fifer (1980)](https://doi.org/10.1126/science.7375928) observed newborn preference for maternal voice, illustrating experience and constraints already present at birth. Digital Seed's strict definition excludes **acquired factual/semantic knowledge**, not generic structural priors; neuron dynamics, topology, stimulus encoding, action repertoire and training rules must be disclosed.
+
+## 2. Computational and neuromorphic precedents
+
+- [Maass et al. (2002)](https://doi.org/10.1162/089976602760407955), liquid state machines: use recurrent dynamics for temporal representation; fixed reservoir with trained readout is a useful control.
+- [Lazar, Pipa & Triesch (2009)](https://doi.org/10.3389/neuro.10.023.2009), SORN: a sparse recurrent threshold model combining local timing plasticity, weight normalization and adaptive thresholds. Their representations were evaluated using separate supervised readouts. This is the most suitable early self-organization reference, not evidence of general intelligence.
+- [Vogels et al. (2011)](https://doi.org/10.1126/science.1211095), inhibitory plasticity model: activity-dependent E/I regulation and memory dynamics.
+- [Izhikevich (2007)](https://doi.org/10.1093/cercor/bhl152), delayed reward modeled with modulatory STDP; motivates a controlled credit-assignment experiment.
+- [Bellec et al. (2020)](https://doi.org/10.1038/s41467-020-17236-y), e-prop: eligibility traces and learning signals approximate gradients in recurrent spiking systems. Not a proof that a purely local unsupervised network learns arbitrary tasks.
+- [Diehl & Cook (2015)](https://doi.org/10.3389/fncom.2015.00099), unsupervised STDP features for MNIST; post-hoc labels were needed for classification. Later comparison only.
+- [Stimberg et al. (2019)](https://doi.org/10.7554/eLife.47314), Brian 2 simulator: flexible code-generated neural models and reproducible protocols. NEST is another simulator; compare rather than build a simulator from scratch without reason.
+- [Davies et al. (2018)](https://doi.org/10.1109/MM.2018.112130359), Loihi implements event-based neuromorphic hardware and local learning. Workload-specific efficiency on a chip is not evidence for equivalent energy savings on CPU/GPU.
+
+## 3. What remains unresolved
+
+No accepted complete algorithm explains human perception, formation of arbitrary concepts, compositional reasoning, consciousness, long-horizon credit assignment and continual learning together. Glia, dendrites, molecular/synaptic mechanisms, development and body/environment coupling are omitted at first; omission must be treated as a hypothesis about necessary abstraction, not established irrelevance.
+
+Digitally reproducing isolated mechanisms and measuring their contribution is feasible. Reproducing human intelligence is an open research problem. We cannot infer that combining plausible components will make intelligence emerge. The project is not a claim of consciousness, or an attempt to simulate all biological neurons on a laptop.
+
+## 4. Rationale
+
+The next work must begin at signal dynamics and plasticity, with artificial stimuli and closed-loop tasks that do not require language. Chat is an external sensory/action adapter, not a training objective. It must not inject pretrained semantic features. The earlier text/lookup baseline is retained only as a contrast. See [architecture v0.2](ARCHITECTURE.md) and [brain-inspired protocol](BRAIN-EXPERIMENTS.md).
