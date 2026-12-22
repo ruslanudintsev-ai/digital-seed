@@ -2,6 +2,8 @@
 
 Decision 2026-12-22: human nervous-system development is the biological reference, not a target-specific architecture. Legacy E001–E010-C results remain unchanged and are valuable controls. The abstract experiments did not validate cognition or establish a biological mechanism. New experiments first specify a biological process and measured reference, then implement an explicit simplification, verify the numerical method, measure biological observables and uncertainty, and only afterward investigate emerging abilities. Context accuracy must not drive calibration of cell biology. Human data preferred; animal and organoid evidence must be labelled, and not conflated with human in-vivo physiology.
 
+The detailed 11-stage development sequence and discussion history are in [Research decisions (Russian)](RESEARCH-DECISIONS-2026-12-22.ru.md).
+
 ## Roadmap, reference and observable
 | Level | Starting observable and evidence | Scope limit |
 |---|---|---|

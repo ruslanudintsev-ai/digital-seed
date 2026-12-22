@@ -1,4 +1,6 @@
-# Digital Seed — architecture proposal v0.2
+# Digital Seed — architecture proposal v0.2 (historical baseline)
+
+**Current methodology supersedes this proposal: [Biology-first](BIOLOGY-FIRST.md).** The existing implementation is an experimental baseline, not a final design.
 
 **Current research: local experiments are authorized; major new directions, paid resources and irreversible actions require owner approval.** Updated scope: [neuron model and mechanism study](NEURON-MODEL-STUDY.md). No neuronal model or number of neurons is predetermined. This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
 
