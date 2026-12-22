@@ -5,6 +5,7 @@ import numpy as np
 from .memory import *
 
 ROOT=Path(__file__).resolve().parents[1]
+EXPERIMENT='DS-E005'
 
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def save(net,path,step=1):
@@ -76,14 +77,14 @@ def summary(rows):
 def main():
     sha=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     if subprocess.check_output(['git','status','--porcelain'],cwd=ROOT,text=True).strip():raise RuntimeError('clean checkout required')
-    out=ROOT/'.official-runs'/('DS-E005-'+sha[:12]);out.mkdir(parents=True,exist_ok=False)
+    out=ROOT/'.official-runs'/(EXPERIMENT+'-'+sha[:12]);out.mkdir(parents=True,exist_ok=False)
     t=time.perf_counter();rows=[]
     for seed in SEEDS:
         for mode in MODES:
             for dt in DT:
                 r=condition(seed,mode,dt,out);rows.append(r)
                 print(seed,mode,dt,r['status'],[(p['label'],sum(v['exact'] for k,v in p['probes'].items() if not k.endswith('full'))) for p in r['checkpoints']],flush=True)
-    result={'commit':sha,'protocol_sha256':digest(ROOT/'experiments/DS-E005-PROTOCOL.md'),'python':platform.python_version(),'numpy':np.__version__,'wall_s':time.perf_counter()-t,'energy':'NOT MEASURED','runs':rows,**summary(rows)}
+    result={'commit':sha,'protocol_sha256':digest(ROOT/('experiments/'+EXPERIMENT+'-PROTOCOL.md')),'python':platform.python_version(),'numpy':np.__version__,'wall_s':time.perf_counter()-t,'energy':'NOT MEASURED','runs':rows,**summary(rows)}
     (out/'results.json').write_text(json.dumps(result,indent=2,allow_nan=False),encoding='utf8')
     (out/'RAW-SHA256.txt').write_text(''.join(f'{digest(p)}  {p.relative_to(out).as_posix()}\n' for p in sorted(out.rglob('*')) if p.is_file() and p.name!='RAW-SHA256.txt'),encoding='utf8')
     print(out,result['hypotheses'],result['wall_s'],flush=True)
