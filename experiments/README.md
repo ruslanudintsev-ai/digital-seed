@@ -32,6 +32,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 | DS-E009-B/C | Context and conjunction necessity | [B](DS-E009-B-PROTOCOL.md), [C](DS-E009-C-PROTOCOL.md) | Completed; direct shortcut exposed, crossed context unsupported | [Report B](DS-E009-B/REPORT.ru.md), [Report C](DS-E009-C/REPORT.ru.md) |
 
+| DS-E009-D | Competitive temporal XOR | [Protocol](DS-E009-D-PROTOCOL.md) | Completed; partial coverage, primary criterion unmet | [Report](DS-E009-D/REPORT.ru.md) |
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
