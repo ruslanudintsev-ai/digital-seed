@@ -1,0 +1,226 @@
+[
+  {
+    "dt": 1,
+    "mode": "baseline",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.19583333333333333,
+      0.5166666666666667,
+      0.4125
+    ],
+    "full": 0,
+    "coverage": 14,
+    "heldout": 0.3958333333333333,
+    "unique": 100,
+    "singles": 0
+  },
+  {
+    "dt": 1,
+    "mode": "threshold",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.0,
+      0.7708333333333334,
+      0.6208333333333333
+    ],
+    "full": 3,
+    "coverage": 24,
+    "heldout": 0.625,
+    "unique": 157,
+    "singles": 0
+  },
+  {
+    "dt": 1,
+    "mode": "synaptic",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.0,
+      0.225,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 1,
+    "mode": "both",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.004166666666666667,
+      0.375,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 1,
+    "mode": "varied",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.22916666666666666,
+      0.5166666666666667,
+      0.4125
+    ],
+    "full": 0,
+    "coverage": 14,
+    "heldout": 0.3958333333333333,
+    "unique": 100,
+    "singles": 0
+  },
+  {
+    "dt": 1,
+    "mode": "both_varied",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.004166666666666667,
+      0.1875,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 1,
+    "mode": "shuffled",
+    "n": 12,
+    "curve": [
+      0.0,
+      0.004166666666666667,
+      0.0,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "baseline",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.0,
+      0.5333333333333333,
+      0.36666666666666664
+    ],
+    "full": 0,
+    "coverage": 2,
+    "heldout": 0.3333333333333333,
+    "unique": 22,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "threshold",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.0,
+      0.7833333333333333,
+      0.5333333333333333
+    ],
+    "full": 0,
+    "coverage": 4,
+    "heldout": 0.5416666666666666,
+    "unique": 34,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "synaptic",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.0,
+      0.4166666666666667,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "both",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.016666666666666666,
+      0.38333333333333336,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "varied",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.0,
+      0.5333333333333333,
+      0.36666666666666664
+    ],
+    "full": 0,
+    "coverage": 2,
+    "heldout": 0.3333333333333333,
+    "unique": 22,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "both_varied",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.016666666666666666,
+      0.35,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  },
+  {
+    "dt": 0.5,
+    "mode": "shuffled",
+    "n": 3,
+    "curve": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "full": 0,
+    "coverage": 0,
+    "heldout": 0.0,
+    "unique": 0,
+    "singles": 0
+  }
+]

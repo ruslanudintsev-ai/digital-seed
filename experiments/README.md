@@ -34,6 +34,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 | DS-E009-D | Competitive temporal XOR | [Protocol](DS-E009-D-PROTOCOL.md) | Completed; partial coverage, primary criterion unmet | [Report](DS-E009-D/REPORT.ru.md) |
 
+| DS-E009-E | Context coverage and homeostasis | [Protocol](DS-E009-E-PROTOCOL.md) | Completed; threshold benefit decays with further experience | [Report](DS-E009-E/REPORT.ru.md) |
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
