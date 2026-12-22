@@ -1,0 +1,14 @@
+{
+  "commit": "412be23ec033a886b3667609508810420d60172d",
+  "lock_sha256": "189f18a9d2c7f97aaefc399d22436f167aa860424d0ff2e78acb9708bb416d13",
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "psutil": "7.2.2",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "started_utc": "2026-12-22T11:01:20Z",
+  "mode": "official",
+  "energy": "not measured"
+}
