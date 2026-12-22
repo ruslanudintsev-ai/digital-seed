@@ -1,6 +1,6 @@
 # Digital Seed — architecture proposal v0.2
 
-**Development paused pending owner review (2026-12-22).** This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
+**Development paused pending owner review (2026-12-22).** Updated scope: [neuron model and mechanism study](NEURON-MODEL-STUDY.md). No neuronal model or number of neurons is predetermined. This replaces the previous text-first architecture. The human nervous system is the research reference. The exact-pair demo in draft PR #2 is an exploratory negative/control baseline only; do not develop it as the target architecture. The v0.1 proposal and its history remain available in Git.
 
 ## Scientific objective
 
@@ -49,11 +49,11 @@ The environment and evaluator operate outside the learner. Adapters translate se
 4. Only if evidence supports it: consolidation, rewiring, selective perception and transfer (G4–G5).
 5. Later adapt to additional modalities including chat; energy benchmark at matched learning capability (G6).
 
-Detailed falsifiable hypotheses, controls and safety gates: [BRAIN-EXPERIMENTS.md](BRAIN-EXPERIMENTS.md). CPU-first on Ryzen 7 5800H/32 GB, optional RTX 3060 6 GB; 128–512 units initially. No large development, paid compute, external autonomy or speculative scale promises.
+Detailed falsifiable hypotheses, controls and safety gates: [BRAIN-EXPERIMENTS.md](BRAIN-EXPERIMENTS.md). CPU-first on Ryzen 7 5800H/32 GB, optional RTX 3060 6 GB; scale follows the scientific task and measured resource budget, never a fixed neuron count. No large development, paid compute, external autonomy or speculative scale promises.
 
 ## Approval gate
 
-All implementation is paused. Review strict definitions, neural substrate, external environment, baseline and first G0/G1 acceptance criteria. Authorize only the smallest validated experiment, not an entire artificial brain. No claim of verified results before actual measurements.
+All implementation is paused. Review the functional properties and comparison protocol for LIF, Izhikevich and Hodgkin–Huxley before choosing neuronal dynamics; evaluate optional glia-inspired mechanisms separately. Review strict definitions, external environment, baselines and G0/G1 criteria. Authorize only the smallest validated experiment, not an entire artificial brain. No claim of verified results before actual measurements.
 
 ## Implementation-language study (open decision)
 
