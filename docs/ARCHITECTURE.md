@@ -19,7 +19,38 @@ flowchart LR
 
 Teacher and evaluator are separate processes, never callable by arbitrary chat text. Only the harness exposes observations, allowed action interface, feedback and turn boundaries. The evaluation generator/latent labels are not readable by the learner. The safety supervisor is external and does not supply semantic answers.
 
-## Minimal candidate (Phase 1)
+## Revised research direction: brain-inspired learning (2026-12-22)
+
+The owner clarified that the human brain, not a question–answer dictionary, is the reference. The existing exact-pair chat implementation is a **negative/control baseline only**, not the intended Digital Seed architecture. Do not expand that lookup table into the product. The architecture below is a research proposal requiring review; it does not claim to reproduce the human brain.
+
+### Mechanisms to compare
+
+| Biological inspiration | Proposed computational abstraction | Evidence / caveat |
+|---|---|---|
+| Experience-dependent synaptic plasticity | Sparse recurrent units with plastic synaptic weights; compare local activity-dependent updates with conventional online gradient updates | [Bi & Poo (1998)](https://pubmed.ncbi.nlm.nih.gov/9852584/): timing-dependent changes in cultured neurons. This does not establish that STDP alone learns language. |
+| Distributed, recurrent activity | Internal state persists across input and encodes temporal context without mapping entire utterances to replies | [Maass et al. (2002)](https://pubmed.ncbi.nlm.nih.gov/12433288/): recurrent dynamics as computational substrate; not a model of a whole human brain. |
+| Fast and slow memory | Recent episodic traces plus slower distributed learned representations, bounded replay | [McClelland et al. (1995)](https://pubmed.ncbi.nlm.nih.gov/7624455/): complementary learning systems theory. |
+| Predictive processing | Predict the next observation; update from discrepancy between prediction and actual input | [Rao & Ballard (1999)](https://doi.org/10.1038/4580): visual predictive coding model, not proof of universal cortical implementation. |
+| Infant statistical language learning | Detect recurrent byte/chunk regularities in conversational streams, without a learned tokenizer or supplied dictionary | [Saffran et al. (1996)](https://doi.org/10.1126/science.274.5294.1926); infants also have evolved structure and rich sensory experience. |
+| Cross-situational association | Infer latent representations across multiple independently ambiguous situations; later connect a symbol to simulated sensory/action consequences | [Smith & Yu (2008)](https://doi.org/10.1016/j.cognition.2007.06.010). Text alone cannot establish physical-world referents. |
+
+### Proposed next neural candidate
+
+Start with an independently seeded, small recurrent network, byte input/output (256 byte symbols plus turn markers), no pretrained parameters, no meanings hardcoded. Shared learned weights, not exact message keys. State evolves as each byte arrives. Predict the next byte before it arrives; update only using observed experience, including ordinary text without a manually entered answer. Optional human feedback is a separate event. A context-sensitive generation head can later attempt a response; early incoherent output or abstention is expected. Keep the prediction pathway separate from evaluation and any episodic retrieval.
+
+Compare (1) exact-pair baseline, (2) online byte n-gram, (3) randomly initialized recurrent neural learner, (4) experimental sparse recurrent learner with local plasticity. Use the same controlled interaction stream, sample budget and held-out sequences. Aim first to measure predictive improvement and transfer, not to generate convincing chat. Random connectivity, initialization, unit update, loss, memory and output decoder are documented inductive priors. Do not introduce semantic rules or an LLM teacher. The architecture is intentionally small enough to prototype on CPU (e.g., 128–512 hidden units as a development range, not final tuning).
+
+### Acceptance before expansion
+
+1. Ordinary input alone changes predictive state after the prediction, not before. Unseen strings do not require a manually recorded response.
+2. Measure next-byte negative log likelihood / bits per byte on frozen heldout text, compare with n-gram and exact-pair controls at equal budget. Guard against train/test leakage and repeated-dialogue memorization.
+3. Test unseen combinations and controlled symbol–action–outcome mappings; use frozen tests, negative controls and correction/retention tests from the existing proposed protocol.
+4. Compare local plasticity and gradient baselines; log state hashes, wall time, memory and energy if measured. Negative results are valid. No claim that the candidate understands language or is a brain simulation.
+5. Only after approval, implement and test a small neural candidate. Do not train on or publish personal chat without separate consent.
+
+The following initial plan is retained as a historical proposal and control design; it does not take precedence over the revised neural research direction.
+
+## Initial control candidate (historical Phase 1 proposal)
 
 1. **Transport:** local CLI chat, bytes and turn boundaries. A human can send text and explicit feedback; at first outputs are arbitrary candidate strings or abstention, not fluent natural-language answers. The benchmark teacher uses nonce tokens and randomized targets.
 2. **Working state:** bounded recent turns, candidate scores, confidence and uncertainty. No hidden pretrained components.
