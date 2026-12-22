@@ -179,3 +179,5 @@ Using the existing Digital Seed hh_rates equations exactly as implemented (squid
 | K inactivation half-point | not represented | -52.6861 | not applicable |
 
 Human references are unfiltered processed Wilbers Fig. 3/4 data (Na activation/inactivation n=19/19, K n=13/11); the biological voltage-clamp protocols and temperatures differ from the classical HH theoretical steady state, and peak conductance after finite steps is not necessarily the asymptotic value. Thus these are descriptive discrepancies, not established parameter errors or validation tolerances. The K activation difference and missing K inactivation identify concrete candidate mechanisms to investigate after reference confirmation; not a reason to adjust values now. No model changes, fits, holdout scores or network experiments.
+
+Reproduce the theoretical half-conductance comparison with python -m digital_seed.hh_reference experiments/DS-B001/ion-reference-summary.json OUTPUT.json. See the generated [HH comparison](hh-reference-comparison.json). The test asserts the current baseline reproducibility, not a human-target fit. It never changes the neuron or reference measurement.
