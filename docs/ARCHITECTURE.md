@@ -42,6 +42,25 @@ Teacher and evaluator are separate processes, never callable by arbitrary chat t
 
 Prefer Python standard library/NumPy for deterministic CPU experiments; optional small random-init GRU for matched neural control (1–5M parameters, subword vocabulary not allowed). Freeze exact dependency versions when implementation is approved. CPU first. No distributed training, external APIs, general chatbot, self-modification or large-scale neural training at this stage.
 
+## Implementation-language study (open decision)
+
+The scientific architecture and learning rules come before implementation language. We will compare Python, Rust, Mojo and C++ on the actual target laptop (Ryzen 7 5800H, RTX 3060 6 GB, 32 GB RAM). No toolchain installation or kernel development is authorized at Phase 0.
+
+| Language | Strength | Limitation / question |
+|---|---|---|
+| Python | Rapid research iteration, mature numerical ecosystem; native NumPy/library kernels avoid many interpreter costs | Pure Python loops, object overhead, memory and latency for frequent fine-grained updates |
+| Rust | Native execution, ownership-based memory safety for safe Rust; explicit data layout and resource control | Smaller AI ecosystem; FFI/unsafe/GPU bindings require validation; porting cost |
+| Mojo | Python-like systems language intended for CPU and accelerator kernels | Younger ecosystem; verify supported Windows/WSL toolchain, RTX 3060, licensing and reproducible installation before considering it |
+| C++ | Mature native numerical and CUDA tools; explicit allocation and scheduling | Larger development and memory-safety burden; compiler/GPU version dependencies |
+
+**Provisional direction, not a technology decision:** first build the reference implementation in Python after architecture approval. Profile real experiments before investing in a second language. If measured bottlenecks justify it, consider a Python research harness with a Rust computational core, or Mojo/C++ for targeted kernels. Candidate core responsibilities include memory, sparse association updates, prediction and signal processing; neurons, synapses and plasticity are possible experimental abstractions, not requirements or evidence of biological realism.
+
+**Comparison protocol (future):** replay the same locked synthetic event stream, initial state, algorithm, precision, update order and budget in every candidate. Include pure Python and optimized native-library Python, so a Rust/C++/Mojo port is not compared only to an artificially slow baseline. Measure parity of outputs/state and learning quality first; then median/p95 turn latency, throughput, peak RAM/VRAM, measured system or device energy per correct response (same scope), setup/maintenance cost and dependency portability. Include FFI, serialization, checkpointing and host-device transfer overhead in end-to-end totals. Use fixed threads and power settings, multiple warm and cold runs; report all failures and unavailable toolchains. A faster kernel with worse learning or higher end-to-end energy does not establish an improvement. No conclusion is registered until a reproducible benchmark exists. No paid resources.
+
+Primary technical references: [CPython native extensions](https://docs.python.org/3/extending/index.html), [Rust ownership](https://doc.rust-lang.org/stable/book/ch04-01-what-is-ownership.html), [Mojo documentation](https://docs.modular.com/mojo/), [CUDA C++ programming guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
+
+По-русски: Python для первых научных экспериментов и анализа, Rust как возможное вычислительное ядро, Mojo и C++ как альтернативы. Не выбираем язык и не пишем ядро до согласования механизмов и измерения реальных узких мест. Производительность, качество обучения, память и энергия сравниваются на одинаковом опыте.
+
 ## Approval gate
 
 Approve or revise: strict zero definition; first controlled chat environment and feedback protocol; association+memory learner vs controls; resource caps and predeclared acceptance thresholds. After approval, implement a minimal harness + Phase 1 only. Every expansion depends on observed evidence.
