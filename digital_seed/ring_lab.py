@@ -9,18 +9,18 @@ from .synapse import Network,Edge
 class RingLab:
     def __init__(self,root,export_root=None):
         self.root=root;self.export_root=export_root or Path(__file__).resolve().parents[1]/'.lab-runs';self.net=None;self.running=False;self.left=0;self.timer=None
-        self.size=tk.StringVar(value='6');self.kind=tk.StringVar(value='Замкнутое');self.weight=tk.StringVar(value='500');self.delay=tk.StringVar(value='10');self.science=tk.BooleanVar(value=False)
+        self.size=tk.StringVar(value='6');self.kind=tk.StringVar(value='Замкнутое');self.weight=tk.StringVar(value='500');self.delay=tk.StringVar(value='5');self.inhibition=tk.StringVar(value='50');self.science=tk.BooleanVar(value=False)
         root.title('Digital Seed · Кольцо нейронов');root.geometry('970x690');root.minsize(740,540)
         body=ttk.Frame(root,padding=15);body.pack(fill='both',expand=True);ttk.Label(body,text='Возвращается ли сигнал?',font=('Segoe UI',20,'bold')).pack(anchor='w');ttk.Label(body,text='Подайте один короткий сигнал. Дальше нейроны взаимодействуют без внешней помощи.').pack(anchor='w',pady=5)
         bar=ttk.Frame(body);bar.pack(fill='x')
-        for title,var,values in [('Нейронов',self.size,['3','6']),('Связь',self.kind,['Замкнутое','Разомкнутое','Тормозное']),('Вес, пА',self.weight,['100','300','500']),('Задержка, мс',self.delay,['2','5','10'])]:
+        for title,var,values in [('Нейронов',self.size,['3','6']),('Связь',self.kind,['Замкнутое','Разомкнутое','Тормозное']),('Вес, пА',self.weight,['100','300','500']),('Задержка, мс',self.delay,['2','5','10']),('Доп. торможение',self.inhibition,['0','50','100','200','300'])]:
             ttk.Label(bar,text=title).pack(side='left',padx=(5,2));cb=ttk.Combobox(bar,textvariable=var,values=values,state='readonly',width=11 if title=='Связь' else 4);cb.pack(side='left');cb.bind('<<ComboboxSelected>>',lambda _:self.reset())
         controls=ttk.Frame(body);controls.pack(fill='x',pady=7)
         ttk.Button(controls,text='Подать один сигнал',command=self.pulse).pack(side='left');ttk.Button(controls,text='Пауза',command=self.pause).pack(side='left',padx=4);ttk.Button(controls,text='Продолжить',command=self.resume).pack(side='left');ttk.Button(controls,text='Сброс',command=self.reset).pack(side='left',padx=4);ttk.Button(controls,text='Сохранить',command=self.export).pack(side='left');ttk.Checkbutton(controls,text='Научный режим',variable=self.science,command=self.draw).pack(side='right')
         self.note=ttk.Label(body,wraplength=880);self.note.pack(anchor='w');self.canvas=tk.Canvas(body,bg='#101c2c',highlightthickness=0);self.canvas.pack(fill='both',expand=True);self.canvas.bind('<Configure>',lambda _:self.draw());self.reset();self.timer=root.after(30,self.tick);root.protocol('WM_DELETE_WINDOW',self.close)
     def pause(self):self.running=False
     def resume(self):
-        if self.net.time<600 and not self.stopped:self.running=True
+        if self.net.time<1000 and not self.stopped:self.running=True
     def pulse(self):
         if self.net.time!=0:
             self.reset()
@@ -35,6 +35,9 @@ class RingLab:
         except OSError as e:self.note.configure(text=str(e));return
         n=int(self.size.get());w=float(self.weight.get());d=float(self.delay.get());edges=[Edge(i,i+1,w,d,20) for i in range(n-1)]
         if self.kind.get()!='Разомкнутое':edges.append(Edge(n-1,0,-w if self.kind.get()=='Тормозное' else w,d,20))
+        inhibition=float(self.inhibition.get())
+        if n>=3 and inhibition and self.kind.get()=='Замкнутое':
+            edges.extend(Edge(i,(i+2)%n,-inhibition,d,10) for i in range(n))
         self.net=Network(n,edges,.05,recurrent=True);self.left=0;self.stopped='';self.note.configure(text='Покой. Нажмите «Подать один сигнал».');self.draw()
     def close(self):
         self.pause()
@@ -45,9 +48,9 @@ class RingLab:
     def tick(self):
         if self.running:
             try:
-                for _ in range(min(round(1/self.net.dt),max(0,round((600-self.net.time)/self.net.dt)))):
+                for _ in range(min(round(1/self.net.dt),max(0,round((1000-self.net.time)/self.net.dt)))):
                     self.net.step([400 if self.left else 0]+[0]*(self.net.n-1));self.left=max(0,self.left-1)
-                if self.net.time>=600-1e-8:self.pause();self.note.configure(text='600 мс: окончание наблюдения.')
+                if self.net.time>=1000-1e-8:self.pause();self.note.configure(text='1000 мс: окончание наблюдения.')
                 elif self.left:self.note.configure(text='Внешний сигнал подаётся только A.')
                 else:self.note.configure(text='Внешний сигнал отключён. Наблюдаем только взаимодействие нейронов.')
             except (ValueError,ArithmeticError) as e:self.pause();self.stopped=str(e);self.note.configure(text='Остановка по ограничителю: '+self.stopped+'; это исход опыта, не скрываем.')
