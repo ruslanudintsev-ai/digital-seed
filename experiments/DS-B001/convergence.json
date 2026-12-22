@@ -1,0 +1,30 @@
+[
+  {
+    "model": "lif",
+    "count_equal": 31,
+    "count_total": 31,
+    "max_median_timing_error_ms": 1.390958459523972e-10,
+    "max_voltage_rms_mv": 3.5062996505054746e-11
+  },
+  {
+    "model": "izh_rs",
+    "count_equal": 21,
+    "count_total": 21,
+    "max_median_timing_error_ms": 1.1118482603933444e-05,
+    "max_voltage_rms_mv": 0.00021130992961033336
+  },
+  {
+    "model": "izh_ib",
+    "count_equal": 21,
+    "count_total": 21,
+    "max_median_timing_error_ms": 5.5113508125259614e-05,
+    "max_voltage_rms_mv": 0.001324916304351247
+  },
+  {
+    "model": "hh",
+    "count_equal": 21,
+    "count_total": 21,
+    "max_median_timing_error_ms": 7.742063985460845e-07,
+    "max_voltage_rms_mv": 2.5517524607711936e-05
+  }
+]

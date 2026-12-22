@@ -1,0 +1,3373 @@
+{
+  "commit": "ad2c0550a2f385e1f9cf1001110e4d59c90216be",
+  "protocol_sha256": "e32fc9b679a37b0959a97b519decde2c6442e3c809ceb79df25d6c1266a962f8",
+  "wall_s": 256.3696053000167,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "rows": [
+    {
+      "model": "lif",
+      "unit": "pA",
+      "params": {
+        "rest": -65.0,
+        "reset": -65.0,
+        "threshold": -50.0,
+        "tau": 20.0,
+        "R": 100.0,
+        "refractory": 2.0
+      },
+      "dt": 0.05,
+      "rest": [
+        -65.0,
+        0.0
+      ],
+      "sweeps": [
+        {
+          "amp": -100,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00045399929753,
+          "recovery_error": -0.00045399929753386914,
+          "ap": null
+        },
+        {
+          "amp": -80,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00036319943803,
+          "recovery_error": -0.0003631994380270953,
+          "ap": null
+        },
+        {
+          "amp": -60,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.0002723995786,
+          "recovery_error": -0.0002723995786055866,
+          "ap": null
+        },
+        {
+          "amp": -40,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00018159971911,
+          "recovery_error": -0.00018159971911302364,
+          "ap": null
+        },
+        {
+          "amp": -20,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00009079985954,
+          "recovery_error": -9.079985953519554e-05,
+          "ap": null
+        },
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.0,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 20,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99990920014046,
+          "recovery_error": 9.079985953519554e-05,
+          "ap": null
+        },
+        {
+          "amp": 40,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99981840028087,
+          "recovery_error": 0.0001815997191272345,
+          "ap": null
+        },
+        {
+          "amp": 60,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.9997276004214,
+          "recovery_error": 0.0002723995786055866,
+          "ap": null
+        },
+        {
+          "amp": 80,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99963680056197,
+          "recovery_error": 0.0003631994380270953,
+          "ap": null
+        },
+        {
+          "amp": 100,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99954600070247,
+          "recovery_error": 0.00045399929753386914,
+          "ap": null
+        },
+        {
+          "amp": 120,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99945520084292,
+          "recovery_error": 0.0005447991570832755,
+          "ap": null
+        },
+        {
+          "amp": 140,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.9993644009833,
+          "recovery_error": 0.0006355990167037362,
+          "ap": null
+        },
+        {
+          "amp": 160,
+          "count": 13,
+          "latency": 55.45177444479467,
+          "adapt": -3.8862490875494453e-14,
+          "rest": -65.0,
+          "final_voltage": -64.9993245974028,
+          "recovery_error": 0.0006754025971957844,
+          "ap": null
+        },
+        {
+          "amp": 180,
+          "count": 21,
+          "latency": 35.835189384560536,
+          "adapt": -2.2723732172488694e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99980473351775,
+          "recovery_error": 0.00019526648225109966,
+          "ap": null
+        },
+        {
+          "amp": 200,
+          "count": 26,
+          "latency": 27.72588722239768,
+          "adapt": -1.8096686529173847e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99932590200056,
+          "recovery_error": 0.0006740979994361851,
+          "ap": null
+        },
+        {
+          "amp": 220,
+          "count": 32,
+          "latency": 22.90264608605975,
+          "adapt": -1.4639714754803898e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99985593250203,
+          "recovery_error": 0.00014406749797046814,
+          "ap": null
+        },
+        {
+          "amp": 240,
+          "count": 37,
+          "latency": 19.61658506023437,
+          "adapt": -1.2720789984776021e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99998989466873,
+          "recovery_error": 1.0105331270438e-05,
+          "ap": null
+        },
+        {
+          "amp": 260,
+          "count": 41,
+          "latency": 17.20402530446202,
+          "adapt": -1.1754512809628871e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99944717418055,
+          "recovery_error": 0.0005528258194544833,
+          "ap": null
+        },
+        {
+          "amp": 280,
+          "count": 46,
+          "latency": 15.345103054273226,
+          "adapt": -1.0525220658739905e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99987184817802,
+          "recovery_error": 0.0001281518219826694,
+          "ap": null
+        },
+        {
+          "amp": 300,
+          "count": 50,
+          "latency": 13.862943611198732,
+          "adapt": -9.60358344766284e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99960487492807,
+          "recovery_error": 0.0003951250719325117,
+          "ap": null
+        },
+        {
+          "amp": 320,
+          "count": 54,
+          "latency": 12.650451174870053,
+          "adapt": -8.851198350717483e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99947932511027,
+          "recovery_error": 0.0005206748897279567,
+          "ap": null
+        },
+        {
+          "amp": 340,
+          "count": 58,
+          "latency": 11.638430908994264,
+          "adapt": -8.264833279539094e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99944207150662,
+          "recovery_error": 0.0005579284933787676,
+          "ap": null
+        },
+        {
+          "amp": 360,
+          "count": 62,
+          "latency": 10.779930014653617,
+          "adapt": -7.636661956639938e-15,
+          "rest": -65.0,
+          "final_voltage": -64.9994808287381,
+          "recovery_error": 0.000519171261899487,
+          "ap": null
+        },
+        {
+          "amp": 380,
+          "count": 66,
+          "latency": 10.041838875944567,
+          "adapt": -7.182156687971323e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99960245169613,
+          "recovery_error": 0.0003975483038658467,
+          "ap": null
+        },
+        {
+          "amp": 400,
+          "count": 70,
+          "latency": 9.400072584914565,
+          "adapt": -6.8171155178989974e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99982760251743,
+          "recovery_error": 0.00017239748257225074,
+          "ap": null
+        },
+        {
+          "amp": 420,
+          "count": 74,
+          "latency": 8.836655045580645,
+          "adapt": -6.440734758209677e-15,
+          "rest": -65.0,
+          "final_voltage": -65.0,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 440,
+          "count": 77,
+          "latency": 8.337876078635597,
+          "adapt": -6.159531321395642e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99963924351903,
+          "recovery_error": 0.0003607564809726682,
+          "ap": null
+        },
+        {
+          "amp": 460,
+          "count": 81,
+          "latency": 7.893083840078838,
+          "adapt": -5.852597601373165e-15,
+          "rest": -65.0,
+          "final_voltage": -65.0,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 480,
+          "count": 84,
+          "latency": 7.493868988828062,
+          "adapt": -5.615452260090378e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99974249536182,
+          "recovery_error": 0.0002575046381849688,
+          "ap": null
+        },
+        {
+          "amp": 500,
+          "count": 87,
+          "latency": 7.133498878774528,
+          "adapt": -5.4456667880932425e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99946412061063,
+          "recovery_error": 0.000535879389374827,
+          "ap": null
+        }
+      ],
+      "passive": {
+        "amp": -100,
+        "steady": -74.99999999999716,
+        "delta_mv": -9.999999999997158,
+        "tau_ms": 20.0,
+        "resistance_MOhm": 99.99999999997159
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            9.089814842477699
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666,
+            11.823241136337709
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            9.26657370614002
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666,
+            14.823241136337751
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            12.266573706140063
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666,
+            19.82324113633782
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            17.266573706140132
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666,
+            29.823241136337963
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            27.266573706140274
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666,
+            59.823241136336414
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            57.26657370613891
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            4.823241136337666,
+            109.82324113633358
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            4.823241136337666,
+            107.26657370613607
+          ],
+          "after_second": 1
+        }
+      ],
+      "single_pulse_amp": 700,
+      "ionic": null,
+      "failures": []
+    },
+    {
+      "model": "lif",
+      "unit": "pA",
+      "params": {
+        "rest": -65.0,
+        "reset": -65.0,
+        "threshold": -50.0,
+        "tau": 20.0,
+        "R": 100.0,
+        "refractory": 2.0
+      },
+      "dt": 0.025,
+      "rest": [
+        -65.0,
+        0.0
+      ],
+      "sweeps": [
+        {
+          "amp": -100,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00045399929759,
+          "recovery_error": -0.00045399929759071256,
+          "ap": null
+        },
+        {
+          "amp": -80,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00036319943804,
+          "recovery_error": -0.00036319943804130617,
+          "ap": null
+        },
+        {
+          "amp": -60,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00027239957855,
+          "recovery_error": -0.0002723995785487432,
+          "ap": null
+        },
+        {
+          "amp": -40,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00018159971913,
+          "recovery_error": -0.0001815997191272345,
+          "ap": null
+        },
+        {
+          "amp": -20,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.00009079985955,
+          "recovery_error": -9.079985954940639e-05,
+          "ap": null
+        },
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -65.0,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 20,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99990920014045,
+          "recovery_error": 9.079985954940639e-05,
+          "ap": null
+        },
+        {
+          "amp": 40,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99981840028087,
+          "recovery_error": 0.0001815997191272345,
+          "ap": null
+        },
+        {
+          "amp": 60,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99972760042145,
+          "recovery_error": 0.0002723995785487432,
+          "ap": null
+        },
+        {
+          "amp": 80,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99963680056196,
+          "recovery_error": 0.00036319943804130617,
+          "ap": null
+        },
+        {
+          "amp": 100,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99954600070241,
+          "recovery_error": 0.00045399929759071256,
+          "ap": null
+        },
+        {
+          "amp": 120,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99945520084285,
+          "recovery_error": 0.0005447991571543298,
+          "ap": null
+        },
+        {
+          "amp": 140,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -65.0,
+          "final_voltage": -64.99936440098324,
+          "recovery_error": 0.0006355990167605796,
+          "ap": null
+        },
+        {
+          "amp": 160,
+          "count": 13,
+          "latency": 55.451774444794886,
+          "adapt": -4.861043810217579e-14,
+          "rest": -65.0,
+          "final_voltage": -64.9993245974029,
+          "recovery_error": 0.0006754025970963085,
+          "ap": null
+        },
+        {
+          "amp": 180,
+          "count": 21,
+          "latency": 35.8351893845615,
+          "adapt": -2.4384274584395305e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99980473351785,
+          "recovery_error": 0.00019526648215162368,
+          "ap": null
+        },
+        {
+          "amp": 200,
+          "count": 26,
+          "latency": 27.725887222398363,
+          "adapt": -1.770826012596006e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99932590200038,
+          "recovery_error": 0.0006740979996209262,
+          "ap": null
+        },
+        {
+          "amp": 220,
+          "count": 32,
+          "latency": 22.90264608606101,
+          "adapt": -1.413801265747294e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99985593250217,
+          "recovery_error": 0.0001440674978283596,
+          "ap": null
+        },
+        {
+          "amp": 240,
+          "count": 37,
+          "latency": 19.616585060235412,
+          "adapt": -1.2131473209917975e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99998989466872,
+          "recovery_error": 1.0105331284648855e-05,
+          "ap": null
+        },
+        {
+          "amp": 260,
+          "count": 41,
+          "latency": 17.204025304463077,
+          "adapt": -1.1040608783055085e-14,
+          "rest": -65.0,
+          "final_voltage": -64.99944717418062,
+          "recovery_error": 0.000552825819383429,
+          "ap": null
+        },
+        {
+          "amp": 280,
+          "count": 46,
+          "latency": 15.345103054274082,
+          "adapt": -9.785056976855809e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99987184817809,
+          "recovery_error": 0.00012815182191161512,
+          "ap": null
+        },
+        {
+          "amp": 300,
+          "count": 50,
+          "latency": 13.862943611199537,
+          "adapt": -8.874536969490801e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99960487492804,
+          "recovery_error": 0.0003951250719609334,
+          "ap": null
+        },
+        {
+          "amp": 320,
+          "count": 54,
+          "latency": 12.650451174870907,
+          "adapt": -8.304410675995652e-15,
+          "rest": -65.0,
+          "final_voltage": -64.9994793251103,
+          "recovery_error": 0.000520674889699535,
+          "ap": null
+        },
+        {
+          "amp": 340,
+          "count": 58,
+          "latency": 11.63843090899497,
+          "adapt": -7.807807885018167e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99944207150666,
+          "recovery_error": 0.000557928493336135,
+          "ap": null
+        },
+        {
+          "amp": 360,
+          "count": 62,
+          "latency": 10.779930014654271,
+          "adapt": -7.4536507949305e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99948082873813,
+          "recovery_error": 0.0005191712618710653,
+          "ap": null
+        },
+        {
+          "amp": 380,
+          "count": 66,
+          "latency": 10.0418388759452,
+          "adapt": -6.870991362914611e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99960245169615,
+          "recovery_error": 0.00039754830385163586,
+          "ap": null
+        },
+        {
+          "amp": 400,
+          "count": 70,
+          "latency": 9.400072584915133,
+          "adapt": -6.620049321414954e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99982760251753,
+          "recovery_error": 0.00017239748247277475,
+          "ap": null
+        },
+        {
+          "amp": 420,
+          "count": 74,
+          "latency": 8.83665504558121,
+          "adapt": -6.251770111715477e-15,
+          "rest": -65.0,
+          "final_voltage": -65.0,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 440,
+          "count": 77,
+          "latency": 8.337876078636112,
+          "adapt": -6.04726908046242e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99963924351897,
+          "recovery_error": 0.00036075648102951163,
+          "ap": null
+        },
+        {
+          "amp": 460,
+          "count": 81,
+          "latency": 7.8930838400793215,
+          "adapt": -5.759410610438456e-15,
+          "rest": -65.0,
+          "final_voltage": -65.0,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 480,
+          "count": 84,
+          "latency": 7.493868988828558,
+          "adapt": -5.56183050953665e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99974249536182,
+          "recovery_error": 0.0002575046381849688,
+          "ap": null
+        },
+        {
+          "amp": 500,
+          "count": 87,
+          "latency": 7.13349887877498,
+          "adapt": -5.409057263467153e-15,
+          "rest": -65.0,
+          "final_voltage": -64.99946412061055,
+          "recovery_error": 0.0005358793894458813,
+          "ap": null
+        }
+      ],
+      "passive": {
+        "amp": -100,
+        "steady": -74.99999999999432,
+        "delta_mv": -9.999999999994316,
+        "tau_ms": 20.0,
+        "resistance_MOhm": 99.99999999994316
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            9.08981484247817
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947,
+            11.823241136338046
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            9.266573706140198
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947,
+            14.823241136338089
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            12.26657370614024
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947,
+            19.823241136337888
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            17.266573706140225
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947,
+            29.82324113633732
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            27.266573706139656
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947,
+            59.82324113633562
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            57.266573706137955
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            4.823241136337947,
+            109.82324113634579
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            4.823241136337947,
+            107.2665737061474
+          ],
+          "after_second": 1
+        }
+      ],
+      "single_pulse_amp": 700,
+      "ionic": null,
+      "failures": []
+    },
+    {
+      "model": "izh_rs",
+      "unit": "model units",
+      "params": {
+        "a": 0.02,
+        "b": 0.2,
+        "c": -65.0,
+        "d": 8.0
+      },
+      "dt": 0.05,
+      "rest": [
+        -70.00000261136864,
+        -13.999998503634728
+      ],
+      "sweeps": [
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00000000000131,
+          "recovery_error": 2.6113673357031075e-06,
+          "ap": null
+        },
+        {
+          "amp": 1,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00224016676702,
+          "recovery_error": -0.002237555398380664,
+          "ap": null
+        },
+        {
+          "amp": 2,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00494522403966,
+          "recovery_error": -0.004942612671015922,
+          "ap": null
+        },
+        {
+          "amp": 3,
+          "count": 1,
+          "latency": 16.887437011487886,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00854623867788,
+          "recovery_error": -0.008543627309236967,
+          "ap": null
+        },
+        {
+          "amp": 4,
+          "count": 6,
+          "latency": 9.130559545196586,
+          "adapt": 0.0065034274638489575,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.01521670037127,
+          "recovery_error": -0.015214089002625997,
+          "ap": null
+        },
+        {
+          "amp": 5,
+          "count": 9,
+          "latency": 6.7787243032827815,
+          "adapt": 0.00824504407139565,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.03119395804892,
+          "recovery_error": -0.03119134668027357,
+          "ap": null
+        },
+        {
+          "amp": 6,
+          "count": 11,
+          "latency": 5.537165691889811,
+          "adapt": 0.011068894637382174,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.03369094941826,
+          "recovery_error": -0.033688338049614686,
+          "ap": null
+        },
+        {
+          "amp": 7,
+          "count": 13,
+          "latency": 4.747399563528589,
+          "adapt": 0.014018317391599816,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.04321347742818,
+          "recovery_error": -0.043210866059538944,
+          "ap": null
+        },
+        {
+          "amp": 8,
+          "count": 15,
+          "latency": 4.192289672419422,
+          "adapt": 0.017283079938278302,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.05705753043887,
+          "recovery_error": -0.057054919070225196,
+          "ap": null
+        },
+        {
+          "amp": 9,
+          "count": 17,
+          "latency": 3.7766940154135176,
+          "adapt": 0.02111245992142545,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.07491164807377,
+          "recovery_error": -0.07490903670512239,
+          "ap": null
+        },
+        {
+          "amp": 10,
+          "count": 19,
+          "latency": 3.4516291845589833,
+          "adapt": 0.026307377651155265,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.0956513655111,
+          "recovery_error": -0.09564875414245932,
+          "ap": null
+        },
+        {
+          "amp": 11,
+          "count": 21,
+          "latency": 3.1890475809574097,
+          "adapt": 0.0317100062422888,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.11993115134506,
+          "recovery_error": -0.11992853997641362,
+          "ap": null
+        },
+        {
+          "amp": 12,
+          "count": 23,
+          "latency": 2.971628164313731,
+          "adapt": 0.033301513102236134,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.15289024054903,
+          "recovery_error": -0.152887629180384,
+          "ap": null
+        },
+        {
+          "amp": 13,
+          "count": 24,
+          "latency": 2.788038567081092,
+          "adapt": 0.03455879716971103,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.08990112931957,
+          "recovery_error": -0.08989851795092818,
+          "ap": null
+        },
+        {
+          "amp": 14,
+          "count": 26,
+          "latency": 2.6305265609174953,
+          "adapt": 0.03368513260726506,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.11289550087307,
+          "recovery_error": -0.11289288950442256,
+          "ap": null
+        },
+        {
+          "amp": 15,
+          "count": 28,
+          "latency": 2.4935936154797664,
+          "adapt": 0.0327859805817939,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.14061099488448,
+          "recovery_error": -0.14060838351583982,
+          "ap": null
+        },
+        {
+          "amp": 16,
+          "count": 30,
+          "latency": 2.3732201538980005,
+          "adapt": 0.03199443486533613,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.17199152933746,
+          "recovery_error": -0.1719889179688181,
+          "ap": null
+        },
+        {
+          "amp": 17,
+          "count": 32,
+          "latency": 2.266396028921008,
+          "adapt": 0.031342504099427244,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.2058714564926,
+          "recovery_error": -0.20586884512395898,
+          "ap": null
+        },
+        {
+          "amp": 18,
+          "count": 33,
+          "latency": 2.170815746113658,
+          "adapt": 0.03161524920428136,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.13754580031815,
+          "recovery_error": -0.13754318894950757,
+          "ap": null
+        },
+        {
+          "amp": 19,
+          "count": 35,
+          "latency": 2.0846828226000076,
+          "adapt": 0.030249775046003433,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.1609240145953,
+          "recovery_error": -0.16092140322665216,
+          "ap": null
+        },
+        {
+          "amp": 20,
+          "count": 37,
+          "latency": 2.00657469611615,
+          "adapt": 0.028585212862628925,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.18874397559132,
+          "recovery_error": -0.18874136422267895,
+          "ap": null
+        }
+      ],
+      "passive": {
+        "amp": -1,
+        "steady": -71.18033988789439,
+        "delta_mv": -1.1803372765257478,
+        "tau_ms": 1.05,
+        "resistance_MOhm": null
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            7.407202240638417
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            7.1793780889361924
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            7.771761788986604
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            7.707408801279943
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            59.89222017563753
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            108.79077726043357
+          ],
+          "after_second": 1
+        }
+      ],
+      "single_pulse_amp": 5,
+      "ionic": null,
+      "failures": []
+    },
+    {
+      "model": "izh_rs",
+      "unit": "model units",
+      "params": {
+        "a": 0.02,
+        "b": 0.2,
+        "c": -65.0,
+        "d": 8.0
+      },
+      "dt": 0.025,
+      "rest": [
+        -70.00000261136863,
+        -13.999998503634725
+      ],
+      "sweeps": [
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00000000000259,
+          "recovery_error": 2.6113660425153284e-06,
+          "ap": null
+        },
+        {
+          "amp": 1,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00224016676697,
+          "recovery_error": -0.0022375553983380314,
+          "ap": null
+        },
+        {
+          "amp": 2,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00494522403935,
+          "recovery_error": -0.0049426126707174944,
+          "ap": null
+        },
+        {
+          "amp": 3,
+          "count": 1,
+          "latency": 16.88743396345537,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00854623867711,
+          "recovery_error": -0.008543627308483792,
+          "ap": null
+        },
+        {
+          "amp": 4,
+          "count": 6,
+          "latency": 9.130556671321454,
+          "adapt": 0.006503427564160935,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.01521669969028,
+          "recovery_error": -0.01521408832165605,
+          "ap": null
+        },
+        {
+          "amp": 5,
+          "count": 9,
+          "latency": 6.778721493389487,
+          "adapt": 0.008245044356133845,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.03119395253673,
+          "recovery_error": -0.031191341168096187,
+          "ap": null
+        },
+        {
+          "amp": 6,
+          "count": 11,
+          "latency": 5.5371628814377,
+          "adapt": 0.011068894767378476,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.0336909437059,
+          "recovery_error": -0.033688332337277416,
+          "ap": null
+        },
+        {
+          "amp": 7,
+          "count": 13,
+          "latency": 4.747396229859441,
+          "adapt": 0.014018317416431171,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.04321346872946,
+          "recovery_error": -0.04321085736083319,
+          "ap": null
+        },
+        {
+          "amp": 8,
+          "count": 15,
+          "latency": 4.192286777310065,
+          "adapt": 0.017283079934377266,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.05705751695665,
+          "recovery_error": -0.057054905588017846,
+          "ap": null
+        },
+        {
+          "amp": 9,
+          "count": 17,
+          "latency": 3.7766914291307234,
+          "adapt": 0.02111246038499837,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.07491162828582,
+          "recovery_error": -0.07490901691718932,
+          "ap": null
+        },
+        {
+          "amp": 10,
+          "count": 19,
+          "latency": 3.4516258289106108,
+          "adapt": 0.026307376612262352,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.09565133913841,
+          "recovery_error": -0.09564872776978461,
+          "ap": null
+        },
+        {
+          "amp": 11,
+          "count": 21,
+          "latency": 3.1890449982136415,
+          "adapt": 0.03171000841467818,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.11993111431919,
+          "recovery_error": -0.11992850295055746,
+          "ap": null
+        },
+        {
+          "amp": 12,
+          "count": 23,
+          "latency": 2.9716256127692695,
+          "adapt": 0.03330151676353797,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.15289018955826,
+          "recovery_error": -0.1528875781896346,
+          "ap": null
+        },
+        {
+          "amp": 13,
+          "count": 24,
+          "latency": 2.788036117516452,
+          "adapt": 0.03455880329800744,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.08990110927512,
+          "recovery_error": -0.08989849790648918,
+          "ap": null
+        },
+        {
+          "amp": 14,
+          "count": 26,
+          "latency": 2.630524256266648,
+          "adapt": 0.03368513868214404,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.11289546894719,
+          "recovery_error": -0.11289285757855794,
+          "ap": null
+        },
+        {
+          "amp": 15,
+          "count": 28,
+          "latency": 2.4935910088010083,
+          "adapt": 0.0327859860774338,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.14061094673373,
+          "recovery_error": -0.1406083353651013,
+          "ap": null
+        },
+        {
+          "amp": 16,
+          "count": 30,
+          "latency": 2.3732178393751338,
+          "adapt": 0.031994440828028194,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.17199147517601,
+          "recovery_error": -0.17198886380738543,
+          "ap": null
+        },
+        {
+          "amp": 17,
+          "count": 32,
+          "latency": 2.2663935545831877,
+          "adapt": 0.03134251206849695,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.20587139213963,
+          "recovery_error": -0.20586878077099868,
+          "ap": null
+        },
+        {
+          "amp": 18,
+          "count": 33,
+          "latency": 2.170813449751582,
+          "adapt": 0.03161525900386189,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.13754577023904,
+          "recovery_error": -0.13754315887041457,
+          "ap": null
+        },
+        {
+          "amp": 19,
+          "count": 35,
+          "latency": 2.0846807121299173,
+          "adapt": 0.030249785340214764,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.1609239705984,
+          "recovery_error": -0.1609213592297749,
+          "ap": null
+        },
+        {
+          "amp": 20,
+          "count": 37,
+          "latency": 2.006572023779151,
+          "adapt": 0.028585223203668457,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.1887439186022,
+          "recovery_error": -0.1887413072335704,
+          "ap": null
+        }
+      ],
+      "passive": {
+        "amp": -1,
+        "steady": -71.18033988789435,
+        "delta_mv": -1.1803372765257194,
+        "tau_ms": 1.0250000000000001,
+        "resistance_MOhm": null
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            7.407198775559701
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            7.179375565424596
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            7.771758781001014
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            7.70740559436385
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            59.89221716709202
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            108.79077449963258
+          ],
+          "after_second": 1
+        }
+      ],
+      "single_pulse_amp": 5,
+      "ionic": null,
+      "failures": []
+    },
+    {
+      "model": "izh_ib",
+      "unit": "model units",
+      "params": {
+        "a": 0.02,
+        "b": 0.2,
+        "c": -55.0,
+        "d": 4.0
+      },
+      "dt": 0.05,
+      "rest": [
+        -70.00000261136864,
+        -13.999998503634728
+      ],
+      "sweeps": [
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00000000000131,
+          "recovery_error": 2.6113673357031075e-06,
+          "ap": null
+        },
+        {
+          "amp": 1,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00224016676702,
+          "recovery_error": -0.002237555398380664,
+          "ap": null
+        },
+        {
+          "amp": 2,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00494522403966,
+          "recovery_error": -0.004942612671015922,
+          "ap": null
+        },
+        {
+          "amp": 3,
+          "count": 1,
+          "latency": 16.887437011487886,
+          "adapt": null,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.00854623867788,
+          "recovery_error": -0.008543627309236967,
+          "ap": null
+        },
+        {
+          "amp": 4,
+          "count": 7,
+          "latency": 9.130559545196586,
+          "adapt": 0.010128608465889944,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.01430804936486,
+          "recovery_error": -0.014305437996213755,
+          "ap": null
+        },
+        {
+          "amp": 5,
+          "count": 12,
+          "latency": 6.7787243032827815,
+          "adapt": 0.08276467304979314,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.02752522262429,
+          "recovery_error": -0.027522611255648144,
+          "ap": null
+        },
+        {
+          "amp": 6,
+          "count": 15,
+          "latency": 5.537165691889811,
+          "adapt": 0.06504818373112484,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.02918047004667,
+          "recovery_error": -0.02917785867802536,
+          "ap": null
+        },
+        {
+          "amp": 7,
+          "count": 18,
+          "latency": 4.747399563528589,
+          "adapt": 0.0543739527947092,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.03616414101454,
+          "recovery_error": -0.03616152964589503,
+          "ap": null
+        },
+        {
+          "amp": 8,
+          "count": 21,
+          "latency": 4.192289672419422,
+          "adapt": 0.04729904558020947,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.04615689471535,
+          "recovery_error": -0.046154283346709235,
+          "ap": null
+        },
+        {
+          "amp": 9,
+          "count": 25,
+          "latency": 3.7766940154135176,
+          "adapt": 0.04410912006966639,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.07269468748187,
+          "recovery_error": -0.0726920761132277,
+          "ap": null
+        },
+        {
+          "amp": 10,
+          "count": 28,
+          "latency": 3.4516291845589833,
+          "adapt": 0.03737278538329253,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.09354091019769,
+          "recovery_error": -0.09353829882904563,
+          "ap": null
+        },
+        {
+          "amp": 11,
+          "count": 30,
+          "latency": 3.1890475809574097,
+          "adapt": 0.03463883687741843,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.0770022940218,
+          "recovery_error": -0.07699968265315249,
+          "ap": null
+        },
+        {
+          "amp": 12,
+          "count": 40,
+          "latency": 2.971628164313731,
+          "adapt": 0.01722874267582528,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.08758935408375,
+          "recovery_error": -0.08758674271510358,
+          "ap": null
+        },
+        {
+          "amp": 13,
+          "count": 44,
+          "latency": 2.788038567081092,
+          "adapt": 0.011998606698363501,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.10272152893992,
+          "recovery_error": -0.1027189175712806,
+          "ap": null
+        },
+        {
+          "amp": 14,
+          "count": 48,
+          "latency": 2.6305265609174953,
+          "adapt": 0.009543021514484096,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.13598173752933,
+          "recovery_error": -0.13597912616069152,
+          "ap": null
+        },
+        {
+          "amp": 15,
+          "count": 52,
+          "latency": 2.4935936154797664,
+          "adapt": 0.008112440935189988,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.18209199181427,
+          "recovery_error": -0.18208938044563183,
+          "ap": null
+        },
+        {
+          "amp": 16,
+          "count": 55,
+          "latency": 2.3732201538980005,
+          "adapt": 0.010584571004887394,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.15798725487025,
+          "recovery_error": -0.15798464350160657,
+          "ap": null
+        },
+        {
+          "amp": 17,
+          "count": 58,
+          "latency": 2.266396028921008,
+          "adapt": 0.02136190660244167,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.1595541828112,
+          "recovery_error": -0.15955157144256304,
+          "ap": null
+        },
+        {
+          "amp": 18,
+          "count": 61,
+          "latency": 2.170815746113658,
+          "adapt": 0.007614731603146225,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.14566450079305,
+          "recovery_error": -0.14566188942440306,
+          "ap": null
+        },
+        {
+          "amp": 19,
+          "count": 64,
+          "latency": 2.0846828226000076,
+          "adapt": 0.009477038171522331,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.14440628258025,
+          "recovery_error": -0.1444036712116059,
+          "ap": null
+        },
+        {
+          "amp": 20,
+          "count": 68,
+          "latency": 2.00657469611615,
+          "adapt": 0.008210800902257285,
+          "rest": -70.00000261136864,
+          "final_voltage": -70.17506583475914,
+          "recovery_error": -0.17506322339049518,
+          "ap": null
+        }
+      ],
+      "passive": {
+        "amp": -1,
+        "steady": -71.18033988789439,
+        "delta_mv": -1.1803372765257478,
+        "tau_ms": 1.05,
+        "resistance_MOhm": null
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            7.407202240638417,
+            12.441052266769152
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            7.1793780889361924,
+            9.327986307069656
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            7.771761788986604,
+            12.653651337139353
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            7.707408801279943,
+            9.863585748709744
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            15.385397955402816
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            21.185607219860124
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            30.17356315720856
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            59.13781493939337
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            7.85523827727882
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            7.85523827727882,
+            108.62464852053269,
+            111.02980104013861
+          ],
+          "after_second": 2
+        }
+      ],
+      "single_pulse_amp": 5,
+      "ionic": null,
+      "failures": []
+    },
+    {
+      "model": "izh_ib",
+      "unit": "model units",
+      "params": {
+        "a": 0.02,
+        "b": 0.2,
+        "c": -55.0,
+        "d": 4.0
+      },
+      "dt": 0.025,
+      "rest": [
+        -70.00000261136863,
+        -13.999998503634725
+      ],
+      "sweeps": [
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00000000000259,
+          "recovery_error": 2.6113660425153284e-06,
+          "ap": null
+        },
+        {
+          "amp": 1,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00224016676697,
+          "recovery_error": -0.0022375553983380314,
+          "ap": null
+        },
+        {
+          "amp": 2,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00494522403935,
+          "recovery_error": -0.0049426126707174944,
+          "ap": null
+        },
+        {
+          "amp": 3,
+          "count": 1,
+          "latency": 16.88743396345537,
+          "adapt": null,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.00854623867711,
+          "recovery_error": -0.008543627308483792,
+          "ap": null
+        },
+        {
+          "amp": 4,
+          "count": 7,
+          "latency": 9.130556671321454,
+          "adapt": 0.010128608144723165,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.01430804935653,
+          "recovery_error": -0.014305437987900405,
+          "ap": null
+        },
+        {
+          "amp": 5,
+          "count": 12,
+          "latency": 6.778721493389487,
+          "adapt": 0.08276467823422855,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.02752522250807,
+          "recovery_error": -0.027522611139445985,
+          "ap": null
+        },
+        {
+          "amp": 6,
+          "count": 15,
+          "latency": 5.5371628814377,
+          "adapt": 0.06504819069729137,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.02918046979482,
+          "recovery_error": -0.029177858426194803,
+          "ap": null
+        },
+        {
+          "amp": 7,
+          "count": 18,
+          "latency": 4.747396229859441,
+          "adapt": 0.05437395809239686,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.03616414194364,
+          "recovery_error": -0.03616153057501492,
+          "ap": null
+        },
+        {
+          "amp": 8,
+          "count": 21,
+          "latency": 4.192286777310065,
+          "adapt": 0.04729905254186276,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.0461570048977,
+          "recovery_error": -0.04615439352906492,
+          "ap": null
+        },
+        {
+          "amp": 9,
+          "count": 25,
+          "latency": 3.7766914291307234,
+          "adapt": 0.044109138115471284,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.07269466864494,
+          "recovery_error": -0.07269205727631345,
+          "ap": null
+        },
+        {
+          "amp": 10,
+          "count": 28,
+          "latency": 3.4516258289106108,
+          "adapt": 0.037372795864688176,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.09354085498275,
+          "recovery_error": -0.09353824361411966,
+          "ap": null
+        },
+        {
+          "amp": 11,
+          "count": 30,
+          "latency": 3.1890449982136415,
+          "adapt": 0.034638847422705614,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.07700219105955,
+          "recovery_error": -0.07699957969091997,
+          "ap": null
+        },
+        {
+          "amp": 12,
+          "count": 40,
+          "latency": 2.9716256127692695,
+          "adapt": 0.01722877176615004,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.08758953604885,
+          "recovery_error": -0.08758692468022389,
+          "ap": null
+        },
+        {
+          "amp": 13,
+          "count": 44,
+          "latency": 2.788036117516452,
+          "adapt": 0.011998627113375716,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.10272158934922,
+          "recovery_error": -0.1027189779805866,
+          "ap": null
+        },
+        {
+          "amp": 14,
+          "count": 48,
+          "latency": 2.630524256266648,
+          "adapt": 0.009543034475400735,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.13598177507568,
+          "recovery_error": -0.13597916370704866,
+          "ap": null
+        },
+        {
+          "amp": 15,
+          "count": 52,
+          "latency": 2.4935910088010083,
+          "adapt": 0.008112454664637241,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.18209200807459,
+          "recovery_error": -0.1820893967059618,
+          "ap": null
+        },
+        {
+          "amp": 16,
+          "count": 55,
+          "latency": 2.3732178393751338,
+          "adapt": 0.010584587320166643,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.1579872636823,
+          "recovery_error": -0.1579846523136723,
+          "ap": null
+        },
+        {
+          "amp": 17,
+          "count": 58,
+          "latency": 2.2663935545831877,
+          "adapt": 0.021361924753451427,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.15955420548397,
+          "recovery_error": -0.15955159411534225,
+          "ap": null
+        },
+        {
+          "amp": 18,
+          "count": 61,
+          "latency": 2.170813449751582,
+          "adapt": 0.007614745047262484,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.14566448179664,
+          "recovery_error": -0.1456618704280146,
+          "ap": null
+        },
+        {
+          "amp": 19,
+          "count": 64,
+          "latency": 2.0846807121299173,
+          "adapt": 0.009477030449325734,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.14440613280135,
+          "recovery_error": -0.1444035214327215,
+          "ap": null
+        },
+        {
+          "amp": 20,
+          "count": 68,
+          "latency": 2.006572023779151,
+          "adapt": 0.008210816925536279,
+          "rest": -70.00000261136863,
+          "final_voltage": -70.17506579973403,
+          "recovery_error": -0.17506318836539947,
+          "ap": null
+        }
+      ],
+      "passive": {
+        "amp": -1,
+        "steady": -71.18033988789435,
+        "delta_mv": -1.1803372765257194,
+        "tau_ms": 1.0250000000000001,
+        "resistance_MOhm": null
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            7.407198775559701,
+            12.441044231411178
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            7.179375565424596,
+            9.32798108970753
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            7.771758781001014,
+            12.653644586634003
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            7.70740559436385,
+            9.863579456973893
+          ],
+          "after_second": 2
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            15.385400084778817
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            21.185603740904345
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            30.173560033644836
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            59.137812261839905
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            7.855234352685555
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            7.855234352685555,
+            108.62464593249199,
+            111.02979310593449
+          ],
+          "after_second": 2
+        }
+      ],
+      "single_pulse_amp": 5,
+      "ionic": null,
+      "failures": []
+    },
+    {
+      "model": "hh",
+      "unit": "\u00b5A/cm\u00b2",
+      "params": {
+        "C": 1.0,
+        "gNa": 120.0,
+        "gK": 36.0,
+        "gL": 0.3,
+        "ENa": 50.0,
+        "EK": -77.0,
+        "EL": -54.387
+      },
+      "dt": 0.01,
+      "rest": [
+        -64.99637933119209,
+        0.05295508681300802,
+        0.5959941247399121,
+        0.3177323997608804
+      ],
+      "sweeps": [
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119209,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 1,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119268,
+          "recovery_error": -5.968558980384842e-13,
+          "ap": null
+        },
+        {
+          "amp": 2,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119295,
+          "recovery_error": -8.668621376273222e-13,
+          "ap": null
+        },
+        {
+          "amp": 3,
+          "count": 1,
+          "latency": 4.6154717105999055,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119295,
+          "recovery_error": -8.668621376273222e-13,
+          "ap": {
+            "threshold": -49.586359932592245,
+            "peak": 37.501896974005795,
+            "amplitude": 87.08825690659805,
+            "half_width_ms": 1.24,
+            "max_dvdt": 280.41902917004313,
+            "min_dvdt": -67.44384294339412
+          }
+        },
+        {
+          "amp": 4,
+          "count": 1,
+          "latency": 3.5439871177822035,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119318,
+          "recovery_error": -1.0942358130705543e-12,
+          "ap": {
+            "threshold": -49.93381272272475,
+            "peak": 38.512442842569314,
+            "amplitude": 88.44625556529407,
+            "half_width_ms": 1.25,
+            "max_dvdt": 290.3456784570471,
+            "min_dvdt": -67.37618383669357
+          }
+        },
+        {
+          "amp": 5,
+          "count": 1,
+          "latency": 2.989416235424559,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119376,
+          "recovery_error": -1.6768808563938364e-12,
+          "ap": {
+            "threshold": -50.25415017632179,
+            "peak": 39.05075486371188,
+            "amplitude": 89.30490504003367,
+            "half_width_ms": 1.27,
+            "max_dvdt": 295.31308763916985,
+            "min_dvdt": -67.19791193098601
+          }
+        },
+        {
+          "amp": 6,
+          "count": 2,
+          "latency": 2.6318313724174973,
+          "adapt": null,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119415,
+          "recovery_error": -2.0605739337042905e-12,
+          "ap": {
+            "threshold": -50.45369917214041,
+            "peak": 39.41461192368186,
+            "amplitude": 89.86831109582226,
+            "half_width_ms": 1.27,
+            "max_dvdt": 299.30808077233024,
+            "min_dvdt": -66.98273819389229
+          }
+        },
+        {
+          "amp": 7,
+          "count": 47,
+          "latency": 2.376242286302143,
+          "adapt": -7.782266528958185e-05,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119297,
+          "recovery_error": -8.810729923425242e-13,
+          "ap": {
+            "threshold": -50.66284154403813,
+            "peak": 39.68576914224628,
+            "amplitude": 90.34861068628442,
+            "half_width_ms": 1.28,
+            "max_dvdt": 302.0401688799751,
+            "min_dvdt": -66.76163147999858
+          }
+        },
+        {
+          "amp": 8,
+          "count": 50,
+          "latency": 2.1818140074238155,
+          "adapt": -0.00013710037591538446,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119386,
+          "recovery_error": -1.7763568394002505e-12,
+          "ap": {
+            "threshold": -50.87690304942307,
+            "peak": 39.91322831400168,
+            "amplitude": 90.79013136342475,
+            "half_width_ms": 1.29,
+            "max_dvdt": 304.3843081398707,
+            "min_dvdt": -66.5195999194971
+          }
+        },
+        {
+          "amp": 9,
+          "count": 53,
+          "latency": 2.0275161685049543,
+          "adapt": -0.00016216006381927162,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119294,
+          "recovery_error": -8.526512829121202e-13,
+          "ap": {
+            "threshold": -51.08158755038293,
+            "peak": 40.09540048877773,
+            "amplitude": 91.17698803916065,
+            "half_width_ms": 1.3,
+            "max_dvdt": 305.924069433167,
+            "min_dvdt": -66.26705521676968
+          }
+        },
+        {
+          "amp": 10,
+          "count": 55,
+          "latency": 1.901231575272979,
+          "adapt": -0.00018206296368847964,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119294,
+          "recovery_error": -8.526512829121202e-13,
+          "ap": {
+            "threshold": -51.2388294821094,
+            "peak": 40.262760632228954,
+            "amplitude": 91.50159011433836,
+            "half_width_ms": 1.3,
+            "max_dvdt": 307.8944532705428,
+            "min_dvdt": -66.0204726412914
+          }
+        },
+        {
+          "amp": 11,
+          "count": 57,
+          "latency": 1.7954129289835705,
+          "adapt": -0.0001983757412426956,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119295,
+          "recovery_error": -8.668621376273222e-13,
+          "ap": {
+            "threshold": -51.40015559860551,
+            "peak": 40.40710874696015,
+            "amplitude": 91.80726434556566,
+            "half_width_ms": 1.3,
+            "max_dvdt": 309.19797834098387,
+            "min_dvdt": -65.77041053621855
+          }
+        },
+        {
+          "amp": 12,
+          "count": 59,
+          "latency": 1.7050798351317658,
+          "adapt": -0.00021252394095253157,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119297,
+          "recovery_error": -8.810729923425242e-13,
+          "ap": {
+            "threshold": -51.46758637758794,
+            "peak": 40.5374421681781,
+            "amplitude": 92.00502854576604,
+            "half_width_ms": 1.31,
+            "max_dvdt": 310.49049541118274,
+            "min_dvdt": -65.51363964968786
+          }
+        },
+        {
+          "amp": 13,
+          "count": 60,
+          "latency": 1.6267953107878579,
+          "adapt": -0.00022901855382034377,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119416,
+          "recovery_error": -2.0747847884194925e-12,
+          "ap": {
+            "threshold": -51.77499527269995,
+            "peak": 40.65442099026364,
+            "amplitude": 92.42941626296358,
+            "half_width_ms": 1.31,
+            "max_dvdt": 311.37735560696393,
+            "min_dvdt": -65.25858549188825
+          }
+        },
+        {
+          "amp": 14,
+          "count": 62,
+          "latency": 1.558100996799768,
+          "adapt": -0.00024049647324504462,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119297,
+          "recovery_error": -8.810729923425242e-13,
+          "ap": {
+            "threshold": -51.87372076288669,
+            "peak": 40.76188949628789,
+            "amplitude": 92.63561025917458,
+            "half_width_ms": 1.32,
+            "max_dvdt": 312.60132605502713,
+            "min_dvdt": -65.00229151917978
+          }
+        },
+        {
+          "amp": 15,
+          "count": 63,
+          "latency": 1.4971860954537999,
+          "adapt": -0.00025508418265922844,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119418,
+          "recovery_error": -2.0889956431346945e-12,
+          "ap": {
+            "threshold": -52.12945746488352,
+            "peak": 40.865595516793,
+            "amplitude": 92.99505298167652,
+            "half_width_ms": 1.32,
+            "max_dvdt": 313.46231104145124,
+            "min_dvdt": -64.74600608290402
+          }
+        },
+        {
+          "amp": 16,
+          "count": 65,
+          "latency": 1.4426836450770508,
+          "adapt": -0.0002647253246679032,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119297,
+          "recovery_error": -8.810729923425242e-13,
+          "ap": {
+            "threshold": -52.3157089946457,
+            "peak": 40.96158594947263,
+            "amplitude": 93.27729494411832,
+            "half_width_ms": 1.32,
+            "max_dvdt": 314.7329348902895,
+            "min_dvdt": -64.48718100627389
+          }
+        },
+        {
+          "amp": 17,
+          "count": 66,
+          "latency": 1.393539982624353,
+          "adapt": -0.00027788619224274654,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119295,
+          "recovery_error": -8.668621376273222e-13,
+          "ap": {
+            "threshold": -52.61371783254971,
+            "peak": 41.05223593019752,
+            "amplitude": 93.66595376274722,
+            "half_width_ms": 1.33,
+            "max_dvdt": 315.5183374876071,
+            "min_dvdt": -64.22142623289915
+          }
+        },
+        {
+          "amp": 18,
+          "count": 67,
+          "latency": 1.3489282451570044,
+          "adapt": -0.0002905030744151511,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119416,
+          "recovery_error": -2.0747847884194925e-12,
+          "ap": {
+            "threshold": -53.00833642893098,
+            "peak": 41.13457062111484,
+            "amplitude": 94.14290705004582,
+            "half_width_ms": 1.34,
+            "max_dvdt": 316.3235382705404,
+            "min_dvdt": -63.966446658048426
+          }
+        },
+        {
+          "amp": 19,
+          "count": 68,
+          "latency": 1.3081893375515947,
+          "adapt": -0.0003026167731918327,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119433,
+          "recovery_error": -2.2453150450019166e-12,
+          "ap": {
+            "threshold": -53.28852567396347,
+            "peak": 41.2176575827899,
+            "amplitude": 94.50618325675336,
+            "half_width_ms": 1.34,
+            "max_dvdt": 317.0246597999226,
+            "min_dvdt": -63.69992252874752
+          }
+        },
+        {
+          "amp": 20,
+          "count": 70,
+          "latency": 1.270790650844575,
+          "adapt": -0.0003096400698608631,
+          "rest": -64.99637933119209,
+          "final_voltage": -64.99637933119297,
+          "recovery_error": -8.810729923425242e-13,
+          "ap": {
+            "threshold": -53.847428136957426,
+            "peak": 41.29168266101474,
+            "amplitude": 95.13911079797217,
+            "half_width_ms": 1.35,
+            "max_dvdt": 317.90176375921925,
+            "min_dvdt": -63.45041419876907
+          }
+        }
+      ],
+      "passive": {
+        "amp": -1,
+        "steady": -65.918482938211,
+        "delta_mv": -0.9221036070189115,
+        "tau_ms": 0.6900000000000001,
+        "resistance_MOhm": null
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559,
+            18.69163895852876
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559,
+            17.263876939937372
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559,
+            27.956537840107163
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559,
+            26.877827846744566
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559,
+            57.989117810574186
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559,
+            56.9011030331599
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            2.989416235424559,
+            107.98941614260868
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            2.989416235424559,
+            106.9012315340518
+          ],
+          "after_second": 1
+        }
+      ],
+      "single_pulse_amp": 5,
+      "ionic": {
+        "rest_currents": [
+          -1.2213227428327984,
+          4.404136542191123,
+          -3.182813799357626
+        ],
+        "net": 6.987743716990735e-13,
+        "gates": [
+          0.05295508681300802,
+          0.5959941247399121,
+          0.3177323997608804
+        ]
+      },
+      "failures": []
+    },
+    {
+      "model": "hh",
+      "unit": "\u00b5A/cm\u00b2",
+      "params": {
+        "C": 1.0,
+        "gNa": 120.0,
+        "gK": 36.0,
+        "gL": 0.3,
+        "ENa": 50.0,
+        "EK": -77.0,
+        "EL": -54.387
+      },
+      "dt": 0.005,
+      "rest": [
+        -64.9963793311921,
+        0.05295508681300799,
+        0.5959941247399598,
+        0.3177323997608953
+      ],
+      "sweeps": [
+        {
+          "amp": 0,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.9963793311921,
+          "recovery_error": 0.0,
+          "ap": null
+        },
+        {
+          "amp": 1,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119257,
+          "recovery_error": -4.689582056016661e-13,
+          "ap": null
+        },
+        {
+          "amp": 2,
+          "count": 0,
+          "latency": null,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119327,
+          "recovery_error": -1.1652900866465643e-12,
+          "ap": null
+        },
+        {
+          "amp": 3,
+          "count": 1,
+          "latency": 4.615471679475082,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119385,
+          "recovery_error": -1.7479351299698465e-12,
+          "ap": {
+            "threshold": -49.58635992966517,
+            "peak": 37.50230065541575,
+            "amplitude": 87.08866058508093,
+            "half_width_ms": 1.24,
+            "max_dvdt": 280.50563519411327,
+            "min_dvdt": -67.45193230874662
+          }
+        },
+        {
+          "amp": 4,
+          "count": 1,
+          "latency": 3.5439870857633116,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -50.03454656349069,
+            "peak": 38.51691974712477,
+            "amplitude": 88.55146631061547,
+            "half_width_ms": 1.26,
+            "max_dvdt": 290.4409526259689,
+            "min_dvdt": -67.37868345957736
+          }
+        },
+        {
+          "amp": 5,
+          "count": 1,
+          "latency": 2.9894162023253323,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -50.25415018109445,
+            "peak": 39.05081549066024,
+            "amplitude": 89.3049656717547,
+            "half_width_ms": 1.27,
+            "max_dvdt": 295.71823678120097,
+            "min_dvdt": -67.20497220277792
+          }
+        },
+        {
+          "amp": 6,
+          "count": 2,
+          "latency": 2.631831339541789,
+          "adapt": null,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -50.5538291921469,
+            "peak": 39.414676231670114,
+            "amplitude": 89.96850542381702,
+            "half_width_ms": 1.2750000000000001,
+            "max_dvdt": 299.486830256939,
+            "min_dvdt": -66.99319430536548
+          }
+        },
+        {
+          "amp": 7,
+          "count": 47,
+          "latency": 2.376242255568476,
+          "adapt": -7.782265706004014e-05,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.9963793311937,
+          "recovery_error": -1.5916157281026244e-12,
+          "ap": {
+            "threshold": -50.662841552200696,
+            "peak": 39.690316075649996,
+            "amplitude": 90.35315762785069,
+            "half_width_ms": 1.28,
+            "max_dvdt": 302.27804054310246,
+            "min_dvdt": -66.76287813951944
+          }
+        },
+        {
+          "amp": 8,
+          "count": 50,
+          "latency": 2.181813975125527,
+          "adapt": -0.0001371003705902593,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -50.87690305840788,
+            "peak": 39.913295033199255,
+            "amplitude": 90.79019809160714,
+            "half_width_ms": 1.29,
+            "max_dvdt": 304.5056116145261,
+            "min_dvdt": -66.52613133997392
+          }
+        },
+        {
+          "amp": 9,
+          "count": 53,
+          "latency": 2.027516138236949,
+          "adapt": -0.00016216005727752634,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119321,
+          "recovery_error": -1.1084466677857563e-12,
+          "ap": {
+            "threshold": -51.08158755974145,
+            "peak": 40.10112486422499,
+            "amplitude": 91.18271242396645,
+            "half_width_ms": 1.295,
+            "max_dvdt": 306.33446625893265,
+            "min_dvdt": -66.27865160022282
+          }
+        },
+        {
+          "amp": 10,
+          "count": 55,
+          "latency": 1.901231543384474,
+          "adapt": -0.00018206295717876483,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -51.23882949157129,
+            "peak": 40.262828504690326,
+            "amplitude": 91.50165799626161,
+            "half_width_ms": 1.3,
+            "max_dvdt": 308.0233036737354,
+            "min_dvdt": -66.02989585097276
+          }
+        },
+        {
+          "amp": 11,
+          "count": 57,
+          "latency": 1.795412899535133,
+          "adapt": -0.00019837573478698867,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119367,
+          "recovery_error": -1.5631940186722204e-12,
+          "ap": {
+            "threshold": -51.40015560778921,
+            "peak": 40.40718136357769,
+            "amplitude": 91.80733697136691,
+            "half_width_ms": 1.3,
+            "max_dvdt": 309.4747004695186,
+            "min_dvdt": -65.77744554507063
+          }
+        },
+        {
+          "amp": 12,
+          "count": 59,
+          "latency": 1.7050798059813534,
+          "adapt": -0.00021252393500449638,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.9963793311929,
+          "recovery_error": -7.958078640513122e-13,
+          "ap": {
+            "threshold": -51.567949379932145,
+            "peak": 40.537515144223136,
+            "amplitude": 92.10546452415528,
+            "half_width_ms": 1.305,
+            "max_dvdt": 310.7591998254474,
+            "min_dvdt": -65.52206344698277
+          }
+        },
+        {
+          "amp": 13,
+          "count": 60,
+          "latency": 1.6267952821962408,
+          "adapt": -0.000229018545960134,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119386,
+          "recovery_error": -1.7621459846850485e-12,
+          "ap": {
+            "threshold": -51.77499528013657,
+            "peak": 40.654974708986565,
+            "amplitude": 92.42996998912314,
+            "half_width_ms": 1.31,
+            "max_dvdt": 311.82220455610474,
+            "min_dvdt": -65.26557385443397
+          }
+        },
+        {
+          "amp": 14,
+          "count": 62,
+          "latency": 1.5581009681150206,
+          "adapt": -0.00024049646484202876,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119347,
+          "recovery_error": -1.3642420526593924e-12,
+          "ap": {
+            "threshold": -51.97376731243392,
+            "peak": 40.76527935273714,
+            "amplitude": 92.73904666517106,
+            "half_width_ms": 1.315,
+            "max_dvdt": 312.9612690183077,
+            "min_dvdt": -65.00776824904477
+          }
+        },
+        {
+          "amp": 15,
+          "count": 63,
+          "latency": 1.497186067569991,
+          "adapt": -0.00025508417366869573,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -52.12945746958131,
+            "peak": 40.86592167730225,
+            "amplitude": 92.99537914688355,
+            "half_width_ms": 1.32,
+            "max_dvdt": 313.89899494933326,
+            "min_dvdt": -64.74758331238917
+          }
+        },
+        {
+          "amp": 16,
+          "count": 65,
+          "latency": 1.442683616280547,
+          "adapt": -0.0002647253157156543,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119314,
+          "recovery_error": -1.0373923942097463e-12,
+          "ap": {
+            "threshold": -52.415901991891886,
+            "peak": 40.96165865536014,
+            "amplitude": 93.37756064725203,
+            "half_width_ms": 1.325,
+            "max_dvdt": 314.85351046765084,
+            "min_dvdt": -64.48828719433521
+          }
+        },
+        {
+          "amp": 17,
+          "count": 66,
+          "latency": 1.3935399546660407,
+          "adapt": -0.0002778861834946779,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -52.61371783338235,
+            "peak": 41.052309981757496,
+            "amplitude": 93.66602781513984,
+            "half_width_ms": 1.33,
+            "max_dvdt": 315.73787426241466,
+            "min_dvdt": -64.2305048375789
+          }
+        },
+        {
+          "amp": 18,
+          "count": 67,
+          "latency": 1.3489282173104518,
+          "adapt": -0.0002905030652613098,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119386,
+          "recovery_error": -1.7621459846850485e-12,
+          "ap": {
+            "threshold": -53.00833642728509,
+            "peak": 41.13788211665806,
+            "amplitude": 94.14621854394315,
+            "half_width_ms": 1.335,
+            "max_dvdt": 316.54143684780604,
+            "min_dvdt": -63.9718719479788
+          }
+        },
+        {
+          "amp": 19,
+          "count": 68,
+          "latency": 1.3081893107667506,
+          "adapt": -0.0003026167640445684,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119403,
+          "recovery_error": -1.9326762412674725e-12,
+          "ap": {
+            "threshold": -53.3887131767446,
+            "peak": 41.2184673461,
+            "amplitude": 94.6071805228446,
+            "half_width_ms": 1.34,
+            "max_dvdt": 317.3031701123399,
+            "min_dvdt": -63.71066793506799
+          }
+        },
+        {
+          "amp": 20,
+          "count": 70,
+          "latency": 1.2707906226627477,
+          "adapt": -0.00030964006238631635,
+          "rest": -64.9963793311921,
+          "final_voltage": -64.99637933119384,
+          "recovery_error": -1.7337242752546445e-12,
+          "ap": {
+            "threshold": -53.84742813082614,
+            "peak": 41.29774533907499,
+            "amplitude": 95.14517346990112,
+            "half_width_ms": 1.35,
+            "max_dvdt": 317.90316291259796,
+            "min_dvdt": -63.45043347977821
+          }
+        }
+      ],
+      "passive": {
+        "amp": -1,
+        "steady": -65.91848293821108,
+        "delta_mv": -0.9221036070189825,
+        "tau_ms": 0.685,
+        "resistance_MOhm": null
+      },
+      "paired_pulse": [
+        {
+          "gap": 1,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 1,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 2,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 2,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 5,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323
+          ],
+          "after_second": 0
+        },
+        {
+          "gap": 10,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323,
+            18.691638908610315
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 10,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323,
+            17.263876902517783
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323,
+            27.95653781058139
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 20,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323,
+            26.877827817386816
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323,
+            57.98911777789894
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 50,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323,
+            56.90110300119169
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 1,
+          "spikes": [
+            2.9894162023253323,
+            107.98941610946542
+          ],
+          "after_second": 1
+        },
+        {
+          "gap": 100,
+          "factor": 2,
+          "spikes": [
+            2.9894162023253323,
+            106.90123150210216
+          ],
+          "after_second": 1
+        }
+      ],
+      "single_pulse_amp": 5,
+      "ionic": {
+        "rest_currents": [
+          -1.2213227428328945,
+          4.404136542191944,
+          -3.1828137993576306
+        ],
+        "net": 1.41886502547095e-12,
+        "gates": [
+          0.05295508681300799,
+          0.5959941247399598,
+          0.3177323997608953
+        ]
+      },
+      "failures": []
+    }
+  ]
+}

@@ -36,7 +36,7 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Biology-first programme
 
-DS-B001: planned, not run. See [biological reference methodology](../docs/BIOLOGY-FIRST.md) and [research decisions](../docs/RESEARCH-DECISIONS-2026-12-22.ru.md). Legacy experiments remain unchanged.
+DS-B001: numerical default audit completed; human reference comparison provisional; biological validation not passed. [Protocol](DS-B001-PROTOCOL.md) and [report](DS-B001/REPORT.ru.md). See [biological reference methodology](../docs/BIOLOGY-FIRST.md) and [research decisions](../docs/RESEARCH-DECISIONS-2026-12-22.ru.md). Legacy experiments remain unchanged.
 
 ## Required per-experiment report
 
