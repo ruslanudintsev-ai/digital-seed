@@ -36,3 +36,29 @@ Potential inquiry (not sent): "In DANDI 001281 release 0.251110.1752, CurrentCla
 - [Howard et al. 2022](https://pubmed.ncbi.nlm.nih.gov/36377463/), curated adult human recordings from 118 cells and 35 donors aged 21–59, several cortical layers. Select only compatible L2/3 cells, explicitly exclude mice and unmatched layers, confirm archive release and conversion before use. This is an alternative independent cohort, not confirmation of the unit anomaly in 001281.
 
 Do not infer childhood maturation from these adult cohorts. Do not download another entire archive before evaluating a minimal metadata/pilot sample. The first dataset's conversion remains unconfirmed and no model calibration is authorized yet.
+
+## Mechanistic validation — prepare before fitting (2026-12-22)
+
+A literature-supported route from the membrane mechanisms to measurable predictions, not an implementation or official experiment yet. Current `digital_seed/neuron.py` provides classical HH Na activation/inactivation gates m/h and a delayed-rectifier K activation gate n, with fixed reversal potentials and leak. It has no K inactivation gate, HCN current, ion concentration dynamics, temperature scaling or axial compartments. LIF and Izhikevich are phenomenological controls; they cannot be assessed as explicit channel mechanisms. Modifying peak spike shape alone would not address these omissions.
+
+| Mechanism | Independent observable / perturbation | Comparison plan | Existing limitation |
+|---|---|---|---|
+| Voltage-gated Na | Voltage clamp: activation/inactivation curves, time constants, recovery across holding potentials | Compare fitted conductance model to data, hold out voltages and pulse intervals, verify current sign and magnitude, check AP rise/repeated firing without refit | Classical squid m/h rates, not human calibrated |
+| Voltage-gated K | Voltage clamp: outward current, voltage dependence, activation/inactivation and recovery | Same protocol, compare normalized and absolute conductance with membrane area explicitly accounted for; assess AP repolarization and sustained responses in current clamp | Classical n activation only |
+| HCN | Negative-current sag and rebound; paired before/after channel blocker in human L2/3 cells | Compare within-cell changes under matched protocol; candidate must predict the change without refitting unrelated parameters | No HCN mechanism in current HH |
+| Recovery / refractory | Paired stimuli with varying intervals plus Na recovery voltage-clamp reference | Distinguish probability of second AP, operational absolute/relative refractory intervals, and channel recovery kinetics; not interchangeable | LIF fixed timer; HH biological validity unknown |
+| Maturation | Age-specific channel abundance/kinetics and passive membrane observables | Seek developmental measurements distinct from cross-sectional age associations; no unsupported interpolation as physiology | Adult data cannot identify a causal developmental law |
+
+### Primary evidence candidates
+
+- Wilbers et al., Science Advances 2023, [article](https://doi.org/10.1126/sciadv.ade3300), [VU research dataset record](https://research.vu.nl/en/datasets/data-for-human-voltage-gated-na-and-k-channel-properties-underlie/), [data/model files DOI](https://doi.org/10.34894/L5J0SD). The VU record and final institutional PDF give L5J0SD (zero followed by S), while one indexed rendering gives another identifier; verify the repository's actual file manifest before use. The paper measured human and mouse supragranular pyramidal-cell Na and K voltage dependence and kinetics; these provide a direct constraint beyond firing statistics. Published channel models may be reference controls only, not substitutes for independent validation. Data files have not been fetched or inspected.
+- Kalmbach et al., Neuron 2018, [article](https://doi.org/10.1016/j.neuron.2018.10.012), demonstrated that HCN blockade altered sag and other intrinsic properties in human supragranular pyramidal cells; effect varies with depth. [Independent study, Nature Communications 2021](https://doi.org/10.1038/s41467-021-22741-9) reports L2&3 sag amplitude before vs after HCN blocker as 1.3±0.9 vs 0.2±0.3 mV (13 paired cells, specific protocol). These are study summaries, not universal parameter targets or tolerances.
+
+### Prospective gates (no new model or run)
+
+1. Obtain source files and exact protocols, isolate human cell class, verify calibration, definitions, temperature, sample counts and units. Record missing fields and differences between somatic and nucleated/other patch preparations.
+2. Reproduce the data extraction on development reference only; characterize within-donor or repeated-measure variation. Reserve held-out conditions before parameter fitting. Do not equate pharmacological specificity with proof of a unique molecular mechanism.
+3. For a future approved model change, first validate rate/gate mathematics and convergence under voltage clamp; then compare unmodified predictions in current clamp with DS-B001's independent donors. Compare baseline HH and phenomenological controls; do not claim success by adjusting a parameter to every trace.
+4. Preserve failures and report both currents and voltage outputs, uncertainty, physical units and compute cost. More detailed channels require evidence and must improve a prespecified physiological observable, not context classification.
+
+Current gate: DS-B001 remains in data-ingestion/unit-audit phase. No architecture edits, no calibration and no new experimental stage launched.
