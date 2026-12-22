@@ -132,3 +132,31 @@ Four small original NMODL source files downloaded and SHA-1 verified from Datave
 The source distinguishes single-channel reference versions from mixed-human/mouse current-clamp variants that include a conductance fraction. The latter default fraction is 0.5: do not mistake it for a fully human reference. The published Na model separates the steady-state gate curves from transition time constants and has temperature scaling. The K model uses an activation gate and two inactivation states (fast and slow) plus a non-inactivating fraction. This is mechanistically richer than the current DS classical HH n gate. Its phenomenological mixture is not a molecular identification of channel subtypes. Distinct reference temperatures (Na 25°C, K 34°C) and conductance units must be considered when comparing. Refer to [Wilbers et al. methods](https://doi.org/10.1126/sciadv.ade3300).
 
 **Static numerical concern, not independently reproduced in NEURON:** in each of the four sources the rate function's near-singular guard checks v+th, while the expression has a removable singularity at v-th=0. The mathematical limit of a*x/(1-exp(-x/q)) at x=0 is a*q. The special branch shown in the source does not visibly preserve that prefactor. The guard may therefore miss the singularity or handle the wrong voltage, depending on table interpolation and simulator evaluation. Do not blindly copy it. A later isolated numerical audit should compare analytic limits, continuity on both sides, step convergence and gate bounds before considering these models for a biological comparison; preserve original code and explicitly record any numerical repair. The static reading alone does not invalidate the paper or its measured data. No source code was incorporated into Digital Seed and no changes to our neuron were made.
+
+### Independent analytic probe of published rate expression
+
+Reimplemented the scalar arithmetic only (IEEE-754 double, JavaScript), without running NMODL or changing Digital Seed. For f(V)=a(V−th)/(1−exp(−(V−th)/q)), the removable limit at V=th is a*q. An expm1-based evaluation with the limit at zero provides the comparison. The archived branch condition uses V+th and its fallback lacks the factor a; values below use the published Na and K activation parameters from the verified current-clamp source.
+
+| Case | Voltage mV | Correct continuous rate | Literal archived arithmetic |
+|---|---:|---:|---:|
+| Na activation at th | -58.5923560662 | 1.9717756052 | NaN (0/0) |
+| Na at -th | +58.5923560662 | 25.0758372695 | 67.8069097848 |
+| K activation at th | -29.9617980169 | 0.1216539501 | NaN (0/0) |
+| K at -th | +29.9617980169 | 1.1062691313 | 36.5522037058 |
+
+At V=th±1e-6 mV both general-expression evaluations closely agree. This is a confirmed issue in the literal scalar expression; actual runtime impact in the published NEURON model, including lookup interpolation and the voltage path in each experiment, remains untested. It cannot be used to discredit the recorded biological data. Preserve the original source; a corrected, stable implementation would be an explicit numerical variant requiring independent checks.
+
+Reproduction snippet (not the upstream program):
+```js
+const continuous = (v,th,a,q) => {
+  const x=v-th;
+  return Math.abs(x/q)<1e-8 ? a*q*(1+x/(2*q)) : a*x/(-Math.expm1(-x/q));
+};
+const literal = (v,th,a,q) => Math.abs((v+th)/q)>1e-6
+  ? a*(v-th)/(1-Math.exp(-(v-th)/q)) : q*(1+(v-th)/q/2);
+for (const [th,a,q] of [
+  [-58.59235606617833,.2139849270413559,9.21455371864071],
+  [-29.961798016904638,.018459250585411965,6.590405688881463]
+]) for (const v of [th-1e-6,th,th+1e-6,-th])
+  console.log(v,continuous(v,th,a,q),literal(v,th,a,q));
+```
