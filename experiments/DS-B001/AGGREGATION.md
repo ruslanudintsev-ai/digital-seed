@@ -229,3 +229,19 @@ A separate exploratory run fitted input resistance and membrane time constant jo
 Positive responses were not used for this fit. A more plausible passive response alone did not improve predicted spike counts. At 240 pA the human mean interspike interval increased from 30.53 to 48.51 ms (first/last three nonoverlapping intervals), whereas both LIF variants retain constant intervals. The active threshold, recovery and adaptation mechanisms remain uncalibrated; a single LIF threshold/reset is not a model of ion-channel adaptation. One known ingestion pilot, not independent donor validation; the main DANDI cohort and simulator defaults remain unchanged.
 
 Reproduce: python -m digital_seed.allen_passive_fit PILOT.nwb OUTPUT.json. [Results](allen-passive-fit.json).
+
+### Active adaptation: waveform signatures in the Allen pilot
+
+Measured all 53 detected action potentials in the five positive long steps (70/80/120/160/240 pA: 0/3/10/17/23). The counts are somatic peak detections, not direct ionic current measurements. For the three trains with at least seven spikes, compare the first and last three nonoverlapping intervals and first/last three action potentials. Define the operational voltage threshold as the first dV/dt >= 20 mV/ms within 5 ms preceding the peak; use a third-order Savitzky-Golay derivative (11 samples at 50 kHz). This is a measurement convention, not a channel activation threshold.
+
+| Step pA | ISI early -> late (ms) | Threshold change (mV) | Upstroke early -> late (mV/ms) | Peak change (mV) | Postpeak minimum change (mV) |
+|---:|---:|---:|---:|---:|---:|
+| 120 | 83.25 -> 103.67 | +1.99 | 235.33 -> 203.54 | -1.49 | -0.25 |
+| 160 | 44.81 -> 68.59 | +2.32 | 235.34 -> 194.15 | -1.86 | +1.05 |
+| 240 | 30.53 -> 48.51 | +3.23 | 237.36 -> 184.45 | -2.63 | +1.43 |
+
+At 240 pA, upstroke speed fell 22.3%. The threshold shifts and slower upstrokes retained their signs for nine derivative definitions (10/20/30 mV/ms, smoothing 0.14/0.22/0.30 ms). The minimum within 10 ms after the spike did not consistently become more negative. This is compatible with reduced sodium availability during repeated firing, but cannot identify the responsible channel or exclude potassium-mediated adaptation, calcium-dependent currents, changes in pre-spike voltage or recording artifacts. It is not evidence that one mechanism is sufficient. Do not infer ion current from dV/dt alone.
+
+Mechanistic rationale: [Wilbers et al., Science Advances 2023](https://doi.org/10.1126/sciadv.ade3300) measured differences in human and mouse Na/K kinetics and their contributions to repeated action potential dynamics. [Long-term inactivation of sodium channels as a mechanism of adaptation in CA1 pyramidal neurons](https://pmc.ncbi.nlm.nih.gov/articles/PMC9087813/) provides experimental evidence for a possible mechanism in a different preparation, not a human cortical parameter reference. Calcium-activated and voltage-dependent potassium currents are competing hypotheses; separate voltage-clamp availability/recovery and current-clamp adaptation measurements are needed to distinguish them.
+
+Reproduce: python -m digital_seed.allen_adaptation PILOT.nwb OUTPUT.json. [Per-spike observations and sensitivity](allen-adaptation.json). One known pilot, no new biological validation or core model changes.
