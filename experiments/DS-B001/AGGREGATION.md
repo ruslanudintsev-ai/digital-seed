@@ -62,3 +62,27 @@ A literature-supported route from the membrane mechanisms to measurable predicti
 4. Preserve failures and report both currents and voltage outputs, uncertainty, physical units and compute cost. More detailed channels require evidence and must improve a prespecified physiological observable, not context classification.
 
 Current gate: DS-B001 remains in data-ingestion/unit-audit phase. No architecture edits, no calibration and no new experimental stage launched.
+
+### Dataverse source audit — version 3.0 retrieved
+
+Public API `https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/L5J0SD` returned OK, dataset version 3.0, 65 unrestricted files totaling 20.27 MiB. Relevant DataFile IDs, declared bytes and SHA-1:
+
+| File | ID | Bytes | SHA-1 | Status |
+|---|---:|---:|---|---|
+| Figure1/data_fig1.xlsx | 318665 | 2543679 | 1dcc78336acaba23dffe5db8631006bebee71234 | downloaded, hash verified |
+| Figure2/Na_data_fig2.xlsx | 318668 | 548562 | cd702d7f1ca65b0b88a2565f289740546902e36b | pending verification |
+| Figure2/K_data_fig2.xlsx | 318669 | 302011 | 287720f8db3b20b167edd9e639dd67b0a1194def | pending verification |
+| Figure3/data_fig3.xlsx | 318666 | 179094 | 2cb734a19306dadbb3db051d3a55b18b08c86639 | pending verification |
+| Figure4/data_fig4.xlsx | 318667 | 108029 | 30ba48520d8d27a7f4db8aaa6abc7ae0f80ba7d3 | pending verification |
+
+Published Figure 1 workbook has 340 data rows, including 180 human rows and 36 unique human recording identifiers, five repeated frequencies. Read XLSX as XML (no macros/external code executed). Independent descriptive aggregation of all human rows per frequency (36 paired recordings at each, not 180 independent cells):
+
+| Stimulus frequency Hz | Mean first AP upstroke (mV/ms) | Mean per-recording AP20/AP1 upstroke (%) |
+|---:|---:|---:|
+| 10 | 388.03 | 94.02 |
+| 25 | 382.65 | 90.55 |
+| 40 | 376.40 | 88.53 |
+| 55 | 372.29 | 86.82 |
+| 70 | 367.83 | 84.38 |
+
+This is derived from the authors' processed workbook, not an independent extraction from raw traces and not an estimate of donor count. The fall in upstroke speed across repeated pulses supplies a quantitative candidate benchmark for sustained firing; its protocol differs from DS-B001's 800 ms steps. No fit and no claim of physiological validation. The archive additionally contains model source scripts and binaries; do not run downloaded binaries or scripts without inspection. Initial attempts at several files failed at the data-server redirects/transport; checksums must pass before interpretation.
