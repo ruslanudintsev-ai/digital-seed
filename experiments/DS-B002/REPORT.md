@@ -502,3 +502,19 @@ Eyal et al. 2018 (https://doi.org/10.3389/fncel.2018.00181) optimized rodent-der
 Gooch et al. 2022 (https://doi.org/10.1016/j.celrep.2022.111500, Fig.6/S10) supplies a direct human L2/3 dendritic functional constraint. Pharmacological isolation by TTX subtraction: dendritic spike amplitude 41.0 +/- 2.3mV, 10-90% rise .73 +/- .07ms, halfwidth 1.50 +/- .15ms (n=15); threshold 3ms dendritic current steps can drive repeated spikes at 10ms intervals. Local TTX suppresses dendritic spikes while somatic spikes remain. This supports active dendritic Na currents, not an absolute pS/um2 estimate. Use compartment-local clamp/current-injection tests and not only somatic frequency fit. Kole 2008 rodent AIS/proximal dendrite enrichment estimate (~50x and modeled AIS ~2500pS/um2, PMID18204443) is a species-specific reference, not a human measurement.
 
 Next test isolated somatic patch protocol with physical area and actual conductance definition (peak I/(V-E), not raw gbar), then use independent dendritic spike constraints to constrain distribution without arbitrary scaling. Keep human measured data, fitted model references, and rodent anchors in separate categories. No model change. Code/aggregates spatial-conductance-evidence.py/.json.
+
+## Apparent patch conductance under archived activation protocol
+
+Replayed author activation protocol from Wilbers Dataverse 326242-channel_tools.py using our corrected native fixed-step mechanisms (not exact Fig.5H assay, which remains unconfirmed): Na at 25C, -120mV 2ms then 10ms steps -80..+10mV in 5mV increments, E_Na=+141mV; K at 34C, -140mV 20ms then 500ms steps -110..+55mV in 5mV increments (K_IV graphical protocol), E_K=-101mV. Use source exclusion windows t>2.02/20.4 ms. Ideal clamp resistance 1e-7 Mohm, no filter, no series resistance fit. Measured peak apparent chord conductance I/(Vcommand-E) times 1e4 to pS/um2. Same corrected gates, separate Na/K, independent initialization; test vshift 0/-10 and slow Na on/off, two time steps each; patch areas 300/950.36um2 for linear density/area controls. 16 protocol grids, 394 individual sweeps (10 Na grids x19, 6 K grids x34). All finite.
+
+| ion / coefficient | vshift | slow Na | max apparent pS/um2 | fraction of coefficient |
+|---|---:|---|---:|---:|
+| Na 114.477 | 0 | no | 59.573 at +5mV | .5204 |
+| Na 114.477 | 0 | yes | 59.530 | .5200 |
+| Na 114.477 | -10 | yes | 59.484 at +10mV | .5196 |
+| K 29.046 | 0 | - | 24.985 at +55mV | .8602 |
+| K 29.046 | -10 | - | 24.376 | .8392 |
+| Na 5.9 | 0 | no | 3.0703 | .5204 |
+| K 31.2 | 0 | - | 26.8381 | .8602 |
+
+Halving timestep changes listed peak conductance <.001pS/um2, apparent density independent of area in controls. The observed patch 5.9/31.2 cannot simply be used as gbar. In this idealized protocol, to yield those apparent peaks would require coefficients ~11.34/36.27 respectively, a conditional conversion only, not proposed biological parameters; matching Figure 5H protocol, filtering, access and cell variability is still needed, also Na 25C vs AP 34C. At current fitted coefficients the apparent Na is ~10x the measured patch mean and K ~80% of mean, not 19x/raw gbar discrepancy. No adjusted parameters adopted. Next obtain exact source density assay or determine protocol uncertainty, use local dendritic functional validation to constrain spatial distribution. Code and aggregate output patch-apparent-conductance.py/.json.
