@@ -1,0 +1,34 @@
+{
+  "source": "10.6084/m9.figshare.24793218.v1; author Fig2d Rmd fit replay in SciPy, aggregate trace rows not biological n",
+  "files": {
+    "t_Kv_long_inactivation_psd.csv": "b030c0f21c05274457937aae6b660c67",
+    "t_Kv_recovery_psd.csv": "01bccaad8e6166416256309a5477b247"
+  },
+  "trace_count": 20,
+  "timepoints": 145001,
+  "rows": 2900020,
+  "min_trace_count": 20,
+  "max_trace_count": 20,
+  "time_range_ms": [
+    0.02,
+    2900.02
+  ],
+  "recovery_anchor": 0.44239156978841154,
+  "inactivation": {
+    "slow_amplitude": 0.35010335008771004,
+    "fast_amplitude": 0.24175587689662104,
+    "tau_slow_ms": 1330.319645192098,
+    "tau_fast_ms": 120.10563186572547,
+    "residual": 0.408140773015669,
+    "rmse": 0.007828644593614213
+  },
+  "recovery": {
+    "slow_amplitude": 0.34542608400318997,
+    "fast_amplitude": 0.21330831723802032,
+    "tau_slow_ms": 1013.4853880367172,
+    "tau_fast_ms": 110.68471174847912,
+    "residual": 0.4412655987587897,
+    "rmse": 0.08969603966085338
+  },
+  "recovery_n": 20
+}
