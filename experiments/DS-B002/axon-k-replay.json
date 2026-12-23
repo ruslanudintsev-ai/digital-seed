@@ -1,0 +1,261 @@
+{
+  "protocol": "35C; existing aggregate somatic K model only, no fit. Mittermaier Fig2d holding -80, 3s +20, recovery delays 100/300/1000/3000 ms and 10-ms assumed test at +20 (not specified in paper). Raw and LJP corrected coordinates with consistent EK shift; original vshift=0 and cell-model -10. Normalized peak equals initial 10ms peak; axon whole-bleb vs somatic patch not direct interchangeability.",
+  "rows": [
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 100,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.3680887442839486,
+      "end_conditioning_ratio": 0.18631292229967078
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 100,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.5165945601543533,
+      "end_conditioning_ratio": 0.18328347399014636
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 100,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.47515442728479423,
+      "end_conditioning_ratio": 0.1817990975967126
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 100,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.5766843076889284,
+      "end_conditioning_ratio": 0.19450873156952858
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 300,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.56764432153091,
+      "end_conditioning_ratio": 0.18631292229967078
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 300,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.6679300826152857,
+      "end_conditioning_ratio": 0.18328347399014636
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 300,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.6527770665340941,
+      "end_conditioning_ratio": 0.1817990975967126
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 300,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.6813340382631107,
+      "end_conditioning_ratio": 0.19450873156952858
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 1000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.7478026820525396,
+      "end_conditioning_ratio": 0.18631292229967078
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 1000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.7514236020459343,
+      "end_conditioning_ratio": 0.18328347399014636
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 1000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.751026911214334,
+      "end_conditioning_ratio": 0.1817990975967126
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 1000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.7541026396292889,
+      "end_conditioning_ratio": 0.19450873156952858
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 3000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.8788525671032351,
+      "end_conditioning_ratio": 0.18631292229967078
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 3000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.8785162069130261,
+      "end_conditioning_ratio": 0.18328347399014636
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 3000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.8783425798184337,
+      "end_conditioning_ratio": 0.1817990975967126
+    },
+    {
+      "dt_ms": 0.1,
+      "delay_ms": 3000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.8798324058109538,
+      "end_conditioning_ratio": 0.19450873156952858
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 100,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.3680889228717898,
+      "end_conditioning_ratio": 0.18631285836429612
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 100,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.5166003944968424,
+      "end_conditioning_ratio": 0.18328335836730167
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 100,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.4751505079325895,
+      "end_conditioning_ratio": 0.18179748539644014
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 100,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.576686585580306,
+      "end_conditioning_ratio": 0.1945079337567538
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 300,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.5676584119861009,
+      "end_conditioning_ratio": 0.18631285836429612
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 300,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.6679365831182009,
+      "end_conditioning_ratio": 0.18328335836730167
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 300,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.6527728082351796,
+      "end_conditioning_ratio": 0.18179748539644014
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 300,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.6813320650873635,
+      "end_conditioning_ratio": 0.1945079337567538
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 1000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.747816470283529,
+      "end_conditioning_ratio": 0.18631285836429612
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 1000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.751433420204951,
+      "end_conditioning_ratio": 0.18328335836730167
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 1000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.7510301170452759,
+      "end_conditioning_ratio": 0.18179748539644014
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 1000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.7541026036732194,
+      "end_conditioning_ratio": 0.1945079337567538
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 3000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.8788525657045017,
+      "end_conditioning_ratio": 0.18631285836429612
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 3000,
+      "model_shift_mv": 0,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.8785207988692101,
+      "end_conditioning_ratio": 0.18328335836730167
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 3000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": 0,
+      "ratio": 0.8783352660502937,
+      "end_conditioning_ratio": 0.18179748539644014
+    },
+    {
+      "dt_ms": 0.05,
+      "delay_ms": 3000,
+      "model_shift_mv": -10,
+      "coordinate_offset_mv": -15.2,
+      "ratio": 0.8798306348257314,
+      "end_conditioning_ratio": 0.1945079337567538
+    }
+  ]
+}
