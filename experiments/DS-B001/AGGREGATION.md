@@ -342,3 +342,11 @@ Source apclamp_k.py (Dataverse v3 318542, SHA-1 verified) uses H_wide.csv, 125 k
 | MAE | -- | 45.86 pp | 17.08 pp |
 
 Halving dt .008 to .004 ms changes normalized peaks by at most .035 pp. The published inactivation mechanism improves this exploratory comparison, but neither model reproduces the observed decline adequately. Possible protocol, initialization and peak extraction differences remain; no parameter tuning. No change to DS core. Source: https://doi.org/10.1126/sciadv.ade3300 and https://doi.org/10.34894/L5J0SD. Reproduce: python -m digital_seed.wilbers_k_clamp DATA_DIR experiments/DS-B001/wilbers-k-clamp.json. Numerical test: test_wilbers_k_clamp.py.
+
+### Sensitivity of first-five K replay to protocol conventions
+
+24 combinations: two models, full archived prehistory vs author's 199-ms crop, voltage offset 0 vs hypothetical -10 mV, peak windows [-1,+2], [-1,+4], [-2,+7] ms. No fitting. Original script does not apply the offset; the -10 mV alternative is a sensitivity control, not a correction selected from data.
+
+Human gate model error ranges 17.05–19.00 pp; classical HH 45.82–51.13 pp. Predicted fifth/first current ratios range 93.87–97.11% and 127.92–133.20%, respectively; measured ratio 72.14%. Broader peak windows did not change these results. Keeping the prehistory changes the ratio by less than 0.03 pp. Thus these three tested conventions do not explain the discrepancy and the human model's relative improvement is robust to these limited choices. Remaining causes may include unseen waveform variants, clamp dynamics, incomplete channel model, or other assay differences; not identified. No change to channel parameters. Keep the negative result.
+
+Reproduce: python -m digital_seed.wilbers_k_sensitivity DATA_DIR experiments/DS-B001/wilbers-k-sensitivity.json.
