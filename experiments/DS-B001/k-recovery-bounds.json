@@ -1,0 +1,2165 @@
+{
+  "scope": "Mathematical bound under original ideal-voltage equations only. All gates bounded [0,1], no changes to parameters. Relaxed activation assumption separately labelled; actual experiment pulse widths and initial state unspecified.",
+  "rows": [
+    {
+      "voltage_mv": -90,
+      "delay_ms": 50,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.3330150423921746,
+        0.016797370423067948
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9808594571803367,
+        0.994284252063619
+      ],
+      "lower_ratio_any_initial": 0.24225938618050455,
+      "lower_ratio_relaxed_activation": 0.32571567975759547,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 50,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.3330150423921746,
+        0.016797370423067948
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9808594571803367,
+        0.994284252063619
+      ],
+      "lower_ratio_any_initial": 0.2708051932935958,
+      "lower_ratio_relaxed_activation": 0.32589998987169166,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 50,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.3330150423921746,
+        0.016797370423067948
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9808594571803367,
+        0.994284252063619
+      ],
+      "lower_ratio_any_initial": 0.2708051932935958,
+      "lower_ratio_relaxed_activation": 0.32589998987169166,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 150,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.6885241854364194,
+        0.04950230490356522
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9604260319322162,
+        0.9845927629268398
+      ],
+      "lower_ratio_any_initial": 0.3801837865073228,
+      "lower_ratio_relaxed_activation": 0.5111538603618173,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 150,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.6885241854364194,
+        0.04950230490356522
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9604260319322162,
+        0.9845927629268398
+      ],
+      "lower_ratio_any_initial": 0.41998496137461466,
+      "lower_ratio_relaxed_activation": 0.5054300953152607,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 150,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.6885241854364194,
+        0.04950230490356522
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9604260319322162,
+        0.9845927629268398
+      ],
+      "lower_ratio_any_initial": 0.41998496137461466,
+      "lower_ratio_relaxed_activation": 0.5054300953152607,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 300,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.8757351828135962,
+        0.09641328667914506
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9496657969414201,
+        0.9735529951544873
+      ],
+      "lower_ratio_any_initial": 0.46063267642358463,
+      "lower_ratio_relaxed_activation": 0.6193167071267939,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 300,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.8757351828135962,
+        0.09641328667914506
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9496657969414201,
+        0.9735529951544873
+      ],
+      "lower_ratio_any_initial": 0.5076806249432488,
+      "lower_ratio_relaxed_activation": 0.6109672732445772,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 300,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.8757351828135962,
+        0.09641328667914506
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9496657969414201,
+        0.9735529951544873
+      ],
+      "lower_ratio_any_initial": 0.5076806249432488,
+      "lower_ratio_relaxed_activation": 0.6109672732445772,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 1000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.9454871043210662,
+        0.28486790318471034
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.945656699842451,
+        0.9515375568425639
+      ],
+      "lower_ratio_any_initial": 0.5356301912013678,
+      "lower_ratio_relaxed_activation": 0.7201502264843268,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 1000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.9454871043210662,
+        0.28486790318471034
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.945656699842451,
+        0.9515375568425639
+      ],
+      "lower_ratio_any_initial": 0.5921655158247938,
+      "lower_ratio_relaxed_activation": 0.7126404529489105,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 1000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.9454871043210662,
+        0.28486790318471034
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.945656699842451,
+        0.9515375568425639
+      ],
+      "lower_ratio_any_initial": 0.5921655158247938,
+      "lower_ratio_relaxed_activation": 0.7126404529489105,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 3000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818941922,
+        0.6230126166208854
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818990702,
+        0.9457166527505286
+      ],
+      "lower_ratio_any_initial": 0.6247327892743758,
+      "lower_ratio_relaxed_activation": 0.8399479101038734,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 3000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818941922,
+        0.6230126166208854
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818990702,
+        0.9457166527505286
+      ],
+      "lower_ratio_any_initial": 0.6949250081403961,
+      "lower_ratio_relaxed_activation": 0.836306166658349,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 3000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818941922,
+        0.6230126166208854
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818990702,
+        0.9457166527505286
+      ],
+      "lower_ratio_any_initial": 0.6949250081403961,
+      "lower_ratio_relaxed_activation": 0.836306166658349,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.8822365429542686
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474847805539
+      ],
+      "lower_ratio_any_initial": 0.6929946974762949,
+      "lower_ratio_relaxed_activation": 0.931725463832885,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.8822365429542686
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474847805539
+      ],
+      "lower_ratio_any_initial": 0.7738306121316239,
+      "lower_ratio_relaxed_activation": 0.9312649642678222,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.8822365429542686
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474847805539
+      ],
+      "lower_ratio_any_initial": 0.7738306121316239,
+      "lower_ratio_relaxed_activation": 0.9312649642678222,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 15000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9412758920924871
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474818988053
+      ],
+      "lower_ratio_any_initial": 0.7085416367117264,
+      "lower_ratio_relaxed_activation": 0.9526281911164652,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 15000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9412758920924871
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474818988053
+      ],
+      "lower_ratio_any_initial": 0.7918193765129078,
+      "lower_ratio_relaxed_activation": 0.9529135082206287,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 15000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9412758920924871
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474818988053
+      ],
+      "lower_ratio_any_initial": 0.7918193765129078,
+      "lower_ratio_relaxed_activation": 0.9529135082206287,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 30000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456272726794073
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474818988051
+      ],
+      "lower_ratio_any_initial": 0.7096874936793686,
+      "lower_ratio_relaxed_activation": 0.9541687860424445,
+      "equilibrium_ratio_relaxed_activation": 0.9541759410637625
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 30000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456272726794073
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474818988051
+      ],
+      "lower_ratio_any_initial": 0.7931452034614426,
+      "lower_ratio_relaxed_activation": 0.9545090721160029,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -90,
+      "delay_ms": 30000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456272726794073
+      ],
+      "best_state": [
+        0.023455095002512413,
+        0.9456474818988051,
+        0.9456474818988051
+      ],
+      "lower_ratio_any_initial": 0.7931452034614426,
+      "lower_ratio_relaxed_activation": 0.9545090721160029,
+      "equilibrium_ratio_relaxed_activation": 0.9545164824310007
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 50,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.2549406534432934,
+        0.016383152932200162
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9785307250384511,
+        0.9918319734913795
+      ],
+      "lower_ratio_any_initial": 0.2140215433419735,
+      "lower_ratio_relaxed_activation": 0.28738733191737914,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 50,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.2549406534432934,
+        0.016383152932200162
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9785307250384511,
+        0.9918319734913795
+      ],
+      "lower_ratio_any_initial": 0.240248559871222,
+      "lower_ratio_relaxed_activation": 0.2890913469107186,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 50,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.2549406534432934,
+        0.016383152932200162
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9785307250384511,
+        0.9918319734913795
+      ],
+      "lower_ratio_any_initial": 0.240248559871222,
+      "lower_ratio_relaxed_activation": 0.2890913469107186,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 150,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.5728956671831995,
+        0.04828159475591198
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9517548322054019,
+        0.9779824578972156
+      ],
+      "lower_ratio_any_initial": 0.3382303164541061,
+      "lower_ratio_relaxed_activation": 0.4541744102087927,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 150,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.5728956671831995,
+        0.04828159475591198
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9517548322054019,
+        0.9779824578972156
+      ],
+      "lower_ratio_any_initial": 0.3743297376451511,
+      "lower_ratio_relaxed_activation": 0.450431370338196,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 150,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.5728956671831995,
+        0.04828159475591198
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9517548322054019,
+        0.9779824578972156
+      ],
+      "lower_ratio_any_initial": 0.3743297376451511,
+      "lower_ratio_relaxed_activation": 0.450431370338196,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 300,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.789942441297064,
+        0.09403576753842802
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9334767082183845,
+        0.9622061995986938
+      ],
+      "lower_ratio_any_initial": 0.4293418623360689,
+      "lower_ratio_relaxed_activation": 0.5765186549470276,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 300,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.789942441297064,
+        0.09403576753842802
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9334767082183845,
+        0.9622061995986938
+      ],
+      "lower_ratio_any_initial": 0.47336388003505775,
+      "lower_ratio_relaxed_activation": 0.5695992589157267,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 300,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.789942441297064,
+        0.09403576753842802
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9334767082183845,
+        0.9622061995986938
+      ],
+      "lower_ratio_any_initial": 0.47336388003505775,
+      "lower_ratio_relaxed_activation": 0.5695992589157267,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 1000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.9209001034879402,
+        0.2778431567444041
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9224483923341823,
+        0.93074528044477
+      ],
+      "lower_ratio_any_initial": 0.5254997024032252,
+      "lower_ratio_relaxed_activation": 0.7056390447373319,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 1000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.9209001034879402,
+        0.2778431567444041
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9224483923341823,
+        0.93074528044477
+      ],
+      "lower_ratio_any_initial": 0.5804829598713759,
+      "lower_ratio_relaxed_activation": 0.6984957612977475,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 1000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.9209001034879402,
+        0.2778431567444041
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9224483923341823,
+        0.93074528044477
+      ],
+      "lower_ratio_any_initial": 0.5804829598713759,
+      "lower_ratio_relaxed_activation": 0.6984957612977475,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 3000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281304268837,
+        0.6076493355634343
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281341384391,
+        0.9224269816924311
+      ],
+      "lower_ratio_any_initial": 0.6129778876934308,
+      "lower_ratio_relaxed_activation": 0.8231044263945243,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 3000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281304268837,
+        0.6076493355634343
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281341384391,
+        0.9224269816924311
+      ],
+      "lower_ratio_any_initial": 0.6812175271262713,
+      "lower_ratio_relaxed_activation": 0.8197097729188608,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 3000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281304268837,
+        0.6076493355634343
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281341384391,
+        0.9224269816924311
+      ],
+      "lower_ratio_any_initial": 0.6812175271262713,
+      "lower_ratio_relaxed_activation": 0.8197097729188608,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.8604808872789865
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281379682869
+      ],
+      "lower_ratio_any_initial": 0.6796405328803888,
+      "lower_ratio_relaxed_activation": 0.9126187782662107,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.8604808872789865
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281379682869
+      ],
+      "lower_ratio_any_initial": 0.7581844373420132,
+      "lower_ratio_relaxed_activation": 0.9123241376157892,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.8604808872789865
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281379682869
+      ],
+      "lower_ratio_any_initial": 0.7581844373420132,
+      "lower_ratio_relaxed_activation": 0.9123241376157892,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 15000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9180643459744415
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281338501559
+      ],
+      "lower_ratio_any_initial": 0.6948232328947436,
+      "lower_ratio_relaxed_activation": 0.9330060513429937,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 15000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9180643459744415
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281338501559
+      ],
+      "lower_ratio_any_initial": 0.7757317485254334,
+      "lower_ratio_relaxed_activation": 0.9334388357742113,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 15000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9180643459744415
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281338501559
+      ],
+      "lower_ratio_any_initial": 0.7757317485254334,
+      "lower_ratio_relaxed_activation": 0.9334388357742113,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 30000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.922308422983294
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281338501557
+      ],
+      "lower_ratio_any_initial": 0.695942244317868,
+      "lower_ratio_relaxed_activation": 0.9345086557175588,
+      "equilibrium_ratio_relaxed_activation": 0.9345156342984635
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 30000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.922308422983294
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281338501557
+      ],
+      "lower_ratio_any_initial": 0.7770250390232236,
+      "lower_ratio_relaxed_activation": 0.9349950536019204,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -85,
+      "delay_ms": 30000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.922308422983294
+      ],
+      "best_state": [
+        0.030221613633090318,
+        0.9223281338501557,
+        0.9223281338501557
+      ],
+      "lower_ratio_any_initial": 0.7770250390232236,
+      "lower_ratio_relaxed_activation": 0.9349950536019204,
+      "equilibrium_ratio_relaxed_activation": 0.9350022811810491
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 50,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.17221952600296164,
+        0.01581186110728139
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9787505077238499,
+        0.9884497727595645
+      ],
+      "lower_ratio_any_initial": 0.18404018023034643,
+      "lower_ratio_relaxed_activation": 0.24673091965961544,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 50,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.17221952600296164,
+        0.01581186110728139
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9787505077238499,
+        0.9884497727595645
+      ],
+      "lower_ratio_any_initial": 0.20794868323734034,
+      "lower_ratio_relaxed_activation": 0.25018583800277827,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 50,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.17221952600296164,
+        0.01581186110728139
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9787505077238499,
+        0.9884497727595645
+      ],
+      "lower_ratio_any_initial": 0.20794868323734034,
+      "lower_ratio_relaxed_activation": 0.25018583800277827,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 150,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.42314737194944646,
+        0.04659798229790457
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9477895043576048,
+        0.968865476343077
+      ],
+      "lower_ratio_any_initial": 0.2837049021577784,
+      "lower_ratio_relaxed_activation": 0.3803450492915121,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 150,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.42314737194944646,
+        0.04659798229790457
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9477895043576048,
+        0.968865476343077
+      ],
+      "lower_ratio_any_initial": 0.3152102850603535,
+      "lower_ratio_relaxed_activation": 0.3792337036580881,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 150,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.42314737194944646,
+        0.04659798229790457
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9477895043576048,
+        0.968865476343077
+      ],
+      "lower_ratio_any_initial": 0.3152102850603535,
+      "lower_ratio_relaxed_activation": 0.3792337036580881,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 300,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.6451483114919122,
+        0.09075667556712164
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9203976785896917,
+        0.9465566153030913
+      ],
+      "lower_ratio_any_initial": 0.37634910423200907,
+      "lower_ratio_relaxed_activation": 0.5045472161786378,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 300,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.6451483114919122,
+        0.09075667556712164
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9203976785896917,
+        0.9465566153030913
+      ],
+      "lower_ratio_any_initial": 0.4156401346610697,
+      "lower_ratio_relaxed_activation": 0.5000621969752144,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 300,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.6451483114919122,
+        0.09075667556712164
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.9203976785896917,
+        0.9465566153030913
+      ],
+      "lower_ratio_any_initial": 0.4156401346610697,
+      "lower_ratio_relaxed_activation": 0.5000621969752144,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 1000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.8780907798978412,
+        0.2681545745334841
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8916558204620946,
+        0.902068419159594
+      ],
+      "lower_ratio_any_initial": 0.5081716211249256,
+      "lower_ratio_relaxed_activation": 0.6812732484185884,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 1000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.8780907798978412,
+        0.2681545745334841
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8916558204620946,
+        0.902068419159594
+      ],
+      "lower_ratio_any_initial": 0.5608644325949395,
+      "lower_ratio_relaxed_activation": 0.6747834893215667,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 1000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.8780907798978412,
+        0.2681545745334841
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8916558204620946,
+        0.902068419159594
+      ],
+      "lower_ratio_any_initial": 0.5608644325949395,
+      "lower_ratio_relaxed_activation": 0.6747834893215667,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 3000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901636947164885,
+        0.5864601847777877
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901661908240183,
+        0.8903056952333254
+      ],
+      "lower_ratio_any_initial": 0.596636666341353,
+      "lower_ratio_relaxed_activation": 0.799872686523135,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 3000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901636947164885,
+        0.5864601847777877
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901661908240183,
+        0.8903056952333254
+      ],
+      "lower_ratio_any_initial": 0.6622967668993575,
+      "lower_ratio_relaxed_activation": 0.7968180853741179,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 3000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901636947164885,
+        0.5864601847777877
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901661908240183,
+        0.8903056952333254
+      ],
+      "lower_ratio_any_initial": 0.6622967668993575,
+      "lower_ratio_relaxed_activation": 0.7968180853741179,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663284,
+        0.8304753261738876
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663367,
+        0.8901659224896951
+      ],
+      "lower_ratio_any_initial": 0.6610792143389976,
+      "lower_ratio_relaxed_activation": 0.8862666963136451,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663284,
+        0.8304753261738876
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663367,
+        0.8901659224896951
+      ],
+      "lower_ratio_any_initial": 0.7365896203054124,
+      "lower_ratio_relaxed_activation": 0.8862008095041731,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663284,
+        0.8304753261738876
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663367,
+        0.8901659224896951
+      ],
+      "lower_ratio_any_initial": 0.7365896203054124,
+      "lower_ratio_relaxed_activation": 0.8862008095041731,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 15000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8860508100100831
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901659166663362
+      ],
+      "lower_ratio_any_initial": 0.6757560934803181,
+      "lower_ratio_relaxed_activation": 0.9059430511386546,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 15000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8860508100100831
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901659166663362
+      ],
+      "lower_ratio_any_initial": 0.7535276868680822,
+      "lower_ratio_relaxed_activation": 0.9065792235972875,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 15000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8860508100100831
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901659166663362
+      ],
+      "lower_ratio_any_initial": 0.7535276868680822,
+      "lower_ratio_relaxed_activation": 0.9065792235972875,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 30000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901468931309754
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901659166663358
+      ],
+      "lower_ratio_any_initial": 0.6768378243581873,
+      "lower_ratio_relaxed_activation": 0.9073932586639181,
+      "equilibrium_ratio_relaxed_activation": 0.9073999938969007
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 30000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901468931309754
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901659166663358
+      ],
+      "lower_ratio_any_initial": 0.7547760741741179,
+      "lower_ratio_relaxed_activation": 0.9080811750376632,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -80,
+      "delay_ms": 30000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901468931309754
+      ],
+      "best_state": [
+        0.038862509113064846,
+        0.8901659166663358,
+        0.8901659166663358
+      ],
+      "lower_ratio_any_initial": 0.7547760741741179,
+      "lower_ratio_relaxed_activation": 0.9080811750376632,
+      "equilibrium_ratio_relaxed_activation": 0.9080881505861305
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 50,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.10667191769795781,
+        0.015043277906998553
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9807156877277005,
+        0.9838995542038776
+      ],
+      "lower_ratio_any_initial": 0.16025383817730077,
+      "lower_ratio_relaxed_activation": 0.2144032378274037,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 50,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.10667191769795781,
+        0.015043277906998553
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9807156877277005,
+        0.9838995542038776
+      ],
+      "lower_ratio_any_initial": 0.18242761558570478,
+      "lower_ratio_relaxed_activation": 0.21943758224216542,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 50,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.10667191769795781,
+        0.015043277906998553
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9807156877277005,
+        0.9838995542038776
+      ],
+      "lower_ratio_any_initial": 0.18242761558570478,
+      "lower_ratio_relaxed_activation": 0.21943758224216542,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 150,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.28140012227649436,
+        0.04433294682116651
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9491280559255655,
+        0.9566000131346788
+      ],
+      "lower_ratio_any_initial": 0.23187325444944487,
+      "lower_ratio_relaxed_activation": 0.31022268848584894,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 150,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.28140012227649436,
+        0.04433294682116651
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9491280559255655,
+        0.9566000131346788
+      ],
+      "lower_ratio_any_initial": 0.25917397179837526,
+      "lower_ratio_relaxed_activation": 0.31175384038726217,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 150,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.28140012227649436,
+        0.04433294682116651
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9491280559255655,
+        0.9566000131346788
+      ],
+      "lower_ratio_any_initial": 0.25917397179837526,
+      "lower_ratio_relaxed_activation": 0.31175384038726217,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 300,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.4692988444527738,
+        0.08634517361418015
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9151594378280322,
+        0.925502563667185
+      ],
+      "lower_ratio_any_initial": 0.3116736636009314,
+      "lower_ratio_relaxed_activation": 0.41698747051310253,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 300,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.4692988444527738,
+        0.08634517361418015
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9151594378280322,
+        0.925502563667185
+      ],
+      "lower_ratio_any_initial": 0.3454460497673888,
+      "lower_ratio_relaxed_activation": 0.41552834921777393,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 300,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.4692988444527738,
+        0.08634517361418015
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.9151594378280322,
+        0.925502563667185
+      ],
+      "lower_ratio_any_initial": 0.3454460497673888,
+      "lower_ratio_relaxed_activation": 0.41552834921777393,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 1000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.7895519122019914,
+        0.25512011264015755
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8572635989051322,
+        0.8634882174846221
+      ],
+      "lower_ratio_any_initial": 0.47339880467114165,
+      "lower_ratio_relaxed_activation": 0.6333591610630901,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 1000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.7895519122019914,
+        0.25512011264015755
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8572635989051322,
+        0.8634882174846221
+      ],
+      "lower_ratio_any_initial": 0.5223079213647123,
+      "lower_ratio_relaxed_activation": 0.628271038253842,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 1000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.7895519122019914,
+        0.25512011264015755
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8572635989051322,
+        0.8634882174846221
+      ],
+      "lower_ratio_any_initial": 0.5223079213647123,
+      "lower_ratio_relaxed_activation": 0.628271038253842,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 3000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.846633798779234,
+        0.5579535186366706
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8469442482306238,
+        0.8470915618130669
+      ],
+      "lower_ratio_any_initial": 0.5744026762777623,
+      "lower_ratio_relaxed_activation": 0.7684920062533792,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 3000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.846633798779234,
+        0.5579535186366706
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8469442482306238,
+        0.8470915618130669
+      ],
+      "lower_ratio_any_initial": 0.6367236459704704,
+      "lower_ratio_relaxed_activation": 0.7658988305009957,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 3000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.846633798779234,
+        0.5579535186366706
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8469442482306238,
+        0.8470915618130669
+      ],
+      "lower_ratio_any_initial": 0.6367236459704704,
+      "lower_ratio_relaxed_activation": 0.7658988305009957,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967161045877,
+        0.7901075680955716
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.846896717634818,
+        0.8468967255180097
+      ],
+      "lower_ratio_any_initial": 0.6359336242130085,
+      "lower_ratio_relaxed_activation": 0.8508141185594221,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967161045877,
+        0.7901075680955716
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.846896717634818,
+        0.8468967255180097
+      ],
+      "lower_ratio_any_initial": 0.7075183399025025,
+      "lower_ratio_relaxed_activation": 0.8510559840500473,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967161045877,
+        0.7901075680955716
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.846896717634818,
+        0.8468967255180097
+      ],
+      "lower_ratio_any_initial": 0.7075183399025025,
+      "lower_ratio_relaxed_activation": 0.8510559840500473,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 15000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.842981637915145
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468967174005353
+      ],
+      "lower_ratio_any_initial": 0.6499256709944978,
+      "lower_ratio_relaxed_activation": 0.8695340454448223,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 15000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.842981637915145
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468967174005353
+      ],
+      "lower_ratio_any_initial": 0.7236362770021052,
+      "lower_ratio_relaxed_activation": 0.8704438444708096,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 15000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.842981637915145
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468967174005353
+      ],
+      "lower_ratio_any_initial": 0.7236362770021052,
+      "lower_ratio_relaxed_activation": 0.8704438444708096,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 30000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468786185614886
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468967174005347
+      ],
+      "lower_ratio_any_initial": 0.6509569275981645,
+      "lower_ratio_relaxed_activation": 0.8709137612592567,
+      "equilibrium_ratio_relaxed_activation": 0.8709201691059258
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 30000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468786185614886
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468967174005347
+      ],
+      "lower_ratio_any_initial": 0.7248242182212428,
+      "lower_ratio_relaxed_activation": 0.8718727890312942,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -75,
+      "delay_ms": 30000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468786185614886
+      ],
+      "best_state": [
+        0.049847000820359894,
+        0.8468967174005347,
+        0.8468967174005347
+      ],
+      "lower_ratio_any_initial": 0.7248242182212428,
+      "lower_ratio_relaxed_activation": 0.8718727890312942,
+      "equilibrium_ratio_relaxed_activation": 0.8718794255121887
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 50,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.11201825469184556,
+        0.014043139745117283
+      ],
+      "best_state": [
+        0.0637303914757349,
+        0.9703290986813197,
+        0.9779784682098464
+      ],
+      "lower_ratio_any_initial": 0.1623620026999329,
+      "lower_ratio_relaxed_activation": 0.21666372759309502,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 50,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.11201825469184556,
+        0.014043139745117283
+      ],
+      "best_state": [
+        0.0637303914757349,
+        0.9703290986813197,
+        0.9779784682098464
+      ],
+      "lower_ratio_any_initial": 0.18419800700998634,
+      "lower_ratio_relaxed_activation": 0.22150843588435593,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 50,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.11201825469184556,
+        0.014043139745117283
+      ],
+      "best_state": [
+        0.0637303914757349,
+        0.9703290986813197,
+        0.9779784682098464
+      ],
+      "lower_ratio_any_initial": 0.18419800700998634,
+      "lower_ratio_relaxed_activation": 0.22150843588435593,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 150,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.2906883061544783,
+        0.04138551261044354
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.9230037633586544,
+        0.9406392715736417
+      ],
+      "lower_ratio_any_initial": 0.23509448191326596,
+      "lower_ratio_relaxed_activation": 0.3137214738723884,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 150,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.2906883061544783,
+        0.04138551261044354
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.9230037633586544,
+        0.9406392715736417
+      ],
+      "lower_ratio_any_initial": 0.2619597202298598,
+      "lower_ratio_relaxed_activation": 0.315021258018681,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 150,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.2906883061544783,
+        0.04138551261044354
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.9230037633586544,
+        0.9406392715736417
+      ],
+      "lower_ratio_any_initial": 0.2619597202298598,
+      "lower_ratio_relaxed_activation": 0.315021258018681,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 300,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.4744950153644548,
+        0.08060459607784232
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.8743178527837812,
+        0.8981054510376885
+      ],
+      "lower_ratio_any_initial": 0.312860473068451,
+      "lower_ratio_relaxed_activation": 0.41749618250784065,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 300,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.4744950153644548,
+        0.08060459607784232
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.8743178527837812,
+        0.8981054510376885
+      ],
+      "lower_ratio_any_initial": 0.345839101083062,
+      "lower_ratio_relaxed_activation": 0.4158909186482539,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 300,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.4744950153644548,
+        0.08060459607784232
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.8743178527837812,
+        0.8981054510376885
+      ],
+      "lower_ratio_any_initial": 0.345839101083062,
+      "lower_ratio_relaxed_activation": 0.4158909186482539,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 1000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.753365775003664,
+        0.23815869225742592
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.8004517957497509,
+        0.8132847626419791
+      ],
+      "lower_ratio_any_initial": 0.45686099131778274,
+      "lower_ratio_relaxed_activation": 0.6096574550988113,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 1000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.753365775003664,
+        0.23815869225742592
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.8004517957497509,
+        0.8132847626419791
+      ],
+      "lower_ratio_any_initial": 0.5031205115888173,
+      "lower_ratio_relaxed_activation": 0.605030637369132,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 1000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.753365775003664,
+        0.23815869225742592
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.8004517957497509,
+        0.8132847626419791
+      ],
+      "lower_ratio_any_initial": 0.5031205115888173,
+      "lower_ratio_relaxed_activation": 0.605030637369132,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 3000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.7905090537645312,
+        0.5208585045051535
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.7906134478679913,
+        0.7908580870892862
+      ],
+      "lower_ratio_any_initial": 0.545477205386724,
+      "lower_ratio_relaxed_activation": 0.7279112272011949,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 3000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.7905090537645312,
+        0.5208585045051535
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.7906134478679913,
+        0.7908580870892862
+      ],
+      "lower_ratio_any_initial": 0.6036264778717375,
+      "lower_ratio_relaxed_activation": 0.7258946996343034,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 3000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.7905090537645312,
+        0.5208585045051535
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.7906134478679913,
+        0.7908580870892862
+      ],
+      "lower_ratio_any_initial": 0.6036264778717375,
+      "lower_ratio_relaxed_activation": 0.7258946996343034,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.7905915867862245,
+        0.7375780106594271
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.7905915868851636,
+        0.7905915979671955
+      ],
+      "lower_ratio_any_initial": 0.6030060932995849,
+      "lower_ratio_relaxed_activation": 0.8046805641902302,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.7905915867862245,
+        0.7375780106594271
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.7905915868851636,
+        0.7905915979671955
+      ],
+      "lower_ratio_any_initial": 0.6696663187261498,
+      "lower_ratio_relaxed_activation": 0.8053113127191539,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 7538.671875,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.7905915867862245,
+        0.7375780106594271
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.7905915868851636,
+        0.7905915979671955
+      ],
+      "lower_ratio_any_initial": 0.6696663187261498,
+      "lower_ratio_relaxed_activation": 0.8053113127191539,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 15000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.7869367977508974
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.7905915868644456
+      ],
+      "lower_ratio_any_initial": 0.6161016529240445,
+      "lower_ratio_relaxed_activation": 0.8221559138161942,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 15000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.7869367977508974
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.7905915868644456
+      ],
+      "lower_ratio_any_initial": 0.6847164406481439,
+      "lower_ratio_relaxed_activation": 0.8234099285561267,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 15000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.7869367977508974
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.7905915868644456
+      ],
+      "lower_ratio_any_initial": 0.6847164406481439,
+      "lower_ratio_relaxed_activation": 0.8234099285561267,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 30000,
+      "test_width_ms": 2,
+      "worst_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.790574691309665
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.790591586864445
+      ],
+      "lower_ratio_any_initial": 0.6170668357153825,
+      "lower_ratio_relaxed_activation": 0.8234439005243065,
+      "equilibrium_ratio_relaxed_activation": 0.8234498823513257
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 30000,
+      "test_width_ms": 5,
+      "worst_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.790574691309665
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.790591586864445
+      ],
+      "lower_ratio_any_initial": 0.6858256806581543,
+      "lower_ratio_relaxed_activation": 0.8247438518901855,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    },
+    {
+      "voltage_mv": -70,
+      "delay_ms": 30000,
+      "test_width_ms": 10,
+      "worst_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.790574691309665
+      ],
+      "best_state": [
+        0.06373039147573482,
+        0.790591586864445,
+        0.790591586864445
+      ],
+      "lower_ratio_any_initial": 0.6858256806581543,
+      "lower_ratio_relaxed_activation": 0.8247438518901855,
+      "equilibrium_ratio_relaxed_activation": 0.824750047061759
+    }
+  ]
+}

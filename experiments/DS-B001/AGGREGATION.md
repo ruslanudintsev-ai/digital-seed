@@ -548,3 +548,18 @@ Independent primary sources screened:
 - Kv2.1 structural/functional study https://doi.org/10.1038/s41586-023-06582-8 identifies a conformational coupling mechanism controlling inactivation, with frog oocyte electrophysiology at 22 C and rat channel structural construct. Do not import time constants into human L2/3 cells without matched evidence.
 
 Conclusion: separate open/closed/inactivated states and isoform composition are biologically plausible future hypotheses, but no independent same-preparation quantitative evidence found in this search that identifies the extra slow component needed here. Do not add invented slow gates to fit percentages. First resolve original protocol, compare recovery at different voltages / longer intervals when data are available, and seek independent human subtype-specific recordings. Reproduce python -m digital_seed.k_plateau_audit DATA_DIR experiments/DS-B001/k-plateau-audit.json.
+
+### Conditional mathematical recovery bound, not proof of new channel states
+
+For the original independent ideal-voltage K equations, all gates lie in [0,1]. At a fixed recovery voltage, each state evolves monotonically toward its equilibrium; rate-factor=1 means the fast rate does not depend on slow state. For h2 the recovery/inactivation rates differ on opposite sides of the same equilibrium, preserving ordering. Thus initializing all three gates to zero bounds the minimum recovered test current; all gates at one bound the maximum reference current. A tighter bound assumes the reference pulse starts with activation equilibrated at the recovery voltage, but permits fully available h1/h2. At fixed +40 mV test, positive weighted gate products preserve the ordering. 120 combinations of recovery voltage, delay and test width, no parameter fit; sampled peak bounds use identical sample grids.
+
+At 7538.67 ms and 5-ms test:
+| Recovery voltage | Lower ratio, arbitrary initial/reference gates | Lower ratio, reference activation equilibrated | Equilibrium ratio, reference activation equilibrated |
+|---:|---:|---:|---:|
+| -90 | 77.38% | 93.13% | 95.45% |
+| -85 | 75.82% | 91.23% | 93.50% |
+| -80 | 73.66% | 88.62% | 90.81% |
+| -75 | 70.75% | 85.11% | 87.19% |
+| -70 | 66.97% | 80.53% | 82.48% |
+
+Observed human mean 80.03% is below the conditional -80 mV bound, not the unconditional bound. Consequently the data do not establish that this model class cannot explain the measurement; the initial reference pulse activation and precise voltage convention are decisive. A 10-mV shift changes the conditional lower bound by more than 8 pp. This strengthens the need for matched protocol and voltage reference rather than gratuitous additional states. Two focused tests, including 300 random initial/reference combinations, pass. Reproduce python -m digital_seed.k_recovery_bounds experiments/DS-B001/k-recovery-bounds.json.
