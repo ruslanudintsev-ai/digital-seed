@@ -513,3 +513,19 @@ Verified archived H_wide.csv contains 240 identifiable peaks at approximately 40
 | 200 | 42.75% | 67.48% |
 
 Across all 200 pulses, descriptive absolute error 24.18 pp. K adaptation deficit persists across five seconds, not only the first five APs. This comparison extends the archive's five-AP simulation, not the exact independent recovery experiment (its 200-AP conditioning voltage command and actual test pulses still need identification; the AP-clamp dataset is a distinct experiment). The discrepancy is compatible with omitted channel dynamics or assay normalization, not evidence of an upstream paper error. No fit or holdout access. Native script and JSON record individual peak currents and timestamps. Reproduce native-k-train.py DATA_DIR in compiled original MOD directory.
+
+### Full 200-AP native Na-current replay and waveform provenance
+
+Same H_wide.csv command with -10 mV liquid-junction correction as archived apclamp_na.py, original Na MOD, 34 C, ENa=141 mV. Full/cropped history and dt=.008/.004 ms; four finite trajectories, 800 peak measurements, max time-step change .0796 pp. The Na_data_fig2.xlsx workbook distinguishes Hwide, Hnarrow, Mwide, Mnarrow waveforms. For an explicitly H_wide command, use the Hwide experimental columns (16 human recordings at each AP). The archived amps_na.csv used by the five-AP plotting script instead matches Hnarrow means exactly at checked APs 2/5/20/200, and plots_fig2.py uses Hnarrow for main Fig. 2. This is an observed command-label/comparison distinction, not a proven reporting error: clarify provenance before drawing conclusions.
+
+| AP | Human Hwide | Native full history dt=.004ms |
+|---:|---:|---:|
+| 1 | 100% | 100% |
+| 2 | 69.45% | 68.67% |
+| 5 | 77.04% | 79.41% |
+| 20 | 80.49% | 84.19% |
+| 50 | 77.16% | 85.74% |
+| 100 | 76.04% | 87.19% |
+| 200 | 73.27% | 89.33% |
+
+Mean absolute error across all 200 APs relative to Hwide is 11.65 pp; relative to Hnarrow (not matched by filename) 9.43 pp. Long-train mismatch is appreciable even when the first five are close. Native Na recovers faster/more fully under this waveform than human measurements show. This is separate from the high-frequency current-clamp discrepancy: active cell not imposed waveform, and the rates depend on actual membrane trajectory. Do not tune based on these exploratory comparisons. Reproduce native-na-train.py DATA_DIR from compiled original MOD directory; raw native-na-train.json. Sources: Wilbers et al. 2023 DOI 10.1126/sciadv.ade3300; Dataverse 10.34894/L5J0SD, verified H_wide and workbook.
