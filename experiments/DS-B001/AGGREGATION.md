@@ -497,3 +497,19 @@ Reimplemented the short archived K_recovery_ss voltage-command procedure (source
 | 7538.67 ms | 80.03% | 89.11% |
 
 These denominators are not equivalent: the biological experiment used repeated AP conditioning, the archived fit used one long square pulse. Even when both curves are normalized to their final delay, mean absolute shape difference is 5.784 pp. Thus this confirms native implementation / independently integrated equations agree, not that biological recovery is reproduced. No parameter changes. The next useful comparison is native replay of the measured 200-AP voltage waveform, separating conditioning history from channel kinetics, before modifying the model. Reproduce native-k-recovery.py K-REFERENCE.json from compiled source MOD directory; full results native-k-recovery.json.
+
+### Full 200-AP native K-current replay
+
+Verified archived H_wide.csv contains 240 identifiable peaks at approximately 40 Hz (first 202.216 ms); replayed first 200 to compare published K_data_fig2.xlsx experimental human AP current ratios (14 recordings). Original K MOD, EK=-101mV, 34 C, no voltage offset, 0 or 199 ms initial time, dt=.008/.004 ms. All four traces finite; 800 current peaks. With full preceding history, peak-ratio numerical refinement differs at most .01992 pp, and changing cropped/full history at most .026 pp. No normalization to second-AP maximum.
+
+| AP | Human mean | Model full history, dt=.004ms |
+|---:|---:|---:|
+| 1 | 100% | 100% |
+| 2 | 86.74% | 105.80% |
+| 5 | 72.14% | 93.89% |
+| 20 | 57.90% | 79.47% |
+| 50 | 50.92% | 73.65% |
+| 100 | 45.71% | 70.18% |
+| 200 | 42.75% | 67.48% |
+
+Across all 200 pulses, descriptive absolute error 24.18 pp. K adaptation deficit persists across five seconds, not only the first five APs. This comparison extends the archive's five-AP simulation, not the exact independent recovery experiment (its 200-AP conditioning voltage command and actual test pulses still need identification; the AP-clamp dataset is a distinct experiment). The discrepancy is compatible with omitted channel dynamics or assay normalization, not evidence of an upstream paper error. No fit or holdout access. Native script and JSON record individual peak currents and timestamps. Reproduce native-k-train.py DATA_DIR in compiled original MOD directory.
