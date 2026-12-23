@@ -358,3 +358,17 @@ Installed NEURON 8.2.7 (34cf696c4+, 2025-05-21) and NumPy 1.26.4 in a separate W
 Used the exact archived Hwide first-five crop, 34 C, single compartment with diam=10 um, Ra=200, cm=1, VClamp and Vector.play; K raw voltage EK=-101mV, Na -10mV shift ENa=141mV. Measured maxima in [-1,+2]ms windows around detected membrane APs. All currents finite. Refined dt .008 to .004ms. Native potassium AP5/AP1 = 93.9052%, independent ideal voltage calculation = 93.9046%; max difference over 5 APs is 0.0011 pp. For Na, native AP5/AP1=79.4011% vs independent 79.4314% (the independent Na uses a wider peak window). Voltage clamp deviates from command by at most 0.36mV. Exact original signal waveform variant still uncertain and the published model does not match the measured K AP5/AP1=72.1422%. Consequently numerical replay of the archived model is independently supported, but biological agreement is not established. No tuning or core changes.
 
 See native-ap-replay.py and native-ap-replay.json. Reproduce in a fresh environment with python 3.12, pip install neuron==8.2.7 numpy==1.26.4; place only the two verified MOD files (renamed k_human.mod and na_human.mod) into a clean directory and run nrnivmodl there. From that directory run python PATH_TO/native-ap-replay.py DATA_DIR. See https://pypi.org/project/neuron/8.2.7/ for the official wheel.
+
+### Interpretation against the published Fig. 5C
+
+The apparent K mismatch is not a newly established error in the publication: the authors explicitly acknowledge poorer agreement of their K model with the measurements (Results, Fig. 5C, https://doi.org/10.1126/sciadv.ade3300). Their plotted lines normalize simulated peaks by the maximum among the five APs, but the experimental amp_h_n values normalize by AP1. The simulation peak is the second AP, not the first. Our native run gives the following two normalizations:
+
+| AP | Measured / AP1 | Native / AP1 | Native / max |
+|---|---:|---:|---:|
+| 1 | 100.0% | 100.0% | 94.5% |
+| 2 | 86.7% | 105.8% | 100.0% |
+| 3 | 79.6% | 100.8% | 95.3% |
+| 4 | 73.7% | 97.0% | 91.7% |
+| 5 | 72.1% | 93.9% | 88.8% |
+
+The maximum-normalized values visually agree with the published red curve in panel C (qualitative reading of the PDF figure, not numerical digitization). Matching the first-pulse normalization for both model and data is necessary for a current-retention comparison. The discrepancy remains. The paper's main claim concerns species differences and does not claim perfect K-current reproduction. This is a known limitation, now independently quantified, not evidence of misconduct. Next discriminate competing mechanisms with separate voltage-clamp observables and independent recordings; do not optimize to this five-AP curve.
