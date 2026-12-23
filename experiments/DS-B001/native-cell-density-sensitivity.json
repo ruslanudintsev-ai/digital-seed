@@ -1,0 +1,334 @@
+{
+  "scope": "Source figure 5H measured human somatic nucleated-patch Na 5.9, K 31.2 pS/um2 versus fitted parameter values. Peak-derived experimental density is not necessarily maximal open conductance; two literal scale interpretations tested only as counterfactuals. No density calibration, no morphology. Cell area 10000um2, 34C, 500ms stimulus, 2s recovery.",
+  "rows": [
+    {
+      "mode": "fit",
+      "na_parameter_pS_um2": 114.47654963753565,
+      "na_temperature_scaled_max_pS_um2": 242.2543496935626,
+      "k_parameter_pS_um2": 29.045736151752504,
+      "roots_mv": [
+        -70.24319560367947,
+        -52.70962558994417,
+        -6.934335125769818
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "current_pA": 100,
+          "peaks_during_stimulus": 11,
+          "baseline_mv": -70.24245384393957,
+          "peak_mv": 41.63404682236759,
+          "final_mv": -70.22966258306526,
+          "final_na_h": 0.8067624328676277
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 350,
+          "peaks_during_stimulus": 3,
+          "baseline_mv": -70.24245384393957,
+          "peak_mv": 47.86560896045387,
+          "final_mv": -6.973543142682141,
+          "final_na_h": 0.013253098295791065
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 700,
+          "peaks_during_stimulus": 2,
+          "baseline_mv": -70.24245384393957,
+          "peak_mv": 49.837788422516276,
+          "final_mv": -6.972289974939969,
+          "final_na_h": 0.013251654458165615
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 100,
+          "peaks_during_stimulus": 11,
+          "baseline_mv": -70.24245386737296,
+          "peak_mv": 42.14027017691594,
+          "final_mv": -70.22974622440128,
+          "final_na_h": 0.8067635836029824
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 350,
+          "peaks_during_stimulus": 3,
+          "baseline_mv": -70.24245386737296,
+          "peak_mv": 48.46667148890483,
+          "final_mv": -6.973589926024233,
+          "final_na_h": 0.013253152788864178
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 700,
+          "peaks_during_stimulus": 2,
+          "baseline_mv": -70.24245386737296,
+          "peak_mv": 50.44497644663587,
+          "final_mv": -6.972291840314579,
+          "final_na_h": 0.0132516571794609
+        }
+      ]
+    },
+    {
+      "mode": "measured_scale_raw",
+      "na_parameter_pS_um2": 5.9,
+      "na_temperature_scaled_max_pS_um2": 12.485532344550737,
+      "k_parameter_pS_um2": 31.2,
+      "roots_mv": [
+        -70.60430573454592
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "current_pA": 100,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.60263296533613,
+          "peak_mv": -62.00184410711722,
+          "final_mv": -70.5986376657695,
+          "final_na_h": 0.8118305087990976
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 350,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.60263296533613,
+          "peak_mv": -44.8985150011057,
+          "final_mv": -70.58052074758135,
+          "final_na_h": 0.8115811789757172
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 700,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.60263296533613,
+          "peak_mv": -25.386423865952942,
+          "final_mv": -70.56293232593795,
+          "final_na_h": 0.8113391177164381
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 100,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.60263301358646,
+          "peak_mv": -62.00184295275635,
+          "final_mv": -70.59863765931688,
+          "final_na_h": 0.8118305085350129
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 350,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.60263301358646,
+          "peak_mv": -44.89848887451243,
+          "final_mv": -70.58052070418982,
+          "final_na_h": 0.8115811776400267
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 700,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.60263301358646,
+          "peak_mv": -25.35601847445386,
+          "final_mv": -70.56305072057206,
+          "final_na_h": 0.8113407467196064
+        }
+      ]
+    },
+    {
+      "mode": "measured_scale_na_temperature_adjusted",
+      "na_parameter_pS_um2": 2.7880268970023288,
+      "na_temperature_scaled_max_pS_um2": 5.9,
+      "k_parameter_pS_um2": 31.2,
+      "roots_mv": [
+        -70.61266555903482
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "current_pA": 100,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.61097639428351,
+          "peak_mv": -62.06514962586883,
+          "final_mv": -70.60706032394425,
+          "final_na_h": 0.8119461952634135
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 350,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.61097639428351,
+          "peak_mv": -46.1452540138997,
+          "final_mv": -70.59035725673944,
+          "final_na_h": 0.8117163237445323
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 700,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.61097639428351,
+          "peak_mv": -32.72394176239588,
+          "final_mv": -70.57415960444622,
+          "final_na_h": 0.8114934038340695
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 100,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.61097644290521,
+          "peak_mv": -62.06514852393399,
+          "final_mv": -70.60706031780845,
+          "final_na_h": 0.8119461950056384
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 350,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.61097644290521,
+          "peak_mv": -46.14523834460973,
+          "final_mv": -70.59035723671623,
+          "final_na_h": 0.8117163227765362
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 700,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.61097644290521,
+          "peak_mv": -32.72390263853296,
+          "final_mv": -70.57415963996043,
+          "final_na_h": 0.8114934031237505
+        }
+      ]
+    },
+    {
+      "mode": "Na_only_raw",
+      "na_parameter_pS_um2": 5.9,
+      "na_temperature_scaled_max_pS_um2": 12.485532344550737,
+      "k_parameter_pS_um2": 29.045736151752504,
+      "roots_mv": [
+        -70.5648323578476
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "current_pA": 100,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.56335491910404,
+          "peak_mv": -61.88072133947801,
+          "final_mv": -70.55942582402801,
+          "final_na_h": 0.8112919433638125
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 350,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.56335491910404,
+          "peak_mv": -44.25104887632892,
+          "final_mv": -70.54170619920772,
+          "final_na_h": 0.8110480796914625
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 700,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.56335491910404,
+          "peak_mv": -24.274339113874632,
+          "final_mv": -70.52505081840665,
+          "final_na_h": 0.8108188583050827
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 100,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.56335496183456,
+          "peak_mv": -61.880720201337006,
+          "final_mv": -70.55942581755131,
+          "final_na_h": 0.8112919431074492
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 350,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.56335496183456,
+          "peak_mv": -44.251018662255,
+          "final_mv": -70.54170615104582,
+          "final_na_h": 0.811048078310433
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 700,
+          "peaks_during_stimulus": 0,
+          "baseline_mv": -70.56335496183456,
+          "peak_mv": -24.24388850159555,
+          "final_mv": -70.52493019016372,
+          "final_na_h": 0.8108171967323003
+        }
+      ]
+    },
+    {
+      "mode": "K_only_measured_scale",
+      "na_parameter_pS_um2": 114.47654963753565,
+      "na_temperature_scaled_max_pS_um2": 242.2543496935626,
+      "k_parameter_pS_um2": 31.2,
+      "roots_mv": [
+        -70.2881281768966,
+        -52.558280805958304,
+        -7.354572096919074
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "current_pA": 100,
+          "peaks_during_stimulus": 10,
+          "baseline_mv": -70.28720053244784,
+          "peak_mv": 41.17412187187411,
+          "final_mv": -70.27476427745285,
+          "final_na_h": 0.8073819080036919
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 350,
+          "peaks_during_stimulus": 4,
+          "baseline_mv": -70.28720053244784,
+          "peak_mv": 47.66423419095938,
+          "final_mv": -7.3935089502794735,
+          "final_na_h": 0.01376104322509514
+        },
+        {
+          "dt_ms": 0.025,
+          "current_pA": 700,
+          "peaks_during_stimulus": 2,
+          "baseline_mv": -70.28720053244784,
+          "peak_mv": 49.645690272431054,
+          "final_mv": -7.391919473764776,
+          "final_na_h": 0.01375902411484653
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 100,
+          "peaks_during_stimulus": 10,
+          "baseline_mv": -70.28720056155106,
+          "peak_mv": 41.67083407566945,
+          "final_mv": -70.27482935408722,
+          "final_na_h": 0.8073828032321058
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 350,
+          "peaks_during_stimulus": 4,
+          "baseline_mv": -70.28720056155106,
+          "peak_mv": 48.2526481384956,
+          "final_mv": -7.393590586924415,
+          "final_na_h": 0.013761147576394588
+        },
+        {
+          "dt_ms": 0.0125,
+          "current_pA": 700,
+          "peaks_during_stimulus": 2,
+          "baseline_mv": -70.28720056155106,
+          "peak_mv": 50.25942671824475,
+          "final_mv": -7.391921241637298,
+          "final_na_h": 0.013759026981245003
+        }
+      ]
+    }
+  ]
+}

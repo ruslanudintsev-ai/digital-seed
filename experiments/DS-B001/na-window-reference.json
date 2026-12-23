@@ -1,0 +1,255 @@
+{
+  "scope": "Processed human Na workbook, signed end/peak ratios, no exclude flag and no measurement time reconstruction; negative ratios retained, not assumed true persistent sodium. Model h_inf is not directly equal to steady/peak ratio because peak gates not fully equilibrated. No fitted inference.",
+  "rows": [
+    {
+      "command_mV": -65.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 7,
+        "mean": 3.152917056559425,
+        "sd": 18.491184669442436
+      },
+      "model_h_inf_pct": 51.17945448092441,
+      "model_m3_h_inf_pct_of_max_conductance": 0.048182497991326574
+    },
+    {
+      "command_mV": -60.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 10,
+        "mean": 19.029160465928545,
+        "sd": 16.466232819111468
+      },
+      "model_h_inf_pct": 39.97435952901299,
+      "model_m3_h_inf_pct_of_max_conductance": 0.1362113789309647
+    },
+    {
+      "command_mV": -55.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 16,
+        "mean": 20.366463061560104,
+        "sd": 15.06403159726423
+      },
+      "model_h_inf_pct": 29.728626306716926,
+      "model_m3_h_inf_pct_of_max_conductance": 0.3344163576363349
+    },
+    {
+      "command_mV": -50.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 16,
+        "mean": 15.557308498777628,
+        "sd": 11.651639879408107
+      },
+      "model_h_inf_pct": 21.182251115717392,
+      "model_m3_h_inf_pct_of_max_conductance": 0.6945722475423372
+    },
+    {
+      "command_mV": -45.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 14.22676959075349,
+        "sd": 8.827949840502328
+      },
+      "model_h_inf_pct": 14.582920001270217,
+      "model_m3_h_inf_pct_of_max_conductance": 1.1937525579335393
+    },
+    {
+      "command_mV": -40.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 18,
+        "mean": 10.030758038250966,
+        "sd": 7.559790820195961
+      },
+      "model_h_inf_pct": 9.78437768970934,
+      "model_m3_h_inf_pct_of_max_conductance": 1.679551476218798
+    },
+    {
+      "command_mV": -35.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 7.200413202912073,
+        "sd": 6.0819526429226
+      },
+      "model_h_inf_pct": 6.445655728705467,
+      "model_m3_h_inf_pct_of_max_conductance": 1.9472324737468607
+    },
+    {
+      "command_mV": -30.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 4.716319654620963,
+        "sd": 3.649173019567111
+      },
+      "model_h_inf_pct": 4.193251718943268,
+      "model_m3_h_inf_pct_of_max_conductance": 1.9051939094072823
+    },
+    {
+      "command_mV": -25.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 5.053372582665508,
+        "sd": 4.032599734409816
+      },
+      "model_h_inf_pct": 2.70518043258432,
+      "model_m3_h_inf_pct_of_max_conductance": 1.627742117414217
+    },
+    {
+      "command_mV": -20.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 6.051966050775985,
+        "sd": 4.8666062169906175
+      },
+      "model_h_inf_pct": 1.7356187420967661,
+      "model_m3_h_inf_pct_of_max_conductance": 1.258227086922763
+    },
+    {
+      "command_mV": -15.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 7.414332360958899,
+        "sd": 6.042167968485212
+      },
+      "model_h_inf_pct": 1.1095938851970168,
+      "model_m3_h_inf_pct_of_max_conductance": 0.9072169847977495
+    },
+    {
+      "command_mV": -10.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 8.764803775518546,
+        "sd": 7.2079438906072015
+      },
+      "model_h_inf_pct": 0.7077452352105018,
+      "model_m3_h_inf_pct_of_max_conductance": 0.6245096360902983
+    },
+    {
+      "command_mV": -5.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 9.57004845582369,
+        "sd": 8.097439340912622
+      },
+      "model_h_inf_pct": 0.4507660412091904,
+      "model_m3_h_inf_pct_of_max_conductance": 0.41720681242488955
+    },
+    {
+      "command_mV": 0.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 9.850759472782348,
+        "sd": 9.653041568169128
+      },
+      "model_h_inf_pct": 0.28682532794537974,
+      "model_m3_h_inf_pct_of_max_conductance": 0.27346650085095353
+    },
+    {
+      "command_mV": 5.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 9.591151457571868,
+        "sd": 9.954287207248294
+      },
+      "model_h_inf_pct": 0.18239955217474313,
+      "model_m3_h_inf_pct_of_max_conductance": 0.17712454722110954
+    },
+    {
+      "command_mV": 10.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 7.214674998625838,
+        "sd": 10.208180554975648
+      },
+      "model_h_inf_pct": 0.11594832518865435,
+      "model_m3_h_inf_pct_of_max_conductance": 0.11387585387673901
+    },
+    {
+      "command_mV": 15.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": 3.7317010888401736,
+        "sd": 10.392018774380382
+      },
+      "model_h_inf_pct": 0.07368852661778488,
+      "model_m3_h_inf_pct_of_max_conductance": 0.07287682877965226
+    },
+    {
+      "command_mV": 20.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -0.3418244222766745,
+        "sd": 11.448364640315722
+      },
+      "model_h_inf_pct": 0.04682397741021708,
+      "model_m3_h_inf_pct_of_max_conductance": 0.04650668572218593
+    },
+    {
+      "command_mV": 25.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -6.411729603368713,
+        "sd": 12.986829902534865
+      },
+      "model_h_inf_pct": 0.029750492950565574,
+      "model_m3_h_inf_pct_of_max_conductance": 0.02962661233192073
+    },
+    {
+      "command_mV": 30.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -12.828679515270407,
+        "sd": 14.054629355189231
+      },
+      "model_h_inf_pct": 0.018901356863593687,
+      "model_m3_h_inf_pct_of_max_conductance": 0.018853025659492016
+    },
+    {
+      "command_mV": 35.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -20.090495602866767,
+        "sd": 17.71212983526803
+      },
+      "model_h_inf_pct": 0.012008108695128193,
+      "model_m3_h_inf_pct_of_max_conductance": 0.011989261165126818
+    },
+    {
+      "command_mV": 40.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -29.46687079715797,
+        "sd": 21.061009800442243
+      },
+      "model_h_inf_pct": 0.007628608354066082,
+      "model_m3_h_inf_pct_of_max_conductance": 0.007621260514100734
+    },
+    {
+      "command_mV": 45.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -38.55999750697156,
+        "sd": 35.789099877019446
+      },
+      "model_h_inf_pct": 0.004846286560748526,
+      "model_m3_h_inf_pct_of_max_conductance": 0.004843422448232604
+    },
+    {
+      "command_mV": 50.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -60.90960729775408,
+        "sd": 63.222129741277705
+      },
+      "model_h_inf_pct": 0.0030787076735621353,
+      "model_m3_h_inf_pct_of_max_conductance": 0.0030775913903982382
+    },
+    {
+      "command_mV": 55.0,
+      "measured_signed_steady_over_peak_pct": {
+        "n": 19,
+        "mean": -78.28278062131147,
+        "sd": 87.17104270807661
+      },
+      "model_h_inf_pct": 0.001955802594759795,
+      "model_m3_h_inf_pct_of_max_conductance": 0.001955367553646411
+    }
+  ]
+}
