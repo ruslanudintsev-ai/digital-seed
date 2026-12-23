@@ -1,0 +1,973 @@
+{
+  "protocol": "Human whole-bleb Fig2b protocol with assumed 10-ms test window. Existing somatic K kinetics at 35 C; uncorrected and LJP-offset voltage coordinates, shifts 0/-10, no fit. Peak chord normalized to maximum in same simulated set.",
+  "groups": [
+    {
+      "kind": "activation",
+      "dt_ms": 0.1,
+      "shift_mv": 0,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 2.104736813109701e-06,
+          "normalized": 0.0006288691002956719
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 1.5486831488349473e-05,
+          "normalized": 0.004627272029380046
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 9.590976318416691e-05,
+          "normalized": 0.028656640634362462
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.000393125591454945,
+          "normalized": 0.11746102194896593
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0012650930503101633,
+          "normalized": 0.3779940196719472
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.0023005367827447333,
+          "normalized": 0.6873716883510295
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.0029693048205463365,
+          "normalized": 0.8871912342530262
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.0032564312481988466,
+          "normalized": 0.9729810285419206
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.0033468599619859334,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.1,
+      "shift_mv": 0,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.003241746502055626,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0032068982439632395,
+          "normalized": 0.9892501594216917
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.0031351257855836237,
+          "normalized": 0.9671101005570938
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.002994071262288006,
+          "normalized": 0.9235982086783879
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.0027205218660247004,
+          "normalized": 0.8392148689910172
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.002299538482782824,
+          "normalized": 0.7093517279419171
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.0017843460478113758,
+          "normalized": 0.5504273843373944
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.001304874281652582,
+          "normalized": 0.40252199881303097
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0009599744603493168,
+          "normalized": 0.29612878728814446
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0007553193192581766,
+          "normalized": 0.23299765073525044
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0006475916773502722,
+          "normalized": 0.1997662917009789
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0005945013077227025,
+          "normalized": 0.18338920311804852
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.1,
+      "shift_mv": 0,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 4.569125390762968e-07,
+          "normalized": 0.0001346593531583942
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 3.522206231237039e-06,
+          "normalized": 0.0010380498940731528
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 2.526585989150891e-05,
+          "normalized": 0.007446248590286731
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.00014419016955619164,
+          "normalized": 0.04249512391034143
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0005547528848206143,
+          "normalized": 0.16349445078420793
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.001571411706427053,
+          "normalized": 0.4631198880222914
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.0025809048054833065,
+          "normalized": 0.7606334734703777
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.0031613359193337458,
+          "normalized": 0.9316957045531953
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.0033930991673400473,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.1,
+      "shift_mv": 0,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.0029550972117717914,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0029450319274936885,
+          "normalized": 0.9965939244780148
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.0029236586801700513,
+          "normalized": 0.9893612529982083
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.002879006814200676,
+          "normalized": 0.9742511355403115
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.002781613227732494,
+          "normalized": 0.9412933072562844
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.002597023616925443,
+          "normalized": 0.8788284888158865
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.0022862107045195468,
+          "normalized": 0.7736499142607902
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.0018540483631426152,
+          "normalized": 0.6274068940124583
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.00138932591097238,
+          "normalized": 0.4701455862223159
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0010093270163891463,
+          "normalized": 0.34155458993647886
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0007624249389758343,
+          "normalized": 0.25800333604548537
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0006252176342096842,
+          "normalized": 0.21157261145897183
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.1,
+      "shift_mv": -10,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 7.747408077612273e-07,
+          "normalized": 0.00022808207935589328
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 5.902018496071285e-06,
+          "normalized": 0.0017375419462811598
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 4.0815940104741546e-05,
+          "normalized": 0.012016127712255699
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.00020826906821530062,
+          "normalized": 0.06131397967964049
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0007687250087768549,
+          "normalized": 0.22631104067095856
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.001847811085728502,
+          "normalized": 0.5439917330645089
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.002756841053744755,
+          "normalized": 0.8116082613600826
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.0032240068180953672,
+          "normalized": 0.9491408888782809
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.003396763173806137,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.1,
+      "shift_mv": -10,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.0030830304994896953,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0030674362694852993,
+          "normalized": 0.9949419151036692
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.00303455684846949,
+          "normalized": 0.98427727165585
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.0029668377079534653,
+          "normalized": 0.9623121498293765
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.002823244238859263,
+          "normalized": 0.9157367205178696
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.0025652149443706656,
+          "normalized": 0.83204332386438
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.0021681179557527753,
+          "normalized": 0.7032424609849443
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.0016821580589358447,
+          "normalized": 0.5456183645326493
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0012298815379825332,
+          "normalized": 0.3989196792526392
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0009045184638223742,
+          "normalized": 0.2933861549446528
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0007114330982045967,
+          "normalized": 0.23075772306578007
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0006097845662849248,
+          "normalized": 0.19778739340588963
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.1,
+      "shift_mv": -10,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 1.6391200301662133e-07,
+          "normalized": 4.91681764123883e-05
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 1.2841446404826727e-06,
+          "normalized": 0.00038520089475004737
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 9.648664696728693e-06,
+          "normalized": 0.0028942800967701717
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 6.37614335959616e-05,
+          "normalized": 0.0191263199622734
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0002901519500800455,
+          "normalized": 0.08703598275525623
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.0010253951566276155,
+          "normalized": 0.3075846126312218
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.002133117966553155,
+          "normalized": 0.639864796706103
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.0029501313035255753,
+          "normalized": 0.8849417596144293
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.0033337010842509596,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.1,
+      "shift_mv": -10,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.0026126090248966287,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0026084700592413712,
+          "normalized": 0.998415773039205
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.002599604364954394,
+          "normalized": 0.9950223474625144
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.0025807741092990343,
+          "normalized": 0.9878148948831508
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.002538330576400445,
+          "normalized": 0.9715692444646887
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.0024525409240580185,
+          "normalized": 0.938732470372239
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.002289909813444326,
+          "normalized": 0.8764839253109942
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.0020160241818232647,
+          "normalized": 0.7716516947663195
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0016351528575693224,
+          "normalized": 0.6258697118425591
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.001225548980192687,
+          "normalized": 0.46909008141437364
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0008906196227743392,
+          "normalized": 0.34089280649621034
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0006729927885358649,
+          "normalized": 0.2575941452098799
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.05,
+      "shift_mv": 0,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 2.1047368356802736e-06,
+          "normalized": 0.0006288695137449699
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 1.5486869265795823e-05,
+          "normalized": 0.00462728630939037
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 9.595086467408215e-05,
+          "normalized": 0.02866893978766553
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0003938254268222113,
+          "normalized": 0.11767020012553793
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0012652598815412251,
+          "normalized": 0.3780441112528327
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.0023005554972893786,
+          "normalized": 0.6873777245676816
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.00296930961543003,
+          "normalized": 0.8871932406742966
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.003256522367713045,
+          "normalized": 0.9730088831848701
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.0033468577974886905,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.05,
+      "shift_mv": 0,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.0032417453614490416,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0032068973298088376,
+          "normalized": 0.9892502254943839
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.003135125086187247,
+          "normalized": 0.9671102250874708
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.0029940707678572705,
+          "normalized": 0.9235983811260666
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.0027205215607684677,
+          "normalized": 0.8392150701042139
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.0022995383408592005,
+          "normalized": 0.7093519337469862
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.0017843460242322957,
+          "normalized": 0.5504275707314357
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.0013049064043811254,
+          "normalized": 0.4025320495246547
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0009599937697843619,
+          "normalized": 0.2961348479743795
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0007553193545052744,
+          "normalized": 0.2329977435882413
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.000647591702250488,
+          "normalized": 0.19976636966976896
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0005945013240242906,
+          "normalized": 0.18338927267209904
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.05,
+      "shift_mv": 0,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 4.5691254224399535e-07,
+          "normalized": 0.0001346587572389445
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 3.5222071373412313e-06,
+          "normalized": 0.001038045560148428
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 2.5266414356204528e-05,
+          "normalized": 0.007446378994940887
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.00014430526829689466,
+          "normalized": 0.042528856827737174
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0005556531765744526,
+          "normalized": 0.16375905517041187
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.0015714183618556064,
+          "normalized": 0.4631197967792595
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.0025809452327046323,
+          "normalized": 0.7606420165901051
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.003161334707778582,
+          "normalized": 0.931691217919068
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.00339311420669975,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.05,
+      "shift_mv": 0,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.00295509670528054,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.002945031554557214,
+          "normalized": 0.9965939690889505
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.002923658428716558,
+          "normalized": 0.9893613374791409
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.0028790066722924976,
+          "normalized": 0.9742512545013924
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.002781619395684238,
+          "normalized": 0.9412955558150395
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.0025970460404175773,
+          "normalized": 0.8788362275173084
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.0022862395404152436,
+          "normalized": 0.7736598048821557
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.0018540621117421768,
+          "normalized": 0.6274116540514916
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0013893260279703996,
+          "normalized": 0.47014570639525144
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0010093271008277975,
+          "normalized": 0.34155467705141573
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0007624249985843803,
+          "normalized": 0.2580034004376178
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0006252189014997322,
+          "normalized": 0.21157307657056096
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.05,
+      "shift_mv": -10,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 7.747408138813337e-07,
+          "normalized": 0.00022808223174253565
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 5.902018810325376e-06,
+          "normalized": 0.0017375431859610597
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 4.081917049792846e-05,
+          "normalized": 0.012017086667222643
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.000208532966486839,
+          "normalized": 0.0613917113130105
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.000769597393157836,
+          "normalized": 0.22656801839997406
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.001847822040216641,
+          "normalized": 0.5439953172006385
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.0027568409734975655,
+          "normalized": 0.8116087735774044
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.0032240054299740987,
+          "normalized": 0.9491411068620644
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.0033967609311885308,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.05,
+      "shift_mv": -10,
+      "offset_mv": 0,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.0030830297210337624,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0030674356642180923,
+          "normalized": 0.9949419700013656
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.00303455640282553,
+          "normalized": 0.9842773756355554
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.002966837409097912,
+          "normalized": 0.9623122958746924
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.0028232440711277503,
+          "normalized": 0.9157368973339304
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.0025652148892427416,
+          "normalized": 0.8320435160717835
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.002168117985571863,
+          "normalized": 0.7032426482236043
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.0016821581369781838,
+          "normalized": 0.5456185276132025
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.001229902154236913,
+          "normalized": 0.3989264669899185
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0009045306824488167,
+          "normalized": 0.2933901922118094
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0007114331430384457,
+          "normalized": 0.23075779587356587
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0006097862525421344,
+          "normalized": 0.197787990294712
+        }
+      ]
+    },
+    {
+      "kind": "activation",
+      "dt_ms": 0.05,
+      "shift_mv": -10,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -90,
+          "chord": 1.6391200379185188e-07,
+          "normalized": 4.916820748712145e-05
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 1.2841446646537099e-06,
+          "normalized": 0.0003852011436291908
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 9.648664890708112e-06,
+          "normalized": 0.0028942819704802086
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 6.377431211438206e-05,
+          "normalized": 0.019130195091570563
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0002906366519061857,
+          "normalized": 0.08718143194950068
+        },
+        {
+          "voltage_source_mv": 10,
+          "chord": 0.001026036454116525,
+          "normalized": 0.3077771737170324
+        },
+        {
+          "voltage_source_mv": 30,
+          "chord": 0.0021331191503009164,
+          "normalized": 0.6398655531655538
+        },
+        {
+          "voltage_source_mv": 50,
+          "chord": 0.002950130647433101,
+          "normalized": 0.8849421179141077
+        },
+        {
+          "voltage_source_mv": 70,
+          "chord": 0.0033336989930898963,
+          "normalized": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "inactivation",
+      "dt_ms": 0.05,
+      "shift_mv": -10,
+      "offset_mv": -15.2,
+      "rows": [
+        {
+          "voltage_source_mv": -110,
+          "chord": 0.0026126298401395907,
+          "normalized": 1.0
+        },
+        {
+          "voltage_source_mv": -100,
+          "chord": 0.0026084939576694615,
+          "normalized": 0.9984169657689019
+        },
+        {
+          "voltage_source_mv": -90,
+          "chord": 0.002599632622406668,
+          "normalized": 0.9950252356712621
+        },
+        {
+          "voltage_source_mv": -80,
+          "chord": 0.0025808083131591258,
+          "normalized": 0.987820116538681
+        },
+        {
+          "voltage_source_mv": -70,
+          "chord": 0.0025383697403658276,
+          "normalized": 0.9715764940624748
+        },
+        {
+          "voltage_source_mv": -60,
+          "chord": 0.0024525651970456913,
+          "normalized": 0.9387342819733899
+        },
+        {
+          "voltage_source_mv": -50,
+          "chord": 0.0022899178841325083,
+          "normalized": 0.8764800313274229
+        },
+        {
+          "voltage_source_mv": -40,
+          "chord": 0.002016024479219672,
+          "normalized": 0.7716456607232035
+        },
+        {
+          "voltage_source_mv": -30,
+          "chord": 0.0016351534259868808,
+          "normalized": 0.6258649430029919
+        },
+        {
+          "voltage_source_mv": -20,
+          "chord": 0.0012255594617298282,
+          "normalized": 0.46909035597034576
+        },
+        {
+          "voltage_source_mv": -10,
+          "chord": 0.0008906276738952313,
+          "normalized": 0.34089317216389364
+        },
+        {
+          "voltage_source_mv": 0,
+          "chord": 0.0006729928456955223,
+          "normalized": 0.25759211479402105
+        }
+      ]
+    }
+  ]
+}
