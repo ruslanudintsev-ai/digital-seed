@@ -450,3 +450,7 @@ Extended the fixed active model to 20 pulses at each of 10/25/40/55/70 Hz, dt=.0
 | 70 | 84.38% | 63.86% | 66.74% | 71.89% |
 
 36 human records per condition, same-study processed observations, not independent donor cohort. Numerical refinement does not resolve discrepancy. Model response at 70 Hz overly loses upstroke speed, while downstroke is closer after longer history. No fit or model modification. Reproduce native-cell-long.py from compiled MOD directory; python -m digital_seed.active_long_reference DATA_DIR experiments/DS-B001/native-cell-long.json experiments/DS-B001/active-long-reference.json.
+
+### Direct observation of gate availability before AP peaks
+
+No intervention: recorded h (Na fast availability), K h1 and h2, and instantaneous current density at 1 ms before each of five AP peaks. At 40 Hz Na h decreased 0.7627→0.7015, K h1 0.8894→0.7664, K h2 0.8897→0.8667. At 70 Hz Na h decreased 0.7627→0.4868, K h1 0.8894→0.7567, K h2 0.8897→0.8649. The much greater relative loss of Na availability accompanies the slowing of upstroke at 70 Hz. This is an internal model measurement, not a biological measurement and not causal attribution. The next discriminating test is a controlled gate-state intervention with original and fixed conductance/voltage protocol, not parameter tuning. Reproduce native-cell-gates.py from compiled MOD directory; raw native-cell-gates.json.
