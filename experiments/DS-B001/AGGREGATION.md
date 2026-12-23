@@ -422,3 +422,17 @@ Verified Fig. 1 workbook, 36 unique human recording IDs at 40 Hz, 3-ms pulses an
 | Fifth/first downstroke | 76.28% (8.13 pp) | 94.13% |
 
 The model preserves repolarization speed much more than the human measurements do (+17.85 pp). Relative upstroke is closer (+1.94 pp), but first absolute upstroke is too high. The same qualitative problem as the isolated K comparison persists in active firing. This is evidence of a discrepancy, not causally identified: other currents, morphology, filter and calibration differences are plausible. No parameter tuning and no DANDI holdout access. Reproduce: python -m digital_seed.active_cell_reference DATA_DIR experiments/DS-B001/native-cell-original.json experiments/DS-B001/active-cell-reference.json.
+
+### Fixed-model frequency transfer, five pulses per condition
+
+Used the same native single compartment, 30 pA, 3-ms pulses, dt=.005ms, no parameter change, frequencies 10,25,40,55,70 Hz (the published Fig. 1 groups). Five spikes and finite trajectories in all cases. Each experimental frequency has 36 human recordings; repeated measurements across frequency are not independent donors. Compare fifth/first derivative magnitude, not absolute AP amplitude.
+
+| Hz | Human rise | Model rise | Human fall | Model fall |
+|---:|---:|---:|---:|---:|
+| 10 | 96.04% | 100.30% | 98.90% | 98.12% |
+| 25 | 93.54% | 99.52% | 89.45% | 96.61% |
+| 40 | 92.20% | 94.21% | 76.28% | 94.12% |
+| 55 | 91.20% | 84.03% | 68.20% | 89.26% |
+| 70 | 89.36% | 71.60% | 63.65% | 82.34% |
+
+At high frequencies the model overly reduces rise speed, yet insufficiently reduces fall speed. The near match at 40 Hz on rise therefore does not establish broad fidelity. Different geometry and filtering remain confounds. Do not tune to this dataset. Numerical refinement at 40 Hz was done separately; other frequencies not yet refined. Reproduce native-cell-frequency.py from the compiled original MOD directory; python -m digital_seed.active_frequency_reference DATA_DIR experiments/DS-B001/native-cell-frequency.json experiments/DS-B001/active-frequency-reference.json.

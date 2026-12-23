@@ -1,0 +1,116 @@
+{
+  "scope": "processed same-study human 40-Hz comparison extended to 10/25/55/70 Hz, no parameter changes; distinct geometry and filter conventions",
+  "source": "Wilbers Fig 1 verified data_fig1.xlsx, native-cell-frequency.json",
+  "rows": [
+    {
+      "frequency_hz": 10,
+      "recording_count": 36,
+      "simulated_spikes": 5,
+      "finite": true,
+      "up": {
+        "measured": {
+          "n": 36,
+          "mean": 0.9603979733472291,
+          "sd": 0.01685689072021404
+        },
+        "model": 1.0029899378246536
+      },
+      "down": {
+        "measured": {
+          "n": 36,
+          "mean": 0.9890481381558786,
+          "sd": 0.03503708313617482
+        },
+        "model": 0.9811868654044434
+      }
+    },
+    {
+      "frequency_hz": 25,
+      "recording_count": 36,
+      "simulated_spikes": 5,
+      "finite": true,
+      "up": {
+        "measured": {
+          "n": 36,
+          "mean": 0.9353776896953577,
+          "sd": 0.02348161763046928
+        },
+        "model": 0.995196427466415
+      },
+      "down": {
+        "measured": {
+          "n": 36,
+          "mean": 0.8945238806403364,
+          "sd": 0.060528304814706425
+        },
+        "model": 0.9661104952934244
+      }
+    },
+    {
+      "frequency_hz": 40,
+      "recording_count": 36,
+      "simulated_spikes": 5,
+      "finite": true,
+      "up": {
+        "measured": {
+          "n": 36,
+          "mean": 0.9220102158861926,
+          "sd": 0.029593760516497595
+        },
+        "model": 0.9421295295212111
+      },
+      "down": {
+        "measured": {
+          "n": 36,
+          "mean": 0.7627590118178057,
+          "sd": 0.08128263572762492
+        },
+        "model": 0.9411760957343601
+      }
+    },
+    {
+      "frequency_hz": 55,
+      "recording_count": 36,
+      "simulated_spikes": 5,
+      "finite": true,
+      "up": {
+        "measured": {
+          "n": 36,
+          "mean": 0.9120437438228631,
+          "sd": 0.03403962187133912
+        },
+        "model": 0.8402570685456143
+      },
+      "down": {
+        "measured": {
+          "n": 36,
+          "mean": 0.6819521957151595,
+          "sd": 0.08533703483925893
+        },
+        "model": 0.8925781606824418
+      }
+    },
+    {
+      "frequency_hz": 70,
+      "recording_count": 36,
+      "simulated_spikes": 5,
+      "finite": true,
+      "up": {
+        "measured": {
+          "n": 36,
+          "mean": 0.8935563236596129,
+          "sd": 0.04440250306755812
+        },
+        "model": 0.7159592137107029
+      },
+      "down": {
+        "measured": {
+          "n": 36,
+          "mean": 0.6364890318093561,
+          "sd": 0.09357479875475604
+        },
+        "model": 0.8233798100379461
+      }
+    }
+  ]
+}
