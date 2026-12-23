@@ -1,0 +1,483 @@
+{
+  "source": "DANDI 000293/0.220708.1652, DOI10.1093/gigascience/giac108; first seven catalog files in retrieved order. No population claim. SI conversion applied exactly; exclude mismatched neurodata types, implausible resting baseline, no qualifying square positive pulse. Layer from acquisition description, not verified morphological type. No paired pulse test.",
+  "records": [
+    {
+      "sample": 0,
+      "sha256": "d309bed2018d4d201352c4a3c785622b170911808f754defae6d146a496d3a35",
+      "size": 1433863,
+      "species": "Homo sapiens",
+      "layer": "unknown",
+      "sweeps": 16,
+      "accepted": 0,
+      "excluded": 16,
+      "rows": []
+    },
+    {
+      "sample": 1,
+      "sha256": "0513db4d0ca50d930840a5cd454b3f4c2bd03f444b875497c5b4d96e0d16f04d",
+      "size": 1098652,
+      "species": "Homo sapiens",
+      "layer": "unknown",
+      "sweeps": 16,
+      "accepted": 0,
+      "excluded": 16,
+      "rows": []
+    },
+    {
+      "sample": 2,
+      "sha256": "bc848d567791416e1de205c7a1a6b5f59b79b6cb92733fb8a3bf5ecb52b51b47",
+      "size": 1062003,
+      "species": "Homo sapiens",
+      "layer": "L2/3",
+      "sweeps": 14,
+      "accepted": 7,
+      "excluded": 7,
+      "rows": [
+        {
+          "amp_pA": 60.302734375,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -71.8798828125,
+          "peaks": 1,
+          "last_100ms": 0,
+          "late_mv": -54.352420806884766,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -65.83831787109375
+        },
+        {
+          "amp_pA": 100.4638671875,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -70.048828125,
+          "peaks": 8,
+          "last_100ms": 1,
+          "late_mv": -43.873600006103516,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -66.2103271484375
+        },
+        {
+          "amp_pA": 140.13671875,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -70.048828125,
+          "peaks": 12,
+          "last_100ms": 1,
+          "late_mv": -42.363590240478516,
+          "first_100ms_within_2mv_after_ms": 767.0,
+          "post_mean_100ms_mv": -64.1204833984375
+        },
+        {
+          "amp_pA": 180.2978515625,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -69.74365234375,
+          "peaks": 16,
+          "last_100ms": 2,
+          "late_mv": -37.274784088134766,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -64.94964599609375
+        },
+        {
+          "amp_pA": 220.3369140625,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -69.74365234375,
+          "peaks": 18,
+          "last_100ms": 1,
+          "late_mv": -36.142276763916016,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -64.28131866455078
+        },
+        {
+          "amp_pA": 260.25390625,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -70.048828125,
+          "peaks": 20,
+          "last_100ms": 1,
+          "late_mv": -33.650821685791016,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -64.39971923828125
+        },
+        {
+          "amp_pA": 300.4150390625,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -70.6591796875,
+          "peaks": 22,
+          "last_100ms": 2,
+          "late_mv": -27.596132278442383,
+          "first_100ms_within_2mv_after_ms": 878.1,
+          "post_mean_100ms_mv": -67.32391357421875
+        }
+      ]
+    },
+    {
+      "sample": 3,
+      "sha256": "362dbd2dd4579287727a095f4af80c162be1fb7c507f50c8d4ef30445fff62b1",
+      "size": 1680090,
+      "species": "Homo sapiens",
+      "layer": "L2/3",
+      "sweeps": 21,
+      "accepted": 12,
+      "excluded": 9,
+      "rows": [
+        {
+          "amp_pA": 50.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.55918884277344,
+          "peaks": 0,
+          "last_100ms": 0,
+          "late_mv": -60.5125617980957,
+          "first_100ms_within_2mv_after_ms": 0.1,
+          "post_mean_100ms_mv": -63.13158416748047
+        },
+        {
+          "amp_pA": 100.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -63.29161071777344,
+          "peaks": 0,
+          "last_100ms": 0,
+          "late_mv": -56.13676452636719,
+          "first_100ms_within_2mv_after_ms": 21.2,
+          "post_mean_100ms_mv": -62.08007049560547
+        },
+        {
+          "amp_pA": 150.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.80332946777344,
+          "peaks": 0,
+          "last_100ms": 0,
+          "late_mv": -53.76450729370117,
+          "first_100ms_within_2mv_after_ms": 16.2,
+          "post_mean_100ms_mv": -62.601436614990234
+        },
+        {
+          "amp_pA": 200.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.68125915527344,
+          "peaks": 7,
+          "last_100ms": 0,
+          "late_mv": -45.331764221191406,
+          "first_100ms_within_2mv_after_ms": 419.8,
+          "post_mean_100ms_mv": -57.9991340637207
+        },
+        {
+          "amp_pA": 249.99998474121094,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.43711471557617,
+          "peaks": 8,
+          "last_100ms": 0,
+          "late_mv": -45.087257385253906,
+          "first_100ms_within_2mv_after_ms": 265.29999999999995,
+          "post_mean_100ms_mv": -62.07872772216797
+        },
+        {
+          "amp_pA": 300.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.25400924682617,
+          "peaks": 15,
+          "last_100ms": 1,
+          "late_mv": -39.79447555541992,
+          "first_100ms_within_2mv_after_ms": 443.0,
+          "post_mean_100ms_mv": -61.60393524169922
+        },
+        {
+          "amp_pA": 350.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -61.64365768432617,
+          "peaks": 20,
+          "last_100ms": 1,
+          "late_mv": -38.11185836791992,
+          "first_100ms_within_2mv_after_ms": 426.3,
+          "post_mean_100ms_mv": -61.50383758544922
+        },
+        {
+          "amp_pA": 400.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.77281188964844,
+          "peaks": 23,
+          "last_100ms": 1,
+          "late_mv": -36.744850158691406,
+          "first_100ms_within_2mv_after_ms": 303.8,
+          "post_mean_100ms_mv": -61.98278045654297
+        },
+        {
+          "amp_pA": 450.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -61.88779830932617,
+          "peaks": 27,
+          "last_100ms": 2,
+          "late_mv": -32.58591842651367,
+          "first_100ms_within_2mv_after_ms": 362.4,
+          "post_mean_100ms_mv": -61.47978973388672
+        },
+        {
+          "amp_pA": 499.9999694824219,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.19297409057617,
+          "peaks": 29,
+          "last_100ms": 2,
+          "late_mv": -31.151464462280273,
+          "first_100ms_within_2mv_after_ms": 478.5,
+          "post_mean_100ms_mv": -61.71520233154297
+        },
+        {
+          "amp_pA": 550.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -62.55918884277344,
+          "peaks": 31,
+          "last_100ms": 2,
+          "late_mv": -29.399694442749023,
+          "first_100ms_within_2mv_after_ms": 510.2,
+          "post_mean_100ms_mv": -61.87059783935547
+        },
+        {
+          "amp_pA": 600.0,
+          "duration_ms": 1200.0,
+          "post_ms": 3560.6,
+          "rest_mv": -61.58262252807617,
+          "peaks": 33,
+          "last_100ms": 2,
+          "late_mv": -27.819555282592773,
+          "first_100ms_within_2mv_after_ms": 738.6,
+          "post_mean_100ms_mv": -61.95873260498047
+        }
+      ]
+    },
+    {
+      "sample": 4,
+      "sha256": "f35501fc0a37b74e01f1f134f9e2574c056fc30cae7748566b85d66c151eaff8",
+      "size": 2595091,
+      "species": "Homo sapiens",
+      "layer": "L5",
+      "sweeps": 16,
+      "accepted": 7,
+      "excluded": 9,
+      "rows": [
+        {
+          "amp_pA": 50.048828125,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.15298080444336,
+          "peaks": 2,
+          "last_100ms": 0,
+          "late_mv": -47.78755569458008,
+          "first_100ms_within_2mv_after_ms": 47.300000000000004,
+          "post_mean_100ms_mv": -58.27995300292969
+        },
+        {
+          "amp_pA": 100.2197265625,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.39712142944336,
+          "peaks": 9,
+          "last_100ms": 1,
+          "late_mv": -38.0421257019043,
+          "first_100ms_within_2mv_after_ms": 47.800000000000004,
+          "post_mean_100ms_mv": -57.840335845947266
+        },
+        {
+          "amp_pA": 149.90234375,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.48867416381836,
+          "peaks": 11,
+          "last_100ms": 1,
+          "late_mv": -32.66958236694336,
+          "first_100ms_within_2mv_after_ms": 276.2,
+          "post_mean_100ms_mv": -58.61569595336914
+        },
+        {
+          "amp_pA": 199.95115661621094,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.57259750366211,
+          "peaks": 10,
+          "last_100ms": 1,
+          "late_mv": -26.901348114013672,
+          "first_100ms_within_2mv_after_ms": 281.7,
+          "post_mean_100ms_mv": -58.61552429199219
+        },
+        {
+          "amp_pA": 250.12205505371094,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.45815658569336,
+          "peaks": 4,
+          "last_100ms": 1,
+          "late_mv": -17.040782928466797,
+          "first_100ms_within_2mv_after_ms": 406.5,
+          "post_mean_100ms_mv": -52.16287612915039
+        },
+        {
+          "amp_pA": 299.8046875,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.36660385131836,
+          "peaks": 2,
+          "last_100ms": 0,
+          "late_mv": -9.379236221313477,
+          "first_100ms_within_2mv_after_ms": 422.3,
+          "post_mean_100ms_mv": -55.1597900390625
+        },
+        {
+          "amp_pA": 349.853515625,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -61.44289779663086,
+          "peaks": 1,
+          "last_100ms": 0,
+          "late_mv": -6.134500980377197,
+          "first_100ms_within_2mv_after_ms": 412.2,
+          "post_mean_100ms_mv": -55.52522659301758
+        }
+      ]
+    },
+    {
+      "sample": 5,
+      "sha256": "7d6e65551aad6b0d9af5e937497f3a491c2c2d6fa1f7f68498d851f0447f9cd2",
+      "size": 2477394,
+      "species": "Homo sapiens",
+      "layer": "L2/3",
+      "sweeps": 16,
+      "accepted": 7,
+      "excluded": 9,
+      "rows": [
+        {
+          "amp_pA": 50.048828125,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.79679870605469,
+          "peaks": 0,
+          "last_100ms": 0,
+          "late_mv": -60.886409759521484,
+          "first_100ms_within_2mv_after_ms": 13.2,
+          "post_mean_100ms_mv": -66.03862762451172
+        },
+        {
+          "amp_pA": 100.2197265625,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.78153991699219,
+          "peaks": 0,
+          "last_100ms": 0,
+          "late_mv": -54.539451599121094,
+          "first_100ms_within_2mv_after_ms": 24.299999999999997,
+          "post_mean_100ms_mv": -65.1954574584961
+        },
+        {
+          "amp_pA": 149.90234375,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.78916931152344,
+          "peaks": 0,
+          "last_100ms": 0,
+          "late_mv": -47.43833541870117,
+          "first_100ms_within_2mv_after_ms": 30.700000000000003,
+          "post_mean_100ms_mv": -64.5042953491211
+        },
+        {
+          "amp_pA": 200.0732421875,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.87309265136719,
+          "peaks": 1,
+          "last_100ms": 0,
+          "late_mv": -43.01588439941406,
+          "first_100ms_within_2mv_after_ms": 32.800000000000004,
+          "post_mean_100ms_mv": -64.06139373779297
+        },
+        {
+          "amp_pA": 250.12205505371094,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.75102233886719,
+          "peaks": 3,
+          "last_100ms": 0,
+          "late_mv": -39.55364990234375,
+          "first_100ms_within_2mv_after_ms": 31.7,
+          "post_mean_100ms_mv": -63.82219696044922
+        },
+        {
+          "amp_pA": 299.8046875,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.81205749511719,
+          "peaks": 5,
+          "last_100ms": 0,
+          "late_mv": -40.35868835449219,
+          "first_100ms_within_2mv_after_ms": 26.9,
+          "post_mean_100ms_mv": -64.29241180419922
+        },
+        {
+          "amp_pA": 349.853515625,
+          "duration_ms": 600.0,
+          "post_ms": 4380.6,
+          "rest_mv": -66.79679870605469,
+          "peaks": 5,
+          "last_100ms": 0,
+          "late_mv": -36.96140670776367,
+          "first_100ms_within_2mv_after_ms": 26.5,
+          "post_mean_100ms_mv": -64.22815704345703
+        }
+      ]
+    },
+    {
+      "sample": 6,
+      "sha256": "e8d2c480b25b794bc39d19bb5c2e72d5e28d9d597100f624e30e5271327616fd",
+      "size": 715794,
+      "species": "Homo sapiens",
+      "layer": "unknown",
+      "sweeps": 8,
+      "accepted": 3,
+      "excluded": 5,
+      "rows": [
+        {
+          "amp_pA": 49.9267578125,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -58.55215072631836,
+          "peaks": 16,
+          "last_100ms": 2,
+          "late_mv": -39.816184997558594,
+          "first_100ms_within_2mv_after_ms": 549.4,
+          "post_mean_100ms_mv": -56.04634475708008
+        },
+        {
+          "amp_pA": 70.068359375,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -59.46767807006836,
+          "peaks": 19,
+          "last_100ms": 1,
+          "late_mv": -40.544639587402344,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -56.75129699707031
+        },
+        {
+          "amp_pA": 89.9658203125,
+          "duration_ms": 1000.0,
+          "post_ms": 1027.1999999999998,
+          "rest_mv": -61.90908432006836,
+          "peaks": 21,
+          "last_100ms": 2,
+          "late_mv": -36.926475524902344,
+          "first_100ms_within_2mv_after_ms": null,
+          "post_mean_100ms_mv": -60.18086624145508
+        }
+      ]
+    }
+  ]
+}
