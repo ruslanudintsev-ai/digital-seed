@@ -1,0 +1,4151 @@
+{
+  "protocol": "Isolated original fast sodium mechanism plus bounded slow gate. Separate calibration conditions for expressed human NaV1.2 control and mouse PRRT2. Voltage floor/entry floor sensitivity; tau(V) log-linear interpolation between -120 and 0 mV, clipped outside; unmeasured. Same slow rates at 23.5 C clamp and 34 C cell (no measured Q10). Same maximum conductance budgets as baseline. Equilibrate 2 s, stimulus, 5 s recovery, probe. Recovery within 2 mV in both compartments before probe. No tuning on spiking. Clamp reports gate state, not measured peak current; no native subtype claim.",
+  "clamp_checks": [
+    {
+      "condition": "control",
+      "floor": "entry_fit",
+      "dt_ms": 0.1,
+      "kind": "entry",
+      "end": 0.20594959502839788,
+      "after_10ms": 0.23331263337797448
+    },
+    {
+      "condition": "control",
+      "floor": "entry_fit",
+      "dt_ms": 0.1,
+      "kind": "recovery",
+      "start": 0.20594959502839788,
+      "after_1000ms": 0.9758141983659577
+    },
+    {
+      "condition": "control",
+      "floor": "entry_fit",
+      "dt_ms": 0.05,
+      "kind": "entry",
+      "end": 0.20594959500852483,
+      "after_10ms": 0.23331265619101293
+    },
+    {
+      "condition": "control",
+      "floor": "entry_fit",
+      "dt_ms": 0.05,
+      "kind": "recovery",
+      "start": 0.20594959500852483,
+      "after_1000ms": 0.9758141990729008
+    },
+    {
+      "condition": "control",
+      "floor": "voltage_fit",
+      "dt_ms": 0.1,
+      "kind": "entry",
+      "end": 0.05128706668659266,
+      "after_10ms": 0.08397978772107721
+    },
+    {
+      "condition": "control",
+      "floor": "voltage_fit",
+      "dt_ms": 0.1,
+      "kind": "recovery",
+      "start": 0.05128706668659266,
+      "after_1000ms": 0.9711033674070276
+    },
+    {
+      "condition": "control",
+      "floor": "voltage_fit",
+      "dt_ms": 0.05,
+      "kind": "entry",
+      "end": 0.05128706666284915,
+      "after_10ms": 0.08397981497756841
+    },
+    {
+      "condition": "control",
+      "floor": "voltage_fit",
+      "dt_ms": 0.05,
+      "kind": "recovery",
+      "start": 0.05128706666284915,
+      "after_1000ms": 0.9711033682516678
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "dt_ms": 0.1,
+      "kind": "entry",
+      "end": 0.050399902558553214,
+      "after_10ms": 0.05904996465230415
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "dt_ms": 0.1,
+      "kind": "recovery",
+      "start": 0.050399902558553214,
+      "after_1000ms": 0.619236805952784
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "dt_ms": 0.05,
+      "kind": "entry",
+      "end": 0.05039990255855721,
+      "after_10ms": 0.05904998230907345
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "dt_ms": 0.05,
+      "kind": "recovery",
+      "start": 0.05039990255855721,
+      "after_1000ms": 0.6192368130792145
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "dt_ms": 0.1,
+      "kind": "entry",
+      "end": 1.5817830586338498e-05,
+      "after_10ms": 0.009124836765853234
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "dt_ms": 0.1,
+      "kind": "recovery",
+      "start": 1.5817830586338498e-05,
+      "after_1000ms": 0.5990341911027451
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "dt_ms": 0.05,
+      "kind": "entry",
+      "end": 1.581783058634045e-05,
+      "after_10ms": 0.009124855359450719
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "dt_ms": 0.05,
+      "kind": "recovery",
+      "start": 1.581783058634045e-05,
+      "after_1000ms": 0.5990341986072892
+    }
+  ],
+  "rows": [
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.24291430746703,
+      "ais_rest_mv": -70.22146037525049,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -20.153487430006855,
+      "pre_probe_mv": -70.24282917143587,
+      "ais_pre_probe_mv": -70.2213745841246,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23991926260705
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.24291430746703,
+      "ais_rest_mv": -70.22146037525049,
+      "soma_peaks": 5,
+      "ais_peaks": 5,
+      "late_stim_mv": -10.634206037043999,
+      "pre_probe_mv": -7.941868649823671,
+      "ais_pre_probe_mv": -1.5388464366694363,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -7.940424040556076
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.24291430746703,
+      "ais_rest_mv": -70.22146037525049,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -8.889900009943794,
+      "pre_probe_mv": -7.941847326610046,
+      "ais_pre_probe_mv": -1.5388325197869503,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -7.940406469222258
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.24291430746703,
+      "ais_rest_mv": -70.22146037525049,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -7.3774107696124425,
+      "pre_probe_mv": -7.941845164129946,
+      "ais_pre_probe_mv": -1.5388311393201848,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -7.940404687239096
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2429143084181,
+      "ais_rest_mv": -70.22146037620813,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -21.535565739658633,
+      "pre_probe_mv": -70.242831601622,
+      "ais_pre_probe_mv": -70.22137702861502,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23993692526577
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2429143084181,
+      "ais_rest_mv": -70.22146037620813,
+      "soma_peaks": 5,
+      "ais_peaks": 5,
+      "late_stim_mv": -10.661019703833112,
+      "pre_probe_mv": -7.941869416929422,
+      "ais_pre_probe_mv": -1.5388469402932499,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -7.940424598251081
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2429143084181,
+      "ais_rest_mv": -70.22146037620813,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -8.890103077644541,
+      "pre_probe_mv": -7.941847334644261,
+      "ais_pre_probe_mv": -1.5388325252494277,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -7.94040640154392
+    },
+    {
+      "mode": "Na25",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2429143084181,
+      "ais_rest_mv": -70.22146037620813,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -7.382412536308354,
+      "pre_probe_mv": -7.941845298527072,
+      "ais_pre_probe_mv": -1.5388312287361452,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -7.940404723702634
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2496039275379,
+      "ais_rest_mv": -70.22983433959925,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -18.830195166065547,
+      "pre_probe_mv": -70.2495229411209,
+      "ais_pre_probe_mv": -70.22975208457167,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.24679261432442,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319202301,
+        "end_stim": 0.9255768382763359,
+        "pre_probe": 0.9275597389146075
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2496039275379,
+      "ais_rest_mv": -70.22983433959925,
+      "soma_peaks": 9,
+      "ais_peaks": 9,
+      "late_stim_mv": -12.110183629542037,
+      "pre_probe_mv": -8.972532714738529,
+      "ais_pre_probe_mv": -7.290870964142293,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.974516118343534,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319202301,
+        "end_stim": 0.7471080897499338,
+        "pre_probe": 0.20676109290552064
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2496039275379,
+      "ais_rest_mv": -70.22983433959925,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.185833684614506,
+      "pre_probe_mv": -8.97391892923331,
+      "ais_pre_probe_mv": -7.299179191615751,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.975367201822426,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319202301,
+        "end_stim": 0.6583906789566221,
+        "pre_probe": 0.20602476682408655
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2496039275379,
+      "ais_rest_mv": -70.22983433959925,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -7.663373424908684,
+      "pre_probe_mv": -8.973902952225496,
+      "ais_pre_probe_mv": -7.299174857730459,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.975353170876847,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319202301,
+        "end_stim": 0.6581043765953425,
+        "pre_probe": 0.2060230470119509
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.24960392843174,
+      "ais_rest_mv": -70.22983434048027,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -20.271804571750668,
+      "pre_probe_mv": -70.24952527165078,
+      "ais_pre_probe_mv": -70.22975442696793,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.24680775929926,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319524243,
+        "end_stim": 0.9255680962816789,
+        "pre_probe": 0.9275597609554366
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.24960392843174,
+      "ais_rest_mv": -70.22983434048027,
+      "soma_peaks": 9,
+      "ais_peaks": 9,
+      "late_stim_mv": -12.408294600242444,
+      "pre_probe_mv": -8.97238579072511,
+      "ais_pre_probe_mv": -7.290006915810339,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.97442504879984,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319524243,
+        "end_stim": 0.7563179368966393,
+        "pre_probe": 0.20683739196274295
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.24960392843174,
+      "ais_rest_mv": -70.22983434048027,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.185937907430139,
+      "pre_probe_mv": -8.97391841214411,
+      "ais_pre_probe_mv": -7.299176582003617,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.975366800249082,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319524243,
+        "end_stim": 0.658416445358083,
+        "pre_probe": 0.20602502812751436
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.24960392843174,
+      "ais_rest_mv": -70.22983434048027,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -7.663644473569653,
+      "pre_probe_mv": -8.973902240309119,
+      "ais_pre_probe_mv": -7.299171130492983,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.97535264833325,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9275295319524243,
+        "end_stim": 0.6581420598707437,
+        "pre_probe": 0.20602340757574436
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.26933978267733,
+      "ais_rest_mv": -70.24957693788603,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -17.09208263702678,
+      "pre_probe_mv": -70.26926071550517,
+      "ais_pre_probe_mv": -70.24949660056474,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.26700122931165,
+      "soma_slow": {
+        "rest": 0.9277959937455145,
+        "end_stim": 0.9258977023653878,
+        "pre_probe": 0.9278312179741351
+      },
+      "ais_slow": {
+        "rest": 0.9276628801136979,
+        "end_stim": 0.9257194683895996,
+        "pre_probe": 0.9276955217381851
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.26933978267733,
+      "ais_rest_mv": -70.24957693788603,
+      "soma_peaks": 10,
+      "ais_peaks": 10,
+      "late_stim_mv": -15.73538613906947,
+      "pre_probe_mv": -23.15403856624789,
+      "ais_pre_probe_mv": -18.27433486047666,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -23.187560447288323,
+      "soma_slow": {
+        "rest": 0.9277959937455145,
+        "end_stim": 0.7937455066870021,
+        "pre_probe": 0.24748378809040583
+      },
+      "ais_slow": {
+        "rest": 0.9276628801136979,
+        "end_stim": 0.7910770407678557,
+        "pre_probe": 0.22725524182699344
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.26933978267733,
+      "ais_rest_mv": -70.24957693788603,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -12.271277790195978,
+      "pre_probe_mv": -23.172015637837248,
+      "ais_pre_probe_mv": -18.296638807909513,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -23.197694137053308,
+      "soma_slow": {
+        "rest": 0.9277959937455145,
+        "end_stim": 0.6432997734140208,
+        "pre_probe": 0.24736157475426465
+      },
+      "ais_slow": {
+        "rest": 0.9276628801136979,
+        "end_stim": 0.656256598829053,
+        "pre_probe": 0.22685164984288003
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.26933978267733,
+      "ais_rest_mv": -70.24957693788603,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -10.41158029250884,
+      "pre_probe_mv": -23.17044703994038,
+      "ais_pre_probe_mv": -18.295462196580367,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -23.196417474077315,
+      "soma_slow": {
+        "rest": 0.9277959937455145,
+        "end_stim": 0.6437557533081604,
+        "pre_probe": 0.2473510410041925
+      },
+      "ais_slow": {
+        "rest": 0.9276628801136979,
+        "end_stim": 0.6561128482895701,
+        "pre_probe": 0.22684559475057406
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.26933978336166,
+      "ais_rest_mv": -70.24957693855596,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -18.605537324474838,
+      "pre_probe_mv": -70.26926300517943,
+      "ais_pre_probe_mv": -70.24949890200534,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.26701161479335,
+      "soma_slow": {
+        "rest": 0.9277959937705543,
+        "end_stim": 0.9258878740346709,
+        "pre_probe": 0.9278312392687753
+      },
+      "ais_slow": {
+        "rest": 0.9276628801410706,
+        "end_stim": 0.9257111685488516,
+        "pre_probe": 0.9276955433772859
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.26933978336166,
+      "ais_rest_mv": -70.24957693855596,
+      "soma_peaks": 11,
+      "ais_peaks": 11,
+      "late_stim_mv": -41.23294387823746,
+      "pre_probe_mv": -23.149814152804534,
+      "ais_pre_probe_mv": -18.269283785290494,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -23.185049495656482,
+      "soma_slow": {
+        "rest": 0.9277959937705543,
+        "end_stim": 0.8243974520853478,
+        "pre_probe": 0.24750863637907167
+      },
+      "ais_slow": {
+        "rest": 0.9276628801410706,
+        "end_stim": 0.8187542964336553,
+        "pre_probe": 0.22734014596839436
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.26933978336166,
+      "ais_rest_mv": -70.24957693855596,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -12.271191470873417,
+      "pre_probe_mv": -23.172010985716014,
+      "ais_pre_probe_mv": -18.29663340351472,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -23.197643374282755,
+      "soma_slow": {
+        "rest": 0.9277959937705543,
+        "end_stim": 0.6433189594896426,
+        "pre_probe": 0.2473615739808193
+      },
+      "ais_slow": {
+        "rest": 0.9276628801410706,
+        "end_stim": 0.6562820945875086,
+        "pre_probe": 0.22685174269439423
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.26933978336166,
+      "ais_rest_mv": -70.24957693855596,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -10.411614930244928,
+      "pre_probe_mv": -23.17044221108548,
+      "ais_pre_probe_mv": -18.29545591769005,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -23.196366872971467,
+      "soma_slow": {
+        "rest": 0.9277959937705543,
+        "end_stim": 0.6437819063086607,
+        "pre_probe": 0.24735104756332726
+      },
+      "ais_slow": {
+        "rest": 0.9276628801410706,
+        "end_stim": 0.6561497669039706,
+        "pre_probe": 0.22684572860981203
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.25090245789214,
+      "ais_rest_mv": -70.23145981719472,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -18.55337630393151,
+      "pre_probe_mv": -70.25082218743509,
+      "ais_pre_probe_mv": -70.23137815236102,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.24812581036639,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270984940204,
+        "end_stim": 0.9110969311447642,
+        "pre_probe": 0.9134634356071079
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.25090245789214,
+      "ais_rest_mv": -70.23145981719472,
+      "soma_peaks": 10,
+      "ais_peaks": 10,
+      "late_stim_mv": -12.785248378883718,
+      "pre_probe_mv": -9.337203798847645,
+      "ais_pre_probe_mv": -9.321442212855176,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.341021183735824,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270984940204,
+        "end_stim": 0.719415813688873,
+        "pre_probe": 0.054918713451536386
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.25090245789214,
+      "ais_rest_mv": -70.23145981719472,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.255842653678886,
+      "pre_probe_mv": -9.33967368838627,
+      "ais_pre_probe_mv": -9.336079156102851,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.342512553526555,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270984940204,
+        "end_stim": 0.5911988393178458,
+        "pre_probe": 0.05396940397328377
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.25090245789214,
+      "ais_rest_mv": -70.23145981719472,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -7.729331305073169,
+      "pre_probe_mv": -9.339641038270091,
+      "ais_pre_probe_mv": -9.336055124658811,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.342484376995218,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270984940204,
+        "end_stim": 0.5908883802728255,
+        "pre_probe": 0.053967747851296675
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.25090245877404,
+      "ais_rest_mv": -70.2314598180599,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -20.00649242390316,
+      "pre_probe_mv": -70.2508245017726,
+      "ais_pre_probe_mv": -70.23138047812823,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.24814051079944,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270985320656,
+        "end_stim": 0.9110866434315803,
+        "pre_probe": 0.9134634617435058
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.25090245877404,
+      "ais_rest_mv": -70.2314598180599,
+      "soma_peaks": 11,
+      "ais_peaks": 11,
+      "late_stim_mv": -13.413048892729215,
+      "pre_probe_mv": -9.336840935606164,
+      "ais_pre_probe_mv": -9.31933631917164,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.340799643510682,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270985320656,
+        "end_stim": 0.7378001709595409,
+        "pre_probe": 0.055054670892290124
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.25090245877404,
+      "ais_rest_mv": -70.2314598180599,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.255932844718199,
+      "pre_probe_mv": -9.339672939025716,
+      "ais_pre_probe_mv": -9.336075503777078,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.342511994147623,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270985320656,
+        "end_stim": 0.5912283219083662,
+        "pre_probe": 0.05396967218066045
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.25090245877404,
+      "ais_rest_mv": -70.2314598180599,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -7.729539860211863,
+      "pre_probe_mv": -9.339640074141418,
+      "ais_pre_probe_mv": -9.336050274705856,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.342483685885819,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9134270985320656,
+        "end_stim": 0.5909283886727283,
+        "pre_probe": 0.053968093955332634
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.27443082829889,
+      "ais_rest_mv": -70.2549935560946,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -16.419373720878117,
+      "pre_probe_mv": -70.2743524499625,
+      "ais_pre_probe_mv": -70.25491376863543,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.27221672672817,
+      "soma_slow": {
+        "rest": 0.9137733122231069,
+        "end_stim": 0.9115107392061474,
+        "pre_probe": 0.9138161417641454
+      },
+      "ais_slow": {
+        "rest": 0.9136169646159366,
+        "end_stim": 0.9113005994488179,
+        "pre_probe": 0.9136567565745577
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.27443082829889,
+      "ais_rest_mv": -70.2549935560946,
+      "soma_peaks": 9,
+      "ais_peaks": 9,
+      "late_stim_mv": -52.32756860233058,
+      "pre_probe_mv": -70.2699768160277,
+      "ais_pre_probe_mv": -70.2505159879404,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.26867056253259,
+      "soma_slow": {
+        "rest": 0.9137733122231069,
+        "end_stim": 0.7978965304405584,
+        "pre_probe": 0.913766473597924
+      },
+      "ais_slow": {
+        "rest": 0.9136169646159366,
+        "end_stim": 0.7920442775381656,
+        "pre_probe": 0.9136064751218507
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.27443082829889,
+      "ais_rest_mv": -70.2549935560946,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -13.181916355641409,
+      "pre_probe_mv": -70.22482304345232,
+      "ais_pre_probe_mv": -70.20516495477537,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23109763803824,
+      "soma_slow": {
+        "rest": 0.9137733122231069,
+        "end_stim": 0.5729251247759877,
+        "pre_probe": 0.9121052539030392
+      },
+      "ais_slow": {
+        "rest": 0.9136169646159366,
+        "end_stim": 0.5879923372426756,
+        "pre_probe": 0.9119126671645013
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.27443082829889,
+      "ais_rest_mv": -70.2549935560946,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -11.202416215173473,
+      "pre_probe_mv": -70.22469685899925,
+      "ais_pre_probe_mv": -70.20503848222523,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23099194254648,
+      "soma_slow": {
+        "rest": 0.9137733122231069,
+        "end_stim": 0.5735024424569688,
+        "pre_probe": 0.9120984472479083
+      },
+      "ais_slow": {
+        "rest": 0.9136169646159366,
+        "end_stim": 0.5879047302907181,
+        "pre_probe": 0.9119055762057183
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.27443082892565,
+      "ais_rest_mv": -70.2549935567025,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -17.95539816264332,
+      "pre_probe_mv": -70.27435471899439,
+      "ais_pre_probe_mv": -70.254916049014,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.27222585831781,
+      "soma_slow": {
+        "rest": 0.9137733122514201,
+        "end_stim": 0.9114990528026657,
+        "pre_probe": 0.9138161669558629
+      },
+      "ais_slow": {
+        "rest": 0.913616964646974,
+        "end_stim": 0.9112904610781377,
+        "pre_probe": 0.9136567821519167
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.27443082892565,
+      "ais_rest_mv": -70.2549935567025,
+      "soma_peaks": 8,
+      "ais_peaks": 8,
+      "late_stim_mv": -54.52102409590134,
+      "pre_probe_mv": -70.27028660335665,
+      "ais_pre_probe_mv": -70.25082753742697,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.26892997355114,
+      "soma_slow": {
+        "rest": 0.9137733122514201,
+        "end_stim": 0.7997314842346749,
+        "pre_probe": 0.9137699317180539
+      },
+      "ais_slow": {
+        "rest": 0.913616964646974,
+        "end_stim": 0.7941482139256333,
+        "pre_probe": 0.9136099959620394
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.27443082892565,
+      "ais_rest_mv": -70.2549935567025,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -13.181765202835082,
+      "pre_probe_mv": -70.22526384186973,
+      "ais_pre_probe_mv": -70.20560640171271,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23147754173502,
+      "soma_slow": {
+        "rest": 0.9137733122514201,
+        "end_stim": 0.5729469406026267,
+        "pre_probe": 0.9121812839884714
+      },
+      "ais_slow": {
+        "rest": 0.913616964646974,
+        "end_stim": 0.588020952121948,
+        "pre_probe": 0.9119920278096557
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.27443082892565,
+      "ais_rest_mv": -70.2549935567025,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -11.202351693129746,
+      "pre_probe_mv": -70.2247039419479,
+      "ais_pre_probe_mv": -70.20504557370649,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23099957285268,
+      "soma_slow": {
+        "rest": 0.9137733122514201,
+        "end_stim": 0.573529670710757,
+        "pre_probe": 0.9120997489090493
+      },
+      "ais_slow": {
+        "rest": 0.913616964646974,
+        "end_stim": 0.5879435694072178,
+        "pre_probe": 0.9119069512521251
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.30362693238375,
+      "ais_rest_mv": -70.29745877797437,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 0.08211971830617237,
+      "pre_probe_mv": -70.30358317659704,
+      "ais_pre_probe_mv": -70.29741310339435,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.3011956740255,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.3310470264859029,
+        "end_stim": 0.3256661755090568,
+        "pre_probe": 0.33112726245256374
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.30362693238375,
+      "ais_rest_mv": -70.29745877797437,
+      "soma_peaks": 6,
+      "ais_peaks": 6,
+      "late_stim_mv": -59.834030414887145,
+      "pre_probe_mv": -70.29980693398514,
+      "ais_pre_probe_mv": -70.29363371505985,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.29813413677577,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.3310470264859029,
+        "end_stim": 0.15349325090454832,
+        "pre_probe": 0.3309978024780327
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.30362693238375,
+      "ais_rest_mv": -70.29745877797437,
+      "soma_peaks": 3,
+      "ais_peaks": 3,
+      "late_stim_mv": -10.113034225171294,
+      "pre_probe_mv": -9.351694274630804,
+      "ais_pre_probe_mv": -9.39520296255868,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.35008258053156,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.3310470264859029,
+        "end_stim": 0.05958648964607589,
+        "pre_probe": 0.050443484219997274
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.30362693238375,
+      "ais_rest_mv": -70.29745877797437,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -8.518990708093309,
+      "pre_probe_mv": -9.35169163016557,
+      "ais_pre_probe_mv": -9.395200323070018,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.350080402698497,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.3310470264859029,
+        "end_stim": 0.05849070050737228,
+        "pre_probe": 0.050443484188423406
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.30362693328871,
+      "ais_rest_mv": -70.29745877882564,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -1.7629389859427251,
+      "pre_probe_mv": -70.30358524590066,
+      "ais_pre_probe_mv": -70.29741517348552,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.30120771115631,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33104702655813456,
+        "end_stim": 0.32563006059118266,
+        "pre_probe": 0.33112733335062955
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.30362693328871,
+      "ais_rest_mv": -70.29745877882564,
+      "soma_peaks": 6,
+      "ais_peaks": 6,
+      "late_stim_mv": -59.88358049282397,
+      "pre_probe_mv": -70.29981972928312,
+      "ais_pre_probe_mv": -70.29364651788636,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.29815421435369,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33104702655813456,
+        "end_stim": 0.15371393446933512,
+        "pre_probe": 0.33099823781665333
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.30362693328871,
+      "ais_rest_mv": -70.29745877882564,
+      "soma_peaks": 3,
+      "ais_peaks": 3,
+      "late_stim_mv": -10.114699640493265,
+      "pre_probe_mv": -9.351694325947175,
+      "ais_pre_probe_mv": -9.395203013929283,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.350082541934375,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33104702655813456,
+        "end_stim": 0.059602140766830354,
+        "pre_probe": 0.05044348422062275
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.30362693328871,
+      "ais_rest_mv": -70.29745877882564,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -8.51901363967662,
+      "pre_probe_mv": -9.35169163276124,
+      "ais_pre_probe_mv": -9.395200325624144,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.350080323946976,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33104702655813456,
+        "end_stim": 0.058490607658541256,
+        "pre_probe": 0.050443484188464484
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.47341025873072,
+      "ais_rest_mv": -70.46663655277987,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 18.44058440678313,
+      "pre_probe_mv": -70.47335927495257,
+      "ais_pre_probe_mv": -70.46658283156947,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47227677323798,
+      "soma_slow": {
+        "rest": 0.3360663761151332,
+        "end_stim": 0.3319401408183682,
+        "pre_probe": 0.33619441178787257
+      },
+      "ais_slow": {
+        "rest": 0.3358725739204068,
+        "end_stim": 0.3311069502022187,
+        "pre_probe": 0.3359982667239639
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.47341025873072,
+      "ais_rest_mv": -70.46663655277987,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.484424850806164,
+      "pre_probe_mv": -70.4717291492348,
+      "ais_pre_probe_mv": -70.4649511242246,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.4709734733498,
+      "soma_slow": {
+        "rest": 0.3360663761151332,
+        "end_stim": 0.19719703160214527,
+        "pre_probe": 0.33613753905994237
+      },
+      "ais_slow": {
+        "rest": 0.3358725739204068,
+        "end_stim": 0.19712241923519971,
+        "pre_probe": 0.33594137928420786
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.47341025873072,
+      "ais_rest_mv": -70.46663655277987,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -38.90871525375217,
+      "pre_probe_mv": -70.46096187922508,
+      "ais_pre_probe_mv": -70.45416879198123,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.46222235481513,
+      "soma_slow": {
+        "rest": 0.3360663761151332,
+        "end_stim": 0.08009330003364443,
+        "pre_probe": 0.33576791410146173
+      },
+      "ais_slow": {
+        "rest": 0.3358725739204068,
+        "end_stim": 0.07608979845293934,
+        "pre_probe": 0.3355713648672605
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.47341025873072,
+      "ais_rest_mv": -70.46663655277987,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -26.491700076721035,
+      "pre_probe_mv": -70.45792895492455,
+      "ais_pre_probe_mv": -70.4511335077495,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.45973590272314,
+      "soma_slow": {
+        "rest": 0.3360663761151332,
+        "end_stim": 0.07011618798768612,
+        "pre_probe": 0.3356640004393294
+      },
+      "ais_slow": {
+        "rest": 0.3358725739204068,
+        "end_stim": 0.06726320981601835,
+        "pre_probe": 0.33546742497846627
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.47341025902878,
+      "ais_rest_mv": -70.4666365530038,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 19.441104983488245,
+      "pre_probe_mv": -70.47336131851173,
+      "ais_pre_probe_mv": -70.46658487700911,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47228291379851,
+      "soma_slow": {
+        "rest": 0.3360663760643518,
+        "end_stim": 0.33190251476592275,
+        "pre_probe": 0.33619448252458284
+      },
+      "ais_slow": {
+        "rest": 0.33587257386814845,
+        "end_stim": 0.33106133357931056,
+        "pre_probe": 0.33599833743375906
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.47341025902878,
+      "ais_rest_mv": -70.4666365530038,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.484431288193704,
+      "pre_probe_mv": -70.47172914602315,
+      "ais_pre_probe_mv": -70.46495112101341,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47097781719418,
+      "soma_slow": {
+        "rest": 0.3360663760643518,
+        "end_stim": 0.1971955092085027,
+        "pre_probe": 0.3361375387997431
+      },
+      "ais_slow": {
+        "rest": 0.33587257386814845,
+        "end_stim": 0.1971208976308003,
+        "pre_probe": 0.3359413790238762
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.47341025902878,
+      "ais_rest_mv": -70.4666365530038,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -38.90837438992161,
+      "pre_probe_mv": -70.46096513975408,
+      "ais_pre_probe_mv": -70.45417205622375,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.4622279586858,
+      "soma_slow": {
+        "rest": 0.3360663760643518,
+        "end_stim": 0.08010510214987422,
+        "pre_probe": 0.33576802486492513
+      },
+      "ais_slow": {
+        "rest": 0.33587257386814845,
+        "end_stim": 0.07610307399132567,
+        "pre_probe": 0.3355714757211446
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.47341025902878,
+      "ais_rest_mv": -70.4666365530038,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -26.491757317720925,
+      "pre_probe_mv": -70.45792921827892,
+      "ais_pre_probe_mv": -70.45113377114757,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.45973867623535,
+      "soma_slow": {
+        "rest": 0.3360663760643518,
+        "end_stim": 0.0701159791349146,
+        "pre_probe": 0.33566400829861026
+      },
+      "ais_slow": {
+        "rest": 0.33587257386814845,
+        "end_stim": 0.0672624130883697,
+        "pre_probe": 0.3354674328276472
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.3067742974706,
+      "ais_rest_mv": -70.30139851054643,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 1.5567662338380477,
+      "pre_probe_mv": -70.30673193373279,
+      "ais_pre_probe_mv": -70.30135412804478,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.3043661864271,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.295671335554167,
+        "end_stim": 0.29007000544719097,
+        "pre_probe": 0.29575699836061603
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.3067742974706,
+      "ais_rest_mv": -70.30139851054643,
+      "soma_peaks": 5,
+      "ais_peaks": 5,
+      "late_stim_mv": -56.478226318065396,
+      "pre_probe_mv": -70.30314118106621,
+      "ais_pre_probe_mv": -70.29776133460607,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.30145622637812,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.295671335554167,
+        "end_stim": 0.1115635133855379,
+        "pre_probe": 0.2956273004372839
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.3067742974706,
+      "ais_rest_mv": -70.30139851054643,
+      "soma_peaks": 3,
+      "ais_peaks": 3,
+      "late_stim_mv": -10.241774788095862,
+      "pre_probe_mv": -9.499090823601716,
+      "ais_pre_probe_mv": -10.235338113698505,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.49753109927364,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.295671335554167,
+        "end_stim": 0.010187504356182013,
+        "pre_probe": 6.970033294286405e-05
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.3067742974706,
+      "ais_rest_mv": -70.30139851054643,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -8.632460326275114,
+      "pre_probe_mv": -9.499088251937456,
+      "ais_pre_probe_mv": -10.23533540738526,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.497528981225708,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.295671335554167,
+        "end_stim": 0.00893735792446291,
+        "pre_probe": 6.970029415909594e-05
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.30677429837014,
+      "ais_rest_mv": -70.3013985113885,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -0.2716565367357494,
+      "pre_probe_mv": -70.30673398329557,
+      "ais_pre_probe_mv": -70.30135617786573,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.30437801540707,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29567133562825115,
+        "end_stim": 0.29003107749204043,
+        "pre_probe": 0.2957570723029345
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.30677429837014,
+      "ais_rest_mv": -70.3013985113885,
+      "soma_peaks": 5,
+      "ais_peaks": 5,
+      "late_stim_mv": -56.4726141544291,
+      "pre_probe_mv": -70.30315146382785,
+      "ais_pre_probe_mv": -70.29777162114512,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.30147408700107,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29567133562825115,
+        "end_stim": 0.11175641329222863,
+        "pre_probe": 0.29562766869597745
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.30677429837014,
+      "ais_rest_mv": -70.3013985113885,
+      "soma_peaks": 3,
+      "ais_peaks": 3,
+      "late_stim_mv": -10.243211108283367,
+      "pre_probe_mv": -9.499090865612127,
+      "ais_pre_probe_mv": -10.235338157899417,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.497531063102048,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29567133562825115,
+        "end_stim": 0.010201765079202759,
+        "pre_probe": 6.970033358936834e-05
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.30677429837014,
+      "ais_rest_mv": -70.3013985113885,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -8.632485996043135,
+      "pre_probe_mv": -9.499088254457664,
+      "ais_pre_probe_mv": -10.235335409963398,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -9.49752891249979,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29567133562825115,
+        "end_stim": 0.008937317892373661,
+        "pre_probe": 6.970029420856842e-05
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.4848022498515,
+      "ais_rest_mv": -70.4787505803348,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 8.32857690907718,
+      "pre_probe_mv": -70.48474047549246,
+      "ais_pre_probe_mv": -70.47868587595572,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.48375028524774,
+      "soma_slow": {
+        "rest": 0.3011833876818151,
+        "end_stim": 0.2970382453430331,
+        "pre_probe": 0.301321065407395
+      },
+      "ais_slow": {
+        "rest": 0.3010009909663511,
+        "end_stim": 0.2961630775820886,
+        "pre_probe": 0.30113639011492654
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.4848022498515,
+      "ais_rest_mv": -70.4787505803348,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.60257259859451,
+      "pre_probe_mv": -70.48316420106472,
+      "ais_pre_probe_mv": -70.4771084302359,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.48249128332883,
+      "soma_slow": {
+        "rest": 0.3011833876818151,
+        "end_stim": 0.15600739437646574,
+        "pre_probe": 0.3012630948991347
+      },
+      "ais_slow": {
+        "rest": 0.3010009909663511,
+        "end_stim": 0.15603403313940026,
+        "pre_probe": 0.3010784165305127
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.4848022498515,
+      "ais_rest_mv": -70.4787505803348,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -44.01593591963737,
+      "pre_probe_mv": -70.47492670656867,
+      "ais_pre_probe_mv": -70.46886226237389,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47581793733411,
+      "soma_slow": {
+        "rest": 0.3011833876818151,
+        "end_stim": 0.041989129668513814,
+        "pre_probe": 0.30096493420474624
+      },
+      "ais_slow": {
+        "rest": 0.3010009909663511,
+        "end_stim": 0.03910118391452388,
+        "pre_probe": 0.300780034786946
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.4848022498515,
+      "ais_rest_mv": -70.4787505803348,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -31.06616137439371,
+      "pre_probe_mv": -70.47045269034388,
+      "ais_pre_probe_mv": -70.46438443325111,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.4721604990249,
+      "soma_slow": {
+        "rest": 0.3011833876818151,
+        "end_stim": 0.024263757370569867,
+        "pre_probe": 0.3008033814266681
+      },
+      "ais_slow": {
+        "rest": 0.3010009909663511,
+        "end_stim": 0.021906139094736054,
+        "pre_probe": 0.30061841076913787
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.48480225008912,
+      "ais_rest_mv": -70.47875058049267,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 10.534346624665934,
+      "pre_probe_mv": -70.48474243418762,
+      "ais_pre_probe_mv": -70.47868783598615,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.48375624461629,
+      "soma_slow": {
+        "rest": 0.3011833876159481,
+        "end_stim": 0.29699863621393546,
+        "pre_probe": 0.3013211368322833
+      },
+      "ais_slow": {
+        "rest": 0.30100099089819843,
+        "end_stim": 0.29611456473316417,
+        "pre_probe": 0.30113646149015866
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.48480225008912,
+      "ais_rest_mv": -70.47875058049267,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.602579044511664,
+      "pre_probe_mv": -70.48316419822265,
+      "ais_pre_probe_mv": -70.47710842739416,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.48249554204995,
+      "soma_slow": {
+        "rest": 0.3011833876159481,
+        "end_stim": 0.1560058168384774,
+        "pre_probe": 0.3012630946412235
+      },
+      "ais_slow": {
+        "rest": 0.30100099089819843,
+        "end_stim": 0.15603245845980004,
+        "pre_probe": 0.3010784162724791
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.48480225008912,
+      "ais_rest_mv": -70.47875058049267,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -44.01573781124346,
+      "pre_probe_mv": -70.4749312198083,
+      "ais_pre_probe_mv": -70.46886678240331,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47582494427357,
+      "soma_slow": {
+        "rest": 0.3011833876159481,
+        "end_stim": 0.04200991843138242,
+        "pre_probe": 0.30096509638531416
+      },
+      "ais_slow": {
+        "rest": 0.30100099089819843,
+        "end_stim": 0.03912483380218058,
+        "pre_probe": 0.30078019717435645
+      }
+    },
+    {
+      "mode": "Na25",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.48480225008912,
+      "ais_rest_mv": -70.47875058049267,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -31.0662122991798,
+      "pre_probe_mv": -70.47045291466549,
+      "ais_pre_probe_mv": -70.46438465750649,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47216348412285,
+      "soma_slow": {
+        "rest": 0.3011833876159481,
+        "end_stim": 0.02426353680824269,
+        "pre_probe": 0.3008033883766629
+      },
+      "ais_slow": {
+        "rest": 0.30100099089819843,
+        "end_stim": 0.021905177755980346,
+        "pre_probe": 0.3006184177047417
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.24241058210217,
+      "ais_rest_mv": -70.27152982231235,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -11.761758178646202,
+      "pre_probe_mv": -70.24214267107351,
+      "ais_pre_probe_mv": -70.27123115993683,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23771251445172
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.24241058210217,
+      "ais_rest_mv": -70.27152982231235,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.11005429957736,
+      "pre_probe_mv": -8.44866638290383,
+      "ais_pre_probe_mv": -5.203308097902685,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.447282995960531
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.24241058210217,
+      "ais_rest_mv": -70.27152982231235,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -8.498974320487376,
+      "pre_probe_mv": -8.448662186317716,
+      "ais_pre_probe_mv": -5.203303348034381,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.447279539401245
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.24241058210217,
+      "ais_rest_mv": -70.27152982231235,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -6.354509107973093,
+      "pre_probe_mv": -8.448660888888416,
+      "ais_pre_probe_mv": -5.203302353758984,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.44727847087093
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2424105831109,
+      "ais_rest_mv": -70.2715298234483,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -12.74204140691388,
+      "pre_probe_mv": -70.24215375044085,
+      "ais_pre_probe_mv": -70.27124355092806,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.23780910560579
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2424105831109,
+      "ais_rest_mv": -70.2715298234483,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.10973268838492,
+      "pre_probe_mv": -8.448666375609674,
+      "ais_pre_probe_mv": -5.203308088275562,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.447282890417275
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2424105831109,
+      "ais_rest_mv": -70.2715298234483,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -8.498836005280818,
+      "pre_probe_mv": -8.448662184177467,
+      "ais_pre_probe_mv": -5.203303344812544,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.447279438115093
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "baseline",
+      "floor": "none",
+      "location": "none",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2424105831109,
+      "ais_rest_mv": -70.2715298234483,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -6.354377016634957,
+      "pre_probe_mv": -8.448660887364069,
+      "ais_pre_probe_mv": -5.2033023513221845,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -8.447278370097454
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.25544970374966,
+      "ais_rest_mv": -70.28777476992856,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.674785490603318,
+      "pre_probe_mv": -70.25529514511646,
+      "ais_pre_probe_mv": -70.28760355678301,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.25220507434935,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9279198701245615,
+        "end_stim": 0.9258206580365892,
+        "pre_probe": 0.9279566851839477
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.25544970374966,
+      "ais_rest_mv": -70.28777476992856,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.705929426699058,
+      "pre_probe_mv": -10.623072175147596,
+      "ais_pre_probe_mv": -13.880598837102426,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -10.627282774246526,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9279198701245615,
+        "end_stim": 0.6555575138419818,
+        "pre_probe": 0.21549579766290275
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.25544970374966,
+      "ais_rest_mv": -70.28777476992856,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.092405850090415,
+      "pre_probe_mv": -10.623302709748664,
+      "ais_pre_probe_mv": -13.881677949514433,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -10.627411589320866,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9279198701245615,
+        "end_stim": 0.6449136514558308,
+        "pre_probe": 0.2154397102526215
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.25544970374966,
+      "ais_rest_mv": -70.28777476992856,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -6.943310826317271,
+      "pre_probe_mv": -10.623222475667182,
+      "ais_pre_probe_mv": -13.881483987502973,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -10.627344425022585,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9279198701245615,
+        "end_stim": 0.6448464345168794,
+        "pre_probe": 0.21543903590727934
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2554497046133,
+      "ais_rest_mv": -70.28777477087998,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -11.712278103637177,
+      "pre_probe_mv": -70.25529769692648,
+      "ais_pre_probe_mv": -70.28760639973288,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.25222218392179,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.927919870156591,
+        "end_stim": 0.9258104670997465,
+        "pre_probe": 0.9279567114607294
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2554497046133,
+      "ais_rest_mv": -70.28777477087998,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.705652638535714,
+      "pre_probe_mv": -10.623072606929968,
+      "ais_pre_probe_mv": -13.880600924882517,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -10.627282935640302,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.927919870156591,
+        "end_stim": 0.6555357922998869,
+        "pre_probe": 0.215495713494896
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2554497046133,
+      "ais_rest_mv": -70.28777477087998,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.092302837319869,
+      "pre_probe_mv": -10.623302837320917,
+      "ais_pre_probe_mv": -13.881678669446702,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -10.627411581925621,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.927919870156591,
+        "end_stim": 0.6449064109739165,
+        "pre_probe": 0.21543970191967166
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2554497046133,
+      "ais_rest_mv": -70.28777477087998,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -6.943196142146925,
+      "pre_probe_mv": -10.623222476356947,
+      "ais_pre_probe_mv": -13.881484224115965,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -10.627344324294597,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.927919870156591,
+        "end_stim": 0.6448415468146684,
+        "pre_probe": 0.21543903942137937
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2685822533037,
+      "ais_rest_mv": -70.30082708332402,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.686671975934392,
+      "pre_probe_mv": -70.26842887823302,
+      "ais_pre_probe_mv": -70.30065782935664,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.26576336467629,
+      "soma_slow": {
+        "rest": 0.9277908945908118,
+        "end_stim": 0.9258408717682701,
+        "pre_probe": 0.9278253032873968
+      },
+      "ais_slow": {
+        "rest": 0.9280076279970092,
+        "end_stim": 0.9259151084639046,
+        "pre_probe": 0.9280460419441396
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2685822533037,
+      "ais_rest_mv": -70.30082708332402,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -13.84669319112728,
+      "pre_probe_mv": -24.25118309934664,
+      "ais_pre_probe_mv": -20.42297871341945,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -24.278707203760675,
+      "soma_slow": {
+        "rest": 0.9277908945908118,
+        "end_stim": 0.6526115066170769,
+        "pre_probe": 0.25339199335547674
+      },
+      "ais_slow": {
+        "rest": 0.9280076279970092,
+        "end_stim": 0.6557817928725866,
+        "pre_probe": 0.2346172816124077
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2685822533037,
+      "ais_rest_mv": -70.30082708332402,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -11.983511859194783,
+      "pre_probe_mv": -24.251457733416895,
+      "ais_pre_probe_mv": -20.42391781091081,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -24.278638044938152,
+      "soma_slow": {
+        "rest": 0.9277908945908118,
+        "end_stim": 0.6424340396687088,
+        "pre_probe": 0.25338425774215284
+      },
+      "ais_slow": {
+        "rest": 0.9280076279970092,
+        "end_stim": 0.6441905550575547,
+        "pre_probe": 0.23459045896521807
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2685822533037,
+      "ais_rest_mv": -70.30082708332402,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.384337523690128,
+      "pre_probe_mv": -24.249727673347795,
+      "ais_pre_probe_mv": -20.422635312371053,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -24.277278360199222,
+      "soma_slow": {
+        "rest": 0.9277908945908118,
+        "end_stim": 0.6452545606275181,
+        "pre_probe": 0.25337541690627385
+      },
+      "ais_slow": {
+        "rest": 0.9280076279970092,
+        "end_stim": 0.6442156808483586,
+        "pre_probe": 0.23458207127507208
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2685822540248,
+      "ais_rest_mv": -70.30082708413731,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.730764345220305,
+      "pre_probe_mv": -70.26843135408866,
+      "ais_pre_probe_mv": -70.30066059058413,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.26577656625994,
+      "soma_slow": {
+        "rest": 0.927790894617341,
+        "end_stim": 0.9258306480714046,
+        "pre_probe": 0.9278253263841685
+      },
+      "ais_slow": {
+        "rest": 0.9280076280258508,
+        "end_stim": 0.9259054411566795,
+        "pre_probe": 0.9280460674540839
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2685822540248,
+      "ais_rest_mv": -70.30082708413731,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -13.84672998302843,
+      "pre_probe_mv": -24.25118598793435,
+      "ais_pre_probe_mv": -20.422981850497724,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -24.27869529992482,
+      "soma_slow": {
+        "rest": 0.927790894617341,
+        "end_stim": 0.6525849242597084,
+        "pre_probe": 0.2533919904213123
+      },
+      "ais_slow": {
+        "rest": 0.9280076280258508,
+        "end_stim": 0.6557584025617659,
+        "pre_probe": 0.23461725100848285
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2685822540248,
+      "ais_rest_mv": -70.30082708413731,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -11.983532301282807,
+      "pre_probe_mv": -24.251458904641016,
+      "ais_pre_probe_mv": -20.4239189235634,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -24.27862520599638,
+      "soma_slow": {
+        "rest": 0.927790894617341,
+        "end_stim": 0.6424253699856723,
+        "pre_probe": 0.2533842615556434
+      },
+      "ais_slow": {
+        "rest": 0.9280076280258508,
+        "end_stim": 0.6441834821532937,
+        "pre_probe": 0.23459046025780375
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2685822540248,
+      "ais_rest_mv": -70.30082708413731,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.384305338734606,
+      "pre_probe_mv": -24.249728210803635,
+      "ais_pre_probe_mv": -20.422635603724945,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -24.2772650680432,
+      "soma_slow": {
+        "rest": 0.927790894617341,
+        "end_stim": 0.6452479590534549,
+        "pre_probe": 0.25337541745386893
+      },
+      "ais_slow": {
+        "rest": 0.9280076280258508,
+        "end_stim": 0.6442110119896487,
+        "pre_probe": 0.2345820746585419
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.25797259821934,
+      "ais_rest_mv": -70.2909179506639,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.438987730287472,
+      "pre_probe_mv": -70.25782075509534,
+      "ais_pre_probe_mv": -70.29074969552708,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.25482746336468,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056050653803,
+        "end_stim": 0.9114017025887886,
+        "pre_probe": 0.9139500731412978
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.25797259821934,
+      "ais_rest_mv": -70.2909179506639,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.850312255321686,
+      "pre_probe_mv": -11.548780406378926,
+      "ais_pre_probe_mv": -17.637722315679557,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.555777192993622,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056050653803,
+        "end_stim": 0.5880140254292353,
+        "pre_probe": 0.07391242767232244
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.25797259821934,
+      "ais_rest_mv": -70.2909179506639,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.24326794398191,
+      "pre_probe_mv": -11.549086698399675,
+      "ais_pre_probe_mv": -17.639176978887825,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.555936426653785,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056050653803,
+        "end_stim": 0.5749596595018993,
+        "pre_probe": 0.07386761059392845
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.25797259821934,
+      "ais_rest_mv": -70.2909179506639,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -7.089873156976683,
+      "pre_probe_mv": -11.548925930433278,
+      "ais_pre_probe_mv": -17.638809809690688,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.555802142989265,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056050653803,
+        "end_stim": 0.5748865801950273,
+        "pre_probe": 0.07386563531002524
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.2579725990534,
+      "ais_rest_mv": -70.2909179515777,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -11.488785665251857,
+      "pre_probe_mv": -70.25782322805412,
+      "ais_pre_probe_mv": -70.29075244845308,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.25484324547274,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056051025863,
+        "end_stim": 0.9113899864661641,
+        "pre_probe": 0.9139501035536365
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.2579725990534,
+      "ais_rest_mv": -70.2909179515777,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.850047598658033,
+      "pre_probe_mv": -11.54878098922895,
+      "ais_pre_probe_mv": -17.63772508657435,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.555777430458152,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056051025863,
+        "end_stim": 0.5879880019951399,
+        "pre_probe": 0.07391236349764423
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.2579725990534,
+      "ais_rest_mv": -70.2909179515777,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.24318022205582,
+      "pre_probe_mv": -11.549086930352246,
+      "ais_pre_probe_mv": -17.639178126112498,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.555936500444776,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056051025863,
+        "end_stim": 0.574951347416444,
+        "pre_probe": 0.07386760842842463
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.2579725990534,
+      "ais_rest_mv": -70.2909179515777,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -7.0897637813720324,
+      "pre_probe_mv": -11.548925901492535,
+      "ais_pre_probe_mv": -17.638810033231252,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.555802016791215,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.9139056051025863,
+        "end_stim": 0.5748810459885124,
+        "pre_probe": 0.07386563968306235
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.27362255663299,
+      "ais_rest_mv": -70.30646891692798,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -9.23544447943686,
+      "pre_probe_mv": -70.27347163814562,
+      "ais_pre_probe_mv": -70.30630246432777,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.2709805690359,
+      "soma_slow": {
+        "rest": 0.9137668185476094,
+        "end_stim": 0.911441764454047,
+        "pre_probe": 0.9138086817388391
+      },
+      "ais_slow": {
+        "rest": 0.9140304873499359,
+        "end_stim": 0.9115376658552348,
+        "pre_probe": 0.9140772191978522
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.27362255663299,
+      "ais_rest_mv": -70.30646891692798,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -14.856504577114366,
+      "pre_probe_mv": -70.2235129266408,
+      "ais_pre_probe_mv": -70.25020718438977,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.22954521400553,
+      "soma_slow": {
+        "rest": 0.9137668185476094,
+        "end_stim": 0.5847289739573498,
+        "pre_probe": 0.9120519244390968
+      },
+      "ais_slow": {
+        "rest": 0.9140304873499359,
+        "end_stim": 0.5884296181147375,
+        "pre_probe": 0.9122238508678041
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.27362255663299,
+      "ais_rest_mv": -70.30646891692798,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -12.929179592613188,
+      "pre_probe_mv": -70.22381218422122,
+      "ais_pre_probe_mv": -70.25054761082745,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.22980677590091,
+      "soma_slow": {
+        "rest": 0.9137668185476094,
+        "end_stim": 0.5718103843153393,
+        "pre_probe": 0.9121078976890247
+      },
+      "ais_slow": {
+        "rest": 0.9140304873499359,
+        "end_stim": 0.5738596215729983,
+        "pre_probe": 0.912281329183343
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.27362255663299,
+      "ais_rest_mv": -70.30646891692798,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.175771924347714,
+      "pre_probe_mv": -70.22366204966652,
+      "ais_pre_probe_mv": -70.25038430785028,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.22967857143045,
+      "soma_slow": {
+        "rest": 0.9137668185476094,
+        "end_stim": 0.5752281630866568,
+        "pre_probe": 0.9120966931003857
+      },
+      "ais_slow": {
+        "rest": 0.9140304873499359,
+        "end_stim": 0.5739344700460802,
+        "pre_probe": 0.912269102356946
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.27362255729244,
+      "ais_rest_mv": -70.30646891767209,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.291688990619054,
+      "pre_probe_mv": -70.27347402929726,
+      "ais_pre_probe_mv": -70.30630512948889,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.27099207244692,
+      "soma_slow": {
+        "rest": 0.9137668185776011,
+        "end_stim": 0.9114297112311918,
+        "pre_probe": 0.9138087083882428
+      },
+      "ais_slow": {
+        "rest": 0.9140304873824446,
+        "end_stim": 0.9115251892747486,
+        "pre_probe": 0.9140772485509254
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.27362255729244,
+      "ais_rest_mv": -70.30646891767209,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -14.85669813867499,
+      "pre_probe_mv": -70.22347989349561,
+      "ais_pre_probe_mv": -70.25016991754214,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.22954628732927,
+      "soma_slow": {
+        "rest": 0.9137668185776011,
+        "end_stim": 0.5846960119927606,
+        "pre_probe": 0.9120460044581152
+      },
+      "ais_slow": {
+        "rest": 0.9140304873824446,
+        "end_stim": 0.5884003042803376,
+        "pre_probe": 0.9122176119482563
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.27362255729244,
+      "ais_rest_mv": -70.30646891767209,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -12.929262478702679,
+      "pre_probe_mv": -70.22386511005432,
+      "ais_pre_probe_mv": -70.25060730586944,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.22987967195621,
+      "soma_slow": {
+        "rest": 0.9137668185776011,
+        "end_stim": 0.5718000417058643,
+        "pre_probe": 0.9121170671795312
+      },
+      "ais_slow": {
+        "rest": 0.9140304873824446,
+        "end_stim": 0.5738514147320644,
+        "pre_probe": 0.9122910643844929
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "control",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.27362255729244,
+      "ais_rest_mv": -70.30646891767209,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -10.17577744875873,
+      "pre_probe_mv": -70.22366803489574,
+      "ais_pre_probe_mv": -70.25039105206956,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.2297120475447,
+      "soma_slow": {
+        "rest": 0.9137668185776011,
+        "end_stim": 0.575220266036718,
+        "pre_probe": 0.912097725405391
+      },
+      "ais_slow": {
+        "rest": 0.9140304873824446,
+        "end_stim": 0.5739282723650173,
+        "pre_probe": 0.9122702048529615
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.35895638605172,
+      "ais_rest_mv": -70.41673087832942,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 11.975445386900835,
+      "pre_probe_mv": -70.35888550248056,
+      "ais_pre_probe_mv": -70.41665383995428,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.35673307848771,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340759227675,
+        "end_stim": 0.32901600557757493,
+        "pre_probe": 0.3345553393411632
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.35895638605172,
+      "ais_rest_mv": -70.41673087832942,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -59.65945836529206,
+      "pre_probe_mv": -70.35669099454938,
+      "ais_pre_probe_mv": -70.41421136489154,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.35497584847235,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340759227675,
+        "end_stim": 0.1814685231545724,
+        "pre_probe": 0.3344707893070062
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.35895638605172,
+      "ais_rest_mv": -70.41673087832942,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -11.261263109761568,
+      "pre_probe_mv": -11.770608556376358,
+      "ais_pre_probe_mv": -18.53549956456143,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.768696119355006,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340759227675,
+        "end_stim": 0.06598874372827704,
+        "pre_probe": 0.05060519602678769
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.35895638605172,
+      "ais_rest_mv": -70.41673087832942,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.012051411441455,
+      "pre_probe_mv": -11.770606191684845,
+      "ais_pre_probe_mv": -18.535495090096205,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.768694178874455,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340759227675,
+        "end_stim": 0.06484187301810262,
+        "pre_probe": 0.05060519581317775
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.35895638682429,
+      "ais_rest_mv": -70.41673087912858,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 10.573521552885698,
+      "pre_probe_mv": -70.35888758904095,
+      "ais_pre_probe_mv": -70.41665612471655,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.35674343701983,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340761746544,
+        "end_stim": 0.32898238804675595,
+        "pre_probe": 0.33455541800889377
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.35895638682429,
+      "ais_rest_mv": -70.41673087912858,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -59.65946417342731,
+      "pre_probe_mv": -70.35669098110931,
+      "ais_pre_probe_mv": -70.4142113499032,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.3549842775288,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340761746544,
+        "end_stim": 0.18146653829107312,
+        "pre_probe": 0.33447078858380963
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.35895638682429,
+      "ais_rest_mv": -70.41673087912858,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -11.261469698231851,
+      "pre_probe_mv": -11.77060856434246,
+      "ais_pre_probe_mv": -18.53549957887131,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.768696075813763,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340761746544,
+        "end_stim": 0.06599105252690872,
+        "pre_probe": 0.05060519602754321
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.35895638682429,
+      "ais_rest_mv": -70.41673087912858,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.012139390564359,
+      "pre_probe_mv": -11.770606195485836,
+      "ais_pre_probe_mv": -18.535495096514474,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -11.768694131875694,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.33444340761746544,
+        "end_stim": 0.06484209281712507,
+        "pre_probe": 0.05060519581355311
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.4704629379811,
+      "ais_rest_mv": -70.52673518643901,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 11.136147809138953,
+      "pre_probe_mv": -70.47036708515508,
+      "ais_pre_probe_mv": -70.52663165056592,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.469178370871,
+      "soma_slow": {
+        "rest": 0.33598205220159144,
+        "end_stim": 0.33155250773408546,
+        "pre_probe": 0.3361074654514495
+      },
+      "ais_slow": {
+        "rest": 0.33759728940807876,
+        "end_stim": 0.3325010493109234,
+        "pre_probe": 0.3377384089753479
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.4704629379811,
+      "ais_rest_mv": -70.52673518643901,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.46550705289017,
+      "pre_probe_mv": -70.468832157206,
+      "ais_pre_probe_mv": -70.52491642304967,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.4679556541338,
+      "soma_slow": {
+        "rest": 0.33598205220159144,
+        "end_stim": 0.1970045853808546,
+        "pre_probe": 0.3360538872756987
+      },
+      "ais_slow": {
+        "rest": 0.33759728940807876,
+        "end_stim": 0.19967286847121235,
+        "pre_probe": 0.33767846158055825
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.4704629379811,
+      "ais_rest_mv": -70.52673518643901,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -38.98098200642501,
+      "pre_probe_mv": -70.45809287628113,
+      "ais_pre_probe_mv": -70.51290233533582,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.45926918128279,
+      "soma_slow": {
+        "rest": 0.33598205220159144,
+        "end_stim": 0.07963095310667002,
+        "pre_probe": 0.33568527825177247
+      },
+      "ais_slow": {
+        "rest": 0.33759728940807876,
+        "end_stim": 0.07981265145442847,
+        "pre_probe": 0.33726480928309105
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.4704629379811,
+      "ais_rest_mv": -70.52673518643901,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -25.395002888543218,
+      "pre_probe_mv": -70.45514186034568,
+      "ais_pre_probe_mv": -70.5096442539602,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.45686132878657,
+      "soma_slow": {
+        "rest": 0.33598205220159144,
+        "end_stim": 0.06885524960410074,
+        "pre_probe": 0.33558417332439333
+      },
+      "ais_slow": {
+        "rest": 0.33759728940807876,
+        "end_stim": 0.07131589851574222,
+        "pre_probe": 0.33715284478623453
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.47046293828936,
+      "ais_rest_mv": -70.52673518679094,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 11.280033452714438,
+      "pre_probe_mv": -70.47037630607977,
+      "ais_pre_probe_mv": -70.52664187852677,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.46918850637367,
+      "soma_slow": {
+        "rest": 0.3359820521468454,
+        "end_stim": 0.33151193819443386,
+        "pre_probe": 0.33610778936705255
+      },
+      "ais_slow": {
+        "rest": 0.3375972893399606,
+        "end_stim": 0.3324621978780848,
+        "pre_probe": 0.33773876814854337
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.47046293828936,
+      "ais_rest_mv": -70.52673518679094,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.46551329451429,
+      "pre_probe_mv": -70.46883215403895,
+      "ais_pre_probe_mv": -70.52491641950566,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.4679583591126,
+      "soma_slow": {
+        "rest": 0.3359820521468454,
+        "end_stim": 0.19700306094499728,
+        "pre_probe": 0.3360538870200308
+      },
+      "ais_slow": {
+        "rest": 0.3375972893399606,
+        "end_stim": 0.19967135838095934,
+        "pre_probe": 0.33767846129314877
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.47046293828936,
+      "ais_rest_mv": -70.52673518679094,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -38.9814243285756,
+      "pre_probe_mv": -70.45809310573206,
+      "ais_pre_probe_mv": -70.5129025885598,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.45927116306595,
+      "soma_slow": {
+        "rest": 0.3359820521468454,
+        "end_stim": 0.07963073696296277,
+        "pre_probe": 0.33568528516969093
+      },
+      "ais_slow": {
+        "rest": 0.3375972893399606,
+        "end_stim": 0.07981141468099356,
+        "pre_probe": 0.33726481691420845
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "entry_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.47046293828936,
+      "ais_rest_mv": -70.52673518679094,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -25.415486017672784,
+      "pre_probe_mv": -70.45516807922974,
+      "ais_pre_probe_mv": -70.5096727799792,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.4568842953972,
+      "soma_slow": {
+        "rest": 0.3359820521468454,
+        "end_stim": 0.06900236941978583,
+        "pre_probe": 0.33558507088805717
+      },
+      "ais_slow": {
+        "rest": 0.3375972893399606,
+        "end_stim": 0.07140057609061069,
+        "pre_probe": 0.337153823841244
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.36487193938281,
+      "ais_rest_mv": -70.42410094392295,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 14.670078142958383,
+      "pre_probe_mv": -70.36480326613201,
+      "ais_pre_probe_mv": -70.42402632436298,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.3627092753849,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203683561723,
+        "end_stim": 0.2937097408380709,
+        "pre_probe": 0.2994720970177912
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.36487193938281,
+      "ais_rest_mv": -70.42410094392295,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -59.806581762696496,
+      "pre_probe_mv": -70.36266248155823,
+      "ais_pre_probe_mv": -70.42164459274632,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.36099556084108,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203683561723,
+        "end_stim": 0.1397128308132845,
+        "pre_probe": 0.2993852197165058
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.36487193938281,
+      "ais_rest_mv": -70.42410094392295,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -11.62495507393887,
+      "pre_probe_mv": -12.260802035240884,
+      "ais_pre_probe_mv": -20.54589918082638,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -12.258725201380877,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203683561723,
+        "end_stim": 0.01762449599735192,
+        "pre_probe": 0.00031043854309547794
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.36487193938281,
+      "ais_rest_mv": -70.42410094392295,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.356350190694736,
+      "pre_probe_mv": -12.26079948072783,
+      "ais_pre_probe_mv": -20.545894182855132,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -12.258723107653735,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203683561723,
+        "end_stim": 0.01628870014148168,
+        "pre_probe": 0.00031043820131278476
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.36487194013299,
+      "ais_rest_mv": -70.42410094469237,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 13.30282529495179,
+      "pre_probe_mv": -70.3648053669595,
+      "ais_pre_probe_mv": -70.42402862307152,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.36271946085928,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203685571043,
+        "end_stim": 0.2936738311283084,
+        "pre_probe": 0.29947218040217966
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.36487194013299,
+      "ais_rest_mv": -70.42410094469237,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -59.80658759932603,
+      "pre_probe_mv": -70.36266246946519,
+      "ais_pre_probe_mv": -70.42164457926198,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.36100381573499,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203685571043,
+        "end_stim": 0.13971079704847364,
+        "pre_probe": 0.2993852190133425
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.36487194013299,
+      "ais_rest_mv": -70.42410094469237,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -11.62515708243922,
+      "pre_probe_mv": -12.260802043626867,
+      "ais_pre_probe_mv": -20.54589919608046,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -12.25872517792502,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203685571043,
+        "end_stim": 0.017627122374768205,
+        "pre_probe": 0.0003104385442425754
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "ais",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.36487194013299,
+      "ais_rest_mv": -70.42410094469237,
+      "soma_peaks": 2,
+      "ais_peaks": 2,
+      "late_stim_mv": -9.356445557726907,
+      "pre_probe_mv": -12.260799484797042,
+      "ais_pre_probe_mv": -20.54589418987535,
+      "recovered_2mv": false,
+      "probe_peaks": 0,
+      "final_mv": -12.258723080631922,
+      "soma_slow": {
+        "rest": 1.0,
+        "end_stim": 1.0,
+        "pre_probe": 1.0
+      },
+      "ais_slow": {
+        "rest": 0.29935203685571043,
+        "end_stim": 0.01628897720527219,
+        "pre_probe": 0.0003104382018924611
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.48170838332413,
+      "ais_rest_mv": -70.53931324519449,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 6.666297483048669,
+      "pre_probe_mv": -70.48160531223058,
+      "ais_pre_probe_mv": -70.53920169147179,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.48052371727906,
+      "soma_slow": {
+        "rest": 0.3010901198043081,
+        "end_stim": 0.29663555491874477,
+        "pre_probe": 0.30122510679272785
+      },
+      "ais_slow": {
+        "rest": 0.3028325292019147,
+        "end_stim": 0.29765770997640906,
+        "pre_probe": 0.302984440055177
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.48170838332413,
+      "ais_rest_mv": -70.53931324519449,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.58017734875099,
+      "pre_probe_mv": -70.4801211209269,
+      "ais_pre_probe_mv": -70.53754345241578,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47934221056433,
+      "soma_slow": {
+        "rest": 0.3010901198043081,
+        "end_stim": 0.15576140042457148,
+        "pre_probe": 0.3011704934879845
+      },
+      "ais_slow": {
+        "rest": 0.3028325292019147,
+        "end_stim": 0.15875930053090587,
+        "pre_probe": 0.3029233444069285
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.48170838332413,
+      "ais_rest_mv": -70.53931324519449,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -43.73996752938479,
+      "pre_probe_mv": -70.47173431565979,
+      "ais_pre_probe_mv": -70.52817776545336,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47257658294613,
+      "soma_slow": {
+        "rest": 0.3010901198043081,
+        "end_stim": 0.04020187039346028,
+        "pre_probe": 0.30086698682498747
+      },
+      "ais_slow": {
+        "rest": 0.3028325292019147,
+        "end_stim": 0.04177653463979706,
+        "pre_probe": 0.30258334968504647
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.48170838332413,
+      "ais_rest_mv": -70.53931324519449,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -29.866788020159156,
+      "pre_probe_mv": -70.46758377112522,
+      "ais_pre_probe_mv": -70.52357920018031,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.46919854706557,
+      "soma_slow": {
+        "rest": 0.3010901198043081,
+        "end_stim": 0.022726954809934852,
+        "pre_probe": 0.3007171257244806
+      },
+      "ais_slow": {
+        "rest": 0.3028325292019147,
+        "end_stim": 0.02629387093769767,
+        "pre_probe": 0.3024167820124034
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 5,
+      "rest_mv": -70.48170838356934,
+      "ais_rest_mv": -70.53931324547578,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": 7.4302277651445285,
+      "pre_probe_mv": -70.48160672385202,
+      "ais_pre_probe_mv": -70.53920324588498,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.48052736079545,
+      "soma_slow": {
+        "rest": 0.3010901197337045,
+        "end_stim": 0.29659257744768064,
+        "pre_probe": 0.3012251582940925
+      },
+      "ais_slow": {
+        "rest": 0.3028325291153528,
+        "end_stim": 0.2976141926074805,
+        "pre_probe": 0.3029844967642675
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "duration_ms": 500,
+      "rest_mv": -70.48170838356934,
+      "ais_rest_mv": -70.53931324547578,
+      "soma_peaks": 0,
+      "ais_peaks": 0,
+      "late_stim_mv": -61.580183596471336,
+      "pre_probe_mv": -70.48012111808825,
+      "ais_pre_probe_mv": -70.53754344923871,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47934461836712,
+      "soma_slow": {
+        "rest": 0.3010901197337045,
+        "end_stim": 0.15575981933277566,
+        "pre_probe": 0.3011704932334047
+      },
+      "ais_slow": {
+        "rest": 0.3028325291153528,
+        "end_stim": 0.15875773805455556,
+        "pre_probe": 0.3029233441207144
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "duration_ms": 500,
+      "rest_mv": -70.48170838356934,
+      "ais_rest_mv": -70.53931324547578,
+      "soma_peaks": 1,
+      "ais_peaks": 2,
+      "late_stim_mv": -43.74010508162002,
+      "pre_probe_mv": -70.47173460916518,
+      "ais_pre_probe_mv": -70.52817809311685,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.47257849417286,
+      "soma_slow": {
+        "rest": 0.3010901197337045,
+        "end_stim": 0.040201864588118454,
+        "pre_probe": 0.300866996610652
+      },
+      "ais_slow": {
+        "rest": 0.3028325291153528,
+        "end_stim": 0.041776016978421565,
+        "pre_probe": 0.30258336063657854
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "condition": "mouse_PRRT2",
+      "floor": "voltage_fit",
+      "location": "both",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "duration_ms": 500,
+      "rest_mv": -70.48170838356934,
+      "ais_rest_mv": -70.53931324547578,
+      "soma_peaks": 1,
+      "ais_peaks": 1,
+      "late_stim_mv": -29.849631532467004,
+      "pre_probe_mv": -70.46757553996255,
+      "ais_pre_probe_mv": -70.52356963833861,
+      "recovered_2mv": true,
+      "probe_peaks": 1,
+      "final_mv": -70.46919313365751,
+      "soma_slow": {
+        "rest": 0.3010901197337045,
+        "end_stim": 0.02270969865803761,
+        "pre_probe": 0.3007168273601126
+      },
+      "ais_slow": {
+        "rest": 0.3028325291153528,
+        "end_stim": 0.026258858430388565,
+        "pre_probe": 0.3024164341344772
+      }
+    }
+  ]
+}
