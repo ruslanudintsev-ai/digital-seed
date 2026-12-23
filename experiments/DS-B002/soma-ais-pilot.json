@@ -1,0 +1,2171 @@
+{
+  "scope": "One cell, same total area/Cm/max Na and K coefficient budgets and kinetics. Layer III AIS cylinder from mean length and diameter; effective soma+dendrite load remains hypothetical. Na/K fractions are predeclared sensitivity, not biologically fitted; no new channels, no morphology reconstruction or network. Stimulus 500ms, 2s recovery; peak detection >0mV with repolarization below -20 between. Peak ordering is not onset ordering.",
+  "rows": [
+    {
+      "mode": "lumped",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505
+      },
+      "soma": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 11,
+        "peak_times_ms": [
+          43.92499999996056,
+          92.19999999991666,
+          138.92499999987416,
+          184.3999999998328,
+          228.8249999997924,
+          272.2749999997529,
+          314.8999999997141,
+          356.74999999967605,
+          397.8999999998018,
+          438.39999999994916,
+          478.2750000000942
+        ],
+        "final_mv": -70.22966258306526,
+        "late_stim_mv": -54.178562377734416,
+        "first_AP": {
+          "threshold_mv": -41.52243496103683,
+          "amplitude_mv": 83.15648178340442,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 321.02209935605754,
+          "peak_mv": 41.63404682236759
+        }
+      }
+    },
+    {
+      "mode": "lumped",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505
+      },
+      "soma": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 3,
+        "peak_times_ms": [
+          7.374999999993804,
+          18.19999999998396,
+          25.899999999976956
+        ],
+        "final_mv": -6.973543142682141,
+        "late_stim_mv": -8.108675506321049,
+        "first_AP": {
+          "threshold_mv": -43.538118213079755,
+          "amplitude_mv": 91.40372717353362,
+          "halfwidth_ms": 0.9750000000000001,
+          "up_mv_ms": 400.0445117500023,
+          "peak_mv": 47.86560896045387
+        }
+      }
+    },
+    {
+      "mode": "lumped",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505
+      },
+      "soma": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 2,
+        "peak_times_ms": [
+          4.074999999996805,
+          11.399999999990143
+        ],
+        "final_mv": -6.972289974939969,
+        "late_stim_mv": -6.718516202226849,
+        "first_AP": {
+          "threshold_mv": -44.66546126787053,
+          "amplitude_mv": 94.50324969038681,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 426.61898073068994,
+          "peak_mv": 49.837788422516276
+        }
+      }
+    },
+    {
+      "mode": "lumped",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505
+      },
+      "soma": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 11,
+        "peak_times_ms": [
+          43.87499999989214,
+          92.16249999984822,
+          138.9249999999554,
+          184.46250000012105,
+          228.93750000028285,
+          272.50000000044133,
+          315.25000000059686,
+          357.22500000074956,
+          398.53750000089985,
+          439.21250000104783,
+          479.3125000011937
+        ],
+        "final_mv": -70.22974622440128,
+        "late_stim_mv": -54.30225087763626,
+        "first_AP": {
+          "threshold_mv": -41.447198512669765,
+          "amplitude_mv": 83.5874686895857,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 332.21577237132266,
+          "peak_mv": 42.14027017691594
+        }
+      }
+    },
+    {
+      "mode": "lumped",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505
+      },
+      "soma": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 3,
+        "peak_times_ms": [
+          7.3624999999253475,
+          18.187499999915502,
+          26.437499999908
+        ],
+        "final_mv": -6.973589926024233,
+        "late_stim_mv": -8.111729593716477,
+        "first_AP": {
+          "threshold_mv": -43.41750530345121,
+          "amplitude_mv": 91.88417679235604,
+          "halfwidth_ms": 0.9750000000000001,
+          "up_mv_ms": 418.71043616520484,
+          "peak_mv": 48.46667148890483
+        }
+      }
+    },
+    {
+      "mode": "lumped",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505
+      },
+      "soma": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 2,
+        "peak_times_ms": [
+          4.062499999928349,
+          11.374999999921698
+        ],
+        "final_mv": -6.972291840314579,
+        "late_stim_mv": -6.7186744164167065,
+        "first_AP": {
+          "threshold_mv": -44.604306211031016,
+          "amplitude_mv": 95.04928265766688,
+          "halfwidth_ms": 0.9875,
+          "up_mv_ms": 444.5896203579182,
+          "peak_mv": 50.44497644663587
+        }
+      }
+    },
+    {
+      "mode": "uniform",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 114.47654963753565,
+        "ais_na": 114.47654963753567,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.045736151752507
+      },
+      "soma": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 11,
+        "peak_times_ms": [
+          43.92499999996056,
+          92.19999999991666,
+          138.92499999987416,
+          184.3999999998328,
+          228.8249999997924,
+          272.2749999997529,
+          314.8999999997141,
+          356.74999999967605,
+          397.8999999998018,
+          438.39999999994916,
+          478.2750000000942
+        ],
+        "final_mv": -70.22966259190528,
+        "late_stim_mv": -54.17780302289366,
+        "first_AP": {
+          "threshold_mv": -41.520335197724044,
+          "amplitude_mv": 83.15481825711842,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 321.03282969894974,
+          "peak_mv": 41.63448305939438
+        }
+      },
+      "ais": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 11,
+        "peak_times_ms": [
+          43.92499999996056,
+          92.19999999991666,
+          138.92499999987416,
+          184.3999999998328,
+          228.8249999997924,
+          272.2749999997529,
+          314.8999999997141,
+          356.74999999967605,
+          397.8999999998018,
+          438.39999999994916,
+          478.2750000000942
+        ],
+        "final_mv": -70.22966278238655,
+        "late_stim_mv": -54.2216992222957,
+        "first_AP": {
+          "threshold_mv": -41.5706870602873,
+          "amplitude_mv": 83.177437787598,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 321.5806653838637,
+          "peak_mv": 41.60675072731069
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.0,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 0.07323806845821679
+    },
+    {
+      "mode": "uniform",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 114.47654963753565,
+        "ais_na": 114.47654963753567,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.045736151752507
+      },
+      "soma": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 3,
+        "peak_times_ms": [
+          7.374999999993804,
+          18.19999999998396,
+          25.899999999976956
+        ],
+        "final_mv": -6.9735430595678185,
+        "late_stim_mv": -8.10622816182149,
+        "first_AP": {
+          "threshold_mv": -43.53457022116835,
+          "amplitude_mv": 91.40199118705813,
+          "halfwidth_ms": 0.9750000000000001,
+          "up_mv_ms": 400.025845658561,
+          "peak_mv": 47.86742096588978
+        }
+      },
+      "ais": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 3,
+        "peak_times_ms": [
+          7.374999999993804,
+          18.19999999998396,
+          25.899999999976956
+        ],
+        "final_mv": -6.9735481876422645,
+        "late_stim_mv": -8.244695623764093,
+        "first_AP": {
+          "threshold_mv": -43.711789156744636,
+          "amplitude_mv": 91.48134360080928,
+          "halfwidth_ms": 0.9750000000000001,
+          "up_mv_ms": 402.115929071992,
+          "peak_mv": 47.76955444406465
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.0,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 0.34805926433420353
+    },
+    {
+      "mode": "uniform",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 114.47654963753565,
+        "ais_na": 114.47654963753567,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.045736151752507
+      },
+      "soma": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 2,
+        "peak_times_ms": [
+          4.074999999996805,
+          11.399999999990143
+        ],
+        "final_mv": -6.972289826279544,
+        "late_stim_mv": -6.713642191660488,
+        "first_AP": {
+          "threshold_mv": -44.658838930904594,
+          "amplitude_mv": 94.50027505591663,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 426.5124460458879,
+          "peak_mv": 49.84143612501203
+        }
+      },
+      "ais": {
+        "rest_mv": -70.24245384393957,
+        "peak_count": 2,
+        "peak_times_ms": [
+          4.074999999996805,
+          11.399999999990143
+        ],
+        "final_mv": -6.97229908170778,
+        "late_stim_mv": -6.9910860934115995,
+        "first_AP": {
+          "threshold_mv": -45.005417936849085,
+          "amplitude_mv": 94.63911078653604,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 431.9133812403244,
+          "peak_mv": 49.633692849686945
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.0,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 0.7526799641977764
+    },
+    {
+      "mode": "uniform",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 114.47654963753565,
+        "ais_na": 114.47654963753567,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.045736151752507
+      },
+      "soma": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 11,
+        "peak_times_ms": [
+          43.87499999989214,
+          92.16249999984822,
+          138.9249999999554,
+          184.450000000121,
+          228.93750000028285,
+          272.50000000044133,
+          315.25000000059686,
+          357.22500000074956,
+          398.53750000089985,
+          439.21250000104783,
+          479.3125000011937
+        ],
+        "final_mv": -70.22974622825168,
+        "late_stim_mv": -54.30147195412012,
+        "first_AP": {
+          "threshold_mv": -41.44505812897464,
+          "amplitude_mv": 83.58573501202602,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 332.2219977602104,
+          "peak_mv": 42.140676883051384
+        }
+      },
+      "ais": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 11,
+        "peak_times_ms": [
+          43.87499999989214,
+          92.16249999984822,
+          138.9249999999554,
+          184.450000000121,
+          228.93750000028285,
+          272.50000000044133,
+          315.25000000059686,
+          357.22500000074956,
+          398.53750000089985,
+          439.21250000104783,
+          479.3125000011937
+        ],
+        "final_mv": -70.22974641793387,
+        "late_stim_mv": -54.34536799242062,
+        "first_AP": {
+          "threshold_mv": -41.49554531248661,
+          "amplitude_mv": 83.60802571834634,
+          "halfwidth_ms": 1.0,
+          "up_mv_ms": 332.85067521314073,
+          "peak_mv": 42.112480405859735
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.0,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 0.07469129763318527
+    },
+    {
+      "mode": "uniform",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 114.47654963753565,
+        "ais_na": 114.47654963753567,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.045736151752507
+      },
+      "soma": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 3,
+        "peak_times_ms": [
+          7.3624999999253475,
+          18.187499999915502,
+          26.437499999908
+        ],
+        "final_mv": -6.973589839688328,
+        "late_stim_mv": -8.109281251656371,
+        "first_AP": {
+          "threshold_mv": -43.4139241077391,
+          "amplitude_mv": 91.88240618726577,
+          "halfwidth_ms": 0.9750000000000001,
+          "up_mv_ms": 418.67125312120527,
+          "peak_mv": 48.46848207952667
+        }
+      },
+      "ais": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 3,
+        "peak_times_ms": [
+          7.3624999999253475,
+          18.187499999915502,
+          26.437499999908
+        ],
+        "final_mv": -6.973594980214012,
+        "late_stim_mv": -8.24774305697183,
+        "first_AP": {
+          "threshold_mv": -43.592034576952024,
+          "amplitude_mv": 91.96074773974264,
+          "halfwidth_ms": 0.9750000000000001,
+          "up_mv_ms": 421.42702483511613,
+          "peak_mv": 48.36871316279062
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.0,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 0.36248271091577067
+    },
+    {
+      "mode": "uniform",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 114.47654963753565,
+        "ais_na": 114.47654963753567,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.045736151752507
+      },
+      "soma": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 2,
+        "peak_times_ms": [
+          4.062499999928349,
+          11.374999999921698
+        ],
+        "final_mv": -6.972291691167011,
+        "late_stim_mv": -6.71380037524919,
+        "first_AP": {
+          "threshold_mv": -44.59762923123686,
+          "amplitude_mv": 95.04621038514347,
+          "halfwidth_ms": 0.9875,
+          "up_mv_ms": 444.456773693982,
+          "peak_mv": 50.448581153906616
+        }
+      },
+      "ais": {
+        "rest_mv": -70.24245386737296,
+        "peak_count": 2,
+        "peak_times_ms": [
+          4.062499999928349,
+          11.374999999921698
+        ],
+        "final_mv": -6.972300947066218,
+        "late_stim_mv": -6.991244190220834,
+        "first_AP": {
+          "threshold_mv": -44.94537871072749,
+          "amplitude_mv": 95.18413911044308,
+          "halfwidth_ms": 0.9875,
+          "up_mv_ms": 450.982086122735,
+          "peak_mv": 50.238760399715595
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.0,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 0.7834824516515537
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 87.39745975108923,
+        "ais_na": 1624.1316404812376,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24237617410147,
+        "peak_count": 5,
+        "peak_times_ms": [
+          40.22499999996393,
+          83.62499999992446,
+          124.27499999988748,
+          159.02499999985588,
+          164.67499999985074
+        ],
+        "final_mv": -7.99396415481817,
+        "late_stim_mv": -10.8092417395865,
+        "first_AP": {
+          "threshold_mv": -49.194206972980176,
+          "amplitude_mv": 87.40681405762498,
+          "halfwidth_ms": 1.1500000000000001,
+          "up_mv_ms": 279.0724364776879,
+          "peak_mv": 38.21260708464481
+        }
+      },
+      "ais": {
+        "rest_mv": -70.22091954825598,
+        "peak_count": 5,
+        "peak_times_ms": [
+          39.424999999964655,
+          82.7999999999252,
+          123.44999999988823,
+          158.19999999985663,
+          164.5999999998508
+        ],
+        "final_mv": -1.5734058488034783,
+        "late_stim_mv": -3.4404100927754486,
+        "first_AP": {
+          "threshold_mv": -44.95115994634262,
+          "amplitude_mv": 90.07578044586324,
+          "halfwidth_ms": 1.6,
+          "up_mv_ms": 934.3019845260185,
+          "peak_mv": 45.124620499520624
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.7999999999992724,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 90.2615252057486
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 87.39745975108923,
+        "ais_na": 1624.1316404812376,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24237617410147,
+        "peak_count": 2,
+        "peak_times_ms": [
+          6.799999999994327,
+          16.7249999999853
+        ],
+        "final_mv": -7.981730458180904,
+        "late_stim_mv": -9.023748240951337,
+        "first_AP": {
+          "threshold_mv": -49.21709914945363,
+          "amplitude_mv": 93.17104418031843,
+          "halfwidth_ms": 1.075,
+          "up_mv_ms": 345.7889013138641,
+          "peak_mv": 43.9539450308648
+        }
+      },
+      "ais": {
+        "rest_mv": -70.22091954825598,
+        "peak_count": 2,
+        "peak_times_ms": [
+          6.099999999994964,
+          15.849999999986096
+        ],
+        "final_mv": -1.5653087287263392,
+        "late_stim_mv": -2.380068204299407,
+        "first_AP": {
+          "threshold_mv": -47.16893434017406,
+          "amplitude_mv": 97.22732645175145,
+          "halfwidth_ms": 1.5,
+          "up_mv_ms": 1012.5920467929988,
+          "peak_mv": 50.05839211157739
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.6999999999993634,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 94.72421094986598
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 87.39745975108923,
+        "ais_na": 1624.1316404812376,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24237617410147,
+        "peak_count": 2,
+        "peak_times_ms": [
+          3.7999999999970555,
+          8.87499999999244
+        ],
+        "final_mv": -7.98048251727469,
+        "late_stim_mv": -7.521659120575778,
+        "first_AP": {
+          "threshold_mv": -48.080534489447594,
+          "amplitude_mv": 93.82118551291478,
+          "halfwidth_ms": 1.075,
+          "up_mv_ms": 362.2696377980681,
+          "peak_mv": 45.74065102346718
+        }
+      },
+      "ais": {
+        "rest_mv": -70.22091954825598,
+        "peak_count": 2,
+        "peak_times_ms": [
+          3.174999999997624,
+          8.799999999992508
+        ],
+        "final_mv": -1.5645065838570231,
+        "late_stim_mv": -1.517817210356278,
+        "first_AP": {
+          "threshold_mv": -48.809658238093974,
+          "amplitude_mv": 99.71709136239903,
+          "halfwidth_ms": 1.475,
+          "up_mv_ms": 1137.249261347975,
+          "peak_mv": 50.90743312430506
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.6249999999994316,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 94.0652384026182
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 87.39745975108923,
+        "ais_na": 1624.1316404812376,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24237619747606,
+        "peak_count": 5,
+        "peak_times_ms": [
+          40.14999999989553,
+          83.68749999985593,
+          124.8249999999041,
+          162.85000000004243,
+          168.55000000006316
+        ],
+        "final_mv": -7.994439904990036,
+        "late_stim_mv": -10.84127968825238,
+        "first_AP": {
+          "threshold_mv": -49.05684162436571,
+          "amplitude_mv": 87.73586902455519,
+          "halfwidth_ms": 1.125,
+          "up_mv_ms": 290.12398305528023,
+          "peak_mv": 38.679027400189476
+        }
+      },
+      "ais": {
+        "rest_mv": -70.22091957180929,
+        "peak_count": 5,
+        "peak_times_ms": [
+          39.337499999896266,
+          82.86249999985668,
+          123.99999999990109,
+          162.01250000003938,
+          168.48750000006294
+        ],
+        "final_mv": -1.5737231181932616,
+        "late_stim_mv": -3.4609577650609027,
+        "first_AP": {
+          "threshold_mv": -44.8529029125419,
+          "amplitude_mv": 90.46330605311654,
+          "halfwidth_ms": 1.6125,
+          "up_mv_ms": 1089.244308568144,
+          "peak_mv": 45.61040314057464
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.812499999999261,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 91.65516541981799
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 87.39745975108923,
+        "ais_na": 1624.1316404812376,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24237619747606,
+        "peak_count": 2,
+        "peak_times_ms": [
+          6.762499999925893,
+          16.724999999916832
+        ],
+        "final_mv": -7.981735170665447,
+        "late_stim_mv": -9.024068907514067,
+        "first_AP": {
+          "threshold_mv": -49.19077378043406,
+          "amplitude_mv": 93.6891517899652,
+          "halfwidth_ms": 1.075,
+          "up_mv_ms": 358.4568660403873,
+          "peak_mv": 44.49837800953113
+        }
+      },
+      "ais": {
+        "rest_mv": -70.22091957180929,
+        "peak_count": 2,
+        "peak_times_ms": [
+          6.06249999992653,
+          15.824999999917651
+        ],
+        "final_mv": -1.5653119809408438,
+        "late_stim_mv": -2.3802880030734506,
+        "first_AP": {
+          "threshold_mv": -47.13616958123247,
+          "amplitude_mv": 97.49298661233729,
+          "halfwidth_ms": 1.5,
+          "up_mv_ms": 1298.6552943881513,
+          "peak_mv": 50.356817031104825
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.6999999999993634,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 95.98780166934097
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 87.39745975108923,
+        "ais_na": 1624.1316404812376,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24237619747606,
+        "peak_count": 2,
+        "peak_times_ms": [
+          3.787499999928599,
+          10.08749999992287
+        ],
+        "final_mv": -7.980558280415184,
+        "late_stim_mv": -7.526953198136243,
+        "first_AP": {
+          "threshold_mv": -48.199757701383106,
+          "amplitude_mv": 94.51091032447547,
+          "halfwidth_ms": 1.0625,
+          "up_mv_ms": 376.41223722415623,
+          "peak_mv": 46.31115262309236
+        }
+      },
+      "ais": {
+        "rest_mv": -70.22091957180929,
+        "peak_count": 2,
+        "peak_times_ms": [
+          3.149999999929179,
+          9.149999999923722
+        ],
+        "final_mv": -1.5645579385758364,
+        "late_stim_mv": -1.5214714033433816,
+        "first_AP": {
+          "threshold_mv": -48.90857361477484,
+          "amplitude_mv": 100.33879320016703,
+          "halfwidth_ms": 1.4500000000000002,
+          "up_mv_ms": 1325.1822084674088,
+          "peak_mv": 51.430219585392194
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.6374999999994202,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 95.19371480176858
+    },
+    {
+      "mode": "Na50",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24123963713618,
+        "peak_count": 1,
+        "peak_times_ms": [
+          32.34999999997109
+        ],
+        "final_mv": -10.267995256397107,
+        "late_stim_mv": -12.424810256923616,
+        "first_AP": {
+          "threshold_mv": -53.04373434118196,
+          "amplitude_mv": 84.12854525553253,
+          "halfwidth_ms": 1.3250000000000002,
+          "up_mv_ms": 211.41485070292964,
+          "peak_mv": 31.084810914350566
+        }
+      },
+      "ais": {
+        "rest_mv": -70.19642673274753,
+        "peak_count": 1,
+        "peak_times_ms": [
+          31.32499999997202
+        ],
+        "final_mv": 0.6969261053267797,
+        "late_stim_mv": -0.46904621114663336,
+        "first_AP": {
+          "threshold_mv": -48.10242255806482,
+          "amplitude_mv": 103.80373480620973,
+          "halfwidth_ms": 0.6000000000000001,
+          "up_mv_ms": 1357.2640296790057,
+          "peak_mv": 55.70131224814491
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.0249999999990678,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 105.78478324919058
+    },
+    {
+      "mode": "Na50",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24123963713618,
+        "peak_count": 1,
+        "peak_times_ms": [
+          6.149999999994918
+        ],
+        "final_mv": -10.265098199078674,
+        "late_stim_mv": -11.05375004174255,
+        "first_AP": {
+          "threshold_mv": -52.86318299187503,
+          "amplitude_mv": 88.90059554844508,
+          "halfwidth_ms": 1.25,
+          "up_mv_ms": 253.63535707973185,
+          "peak_mv": 36.037412556570054
+        }
+      },
+      "ais": {
+        "rest_mv": -70.19642673274753,
+        "peak_count": 1,
+        "peak_times_ms": [
+          5.249999999995737
+        ],
+        "final_mv": 0.69842191369973,
+        "late_stim_mv": 0.15038199789646559,
+        "first_AP": {
+          "threshold_mv": -49.99713987016788,
+          "amplitude_mv": 108.30771490544359,
+          "halfwidth_ms": 1.6500000000000001,
+          "up_mv_ms": 1481.125724996879,
+          "peak_mv": 58.310575035275704
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.8999999999991815,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 107.22009331944224
+    },
+    {
+      "mode": "Na50",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24123963713618,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.57499999999726
+        ],
+        "final_mv": -10.263936327936138,
+        "late_stim_mv": -9.318507743152297,
+        "first_AP": {
+          "threshold_mv": -51.81889350141173,
+          "amplitude_mv": 89.66302607314225,
+          "halfwidth_ms": 1.225,
+          "up_mv_ms": 266.1532081907532,
+          "peak_mv": 37.844132571730526
+        }
+      },
+      "ais": {
+        "rest_mv": -70.19642673274753,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.7749999999979877
+        ],
+        "final_mv": 0.6989919096222066,
+        "late_stim_mv": 0.9396360944380932,
+        "first_AP": {
+          "threshold_mv": -51.18329978817631,
+          "amplitude_mv": 109.9675841976019,
+          "halfwidth_ms": 1.6,
+          "up_mv_ms": 1369.0684230401182,
+          "peak_mv": 58.784284409425574
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.7999999999992724,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 105.62561567160486
+    },
+    {
+      "mode": "Na50",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24123966057857,
+        "peak_count": 1,
+        "peak_times_ms": [
+          32.27499999990269
+        ],
+        "final_mv": -10.267991333171974,
+        "late_stim_mv": -12.42459336868331,
+        "first_AP": {
+          "threshold_mv": -53.32908401450626,
+          "amplitude_mv": 84.78022093448286,
+          "halfwidth_ms": 1.3250000000000002,
+          "up_mv_ms": 216.48496797858618,
+          "peak_mv": 31.451136919976605
+        }
+      },
+      "ais": {
+        "rest_mv": -70.19642675661217,
+        "peak_count": 1,
+        "peak_times_ms": [
+          31.224999999903645
+        ],
+        "final_mv": 0.6969281368830199,
+        "late_stim_mv": -0.4689352281345964,
+        "first_AP": {
+          "threshold_mv": -47.96427576377044,
+          "amplitude_mv": 104.19320977139148,
+          "halfwidth_ms": 0.5750000000000001,
+          "up_mv_ms": 1642.2414407850015,
+          "peak_mv": 56.228934007621035
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.049999999999045,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 106.68852765773437
+    },
+    {
+      "mode": "Na50",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24123966057857,
+        "peak_count": 1,
+        "peak_times_ms": [
+          6.124999999926473
+        ],
+        "final_mv": -10.26509744810659,
+        "late_stim_mv": -11.053730317734914,
+        "first_AP": {
+          "threshold_mv": -52.99589347928751,
+          "amplitude_mv": 89.44351383853788,
+          "halfwidth_ms": 1.2375,
+          "up_mv_ms": 260.46389846494395,
+          "peak_mv": 36.44762035925037
+        }
+      },
+      "ais": {
+        "rest_mv": -70.19642675661217,
+        "peak_count": 1,
+        "peak_times_ms": [
+          5.212499999927303
+        ],
+        "final_mv": 0.6984222701086812,
+        "late_stim_mv": 0.15039023424838874,
+        "first_AP": {
+          "threshold_mv": -49.93346768833629,
+          "amplitude_mv": 108.38824840315317,
+          "halfwidth_ms": 1.6500000000000001,
+          "up_mv_ms": 1792.2413164905645,
+          "peak_mv": 58.45478071481688
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.9124999999991701,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 108.35879660820495
+    },
+    {
+      "mode": "Na50",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.24123966057857,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.5624999999288036
+        ],
+        "final_mv": -10.26393603971139,
+        "late_stim_mv": -9.318519924834517,
+        "first_AP": {
+          "threshold_mv": -51.6493257935054,
+          "amplitude_mv": 89.93631133215302,
+          "halfwidth_ms": 1.225,
+          "up_mv_ms": 273.650824503596,
+          "peak_mv": 38.286985538647635
+        }
+      },
+      "ais": {
+        "rest_mv": -70.19642675661217,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.737499999929554
+        ],
+        "final_mv": 0.6989920221254622,
+        "late_stim_mv": 0.939627064453823,
+        "first_AP": {
+          "threshold_mv": -51.264267699766044,
+          "amplitude_mv": 110.20893690135921,
+          "halfwidth_ms": 1.6,
+          "up_mv_ms": 1771.6866107109415,
+          "peak_mv": 58.94466920159316
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.8249999999992497,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 107.18540665149607
+    },
+    {
+      "mode": "Na75",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.23881203720906,
+        "peak_count": 1,
+        "peak_times_ms": [
+          26.249999999976637
+        ],
+        "final_mv": -14.369372330103152,
+        "late_stim_mv": -16.379569010587357,
+        "first_AP": {
+          "threshold_mv": -55.55033297797559,
+          "amplitude_mv": 72.00879560127481,
+          "halfwidth_ms": 1.9000000000000001,
+          "up_mv_ms": 109.87351843797494,
+          "peak_mv": 16.458462623299212
+        }
+      },
+      "ais": {
+        "rest_mv": -70.17028923646708,
+        "peak_count": 1,
+        "peak_times_ms": [
+          24.874999999977888
+        ],
+        "final_mv": 1.4143620817005869,
+        "late_stim_mv": 0.500434969884169,
+        "first_AP": {
+          "threshold_mv": -50.07775533815861,
+          "amplitude_mv": 110.23239945800108,
+          "halfwidth_ms": 0.5750000000000001,
+          "up_mv_ms": 1598.9899162901293,
+          "peak_mv": 60.154644119842466
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.3749999999987494,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 111.9075225352386
+    },
+    {
+      "mode": "Na75",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.23881203720906,
+        "peak_count": 1,
+        "peak_times_ms": [
+          5.874999999995168
+        ],
+        "final_mv": -14.366231542671361,
+        "late_stim_mv": -14.578094919309935,
+        "first_AP": {
+          "threshold_mv": -54.60760981416405,
+          "amplitude_mv": 75.46508360175534,
+          "halfwidth_ms": 1.725,
+          "up_mv_ms": 132.53017212426195,
+          "peak_mv": 20.857473787591292
+        }
+      },
+      "ais": {
+        "rest_mv": -70.17028923646708,
+        "peak_count": 1,
+        "peak_times_ms": [
+          4.699999999996237
+        ],
+        "final_mv": 1.4156272552044833,
+        "late_stim_mv": 1.1719344841829893,
+        "first_AP": {
+          "threshold_mv": -51.62991230165973,
+          "amplitude_mv": 112.8838381502622,
+          "halfwidth_ms": 1.9500000000000002,
+          "up_mv_ms": 1541.652811036212,
+          "peak_mv": 61.25392584860248
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.1749999999989313,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 112.42726471260784
+    },
+    {
+      "mode": "Na75",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.23881203720906,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.5999999999972374
+        ],
+        "final_mv": -14.364380883782593,
+        "late_stim_mv": -12.300867574051894,
+        "first_AP": {
+          "threshold_mv": -53.67944991309537,
+          "amplitude_mv": 76.75418597639859,
+          "halfwidth_ms": 1.7000000000000002,
+          "up_mv_ms": 142.73003835501854,
+          "peak_mv": 23.074736063303224
+        }
+      },
+      "ais": {
+        "rest_mv": -70.17028923646708,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.524999999998215
+        ],
+        "final_mv": 1.4163398211762168,
+        "late_stim_mv": 2.036737897948676,
+        "first_AP": {
+          "threshold_mv": -52.848603121066816,
+          "amplitude_mv": 114.38455968393342,
+          "halfwidth_ms": 1.875,
+          "up_mv_ms": 1568.955103979585,
+          "peak_mv": 61.535956562866595
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.0749999999990223,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 111.055151232062
+    },
+    {
+      "mode": "Na75",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.2388120604401,
+        "peak_count": 1,
+        "peak_times_ms": [
+          26.174999999908238
+        ],
+        "final_mv": -14.369367548681733,
+        "late_stim_mv": -16.37930650478441,
+        "first_AP": {
+          "threshold_mv": -55.63758962775019,
+          "amplitude_mv": 72.30393508763936,
+          "halfwidth_ms": 1.8875000000000002,
+          "up_mv_ms": 111.49447398083538,
+          "peak_mv": 16.66634545988917
+        }
+      },
+      "ais": {
+        "rest_mv": -70.17028926034095,
+        "peak_count": 1,
+        "peak_times_ms": [
+          24.7874999999095
+        ],
+        "final_mv": 1.4143640036263936,
+        "late_stim_mv": 0.5005381811334783,
+        "first_AP": {
+          "threshold_mv": -50.00799550064955,
+          "amplitude_mv": 110.2193223138267,
+          "halfwidth_ms": 0.5875,
+          "up_mv_ms": 2016.0684868675926,
+          "peak_mv": 60.211326813177145
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.387499999998738,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 112.99593161279225
+    },
+    {
+      "mode": "Na75",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.2388120604401,
+        "peak_count": 1,
+        "peak_times_ms": [
+          5.849999999926723
+        ],
+        "final_mv": -14.366229957146082,
+        "late_stim_mv": -14.578027915249688,
+        "first_AP": {
+          "threshold_mv": -54.98118172776209,
+          "amplitude_mv": 76.0677455012124,
+          "halfwidth_ms": 1.725,
+          "up_mv_ms": 134.8699364614884,
+          "peak_mv": 21.08656377345031
+        }
+      },
+      "ais": {
+        "rest_mv": -70.17028926034095,
+        "peak_count": 1,
+        "peak_times_ms": [
+          4.6499999999278145
+        ],
+        "final_mv": 1.4156278429969562,
+        "late_stim_mv": 1.1719584564967587,
+        "first_AP": {
+          "threshold_mv": -51.55760636696834,
+          "amplitude_mv": 113.01782287158058,
+          "halfwidth_ms": 0.675,
+          "up_mv_ms": 2063.3753310604184,
+          "peak_mv": 61.460216504612234
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.1999999999989086,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 113.38473637169955
+    },
+    {
+      "mode": "Na75",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 29.045736151752504,
+        "ais_k": 29.04573615175251
+      },
+      "soma": {
+        "rest_mv": -70.2388120604401,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.5624999999288036
+        ],
+        "final_mv": -14.364379853468586,
+        "late_stim_mv": -12.300834904400322,
+        "first_AP": {
+          "threshold_mv": -53.743491842915056,
+          "amplitude_mv": 77.06283503575659,
+          "halfwidth_ms": 1.675,
+          "up_mv_ms": 145.27911961904337,
+          "peak_mv": 23.319343192841533
+        }
+      },
+      "ais": {
+        "rest_mv": -70.17028926034095,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.4749999999297927
+        ],
+        "final_mv": 1.4163401796193247,
+        "late_stim_mv": 2.03674703342099,
+        "first_AP": {
+          "threshold_mv": -52.9274036188732,
+          "amplitude_mv": 114.69296716130708,
+          "halfwidth_ms": 1.875,
+          "up_mv_ms": 2235.4012014645004,
+          "peak_mv": 61.76556354243389
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.087499999999011,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 112.03875561148347
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 14.783368671290978,
+        "ais_k": 824.1705267060755
+      },
+      "soma": {
+        "rest_mv": -70.24184488692259,
+        "peak_count": 1,
+        "peak_times_ms": [
+          36.57499999996725
+        ],
+        "final_mv": -8.484681647374869,
+        "late_stim_mv": -10.230145614488773,
+        "first_AP": {
+          "threshold_mv": -52.562612553837425,
+          "amplitude_mv": 81.9997023632325,
+          "halfwidth_ms": 1.625,
+          "up_mv_ms": 199.08818568148135,
+          "peak_mv": 29.437089809395083
+        }
+      },
+      "ais": {
+        "rest_mv": -70.27089463347978,
+        "peak_count": 1,
+        "peak_times_ms": [
+          35.499999999968225
+        ],
+        "final_mv": -5.248736127223793,
+        "late_stim_mv": -7.951459379993923,
+        "first_AP": {
+          "threshold_mv": -47.75171923351512,
+          "amplitude_mv": 102.58289722310298,
+          "halfwidth_ms": 0.42500000000000004,
+          "up_mv_ms": 1353.9653830277853,
+          "peak_mv": 54.83117798958785
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.0749999999990223,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 103.90582059494221
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 14.783368671290978,
+        "ais_k": 824.1705267060755
+      },
+      "soma": {
+        "rest_mv": -70.24184488692259,
+        "peak_count": 1,
+        "peak_times_ms": [
+          6.324999999994759
+        ],
+        "final_mv": -8.482174964151522,
+        "late_stim_mv": -8.619080818395396,
+        "first_AP": {
+          "threshold_mv": -52.18191376072899,
+          "amplitude_mv": 87.16375779993095,
+          "halfwidth_ms": 1.5250000000000001,
+          "up_mv_ms": 246.90395847612288,
+          "peak_mv": 34.98184403920195
+        }
+      },
+      "ais": {
+        "rest_mv": -70.27089463347978,
+        "peak_count": 1,
+        "peak_times_ms": [
+          5.424999999995578
+        ],
+        "final_mv": -5.24593645814503,
+        "late_stim_mv": -7.445725484559865,
+        "first_AP": {
+          "threshold_mv": -49.74314877504202,
+          "amplitude_mv": 107.29998992131115,
+          "halfwidth_ms": 0.47500000000000003,
+          "up_mv_ms": 1315.657332009796,
+          "peak_mv": 57.55684114626912
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.8999999999991815,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 105.82651553371095
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 14.783368671290978,
+        "ais_k": 824.1705267060755
+      },
+      "soma": {
+        "rest_mv": -70.24184488692259,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.649999999997192
+        ],
+        "final_mv": -8.481382408195897,
+        "late_stim_mv": -6.492672596688836,
+        "first_AP": {
+          "threshold_mv": -51.049720128363276,
+          "amplitude_mv": 87.91202899734722,
+          "halfwidth_ms": 1.5250000000000001,
+          "up_mv_ms": 259.47194561454296,
+          "peak_mv": 36.86230886898395
+        }
+      },
+      "ais": {
+        "rest_mv": -70.27089463347978,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.8249999999979423
+        ],
+        "final_mv": -5.245364967190949,
+        "late_stim_mv": -6.92048689032491,
+        "first_AP": {
+          "threshold_mv": -51.215126556351535,
+          "amplitude_mv": 109.47820680901091,
+          "halfwidth_ms": 0.5,
+          "up_mv_ms": 1508.8291311788828,
+          "peak_mv": 58.263080252659385
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.8249999999992497,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 105.00964439043642
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 14.783368671290978,
+        "ais_k": 824.1705267060755
+      },
+      "soma": {
+        "rest_mv": -70.24184491151529,
+        "peak_count": 1,
+        "peak_times_ms": [
+          36.48749999989886
+        ],
+        "final_mv": -8.484677363620484,
+        "late_stim_mv": -10.229894198802317,
+        "first_AP": {
+          "threshold_mv": -52.51078283411056,
+          "amplitude_mv": 82.32721964602665,
+          "halfwidth_ms": 1.6125,
+          "up_mv_ms": 204.2949860982882,
+          "peak_mv": 29.81643681191609
+        }
+      },
+      "ais": {
+        "rest_mv": -70.2708946609266,
+        "peak_count": 1,
+        "peak_times_ms": [
+          35.412499999899836
+        ],
+        "final_mv": -5.248730446864434,
+        "late_stim_mv": -7.951153200757593,
+        "first_AP": {
+          "threshold_mv": -47.765002092601975,
+          "amplitude_mv": 102.8789726926047,
+          "halfwidth_ms": 0.42500000000000004,
+          "up_mv_ms": 1639.65916754235,
+          "peak_mv": 55.11397060000273
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.0749999999990223,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 104.83898572161054
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 14.783368671290978,
+        "ais_k": 824.1705267060755
+      },
+      "soma": {
+        "rest_mv": -70.24184491151529,
+        "peak_count": 1,
+        "peak_times_ms": [
+          6.299999999926314
+        ],
+        "final_mv": -8.482173737660668,
+        "late_stim_mv": -8.619027401954659,
+        "first_AP": {
+          "threshold_mv": -52.55457013353844,
+          "amplitude_mv": 87.98110643713365,
+          "halfwidth_ms": 1.5,
+          "up_mv_ms": 253.6941632765634,
+          "peak_mv": 35.426536303595206
+        }
+      },
+      "ais": {
+        "rest_mv": -70.2708946609266,
+        "peak_count": 1,
+        "peak_times_ms": [
+          5.374999999927155
+        ],
+        "final_mv": -5.245934568442631,
+        "late_stim_mv": -7.445646846914332,
+        "first_AP": {
+          "threshold_mv": -49.91835667449802,
+          "amplitude_mv": 107.77159642035159,
+          "halfwidth_ms": 0.45,
+          "up_mv_ms": 1823.7498566358697,
+          "peak_mv": 57.853239745853564
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.9249999999991587,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 107.19545617920028
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 58.26497316739282,
+        "ais_na": 3248.263280962475,
+        "soma_k": 14.783368671290978,
+        "ais_k": 824.1705267060755
+      },
+      "soma": {
+        "rest_mv": -70.24184491151529,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.6249999999287468
+        ],
+        "final_mv": -8.481381547444899,
+        "late_stim_mv": -6.492640649843273,
+        "first_AP": {
+          "threshold_mv": -51.370829674703195,
+          "amplitude_mv": 88.67628517574515,
+          "halfwidth_ms": 1.5125000000000002,
+          "up_mv_ms": 267.9822195572803,
+          "peak_mv": 37.305455501041955
+        }
+      },
+      "ais": {
+        "rest_mv": -70.2708946609266,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.7874999999295085
+        ],
+        "final_mv": -5.245363545094239,
+        "late_stim_mv": -6.920433708122006,
+        "first_AP": {
+          "threshold_mv": -51.29462506027585,
+          "amplitude_mv": 109.71452947019093,
+          "halfwidth_ms": 0.5,
+          "up_mv_ms": 1886.3798490649851,
+          "peak_mv": 58.41990440991508
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 0.8374999999992383,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 106.18830555866712
+    },
+    {
+      "mode": "Na75K75",
+      "dt_ms": 0.025,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 7.391684335645489,
+        "ais_k": 1236.2557900591132
+      },
+      "soma": {
+        "rest_mv": -70.24145329455772,
+        "peak_count": 1,
+        "peak_times_ms": [
+          31.924999999971476
+        ],
+        "final_mv": -10.78634749219209,
+        "late_stim_mv": -11.954758023640881,
+        "first_AP": {
+          "threshold_mv": -54.11625858294656,
+          "amplitude_mv": 68.18544877263315,
+          "halfwidth_ms": 3.8000000000000003,
+          "up_mv_ms": 97.61639287857857,
+          "peak_mv": 14.069190189686587
+        }
+      },
+      "ais": {
+        "rest_mv": -70.28554040166672,
+        "peak_count": 1,
+        "peak_times_ms": [
+          30.399999999972863
+        ],
+        "final_mv": -5.362878172085758,
+        "late_stim_mv": -8.00850065207761,
+        "first_AP": {
+          "threshold_mv": -49.335964666561146,
+          "amplitude_mv": 108.32274359606669,
+          "halfwidth_ms": 0.42500000000000004,
+          "up_mv_ms": 1603.7852180824204,
+          "peak_mv": 58.98677892950555
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.524999999998613,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 110.01633724116775
+    },
+    {
+      "mode": "Na75K75",
+      "dt_ms": 0.025,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 7.391684335645489,
+        "ais_k": 1236.2557900591132
+      },
+      "soma": {
+        "rest_mv": -70.24145329455772,
+        "peak_count": 1,
+        "peak_times_ms": [
+          6.199999999994873
+        ],
+        "final_mv": -10.78422269899532,
+        "late_stim_mv": -9.534996634953083,
+        "first_AP": {
+          "threshold_mv": -54.042580153239705,
+          "amplitude_mv": 73.44798835987143,
+          "halfwidth_ms": 3.1500000000000004,
+          "up_mv_ms": 123.35560808389924,
+          "peak_mv": 19.405408206631733
+        }
+      },
+      "ais": {
+        "rest_mv": -70.28554040166672,
+        "peak_count": 1,
+        "peak_times_ms": [
+          4.924999999996032
+        ],
+        "final_mv": -5.360431966852606,
+        "late_stim_mv": -7.476770981106124,
+        "first_AP": {
+          "threshold_mv": -51.51960107192952,
+          "amplitude_mv": 112.044018710899,
+          "halfwidth_ms": 0.45,
+          "up_mv_ms": 1417.517553402464,
+          "peak_mv": 60.52441763896947
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.2749999999988404,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 111.20909019640132
+    },
+    {
+      "mode": "Na75K75",
+      "dt_ms": 0.025,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 7.391684335645489,
+        "ais_k": 1236.2557900591132
+      },
+      "soma": {
+        "rest_mv": -70.24145329455772,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.7249999999971237
+        ],
+        "final_mv": -10.783406513951922,
+        "late_stim_mv": -6.215408723698561,
+        "first_AP": {
+          "threshold_mv": -53.205025894470765,
+          "amplitude_mv": 74.95133239335394,
+          "halfwidth_ms": 3.45,
+          "up_mv_ms": 134.30614369866632,
+          "peak_mv": 21.746306498883172
+        }
+      },
+      "ais": {
+        "rest_mv": -70.28554040166672,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.599999999998147
+        ],
+        "final_mv": -5.359872076468415,
+        "late_stim_mv": -6.883052114918422,
+        "first_AP": {
+          "threshold_mv": -52.73423724022917,
+          "amplitude_mv": 113.56722691763494,
+          "halfwidth_ms": 0.45,
+          "up_mv_ms": 1520.7652084894335,
+          "peak_mv": 60.83298967740577
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.1249999999989768,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 110.1187571956959
+    },
+    {
+      "mode": "Na75K75",
+      "dt_ms": 0.0125,
+      "current_pA": 100,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 7.391684335645489,
+        "ais_k": 1236.2557900591132
+      },
+      "soma": {
+        "rest_mv": -70.24145332069884,
+        "peak_count": 1,
+        "peak_times_ms": [
+          31.849999999903076
+        ],
+        "final_mv": -10.786343188125553,
+        "late_stim_mv": -11.9545056309477,
+        "first_AP": {
+          "threshold_mv": -54.54871736879619,
+          "amplitude_mv": 68.81510876740853,
+          "halfwidth_ms": 3.8625000000000003,
+          "up_mv_ms": 99.4095068553613,
+          "peak_mv": 14.266391398612335
+        }
+      },
+      "ais": {
+        "rest_mv": -70.28554043235683,
+        "peak_count": 1,
+        "peak_times_ms": [
+          30.312499999904475
+        ],
+        "final_mv": -5.36287200888922,
+        "late_stim_mv": -8.008169556661857,
+        "first_AP": {
+          "threshold_mv": -49.58433866211309,
+          "amplitude_mv": 108.74630976874712,
+          "halfwidth_ms": 0.41250000000000003,
+          "up_mv_ms": 2008.5221336668421,
+          "peak_mv": 59.161971106634034
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.5374999999986017,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 110.88849985168497
+    },
+    {
+      "mode": "Na75K75",
+      "dt_ms": 0.0125,
+      "current_pA": 350,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 7.391684335645489,
+        "ais_k": 1236.2557900591132
+      },
+      "soma": {
+        "rest_mv": -70.24145332069884,
+        "peak_count": 1,
+        "peak_times_ms": [
+          6.162499999926439
+        ],
+        "final_mv": -10.78422122703926,
+        "late_stim_mv": -9.534923633619005,
+        "first_AP": {
+          "threshold_mv": -54.391334188357135,
+          "amplitude_mv": 74.0360595183167,
+          "halfwidth_ms": 3.1500000000000004,
+          "up_mv_ms": 125.7300667978916,
+          "peak_mv": 19.64472532995957
+        }
+      },
+      "ais": {
+        "rest_mv": -70.28554043235683,
+        "peak_count": 1,
+        "peak_times_ms": [
+          4.87499999992761
+        ],
+        "final_mv": -5.360429708815114,
+        "late_stim_mv": -7.476671676830909,
+        "first_AP": {
+          "threshold_mv": -51.440977415065596,
+          "amplitude_mv": 112.23394660922992,
+          "halfwidth_ms": 0.45,
+          "up_mv_ms": 2074.3874567117277,
+          "peak_mv": 60.79296919416432
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.287499999998829,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 112.24494699191375
+    },
+    {
+      "mode": "Na75K75",
+      "dt_ms": 0.0125,
+      "current_pA": 700,
+      "budget": {
+        "area_um2": 10000.0,
+        "soma_area_um2": 9823.788068060148,
+        "ais_area_um2": 176.21193193985147,
+        "ais_length_um": 39.5,
+        "ais_diameter_um": 1.42,
+        "na_budget": 1144765.4963753566,
+        "k_budget": 290457.36151752505,
+        "soma_na": 29.13248658369641,
+        "ais_na": 4872.3949214437125,
+        "soma_k": 7.391684335645489,
+        "ais_k": 1236.2557900591132
+      },
+      "soma": {
+        "rest_mv": -70.24145332069884,
+        "peak_count": 1,
+        "peak_times_ms": [
+          3.712499999928667
+        ],
+        "final_mv": -10.783405484777518,
+        "late_stim_mv": -6.2153587185023325,
+        "first_AP": {
+          "threshold_mv": -53.26713075913587,
+          "amplitude_mv": 75.27555218394356,
+          "halfwidth_ms": 3.375,
+          "up_mv_ms": 136.67430632137376,
+          "peak_mv": 22.008421424807697
+        }
+      },
+      "ais": {
+        "rest_mv": -70.28554043235683,
+        "peak_count": 1,
+        "peak_times_ms": [
+          2.5499999999297245
+        ],
+        "final_mv": -5.3598704154737,
+        "late_stim_mv": -6.8829841572907915,
+        "first_AP": {
+          "threshold_mv": -52.80841367718849,
+          "amplitude_mv": 114.04460053993702,
+          "halfwidth_ms": 0.45,
+          "up_mv_ms": 2218.603099246268,
+          "peak_mv": 61.23618686274853
+        }
+      },
+      "first_peak_soma_minus_ais_ms": 1.1624999999989427,
+      "ais_center_axial_resistance_Mohm": 24.941956961435697,
+      "max_abs_center_voltage_diff_mv": 111.11876715863977
+    }
+  ]
+}
