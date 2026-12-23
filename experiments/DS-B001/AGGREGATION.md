@@ -380,3 +380,16 @@ Mittermaier et al. (2024), Nature Communications 15:10340, https://doi.org/10.10
 An explicitly derived Boltzmann availability curve is 92.14% at -75mV, 71.57% at -55mV and 53.84% at -45mV. Recovery following full inactivation over 200 ms would restore 83.5% of the recoverable distance for the fast component, 18.1% for the slow component. No weighted average is reported because component weights are not specified here. These curves are algebraic consequences of published fits, not independent measurements or simulation verification. No claims about actual memory formation.
 
 Attempted Figshare API (403), EuropePMC full-text/supplement paths and publisher source file access (unsuccessful); no raw electrophysiology accessed. Authors explicitly state raw recordings are not public. Do not fabricate raw values. Keep source tables as pending retrieval, DOI https://doi.org/10.6084/m9.figshare.24793218.v1. Reproduce derived reference: python -m digital_seed.axonal_kv_reference experiments/DS-B001/axonal-kv-reference.json. Next compare a separately designated axonal model to this reference when axon stage is authorized; do not tune soma to it.
+
+### Native confirmation of archived trap0 arithmetic defect
+
+Using the same original compiled MOD files and NEURON 8.2.7, directly invoked h.trap0_k_human and h.trap0_na_human at the published activation-rate centers, adjacent voltages and opposite-signed centers. This is actual compiled NMODL execution, not the earlier JavaScript arithmetic probe.
+
+| Model | V (mV) | Native result | Correct continuous value |
+|---|---:|---:|---:|
+| K | -29.9617980169 | NaN | 0.1216539501 |
+| K | +29.9617980169 | 36.5522037058 | 1.1062691313 |
+| Na | -58.5923560662 | NaN | 1.9717756052 |
+| Na | +58.5923560662 | 67.8069097848 | 25.0758372695 |
+
+Native and continuous rates agree closely on both sides of the singularity. Confirms an actual numerical edge-case defect in the source function (wrong guard and prefactor), not merely a transcription concern. Does NOT demonstrate a significant impact on published voltage-clamp simulations: Na uses lookup interpolation; the K and Na five-AP native replay produced finite output and agreed closely with independent stable arithmetic. No source repair has been applied. Reproduce from compiled source as described in native replay: python native-rate-probe.py; see native-rate-probe.json. Author communication would require a concise reproducible report and user approval before sending.
