@@ -622,3 +622,27 @@ Existing single-compartment human Na/K cell at 34 C, no changes to channel or ge
 | 10–100ms | 49pA | 1 |
 
 At 5ms the equal 74pA second pulse yields a peak of only 17.07mV versus 50.77mV for initial AP; at 10ms 37.31mV and 100ms 50.81mV. The recovery of the ability to elicit a peak is therefore not identical to recovery of its shape. Interstimulus gap is not the actual AP-to-AP interval. A measured finite-current window is not a universal absolute refractory duration. No matched human paired current-clamp data identified during this pass, so **this is a model characterization, not biological validation**. Wilbers et al. 2023 (https://doi.org/10.1126/sciadv.ade3300) provide human ion-channel recovery and repetitive firing, not a directly interchangeable paired whole-cell threshold protocol. No fitting or new DANDI data access. Reproduce native-cell-paired.py in the existing compiled original MOD directory; native-cell-paired.json retains all results.
+
+### Independent human L2/3 feature distributions and sustained-current challenge
+
+Planert et al., Nature Neuroscience 29, 455–466 (2026), published 10 Dec 2025, https://doi.org/10.1038/s41593-025-02134-7. Processed data/code https://doi.org/10.6084/m9.figshare.28184126, file 58515709 humandata.zip 1,956,326 bytes; MD5 verified 845ef00b5eb3aa15b2d74a619b7e334e, SHA256 6b0d7244dec5c665a88d0d1828ae842d084bb737a6df9f86561d53d8564c4bfd. Read public table and authors' histogram/extraction scripts without executing their code. Reproduced 901 core pyramidal cells from 22 patients (1560 total recordings; core saved==0, nonmissing etype!=IntN), 15 complete features each. Counts: DoubSpk 27, FastAP 136, LowRin 293, SlowAP 445. All results aggregated, no individual records exported. This independently published cohort is distinct as a data source from the Wilbers channel reference; donor overlap with other cohorts has not been established. Acute human temporal cortex, 34 C, epilepsy surgery context, corrected AP waveforms. Original raw recordings are not publicly distributed, so not a direct paired-pulse reference.
+
+Native unchanged Na/K single compartment: prior equivalent areas 2000/5000/10000 um2; 1s square pulses -100,-50,0,50..1000pA (50pA increments), 150ms relaxation; dt=.025/.0125ms, 138 finite trajectories. 700pA source count corresponds to 1s stimulation per extraction code. Model first-AP metrics use finite differences and a 20 mV/ms onset criterion; model ISI based on peak times, source uses slope times; model t63 not identical to source exponential fit, model input resistance from -50pA rather than mean across four signed pulses. No tuning or DANDI access. At .0125ms for 10000 um2:
+
+| Property | Human median (5th–95th percentile) | Model |
+|---|---:|---:|
+| Rest mV | -73.33 (-82.79 to -61.98) | -70.24 |
+| Input R MOhm | 71.92 (30.77–184.45) | 98.39 (-50pA) |
+| Membrane tau ms | 19.30 (12.50–29.41) | t63 9.76 |
+| AP threshold mV | -37.19 (-45.77 to -28.05) | -41.45 |
+| AP amplitude mV | 84.38 (67.67–97.15) | 83.59 |
+| AP halfwidth ms | .870 (.619–1.279) | 1.000 |
+| AP upstroke mV/ms | 354.82 (221.50–524.22) | 332.22 |
+| AP downstroke abs mV/ms | 82.70 (56.79–120.48) | 74.12 |
+| ISI2/ISI1 adaptation | 2.09 (1.21–8.02) | .928 |
+| Firing at 700pA Hz | 22 (4–42) | 2 |
+| First active step pA | 250 (100–500) | 100 |
+
+This area had 25 spikes at 100pA but only 2 at 700pA (both peak times within the first 12ms), late voltage -4.85mV, consistent with a sustained depolarization and failure to continue firing (mechanism not yet established). At 2000 and 5000 um2, 700pA gave 1 and 2 peaks. All six runs agree that response at 700pA is low; some near-threshold counts differ by 1 between steps (10000 um2 100pA 26/25, 150pA 11/12, 200pA 7/8). A plausible isolated AP shape is not enough: sustained excitability and adaptation fail this descriptive comparison. Do not select geometry from these outcomes or call the reference a holdout after examination. Next test: determine whether persistent depolarization reflects Na inactivation vs K activation using local channel-state measurements and causal counterfactuals, before considering additional biologically supported currents or parameter calibration. No claim of direct equivalence because protocols, geometry and source feature extraction differ.
+
+Reproduction: python planert-reference.py PATH_TO_ZIP (Python stdlib), native-cell-planert.py from compiled original MOD directory (NEURON8.2.7). Raw model summaries and cohort descriptive aggregates saved as corresponding JSON files. Literature search found no matched whole-cell paired-pulse refractory reference; peripheral axon or TMS results cannot establish L2/3 soma refractory period.
