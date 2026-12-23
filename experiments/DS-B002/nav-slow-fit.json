@@ -1,0 +1,589 @@
+{
+  "protocol": "Fit one bounded slow gate for 0mV entry and -120mV recovery, linked state after 5s. Fit Nav1.2 10s voltage data separately as approximate steady state. Human expressed isoform conditions; calibration only, no neuronal spiking targets. No full tau(V) is measured; do not assume identical voltage dependence for Nav1.6.",
+  "rows": [
+    {
+      "isoform": "nav12",
+      "condition": "control",
+      "s_inf_0": 0.1908859850541077,
+      "tau_entry_0_ms": 1132.0847357910673,
+      "tau_recovery_minus120_ms": 284.95317720740167,
+      "entry_rmse": 0.044306725655649845,
+      "recovery_rmse": 0.033116323356999836,
+      "entry": [
+        {
+          "time": 2.0,
+          "measured": 0.9485066666666666,
+          "predicted": 0.9985718388411161
+        },
+        {
+          "time": 12.0,
+          "measured": 0.9242666666666667,
+          "predicted": 0.991468756724575
+        },
+        {
+          "time": 22.0,
+          "measured": 0.9220183333333334,
+          "predicted": 0.9844281416864381
+        },
+        {
+          "time": 32.0,
+          "measured": 0.9048933333333333,
+          "predicted": 0.9774494443685785
+        },
+        {
+          "time": 42.0,
+          "measured": 0.9059266666666667,
+          "predicted": 0.9705321202441244
+        },
+        {
+          "time": 52.0,
+          "measured": 0.8933466666666667,
+          "predicted": 0.9636756295749701
+        },
+        {
+          "time": 100.0,
+          "measured": 0.86545,
+          "predicted": 0.9315945363445935
+        },
+        {
+          "time": 300.0,
+          "measured": 0.7756516666666666,
+          "predicted": 0.8116444176749389
+        },
+        {
+          "time": 500.0,
+          "measured": 0.7013166666666667,
+          "predicted": 0.7111189849276985
+        },
+        {
+          "time": 700.0,
+          "measured": 0.6288833333333333,
+          "predicted": 0.6268726103421899
+        },
+        {
+          "time": 900.0,
+          "measured": 0.5780533333333333,
+          "predicted": 0.5562690681654796
+        },
+        {
+          "time": 1000.0,
+          "measured": 0.54569,
+          "predicted": 0.525378243448092
+        },
+        {
+          "time": 2000.0,
+          "measured": 0.35213333333333335,
+          "predicted": 0.32916695517546946
+        },
+        {
+          "time": 3000.0,
+          "measured": 0.2649566666666667,
+          "predicted": 0.24805211137797134
+        },
+        {
+          "time": 4000.0,
+          "measured": 0.21419833333333332,
+          "predicted": 0.2145187813528885
+        },
+        {
+          "time": 5000.0,
+          "measured": 0.18903333333333333,
+          "predicted": 0.20065591520007459
+        },
+        {
+          "time": 6000.0,
+          "measured": 0.17338,
+          "predicted": 0.19492492881050089
+        }
+      ],
+      "recovery": [
+        {
+          "time": 10.0,
+          "measured": 0.168355,
+          "predicted": 0.22822117524422458
+        },
+        {
+          "time": 30.0,
+          "measured": 0.25468833333333335,
+          "predicted": 0.280532724583511
+        },
+        {
+          "time": 50.0,
+          "measured": 0.33513,
+          "predicted": 0.329298571311505
+        },
+        {
+          "time": 70.0,
+          "measured": 0.4030883333333333,
+          "predicted": 0.37475904489973877
+        },
+        {
+          "time": 90.0,
+          "measured": 0.45055333333333336,
+          "predicted": 0.41713818516964685
+        },
+        {
+          "time": 110.0,
+          "measured": 0.5098716666666666,
+          "predicted": 0.45664484641308334
+        },
+        {
+          "time": 200.0,
+          "measured": 0.61503,
+          "predicted": 0.603798943484563
+        },
+        {
+          "time": 400.0,
+          "measured": 0.7948933333333333,
+          "predicted": 0.803619892648309
+        },
+        {
+          "time": 600.0,
+          "measured": 0.865415,
+          "predicted": 0.9026626862062417
+        },
+        {
+          "time": 800.0,
+          "measured": 0.8991366666666667,
+          "predicted": 0.9517540101981058
+        },
+        {
+          "time": 1000.0,
+          "measured": 0.9293883333333334,
+          "predicted": 0.976086503302357
+        },
+        {
+          "time": 1500.0,
+          "measured": 0.9597233333333334,
+          "predicted": 0.9958638360601835
+        },
+        {
+          "time": 2500.0,
+          "measured": 0.9786716666666666,
+          "predicted": 0.999876260868634
+        },
+        {
+          "time": 3500.0,
+          "measured": 0.9889383333333334,
+          "predicted": 0.9999962981707557
+        },
+        {
+          "time": 4500.0,
+          "measured": 0.99063,
+          "predicted": 0.9999998892545987
+        },
+        {
+          "time": 5500.0,
+          "measured": 0.9979716666666667,
+          "predicted": 0.9999999966868963
+        }
+      ],
+      "voltage_fit": {
+        "half_mv": -48.00432768811453,
+        "slope_mv": 9.582432503262222,
+        "floor": 0.033289416263539345,
+        "rmse": 0.006109543732275952
+      }
+    },
+    {
+      "isoform": "nav12",
+      "condition": "mouse_PRRT2",
+      "s_inf_0": 0.05038488170748859,
+      "tau_entry_0_ms": 115.13700393150984,
+      "tau_recovery_minus120_ms": 1091.1353641575947,
+      "entry_rmse": 0.029174715099185438,
+      "recovery_rmse": 0.020985002560060806,
+      "entry": [
+        {
+          "time": 2.0,
+          "measured": 0.9493366666666667,
+          "predicted": 0.9836470476327831
+        },
+        {
+          "time": 12.0,
+          "measured": 0.8529133333333334,
+          "predicted": 0.9060106580998539
+        },
+        {
+          "time": 22.0,
+          "measured": 0.79524,
+          "predicted": 0.8348326992199372
+        },
+        {
+          "time": 32.0,
+          "measured": 0.74086,
+          "predicted": 0.769575905842622
+        },
+        {
+          "time": 42.0,
+          "measured": 0.6858466666666667,
+          "predicted": 0.7097477069324232
+        },
+        {
+          "time": 52.0,
+          "measured": 0.6459133333333333,
+          "predicted": 0.6548965075462976
+        },
+        {
+          "time": 100.0,
+          "measured": 0.47979666666666665,
+          "predicted": 0.44881266494885763
+        },
+        {
+          "time": 300.0,
+          "measured": 0.1863,
+          "predicted": 0.12052291841473728
+        },
+        {
+          "time": 500.0,
+          "measured": 0.10263833333333333,
+          "predicted": 0.06273177216057531
+        },
+        {
+          "time": 700.0,
+          "measured": 0.072235,
+          "predicted": 0.05255839141801587
+        },
+        {
+          "time": 900.0,
+          "measured": 0.05721333333333333,
+          "predicted": 0.050767499863833804
+        },
+        {
+          "time": 1000.0,
+          "measured": 0.05420333333333333,
+          "predicted": 0.05054541590805464
+        },
+        {
+          "time": 2000.0,
+          "measured": 0.04707666666666667,
+          "predicted": 0.05038490884609354
+        },
+        {
+          "time": 3000.0,
+          "measured": 0.04711333333333333,
+          "predicted": 0.05038488171207642
+        },
+        {
+          "time": 4000.0,
+          "measured": 0.050561666666666664,
+          "predicted": 0.050384881707489365
+        },
+        {
+          "time": 5000.0,
+          "measured": 0.053325,
+          "predicted": 0.05038488170748859
+        },
+        {
+          "time": 6000.0,
+          "measured": 0.05919,
+          "predicted": 0.05038488170748859
+        }
+      ],
+      "recovery": [
+        {
+          "time": 10.0,
+          "measured": 0.04219833333333334,
+          "predicted": 0.05904812288163175
+        },
+        {
+          "time": 30.0,
+          "measured": 0.06163166666666667,
+          "predicted": 0.07613822466981945
+        },
+        {
+          "time": 50.0,
+          "measured": 0.07674666666666667,
+          "predicted": 0.09291792633422491
+        },
+        {
+          "time": 70.0,
+          "measured": 0.09501333333333334,
+          "predicted": 0.10939286553798444
+        },
+        {
+          "time": 90.0,
+          "measured": 0.11052333333333333,
+          "predicted": 0.1255685775497979
+        },
+        {
+          "time": 110.0,
+          "measured": 0.124955,
+          "predicted": 0.1414504971036752
+        },
+        {
+          "time": 200.0,
+          "measured": 0.14790666666666666,
+          "predicted": 0.20942427242370965
+        },
+        {
+          "time": 400.0,
+          "measured": 0.3371883333333333,
+          "predicted": 0.3418281059419085
+        },
+        {
+          "time": 600.0,
+          "measured": 0.47055,
+          "predicted": 0.4520572450964694
+        },
+        {
+          "time": 800.0,
+          "measured": 0.5659266666666667,
+          "predicted": 0.5438254575106929
+        },
+        {
+          "time": 1000.0,
+          "measured": 0.6394783333333334,
+          "predicted": 0.6202245374118225
+        },
+        {
+          "time": 1500.0,
+          "measured": 0.7611316666666667,
+          "predicted": 0.7598312254956525
+        },
+        {
+          "time": 2500.0,
+          "measured": 0.889165,
+          "predicted": 0.9039503419020667
+        },
+        {
+          "time": 3500.0,
+          "measured": 0.9458433333333334,
+          "predicted": 0.9615872761154348
+        },
+        {
+          "time": 4500.0,
+          "measured": 0.9761633333333333,
+          "predicted": 0.9846377656573502
+        },
+        {
+          "time": 5500.0,
+          "measured": 1.0,
+          "predicted": 0.9938562481351833
+        }
+      ],
+      "voltage_fit": {
+        "half_mv": -76.28870859599976,
+        "slope_mv": 6.901234432799599,
+        "floor": 1.563888345608068e-24,
+        "rmse": 0.006377472457744847
+      }
+    },
+    {
+      "isoform": "nav16",
+      "condition": "control",
+      "s_inf_0": 0.1789138137203983,
+      "tau_entry_0_ms": 2541.189990282873,
+      "tau_recovery_minus120_ms": 328.0332114781165,
+      "entry_rmse": 0.017556994312377627,
+      "recovery_rmse": 0.032904272918907546,
+      "entry": [
+        {
+          "time": 2.0,
+          "measured": 0.982692,
+          "predicted": 0.9993540324310524
+        },
+        {
+          "time": 12.0,
+          "measured": 0.978756,
+          "predicted": 0.9961318095601066
+        },
+        {
+          "time": 22.0,
+          "measured": 0.970606,
+          "predicted": 0.9929222417492046
+        },
+        {
+          "time": 42.0,
+          "measured": 0.967378,
+          "predicted": 0.9865408726951999
+        },
+        {
+          "time": 82.0,
+          "measured": 0.9546,
+          "predicted": 0.9739278214604572
+        },
+        {
+          "time": 162.0,
+          "measured": 0.931016,
+          "predicted": 0.9492895925872504
+        },
+        {
+          "time": 322.0,
+          "measured": 0.893484,
+          "predicted": 0.9022801567275445
+        },
+        {
+          "time": 642.0,
+          "measured": 0.797906,
+          "predicted": 0.8166919897072472
+        },
+        {
+          "time": 1282.0,
+          "measured": 0.702264,
+          "predicted": 0.6746976532844179
+        },
+        {
+          "time": 2562.0,
+          "measured": 0.476632,
+          "predicted": 0.47851104209509454
+        },
+        {
+          "time": 5122.0,
+          "measured": 0.295006,
+          "predicted": 0.28831666502242004
+        }
+      ],
+      "recovery": [
+        {
+          "time": 10.0,
+          "measured": 0.293082,
+          "predicted": 0.3149036726438751
+        },
+        {
+          "time": 120.0,
+          "measured": 0.527482,
+          "predicted": 0.5100871331875203
+        },
+        {
+          "time": 330.0,
+          "measured": 0.758698,
+          "predicted": 0.7417189143744866
+        },
+        {
+          "time": 740.0,
+          "measured": 0.894848,
+          "predicted": 0.9259918644994944
+        },
+        {
+          "time": 1550.0,
+          "measured": 0.931002,
+          "predicted": 0.9937354118049019
+        },
+        {
+          "time": 3160.0,
+          "measured": 0.9623039999999999,
+          "predicted": 0.999953723766688
+        },
+        {
+          "time": 6370.0,
+          "measured": 0.9710260000000001,
+          "predicted": 0.9999999973966756
+        },
+        {
+          "time": 12780.0,
+          "measured": 0.979214,
+          "predicted": 1.0
+        }
+      ]
+    },
+    {
+      "isoform": "nav16",
+      "condition": "human_PRRT2",
+      "s_inf_0": 0.1358589555229061,
+      "tau_entry_0_ms": 295.44754257019883,
+      "tau_recovery_minus120_ms": 1499.3504264354542,
+      "entry_rmse": 0.051654078389125495,
+      "recovery_rmse": 0.037998439963442945,
+      "entry": [
+        {
+          "time": 2.0,
+          "measured": 0.9798275000000001,
+          "predicted": 0.9941700460849321
+        },
+        {
+          "time": 12.0,
+          "measured": 0.92201,
+          "predicted": 0.9656049756336491
+        },
+        {
+          "time": 22.0,
+          "measured": 0.8936850000000001,
+          "predicted": 0.9379905666137041
+        },
+        {
+          "time": 42.0,
+          "measured": 0.844725,
+          "predicted": 0.8854882316514576
+        },
+        {
+          "time": 82.0,
+          "measured": 0.7539399999999999,
+          "predicted": 0.7905680205788554
+        },
+        {
+          "time": 162.0,
+          "measured": 0.6048575,
+          "predicted": 0.635262918235024
+        },
+        {
+          "time": 322.0,
+          "measured": 0.45056,
+          "predicted": 0.42643462291787754
+        },
+        {
+          "time": 642.0,
+          "measured": 0.298545,
+          "predicted": 0.23423146801921463
+        },
+        {
+          "time": 1282.0,
+          "measured": 0.1926075,
+          "predicted": 0.1471335986228802
+        },
+        {
+          "time": 2562.0,
+          "measured": 0.06652,
+          "predicted": 0.1360070575088056
+        },
+        {
+          "time": 5122.0,
+          "measured": 0.0371775,
+          "predicted": 0.13585898107797403
+        }
+      ],
+      "recovery": [
+        {
+          "time": 10.0,
+          "measured": 0.1590575,
+          "predicted": 0.14160325291417808
+        },
+        {
+          "time": 120.0,
+          "measured": 0.2018575,
+          "predicted": 0.20232495895474256
+        },
+        {
+          "time": 330.0,
+          "measured": 0.329445,
+          "predicted": 0.3065766934659423
+        },
+        {
+          "time": 740.0,
+          "measured": 0.5312775000000001,
+          "predicted": 0.4724788848365786
+        },
+        {
+          "time": 1550.0,
+          "measured": 0.6831425,
+          "predicted": 0.6926599019973647
+        },
+        {
+          "time": 3160.0,
+          "measured": 0.8373200000000001,
+          "predicted": 0.8949793912378412
+        },
+        {
+          "time": 6370.0,
+          "measured": 0.929465,
+          "predicted": 0.9876552671974338
+        },
+        {
+          "time": 12780.0,
+          "measured": 0.9782725,
+          "predicted": 0.9998282911930264
+        }
+      ]
+    }
+  ]
+}
