@@ -238,3 +238,26 @@ Retrieved the primary author's Manuel Gebauer 2004 Hamburg dissertation, https:/
 No rate modifications: varied decay-fit start from peak to +1/+2/+5/+10ms and recovery conditioning from .5 to 10s at three voltages for each of five published parameter configurations. At 21C, the 2001 decay fit after skipping 1ms from peak gives 8.88/26.51/549.99ms vs author's 9/27/544, compared with 9.77/28.58/552.92 from the peak. End-of-trace and fit-window dependence is real; slow constant is robust enough for approximate reproduction. At -120mV recovery after 0.5s condition gives 97.4ms, after 2.5s 82.36ms, after 10s 82.02ms; compare author model 79ms. The exact original conditioning duration must still be verified from figure trace, so these are sensitivity ranges not identical-protocol fit. No post-hoc tuning.
 
 All four 2008 configurations remain mismatched in at least some decay constants even when changing fit start. The ternary model gives 11.19/24.37/187.58ms at +10ms vs measured 21/54/369ms. Therefore changing the fitting start alone does not reconcile our provisional 2008 replay. Need verify that paper's exact topology/voltage factors and measurement protocol or seek current traces. Source provides explicit human Kv4.2 clone and human accessory isoforms, but expression in HEK cells rather than intact adult cortical neurons. Do not promote this model to whole-cell candidate. Code/output kv42-source-fit-window.py/.json. The earlier reports remain historical provisional results.
+
+## Cross-protocol human AP train replay of molecular Kv4.2
+
+Applied the same archived human Wilbers H_wide command used in our aggregate K comparison (full prehistory, 200 peaks, EK -101 mV). No density, voltage shift or kinetic parameter fitting. Five molecular configurations at 21 C and an explicitly unvalidated 34 C RT/F-only sensitivity, each at .016 ms/.25 mV and .008 ms/.125 mV resolution. Midpoint piecewise matrix exponentials, 20 trajectories; ten refinement comparisons maximum 0.349 percentage points in normalized peak curves. State probability conservation and positivity checked. These are forced-voltage experiments, not autonomous cell firing.
+
+| variant | temperature C | fifth peak % | 200th peak % | 200-point RMSE pp |
+|---|---:|---:|---:|---:|
+| measured human aggregate | 34 | 72.14 | 42.7 | - |
+| 2001 original | 21 | 108.01 | 48.82 | 10.30 |
+| 2008 WT | 21 | 60.04 | 23.02 | 22.65 |
+| 2008 KChIP2 | 21 | 92.95 | 82.29 | 38.85 |
+| 2008 DPPX | 21 | 71.38 | 36.98 | 9.90 |
+| 2008 both | 21 | 105.56 | 85.57 | 44.52 |
+| 2001 original | 34* | 112.13 | 43.57 | 10.04 |
+| 2008 DPPX | 34* | 70.16 | 33.34 | 13.44 |
+
+*Only thermal voltage factor changed, no temperature-dependent rate evidence. A match at the final pulse alone is not sufficient: original at 34 C predicts facilitation at pulse 5 instead of measured depression. DPPX-only at 21 C is relatively close but its native distribution, density and physiological kinetics are unknown. These molecular models are not demonstrated adult L2/3 native channels, and the measured target is total K current, not isolated Kv4.2. No adoption. Outputs kv42-human-ap-replay.py/.json. Earlier aggregate mixture result remains a separate baseline, not a matched molecular validation.
+
+## Calcium direction and independent human evidence
+
+Native isolated human temporal neocortex (PMID 8389832, https://pubmed.ncbi.nlm.nih.gov/8389832/): 34/36 morphologically pyramidal; a small transient low-threshold calcium current requiring hyperpolarization below -70 mV to recover, plus high-threshold slower-inactivating current. Pharmacological block approximately 20% by omega-conotoxin GVIA and 40-50% by dihydropyridines in that preparation; not densities or fractions in all intact cells. Full kinetic curves not yet recovered.
+
+Human L2/3 slice two-photon Ca imaging, https://doi.org/10.3389/fnsyn.2026.1769881, Fig 4: L/N/R/T antagonists decreased AP-evoked fluorescence, with different spatial profiles. For example proximal L block 44.57 to 33.72 percent deltaF/F0 (17 imaging sites in 5 cells), medial N block 98.56 to 62.96 (9 sites in 2 cells). Sites are not independent donors. These are indicators of intracellular calcium, not ion current amplitudes or conductance fractions. Peak spatial signal 50-100 um from soma; cannot separate local voltage waveform from channel properties. This supports a future dendritic check, not building dendrites prematurely. Next obtain quantitative current-clamp/voltage-clamp parameters for Ca channel activation, inactivation and recovery, then validate calcium concentration dynamics before Ca-dependent K coupling. Do not infer missing calcium is the cause of present firing failure. Human cell waveform, frequency, adaptation, recovery and diverse stimuli remain the acceptance goals. No network, no evolution, no added model mechanisms in this step.
