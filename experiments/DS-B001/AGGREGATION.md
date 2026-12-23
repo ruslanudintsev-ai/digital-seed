@@ -292,3 +292,20 @@ Verified H_wide.csv (15,095,411 bytes, SHA-1 e209550ce746483de580459f7d8e40de91e
 At the same +53 mV reversal, default HH has lower error for this specific waveform despite its worse human recovery time constant in the previous comparison. At +141 mV the default and human reference errors are close, and both human gates retain more current than measured. Refinement dt=.008 to .004 ms on first five APs changes ratios by at most 0.21 percentage points. The mismatch is not explained by that numerical resolution alone. Do not infer a superior biological model from this result: the classical rates are not temperature matched; the source measurement and simulation may differ in exact protocol; the native clamp and table interpolation have not been reproduced. Preserve the negative result, no parameter changes. This closes the exploratory sodium replay for today; potassium kinetics and native reference reproduction remain future work.
 
 Reproduce: python -m digital_seed.wilbers_na_clamp DATA_DIR OUTPUT.json. [Full results](wilbers-na-clamp.json).
+
+### Potassium recovery: processed human measurements, no calibration
+
+Source: Wilbers et al. (2023), https://doi.org/10.1126/sciadv.ade3300, Fig. 4F; archive https://doi.org/10.34894/L5J0SD v3, verified data_fig4.xlsx. Temperature 34 C. Fig 4F depicts 200 conditioning pulses to +40 mV, recovery at -80 mV and a test pulse. The exact conditioning pulse widths/intervals have not yet been recovered, so the complete current protocol is not simulated or claimed reproduced. The printed figure covers 4–8464 ms, whereas the processed workbook's 10 common delays for the selected recordings are 50–7538.67 ms. Keep those distinct.
+
+Selected rows with finite rec_tau1: 12 human, 14 mouse (matches panel F counts but author exclusion flags unavailable). Missing slow fits: 1 human, 4 mouse. Values below are descriptive arithmetic means across recordings, not donor-independent significance tests.
+
+| Measurement | Human | Mouse |
+|---|---:|---:|
+| Current ratio at 50 ms | 35.01% (12) | 26.67% (14) |
+| Current ratio at 7538.67 ms | 80.03% (12) | 64.11% (14) |
+| Fast recovery tau | 254.54 ms (12) | 315.31 ms (14) |
+| Slow recovery tau | 2483.91 ms (11) | 3079.75 ms (10) |
+
+The intended published human K gate equations (318647-k_human.mod, analytic singularity limit) yield at -80 mV a fast gate tau of 232.54 ms, slow recovery tau of 2789.79 ms; the classic DS HH has no K inactivation gate and therefore no comparable recovery mechanism. Current-ratio recovery is not the same observable as normalized gate availability; no claim of quantitative prediction or exact replication from comparing those time constants. Activation fits from workbook with positive tau and goodness of fit >0.9 are preserved in JSON; not equated to elementary gate tau (m^2 vs n^4 and finite stimulus). No change to neuron core. No DANDI response calibration/holdout access.
+
+Reproduce: python -m digital_seed.k_recovery_reference DATA_DIR experiments/DS-B001/k-recovery-reference.json. Tests: python -m unittest discover -s tests -p test_k_recovery_reference.py. Next: recover exact conditioning timing from source protocol and measure comparable current-ratio trajectory before considering changes to the neuron.
