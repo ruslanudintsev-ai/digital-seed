@@ -454,3 +454,19 @@ Extended the fixed active model to 20 pulses at each of 10/25/40/55/70 Hz, dt=.0
 ### Direct observation of gate availability before AP peaks
 
 No intervention: recorded h (Na fast availability), K h1 and h2, and instantaneous current density at 1 ms before each of five AP peaks. At 40 Hz Na h decreased 0.7627→0.7015, K h1 0.8894→0.7664, K h2 0.8897→0.8667. At 70 Hz Na h decreased 0.7627→0.4868, K h1 0.8894→0.7567, K h2 0.8897→0.8649. The much greater relative loss of Na availability accompanies the slowing of upstroke at 70 Hz. This is an internal model measurement, not a biological measurement and not causal attribution. The next discriminating test is a controlled gate-state intervention with original and fixed conductance/voltage protocol, not parameter tuning. Reproduce native-cell-gates.py from compiled MOD directory; raw native-cell-gates.json.
+
+### Counterfactual gate intervention (mechanistic diagnosis only)
+
+At identical geometry, conductances, 30 pA stimuli, 40/70 Hz and 20 pulses, restore selected inactivation gate(s) to their first pre-stimulus values immediately before stimuli 2–20, at the nearest integration grid point. Do not reset voltage, activation gates, or any other state. Compare unmodified control, sham self-assignment, Na h, K h1, K h2, both K gates, and all three. This is an artificial diagnostic perturbation, not a biological claim, model improvement, or fitted model. All 28 trajectories generated 20 finite spikes (560 APs); recorded all 560 gate events; control and sham spike metrics exactly matched each other and the previous unmodified runs at both time steps.
+
+| 70 Hz, dt=.0025ms | Rise AP5/AP1 | Fall AP5/AP1 | Rise AP20/AP1 | Fall AP20/AP1 |
+|---|---:|---:|---:|---:|
+| Control/sham | 71.45% | 82.36% | 63.86% | 71.89% |
+| Restore Na h | 100.10% | 99.24% | 100.28% | 91.53% |
+| Restore K h1 | 72.92% | 85.92% | 72.16% | 84.45% |
+| Restore K h2 | 71.64% | 82.82% | 66.14% | 74.56% |
+| Restore both K | 73.09% | 86.35% | 73.10% | 86.35% |
+| Restore all | 100.03% | 102.68% | 100.03% | 102.68% |
+| Published human mean | 89.36% | 63.65% | 84.38% | 66.74% |
+
+Na h availability is a major contributor to excessive upstroke slowing in this compartment; replacing its history also increases the downstroke ratio, worsening the existing repolarization mismatch. Restoring K availability increases the fall ratio, consistent with its contribution to in-model repolarization adaptation; fast K h1 has a larger effect than slow h2 in these conditions. These are coupled effects, not independent additive contributions nor proof about human physiology. At 40 Hz the control AP20 rise/fall ratios are 92.37/87.06%; Na h restoration gives 100.12/90.75%, K h1 gives 94.37/96.18%, K h2 gives 92.93/89.23%. No parameter changes, no holdout data access. Next: isolate realistic paired-pulse recovery curves using verified physiological voltage-clamp protocols before considering additional channel mechanisms. Reproduce native-cell-intervention.py from the compiled original MOD directory; raw native-cell-intervention.json.
