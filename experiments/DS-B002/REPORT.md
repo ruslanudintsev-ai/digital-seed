@@ -104,3 +104,16 @@ Finer step RMSE (percentage points), entry / recovery / voltage:
 - Control measured availability after 5s at 0mV: 18.90%; original 98.91%, entry-fit 23.09%, voltage-fit 8.31%. The latter is the slow-gate hypothesis that restored the two-compartment cell in the preceding test; its current mismatch is therefore directly established rather than inferred from gate occupancy.
 
 Both slow hypotheses substantially reduce experimental current discrepancy versus original, but no joint independent validation and no native human AIS claim. Development data and voltage curve fitted separately; next assess whether a shared rate model can jointly fit these measured protocols, keep native-cell outcomes out of calibration. No production code change.
+## Joint sodium calibration: one vs two slow populations
+
+Calibrated a bounded availability state (or weighted pair) to all three measured NaV1.2 source protocols simultaneously, with equal mean-square weight per protocol, analytic voltage-step transitions and baseline fast-current ratios. Deterministic 18 restarts per fit; separate all-point and interleaved holdout fits (every third point, index mod 3=1). These held-out points are not independent cells or donors. 704 native voltage-clamp sweeps, 352 timestep pairs. Numerical replay matches analytic prediction within 0.073 pp. Source: eLife 109327v1, human channels expressed in HEK293T, mouse PRRT2 vs control.
+
+Native control RMSE (entry/recovery/voltage, pp):
+- One population, all points: 4.32 / 4.25 / 3.58.
+- Two populations, all points: 2.55 / 1.54 / 1.06.
+- Held-out points, one population: 4.05 / 4.05 / 5.43; two: 2.75 / 1.22 / 3.04.
+Mouse PRRT2 held-out errors one: 3.92/1.20/3.08; two: 2.98/1.08/1.86. At least one fit parameter reaches a bound and the two-population PRRT2 fits vary considerably between subsets, so molecular identity and voltage/time behavior outside the measured range are not established.
+
+64 native cell trajectories with frozen all-point calibration, same two cell configurations, four previous stimuli and two dt values. Slow gates in both soma/AIS; identical maximal conductance budgets; unmeasured temperature extrapolation unchanged. At finer dt control one and two populations each recover 8/8, all 8 initial stimuli and probes evoke positive peaks. Mouse-PRRT2 one and two populations each recover 8/8, but only 6/8 initial stimuli evoke positive peaks. Under 700pA/500ms, control Na25 and Na50K50 produce two and one peaks respectively; return to ~-70.2mV before probe. The prolonged stimulus firing limitation remains. All 32 pairs agree on recovery and initial peak count; three control/two-component Na50K50 long-pulse cases differ in post-recovery probe count, so the coarser step is not sufficient for robust probe dynamics. No native AIS-specific fit or validation of the full cell. Next refine numerical probe and compare held-out physiological measurements without tuning against desired cell outcomes.
+
+Files: nav-slow-joint-fit.py/.json, nav-slow-joint-build.py, nav-slow-joint-replay.py/.json, nav-slow-joint-cell.py/.json. No production changes.
