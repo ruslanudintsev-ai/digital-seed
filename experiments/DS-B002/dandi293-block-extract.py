@@ -66,13 +66,15 @@ for j,item in enumerate(catalog):
         counts["parse_error"]+=1
 out={}
 protocols=[]
+sustained_mode="--sustained" in sys.argv[2:]
 for l,cells in layers.items():
     sw=[x for c in cells for x in c]; fl=[x for x in sw if x["flag"]]
     fcell=[min((x["return_ms"] for x in c if x["flag"] and x["return_ms"] is not None),default=None) for c in cells]
     strongest=[max(c,key=lambda x:x["amp"]) for c in cells]
     if l=="L2/3_or_L2":
-        for j,c in enumerate(blocks[l]):
-            for x in c:
-                if x["flag"]:protocols.append(dict(cell=j,**x))
+        for j,c in enumerate(cells if sustained_mode else blocks[l]):
+            selected=[max([r for r in c if r["late_n"]>0],key=lambda r:r["amp"],default=None)] if sustained_mode else [r for r in c if r["flag"]]
+            for x in selected:
+                if x is not None:protocols.append(dict(cell=j,**x))
     out[l]=dict(records=len(cells),sweeps=len(sw),block_like_records=len(blocks[l]),block_like_sweeps=len(fl),return_detected_sweeps=sum(x["return_ms"] is not None for x in fl),return_not_detected_sweeps=sum(x["return_ms"] is None for x in fl),blocked_return_ms=summary([x["return_ms"] for x in fl if x["return_ms"] is not None]),blocked_available_post_ms=summary([x["post_ms"] for x in fl]),cell_min_return_ms=summary([x for x in fcell if x is not None]),strongest_current_pA=summary([x["amp"] for x in strongest]),strongest_current_peaks=summary([x["peaks"] for x in strongest]),block_current_pA=summary([x["amp"] for x in fl]),block_duration_ms=summary([x["duration"]*1000 for x in fl]))
-print(json.dumps(dict(source="DANDI 000293/0.220708.1652; all available size-complete assets, no raw or individually linked records exported. Same positive square and SI criteria as pilot. Block-like flag is operational: at least one positive peak, no peak in final 100ms, mean >-25mV and range <10mV. Return = first 100ms continuously within 2mV of pre-step median; no-return is right censored by trace length, not infinite. Layer from text, no morphology; unknown layer retained. All summaries are descriptive, sweeps not independent cells.",catalog_count=len(catalog),counts=dict(counts),reasons=dict(reasons),layer_coverage=dict(coverage),aggregate=out,protocols=protocols),indent=2,allow_nan=False))
+print(json.dumps(dict(source="DANDI 000293/0.220708.1652; all available size-complete assets, no raw or individually linked records exported. Same positive square and SI criteria as pilot. Block-like flag is operational: at least one positive peak, no peak in final 100ms, mean >-25mV and range <10mV. Return = first 100ms continuously within 2mV of pre-step median; no-return is right censored by trace length, not infinite. Layer from text, no morphology; unknown layer retained. All summaries are descriptive, sweeps not independent cells.",catalog_count=len(catalog),counts=dict(counts),reasons=dict(reasons),layer_coverage=dict(coverage),aggregate=out,protocol_selection="strongest_step_with_late_peaks_per_record" if sustained_mode else "all_block_like_sweeps",protocols=protocols),indent=2,allow_nan=False))
