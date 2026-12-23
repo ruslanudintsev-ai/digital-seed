@@ -676,3 +676,18 @@ Wilbers et al. 2023 Fig.5H report human somatic nucleated-patch Na peak-derived 
 30 simulations, five diagnostic configurations, 100/350/700pA 500ms, 2s recovery, dt .025/.0125ms. Both direct substitution of measured-scale Na and substitution divided by model temperature coefficient remove the high-voltage zero-input root (one root remains) but also yield zero positive AP peaks at all tested currents. Reducing Na alone gives same outcome; replacing K alone with measured-scale31.2 retains three roots and failed recovery after 350/700pA. Baseline at .0125ms 700pA gives two peaks then final -6.97mV. Measured-scale raw gives zero peaks and final -70.56mV. Therefore the existing lumped compartment has a tension between excitability and stable recovery, not resolved by literal measured somatic density. Distinct channel distribution and other physiological mechanisms remain hypotheses, not authorized morphology stage yet.
 
 Processed Na Fig3 workbook checksum verified. Extracted signed iv_ss/iv_amp fractions at each command voltage; e.g. human mean residual/peak -30mV 4.72% (n=19), -10mV 8.76%, 0mV 9.85%. Model equilibrium h fractions 4.19%, .708%, .287% at these channel voltages, respectively. These are not directly comparable because experimental iv_ss follows finite conditioning, peak normalization includes nonequilibrated activation, noise and residual leak may matter, and source exclude flag missing. Model m^3*h (fraction of maximal open coefficient) retained separately. The archives do not justify suppressing the model residual sodium current as a biological fix. Next reproduce the actual finite step time and peak normalization using a verified protocol, and investigate spatial separation of high-density spike-initiation membrane conceptually (no morphology implementation without approval). Files native-cell-density-sensitivity.py/.json and na-window-reference.py/.json.
+
+### Sodium residual-current finite-step comparison
+
+Verified archived 326242-channel_tools.py Na_IV simulation protocol: 25C, 2ms at -120mV then 10ms step, 0.01ms integration; source na_mech_IV uses diam10um, default section length, Ra200, cm1, ENa141mV, no voltage shift. No execution of author Python. Independent native replay over 16 commands -65..10mV, durations 10 (archive), 50 and 200ms (sensitivity), steps .01/.005ms; 96 finite trajectories, largest end/peak ratio difference .0324 percentage points between steps. Source fit script extracts kinetics/peak conductance, not directly the workbook iv_ss quantity. Experimental step length and precise residual extraction (fit asymptote vs end sample) not verified, so comparisons descriptive only.
+
+| command mV | Human workbook mean iv_ss/iv_amp % | Model last sample at 10ms % | Model last sample at 200ms % |
+|---:|---:|---:|---:|
+| -50 | 15.56 | 45.40 | 24.95 |
+| -40 | 10.03 | 17.57 | 13.03 |
+| -30 | 4.72 | 6.59 | 6.27 |
+| -20 | 6.05 | 2.85 | 2.85 |
+| -10 | 8.76 | 1.24 | 1.24 |
+| 0 | 9.85 | .53 | .53 |
+
+Residual in source channel model is not uniformly excessive: near -50/-40 it exceeds processed human means, but at -10/0 it is lower. Directly suppressing residual Na cannot be justified from these data. At depolarized whole-cell equilibrium -6.93mV, model channel voltage is -16.93mV (vshift=-10mV); window current still balances outward current partly because the lumped model uses increased Na conductance density. This clarifies that the problem is not established as excessive per-channel residual at that voltage. No fit or new mechanism. Reproduce native-na-window.py in compiled original native MOD directory; archived protocol and sensitivity in native-na-window.json.
