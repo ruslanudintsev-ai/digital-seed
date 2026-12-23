@@ -1,0 +1,1925 @@
+{
+  "scope": "Electrical geometry unchanged. Scale CaV-BK current to measured somatic area from two archived exemplars; density .312 rodent assumption. Passive calcium volume sensitivity, no feedback, no fit or native human validation.",
+  "rows": [
+    {
+      "mode": "Na25",
+      "amp": 150,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 7,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.74076111725921,
+      "ca_charge_fC": 1408.1513922740116,
+      "ca_post_charge_fC": 960.0347085072735,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011240710732474561,
+          "post500_1000_excess_uM": 0.00364376925572581,
+          "relative_residual": 5.023245645892354e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01879782545858509,
+          "post500_1000_excess_uM": 0.016868008574867224,
+          "relative_residual": 1.1033431546302238e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005648317333233523,
+          "post500_1000_excess_uM": 0.0018309487304890872,
+          "relative_residual": 5.0232093331551015e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009445673489139807,
+          "post500_1000_excess_uM": 0.008475964507769045,
+          "relative_residual": 1.1035005098249856e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005620355366237281,
+          "post500_1000_excess_uM": 0.001821884627862905,
+          "relative_residual": 5.023245645892354e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009398912729292545,
+          "post500_1000_excess_uM": 0.008434004287433612,
+          "relative_residual": 1.1033431546302238e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0028241586666167616,
+          "post500_1000_excess_uM": 0.0009154743652445436,
+          "relative_residual": 5.0232093331551015e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004722836744569903,
+          "post500_1000_excess_uM": 0.004237982253884522,
+          "relative_residual": 1.1035005098249856e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 150,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 7,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.74733179281842,
+      "ca_charge_fC": 1406.7643277575587,
+      "ca_post_charge_fC": 960.1433571436738,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011199883575998954,
+          "post500_1000_excess_uM": 0.0036442717988990465,
+          "relative_residual": 1.3327061298884457e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.018795272392879207,
+          "post500_1000_excess_uM": 0.016869599732981,
+          "relative_residual": 2.8137233803293294e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005627802194904948,
+          "post500_1000_excess_uM": 0.0018312012521831042,
+          "relative_residual": 1.332640731638296e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009444390605376952,
+          "post500_1000_excess_uM": 0.0084767640449308,
+          "relative_residual": 2.812948289957185e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005599941787999477,
+          "post500_1000_excess_uM": 0.0018221358994495232,
+          "relative_residual": 1.3327061298884457e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009397636196439603,
+          "post500_1000_excess_uM": 0.0084347998664905,
+          "relative_residual": 2.8137233803293294e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.002813901097452474,
+          "post500_1000_excess_uM": 0.0009156006260915521,
+          "relative_residual": 1.332640731638296e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004722195302688476,
+          "post500_1000_excess_uM": 0.0042383820224654,
+          "relative_residual": 2.812948289957185e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 150,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 7,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.72540560387144,
+      "ca_charge_fC": 1730.4566780651867,
+      "ca_post_charge_fC": 1182.388601745021,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.010148185384422243,
+          "post500_1000_excess_uM": 0.003317652399407272,
+          "relative_residual": 5.02912322258541e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017113459251061294,
+          "post500_1000_excess_uM": 0.015359940542159462,
+          "relative_residual": 1.1055615345473113e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.00509933693446091,
+          "post500_1000_excess_uM": 0.0016670790663688283,
+          "relative_residual": 5.029173804771696e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008599300419687551,
+          "post500_1000_excess_uM": 0.007718179078398768,
+          "relative_residual": 1.1043156154324818e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005074092692211121,
+          "post500_1000_excess_uM": 0.001658826199703636,
+          "relative_residual": 5.02912322258541e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008556729625530647,
+          "post500_1000_excess_uM": 0.007679970271079731,
+          "relative_residual": 1.1055615345473113e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.002549668467230455,
+          "post500_1000_excess_uM": 0.0008335395331844142,
+          "relative_residual": 5.029173804771696e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.0042996502098437755,
+          "post500_1000_excess_uM": 0.003859089539199384,
+          "relative_residual": 1.1043156154324818e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 150,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 7,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.71248184997573,
+      "ca_charge_fC": 1722.9174648742096,
+      "ca_post_charge_fC": 1182.1422740422063,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.009892635821610516,
+          "post500_1000_excess_uM": 0.0033168826538546125,
+          "relative_residual": 1.3358364146990393e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017099289372923644,
+          "post500_1000_excess_uM": 0.015358115755350302,
+          "relative_residual": 2.819346932544508e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.004970926457625144,
+          "post500_1000_excess_uM": 0.0016666922788025659,
+          "relative_residual": 1.3361907716852778e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00859218023216568,
+          "post500_1000_excess_uM": 0.007717262145723171,
+          "relative_residual": 2.8191867711947955e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.004946317910805258,
+          "post500_1000_excess_uM": 0.0016584413269273063,
+          "relative_residual": 1.3358364146990393e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008549644686461822,
+          "post500_1000_excess_uM": 0.007679057877675151,
+          "relative_residual": 2.819346932544508e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.002485463228812572,
+          "post500_1000_excess_uM": 0.0008333461394012829,
+          "relative_residual": 1.3361907716852778e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00429609011608284,
+          "post500_1000_excess_uM": 0.0038586310728615856,
+          "relative_residual": 2.8191867711947955e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 200,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 4,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.76598472126295,
+      "ca_charge_fC": 1460.0206047185088,
+      "ca_post_charge_fC": 959.7976490993926,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012473697076060396,
+          "post500_1000_excess_uM": 0.003644814562830538,
+          "relative_residual": 4.918744883387497e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.018878746217748127,
+          "post500_1000_excess_uM": 0.016867046609639374,
+          "relative_residual": 1.0787680395880414e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006267877635234304,
+          "post500_1000_excess_uM": 0.0018314739843078823,
+          "relative_residual": 4.918876966022343e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009486335164142125,
+          "post500_1000_excess_uM": 0.00847548113220696,
+          "relative_residual": 1.078678010168774e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006236848538030198,
+          "post500_1000_excess_uM": 0.001822407281415269,
+          "relative_residual": 4.918744883387497e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009439373108874063,
+          "post500_1000_excess_uM": 0.008433523304819687,
+          "relative_residual": 1.0787680395880414e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003133938817617152,
+          "post500_1000_excess_uM": 0.0009157369921539411,
+          "relative_residual": 4.918876966022343e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004743167582071063,
+          "post500_1000_excess_uM": 0.00423774056610348,
+          "relative_residual": 1.078678010168774e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 200,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 4,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.7668964676557,
+      "ca_charge_fC": 1459.8445380683318,
+      "ca_post_charge_fC": 959.8115897167872,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012471342650460654,
+          "post500_1000_excess_uM": 0.003644879690857158,
+          "relative_residual": 1.3058183020617431e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01887855764572292,
+          "post500_1000_excess_uM": 0.016867249139465322,
+          "relative_residual": 2.670878764030188e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006266694565654345,
+          "post500_1000_excess_uM": 0.0018315067103311976,
+          "relative_residual": 1.3059136685878792e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009486240409044996,
+          "post500_1000_excess_uM": 0.008475582900925488,
+          "relative_residual": 2.659790184096844e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006235671325230327,
+          "post500_1000_excess_uM": 0.001822439845428579,
+          "relative_residual": 1.3058183020617431e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00943927882286146,
+          "post500_1000_excess_uM": 0.008433624569732661,
+          "relative_residual": 2.670878764030188e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0031333472828271726,
+          "post500_1000_excess_uM": 0.0009157533551655988,
+          "relative_residual": 1.3059136685878792e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004743120204522498,
+          "post500_1000_excess_uM": 0.004237791450462744,
+          "relative_residual": 2.659790184096844e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 200,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 4,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.73621778675599,
+      "ca_charge_fC": 1797.4742306816704,
+      "ca_post_charge_fC": 1181.7993206157114,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011332959810173166,
+          "post500_1000_excess_uM": 0.003317604452762887,
+          "relative_residual": 4.917375614170662e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017191507122039377,
+          "post500_1000_excess_uM": 0.015355922478169297,
+          "relative_residual": 1.0789772388591451e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005694671347400464,
+          "post500_1000_excess_uM": 0.0016670549737763754,
+          "relative_residual": 4.917369757732032e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008638518504109377,
+          "post500_1000_excess_uM": 0.007716160051219371,
+          "relative_residual": 1.079221907850793e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005666479905086583,
+          "post500_1000_excess_uM": 0.0016588022263814436,
+          "relative_residual": 4.917375614170662e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008595753561019688,
+          "post500_1000_excess_uM": 0.007677961239084648,
+          "relative_residual": 1.0789772388591451e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.002847335673700232,
+          "post500_1000_excess_uM": 0.0008335274868881877,
+          "relative_residual": 4.917369757732032e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.0043192592520546885,
+          "post500_1000_excess_uM": 0.0038580800256096857,
+          "relative_residual": 1.079221907850793e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 200,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 4,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.73701020635707,
+      "ca_charge_fC": 1797.3310200065748,
+      "ca_post_charge_fC": 1181.8141063491441,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011331865592737947,
+          "post500_1000_excess_uM": 0.0033176555211835534,
+          "relative_residual": 1.3053214767734137e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017191387718732208,
+          "post500_1000_excess_uM": 0.015356078490463299,
+          "relative_residual": 2.6824173749026135e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005694121516748935,
+          "post500_1000_excess_uM": 0.001667080635022582,
+          "relative_residual": 1.305290241078329e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008638458505432578,
+          "post500_1000_excess_uM": 0.007716238445456946,
+          "relative_residual": 2.6592248713021186e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005665932796368974,
+          "post500_1000_excess_uM": 0.0016588277605917767,
+          "relative_residual": 1.3053214767734137e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008595693859366104,
+          "post500_1000_excess_uM": 0.0076780392452316494,
+          "relative_residual": 2.6824173749026135e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0028470607583744676,
+          "post500_1000_excess_uM": 0.000833540317511291,
+          "relative_residual": 1.305290241078329e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004319229252716289,
+          "post500_1000_excess_uM": 0.003858119222728473,
+          "relative_residual": 2.6592248713021186e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 700,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 50.16960928743795,
+      "ca_charge_fC": 1500.3333504715501,
+      "ca_post_charge_fC": 962.6206062617449,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.013254629427484494,
+          "post500_1000_excess_uM": 0.0036713792438129627,
+          "relative_residual": 4.888191561998451e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01904357497842496,
+          "post500_1000_excess_uM": 0.016944113029836557,
+          "relative_residual": 1.0675398540457661e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006660286428735979,
+          "post500_1000_excess_uM": 0.0018448224060950676,
+          "relative_residual": 4.888608220598686e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009569159566273225,
+          "post500_1000_excess_uM": 0.008514206049818292,
+          "relative_residual": 1.0680985024483159e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006627314713742247,
+          "post500_1000_excess_uM": 0.0018356896219064813,
+          "relative_residual": 4.888191561998451e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00952178748921248,
+          "post500_1000_excess_uM": 0.008472056514918279,
+          "relative_residual": 1.0675398540457661e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0033301432143679893,
+          "post500_1000_excess_uM": 0.0009224112030475338,
+          "relative_residual": 4.888608220598686e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004784579783136613,
+          "post500_1000_excess_uM": 0.004257103024909146,
+          "relative_residual": 1.0680985024483159e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 700,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 50.16976547392207,
+      "ca_charge_fC": 1500.3316317413012,
+      "ca_post_charge_fC": 962.6219231511052,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.013254967263518977,
+          "post500_1000_excess_uM": 0.003671386499076687,
+          "relative_residual": 1.2978042570383358e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.019043523910025374,
+          "post500_1000_excess_uM": 0.01694413217113347,
+          "relative_residual": 2.583563816289991e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006660456187141364,
+          "post500_1000_excess_uM": 0.0018448260517748632,
+          "relative_residual": 1.2979316987629123e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009569133905037629,
+          "post500_1000_excess_uM": 0.008514215668082145,
+          "relative_residual": 2.5805145257110846e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0066274836317594885,
+          "post500_1000_excess_uM": 0.0018356932495383436,
+          "relative_residual": 1.2978042570383358e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009521761955012687,
+          "post500_1000_excess_uM": 0.008472066085566735,
+          "relative_residual": 2.583563816289991e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003330228093570682,
+          "post500_1000_excess_uM": 0.0009224130258874316,
+          "relative_residual": 1.2979316987629123e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004784566952518814,
+          "post500_1000_excess_uM": 0.004257107834041073,
+          "relative_residual": 2.5805145257110846e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 700,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 50.13700495929312,
+      "ca_charge_fC": 1847.9055750733323,
+      "ca_post_charge_fC": 1185.2521849557822,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012053361868400959,
+          "post500_1000_excess_uM": 0.003341785237140307,
+          "relative_residual": 4.8857654500052816e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017342574030743657,
+          "post500_1000_excess_uM": 0.015426047669515027,
+          "relative_residual": 1.0673870080186094e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006056664421435291,
+          "post500_1000_excess_uM": 0.001679205517170006,
+          "relative_residual": 4.88597253636393e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008714427746791552,
+          "post500_1000_excess_uM": 0.007751397087666937,
+          "relative_residual": 1.0660038756725725e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0060266809342004795,
+          "post500_1000_excess_uM": 0.0016708926185701534,
+          "relative_residual": 4.8857654500052816e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008671287015371829,
+          "post500_1000_excess_uM": 0.007713023834757513,
+          "relative_residual": 1.0673870080186094e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0030283322107176455,
+          "post500_1000_excess_uM": 0.000839602758585003,
+          "relative_residual": 4.88597253636393e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004357213873395776,
+          "post500_1000_excess_uM": 0.0038756985438334686,
+          "relative_residual": 1.0660038756725725e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "amp": 700,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 50.13715919041127,
+      "ca_charge_fC": 1847.9043090173977,
+      "ca_post_charge_fC": 1185.2537802766878,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.01205367840034554,
+          "post500_1000_excess_uM": 0.0033417917670957357,
+          "relative_residual": 1.2973342770129698e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017342528383900498,
+          "post500_1000_excess_uM": 0.015426064825600501,
+          "relative_residual": 2.5788647940138483e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006056823474800496,
+          "post500_1000_excess_uM": 0.0016792087983913966,
+          "relative_residual": 1.2973016800801615e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008714404809820568,
+          "post500_1000_excess_uM": 0.00775140570838626,
+          "relative_residual": 2.5930540471186137e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.00602683920017277,
+          "post500_1000_excess_uM": 0.0016708958835478678,
+          "relative_residual": 1.2973342770129698e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008671264191950249,
+          "post500_1000_excess_uM": 0.0077130324128002505,
+          "relative_residual": 2.5788647940138483e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003028411737400248,
+          "post500_1000_excess_uM": 0.0008396043991956983,
+          "relative_residual": 1.2973016800801615e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004357202404910284,
+          "post500_1000_excess_uM": 0.00387570285419313,
+          "relative_residual": 2.5930540471186137e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 150,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.51278525166091,
+      "ca_charge_fC": 1461.8966276848691,
+      "ca_post_charge_fC": 936.0544635641955,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012634059836931177,
+          "post500_1000_excess_uM": 0.003537198260798752,
+          "relative_residual": 4.7251223898080105e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01887983887207915,
+          "post500_1000_excess_uM": 0.016555915078552197,
+          "relative_residual": 1.0553446028701316e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006348457928010212,
+          "post500_1000_excess_uM": 0.0017773981310481256,
+          "relative_residual": 4.725273010216241e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009486884209353072,
+          "post500_1000_excess_uM": 0.008319141407630638,
+          "relative_residual": 1.0546799604338117e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006317029918465588,
+          "post500_1000_excess_uM": 0.001768599130399376,
+          "relative_residual": 4.7251223898080105e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009439919436039576,
+          "post500_1000_excess_uM": 0.008277957539276098,
+          "relative_residual": 1.0553446028701316e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003174228964005106,
+          "post500_1000_excess_uM": 0.0008886990655240628,
+          "relative_residual": 4.725273010216241e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004743442104676536,
+          "post500_1000_excess_uM": 0.004159570703815319,
+          "relative_residual": 1.0546799604338117e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 150,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.51318354156858,
+      "ca_charge_fC": 1461.8594298954686,
+      "ca_post_charge_fC": 936.0614606596026,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012634103284273241,
+          "post500_1000_excess_uM": 0.0035372323183901857,
+          "relative_residual": 1.2574152579112398e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01887978179394227,
+          "post500_1000_excess_uM": 0.01655601457765558,
+          "relative_residual": 2.5658400959255542e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006348479759759193,
+          "post500_1000_excess_uM": 0.0017774152445642305,
+          "relative_residual": 1.2571116223426761e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009486855528299505,
+          "post500_1000_excess_uM": 0.008319191404692344,
+          "relative_residual": 2.5750926128573767e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0063170516421366205,
+          "post500_1000_excess_uM": 0.0017686161591950929,
+          "relative_residual": 1.2574152579112398e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009439890896971136,
+          "post500_1000_excess_uM": 0.00827800728882779,
+          "relative_residual": 2.5658400959255542e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0031742398798795964,
+          "post500_1000_excess_uM": 0.0008887076222821152,
+          "relative_residual": 1.2571116223426761e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004743427764149753,
+          "post500_1000_excess_uM": 0.004159595702346172,
+          "relative_residual": 2.5750926128573767e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 150,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.47690134743203,
+      "ca_charge_fC": 1799.8309781003961,
+      "ca_post_charge_fC": 1152.2096628501906,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011475113236542624,
+          "post500_1000_excess_uM": 0.0032184768057216904,
+          "relative_residual": 4.721909749813277e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017191875231715854,
+          "post500_1000_excess_uM": 0.015069061629659044,
+          "relative_residual": 1.0559715258119093e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005766101676073692,
+          "post500_1000_excess_uM": 0.0016172445640691077,
+          "relative_residual": 4.721742286643305e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008638703474643237,
+          "post500_1000_excess_uM": 0.007572016042764058,
+          "relative_residual": 1.0552780312727331e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005737556618271312,
+          "post500_1000_excess_uM": 0.0016092384028608452,
+          "relative_residual": 4.721909749813277e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008595937615857927,
+          "post500_1000_excess_uM": 0.007534530814829522,
+          "relative_residual": 1.0559715258119093e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.002883050838036846,
+          "post500_1000_excess_uM": 0.0008086222820345539,
+          "relative_residual": 4.721742286643305e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004319351737321619,
+          "post500_1000_excess_uM": 0.003786008021382029,
+          "relative_residual": 1.0552780312727331e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 150,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.477262485689664,
+      "ca_charge_fC": 1799.7975992875306,
+      "ca_post_charge_fC": 1152.2173439801836,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.01147526330816383,
+          "post500_1000_excess_uM": 0.0032185046471773166,
+          "relative_residual": 1.2566465629303796e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017191829132050855,
+          "post500_1000_excess_uM": 0.015069142286052953,
+          "relative_residual": 2.5690266910944634e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.00576617708519672,
+          "post500_1000_excess_uM": 0.0016172585540542806,
+          "relative_residual": 1.2564016047630079e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008638680310134943,
+          "post500_1000_excess_uM": 0.007572056571598539,
+          "relative_residual": 2.5858651023851116e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005737631654081915,
+          "post500_1000_excess_uM": 0.0016092523235886583,
+          "relative_residual": 1.2566465629303796e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008595914566025428,
+          "post500_1000_excess_uM": 0.007534571143026476,
+          "relative_residual": 2.5690266910944634e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.00288308854259836,
+          "post500_1000_excess_uM": 0.0008086292770271403,
+          "relative_residual": 1.2564016047630079e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.0043193401550674715,
+          "post500_1000_excess_uM": 0.0037860282857992695,
+          "relative_residual": 2.5858651023851116e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 200,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.54445444569258,
+      "ca_charge_fC": 1475.0458296802033,
+      "ca_post_charge_fC": 935.8764852080709,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012782970175371427,
+          "post500_1000_excess_uM": 0.0035398911634958747,
+          "relative_residual": 4.7055875576989704e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01891117356069128,
+          "post500_1000_excess_uM": 0.01656313134382369,
+          "relative_residual": 1.05003048308079e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.00642328352095777,
+          "post500_1000_excess_uM": 0.001778751281159617,
+          "relative_residual": 4.7054264524540075e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009502629500645813,
+          "post500_1000_excess_uM": 0.008322767491175167,
+          "relative_residual": 1.0501802931240765e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006391485087685713,
+          "post500_1000_excess_uM": 0.0017699455817479373,
+          "relative_residual": 4.7055875576989704e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00945558678034564,
+          "post500_1000_excess_uM": 0.008281565671911845,
+          "relative_residual": 1.05003048308079e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003211641760478885,
+          "post500_1000_excess_uM": 0.0008893756405798085,
+          "relative_residual": 4.7054264524540075e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004751314750322907,
+          "post500_1000_excess_uM": 0.004161383745587583,
+          "relative_residual": 1.0501802931240765e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 200,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.54471943330458,
+      "ca_charge_fC": 1475.0297593054552,
+      "ca_post_charge_fC": 935.8805811232473,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012783086779547844,
+          "post500_1000_excess_uM": 0.003539911921318307,
+          "relative_residual": 1.2521862687724373e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.018911119010831423,
+          "post500_1000_excess_uM": 0.016563190402322972,
+          "relative_residual": 2.5461899775164988e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006423342113106164,
+          "post500_1000_excess_uM": 0.001778761711707212,
+          "relative_residual": 1.2522076703225635e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009502602090019876,
+          "post500_1000_excess_uM": 0.008322797167336153,
+          "relative_residual": 2.551683042048895e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006391543389773922,
+          "post500_1000_excess_uM": 0.0017699559606591535,
+          "relative_residual": 1.2521862687724373e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009455559505415712,
+          "post500_1000_excess_uM": 0.008281595201161486,
+          "relative_residual": 2.5461899775164988e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003211671056553082,
+          "post500_1000_excess_uM": 0.000889380855853606,
+          "relative_residual": 1.2522076703225635e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004751301045009938,
+          "post500_1000_excess_uM": 0.004161398583668077,
+          "relative_residual": 2.551683042048895e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 200,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.5076842264111,
+      "ca_charge_fC": 1816.227531586323,
+      "ca_post_charge_fC": 1151.9653745132005,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011610882856012385,
+          "post500_1000_excess_uM": 0.003220868995081707,
+          "relative_residual": 4.701790085411866e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017220580907793128,
+          "post500_1000_excess_uM": 0.015075451792146708,
+          "relative_residual": 1.0491670744691454e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0058343242211803354,
+          "post500_1000_excess_uM": 0.0016184466094689113,
+          "relative_residual": 4.7019507589839046e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008653127719836375,
+          "post500_1000_excess_uM": 0.007575227019934422,
+          "relative_residual": 1.0492036505668452e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005805441428006193,
+          "post500_1000_excess_uM": 0.0016104344975408536,
+          "relative_residual": 4.701790085411866e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008610290453896564,
+          "post500_1000_excess_uM": 0.007537725896073354,
+          "relative_residual": 1.0491670744691454e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0029171621105901677,
+          "post500_1000_excess_uM": 0.0008092233047344556,
+          "relative_residual": 4.7019507589839046e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004326563859918187,
+          "post500_1000_excess_uM": 0.003787613509967211,
+          "relative_residual": 1.0492036505668452e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 200,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.50793639938935,
+      "ca_charge_fC": 1816.2137267594458,
+      "ca_post_charge_fC": 1151.9701128479064,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.011611049831097824,
+          "post500_1000_excess_uM": 0.003220886859378002,
+          "relative_residual": 1.251262209112251e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017220534811773623,
+          "post500_1000_excess_uM": 0.015075502240274265,
+          "relative_residual": 2.5530988871389186e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005834408124083956,
+          "post500_1000_excess_uM": 0.0016184555860556155,
+          "relative_residual": 1.2512210608590533e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008653104557159681,
+          "post500_1000_excess_uM": 0.007575252369490919,
+          "relative_residual": 2.5663708316623834e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.005805524915548912,
+          "post500_1000_excess_uM": 0.001610443429689001,
+          "relative_residual": 1.251262209112251e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008610267405886812,
+          "post500_1000_excess_uM": 0.0075377511201371325,
+          "relative_residual": 2.5530988871389186e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.002917204062041978,
+          "post500_1000_excess_uM": 0.0008092277930278077,
+          "relative_residual": 1.2512210608590533e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004326552278579841,
+          "post500_1000_excess_uM": 0.0037876261847454595,
+          "relative_residual": 2.5663708316623834e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 700,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.02708125845677,
+      "ca_charge_fC": 1506.3927357972843,
+      "ca_post_charge_fC": 941.3600910004511,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.013554898628573075,
+          "post500_1000_excess_uM": 0.00358194767560954,
+          "relative_residual": 4.7228357991781964e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01911248864866881,
+          "post500_1000_excess_uM": 0.01668683149586499,
+          "relative_residual": 1.0463165569134591e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006811167967591418,
+          "post500_1000_excess_uM": 0.001799884155405792,
+          "relative_residual": 4.722658966311854e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009603787828435502,
+          "post500_1000_excess_uM": 0.008384925279016808,
+          "relative_residual": 1.0456279627054494e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006777449314286537,
+          "post500_1000_excess_uM": 0.00179097383780477,
+          "relative_residual": 4.7228357991781964e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009556244324334405,
+          "post500_1000_excess_uM": 0.008343415747932495,
+          "relative_residual": 1.0463165569134591e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003405583983795709,
+          "post500_1000_excess_uM": 0.000899942077702896,
+          "relative_residual": 4.722658966311854e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004801893914217751,
+          "post500_1000_excess_uM": 0.004192462639508404,
+          "relative_residual": 1.0456279627054494e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 700,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 950.3607502096003,
+      "whole_soma_volume_um3": 2675.989171486725,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.030183117959297148,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 49.027099132226105,
+      "ca_charge_fC": 1506.3880454053717,
+      "ca_post_charge_fC": 941.3589089775761,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.013555248991330399,
+          "post500_1000_excess_uM": 0.0035819450176883066,
+          "relative_residual": 1.2565117085586824e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.01911242381383195,
+          "post500_1000_excess_uM": 0.0166868209181499,
+          "relative_residual": 2.4976131507693924e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006811344020519241,
+          "post500_1000_excess_uM": 0.0017998828198334356,
+          "relative_residual": 1.2567716887341705e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009603755249736674,
+          "post500_1000_excess_uM": 0.0083849199638465,
+          "relative_residual": 2.4969339232838827e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006777624495665199,
+          "post500_1000_excess_uM": 0.0017909725088441533,
+          "relative_residual": 1.2565117085586824e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.009556211906915975,
+          "post500_1000_excess_uM": 0.00834341045907495,
+          "relative_residual": 2.4976131507693924e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.0034056720102596206,
+          "post500_1000_excess_uM": 0.0008999414099167178,
+          "relative_residual": 1.2567716887341705e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004801877624868337,
+          "post500_1000_excess_uM": 0.00419245998192325,
+          "relative_residual": 2.4969339232838827e-12
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 700,
+      "dt": 0.0125,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.98758002939883,
+      "ca_charge_fC": 1855.1849070003332,
+      "ca_post_charge_fC": 1158.712410644687,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012318854338789254,
+          "post500_1000_excess_uM": 0.0032592555790539567,
+          "relative_residual": 4.7185928103463e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017404783104102074,
+          "post500_1000_excess_uM": 0.015188404122141294,
+          "relative_residual": 1.0469785149757383e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006190071085660276,
+          "post500_1000_excess_uM": 0.0016377353904698932,
+          "relative_residual": 4.7186854368995417e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008745687032409527,
+          "post500_1000_excess_uM": 0.007631984160876951,
+          "relative_residual": 1.0463944530983497e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006159427169394627,
+          "post500_1000_excess_uM": 0.0016296277895269783,
+          "relative_residual": 4.7185928103463e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008702391552051037,
+          "post500_1000_excess_uM": 0.007594202061070647,
+          "relative_residual": 1.0469785149757383e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003095035542830138,
+          "post500_1000_excess_uM": 0.0008188676952349466,
+          "relative_residual": 4.7186854368995417e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.004372843516204763,
+          "post500_1000_excess_uM": 0.0038159920804384756,
+          "relative_residual": 1.0463944530983497e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "amp": 700,
+      "dt": 0.00625,
+      "physical_soma_area_um2": 1170.7598769731935,
+      "whole_soma_volume_um3": 3619.613604063661,
+      "effective_area_um2": 9823.788068060148,
+      "effective_density": 0.037182915499088705,
+      "spikes": 2,
+      "late_spikes": 0,
+      "post500_1000_delta_mv": 48.987636864642084,
+      "ca_charge_fC": 1855.1850207094808,
+      "ca_post_charge_fC": 1158.7119143570217,
+      "cases": [
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.012319190284626485,
+          "post500_1000_excess_uM": 0.003259256154711317,
+          "relative_residual": 1.2557311388328046e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.017404728651558475,
+          "post500_1000_excess_uM": 0.015188403134132167,
+          "relative_residual": 2.5117247197076193e-12
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006190239894265052,
+          "post500_1000_excess_uM": 0.0016377356797305604,
+          "relative_residual": 1.2556095664162852e-11
+        },
+        {
+          "cytosol_fraction": 0.5,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00874565967068346,
+          "post500_1000_excess_uM": 0.007631983664414737,
+          "relative_residual": 2.512393689618625e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.006159595142313242,
+          "post500_1000_excess_uM": 0.0016296280773556585,
+          "relative_residual": 1.2557311388328046e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 100,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.008702364325779238,
+          "post500_1000_excess_uM": 0.007594201567066083,
+          "relative_residual": 2.5117247197076193e-12
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 100,
+          "peak_excess_uM": 0.003095119947132526,
+          "post500_1000_excess_uM": 0.0008188678398652802,
+          "relative_residual": 1.2556095664162852e-11
+        },
+        {
+          "cytosol_fraction": 1.0,
+          "kappa": 200,
+          "tau_ms": 450,
+          "peak_excess_uM": 0.00437282983534173,
+          "post500_1000_excess_uM": 0.0038159918322073685,
+          "relative_residual": 2.512393689618625e-12
+        }
+      ]
+    }
+  ]
+}
