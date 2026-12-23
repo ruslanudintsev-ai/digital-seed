@@ -424,3 +424,20 @@ Preserved the electrical soma/AIS geometry and all Na/K parameters; scaled only 
 192 passive calcium accounting combinations using matched area and whole soma volume (assumed available cytosol 50% or 100%, rodent buffer ratio 100/200, decay 100/450ms); relative conservation residual <=5.1e-11. At 700pA Na25, influx during stimulus 1500/1848fC for the two somas, continued 963/1185fC in following second. Estimated peak free excess .0030-.0190uM and post-window excess .00084-.01694uM across both geometry/buffer brackets. No claim that these concentrations match native soma; they only reflect one paired CaV current, without other Ca channels, pumps, stores, or spatial diffusion. Do not enable SK from such a provisional bulk estimate. Need electrically consistent explicit soma and dendritic load, distribution of existing currents, and actual calcium current density/clearance measurements. No change adopted.
 
 Artifacts cavbk-physical-area.py/.json.
+
+## Four-compartment passive anatomy reduction
+
+Used both published Deitcher et al. human morphology exemplars (ModelDB 236429, source hashes in human-soma-volume.json; no author data modified). Full soma and basal/apical branches plus separate AIS cylinder (39.5um x 1.42um, earlier Ostos reference; not reconstructed in these specimens). Geometry frustum lateral area and volume measured independently for soma and every dendritic branch, no end caps, no spine inflation. Uniform passive Rm 10000 ohm cm2, Ra 200 ohm cm, Cm .5/1uF/cm2 sensitivity; these are frozen/illustrative electrical parameters, not measured within these same two cells. NEURON full morphology discretized at nominal max segment length 20/10um (736/1354 and 849/1563 segments). Four-state passive star matrix retains physical area and corresponding capacitance. DC branch coupling derived from full morphology branch input admittance at soma; effective conductance is not a literal cable diameter or biochemical diffusion. No active Na/K/Ca channels enabled. This is a reduction validated against the simulated morphology, not a human physiological calibration.
+
+| compartment | 0471 area um2 | 0471 volume um3 | 1148 area um2 | 1148 volume um3 |
+|---|---:|---:|---:|---:|
+| soma | 950.36 | 2675.99 | 1170.76 | 3619.61 |
+| AIS | 176.21 | 62.56 | 176.21 | 62.56 |
+| basal | 9358.17 | 1457.72 | 25614.93 | 7433.52 |
+| apical | 11578.71 | 2602.80 | 26185.19 | 8141.25 |
+
+Somatic input resistance at finer spatial resolution 57.25/29.97Mohm; exact DC reduction by construction, not an independent result. Frequency comparison at 1,10,40,100,200Hz shows reduction error depends on morphology and capacitance: Cm=.5, at 40Hz -1.1%/+5.7%, at 200Hz +6.7%/+31.4%; Cm=1, at 200Hz +28.3%/+51.6%. Thus four compartments can approximate slow load but do not reproduce fast electrical response reliably. All reduced conductance matrices passive with positive decay rates. Full-model spatial step halving changes DC input resistance <=.036%.
+
+Independent time-domain 100pA somatic pulses, 1ms and 500ms, analytic reduced response vs native NEURON full morphology (dt .025ms, no time-step refinement in this check). At Cm=.5 and finer spatial resolution, 500ms steady/peak voltage 5.725/2.997mV agrees by construction; 1ms pulse measured in model 1.773/1.026mV vs reduction 1.982/1.327mV (+11.8%/+29.3%). At Cm=1 the short-pulse errors +28.8%/+44.8%. Trace RMSE across pulse/recovery windows .025-.059mV, but peak errors and high-frequency errors remain important. Do not treat tiny time-averaged error as fidelity of AP onset.
+
+This supports physical separation without pretending four compartments are sufficient for all dynamics. Next test proximal/distal dendritic reduction against full passive morphology at fast frequencies and short pulses, then only distribute frozen active currents with explicit channel budget and source justification. No active channels, calcium feedback or SK added. Code and results passive-four-compartment.py/0471.json/1148.json.
