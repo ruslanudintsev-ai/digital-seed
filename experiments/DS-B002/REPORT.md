@@ -441,3 +441,22 @@ Somatic input resistance at finer spatial resolution 57.25/29.97Mohm; exact DC r
 Independent time-domain 100pA somatic pulses, 1ms and 500ms, analytic reduced response vs native NEURON full morphology (dt .025ms, no time-step refinement in this check). At Cm=.5 and finer spatial resolution, 500ms steady/peak voltage 5.725/2.997mV agrees by construction; 1ms pulse measured in model 1.773/1.026mV vs reduction 1.982/1.327mV (+11.8%/+29.3%). At Cm=1 the short-pulse errors +28.8%/+44.8%. Trace RMSE across pulse/recovery windows .025-.059mV, but peak errors and high-frequency errors remain important. Do not treat tiny time-averaged error as fidelity of AP onset.
 
 This supports physical separation without pretending four compartments are sufficient for all dynamics. Next test proximal/distal dendritic reduction against full passive morphology at fast frequencies and short pulses, then only distribute frozen active currents with explicit channel budget and source justification. No active channels, calcium feedback or SK added. Code and results passive-four-compartment.py/0471.json/1148.json.
+
+## Six-compartment passive reduction
+
+Split basal and apical dendrites into proximal and distal regions by path length from soma. Tested cut distances 50/100/150um as sensitivity (not tuned by human or high-frequency voltage data). Retained physical lateral area and integrated frustum volume over each segment, verified total volume conservation (<.1um3). Effective axial couplings for each two-node branch derived from full morphology DC input conductance and area-weighted distal DC voltage transfer. Positive proximal/distal conductances and decay eigenvalues; DC exact by construction. Same two morphologies and Rm/Ra as preceding experiment. 24 parameter combinations across 2 morphologies x 2 Cm x 2 mesh resolutions x 3 cuts; 192 frequency comparisons and 96 time-domain pulse traces, with .025/.0125ms time-step checks. No active current changes.
+
+At fine spatial resolution, Cm=.5, error in somatic impedance and 1ms pulse peak:
+
+| morphology | reduction | 40Hz | 200Hz | 500Hz | 1ms peak |
+|---|---|---:|---:|---:|---:|
+| 0471 | four | -1.1% | +6.7% | not measured | +11.8% |
+| 0471 | six, 50um | -.54% | +10.42% | +27.63% | +10.88% |
+| 0471 | six, 100um | -.21% | +7.24% | +7.54% | +6.65% |
+| 0471 | six, 150um | -.21% | +2.06% | +4.31% | +4.07% |
+| 1148 | four | +5.7% | +31.4% | not measured | +29.3% |
+| 1148 | six, 50um | +6.24% | +33.10% | +55.39% | +28.06% |
+| 1148 | six, 100um | +6.49% | +28.01% | +28.45% | +22.66% |
+| 1148 | six, 150um | +6.25% | +19.12% | +18.62% | +16.86% |
+
+Four-compartment pulse values above at .025ms; six at .0125ms, small numerical protocol difference explicit. At Cm=1 the six 150um reduction short-pulse error remains +7.85/+15.29%, 1000Hz impedance +57.12/+57.10%. Moving the cut outward improves many but not all metrics. Six compartments are useful for coarse passive studies, not yet sufficient for fast AP waveform fidelity. No selection of a cut as universal. Full reconstructed morphology should be used as a scientific reference for active channel integration; reduced cells should be judged against it at relevant frequencies, including phase and local voltages. Next use native full reference for the mechanistic cell experiment rather than adding arbitrary compartments endlessly. Code/results passive-six-compartment.py/0471.json/1148.json.
