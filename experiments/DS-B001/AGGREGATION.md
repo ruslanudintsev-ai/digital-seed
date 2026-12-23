@@ -309,3 +309,21 @@ Selected rows with finite rec_tau1: 12 human, 14 mouse (matches panel F counts b
 The intended published human K gate equations (318647-k_human.mod, analytic singularity limit) yield at -80 mV a fast gate tau of 232.54 ms, slow recovery tau of 2789.79 ms; the classic DS HH has no K inactivation gate and therefore no comparable recovery mechanism. Current-ratio recovery is not the same observable as normalized gate availability; no claim of quantitative prediction or exact replication from comparing those time constants. Activation fits from workbook with positive tau and goodness of fit >0.9 are preserved in JSON; not equated to elementary gate tau (m^2 vs n^4 and finite stimulus). No change to neuron core. No DANDI response calibration/holdout access.
 
 Reproduce: python -m digital_seed.k_recovery_reference DATA_DIR experiments/DS-B001/k-recovery-reference.json. Tests: python -m unittest discover -s tests -p test_k_recovery_reference.py. Next: recover exact conditioning timing from source protocol and measure comparable current-ratio trajectory before considering changes to the neuron.
+
+### Archived K recovery simulation protocol versus experimental protocol
+
+Seven previously missing source files were retrieved from Dataverse v3 and individually SHA-1 verified: 326242 channel_tools.py, 326241 channel_kinetics.py, 326237 fit_k_hh_cma_human.py, 318536 plots_fig4.py, 318535 stats_fig4.py, 318542 apclamp_k.py, 318543 amps_k.csv. Read only, no downloaded code executed.
+
+The actual modeling routine K_recovery_ss uses a constant 5 s step to +40 mV after 2 ms at -120 mV, then -80 mV for (2+10*i)^2 ms, i=0..9, then +40 mV for 5 ms, with dt=.5 ms. This differs from the 200-pulse experimental conditioning train in Fig. 4F; exact biological pulse width and spacing remain unknown. The source fit uses the same experimental data. For a distinct sanity check we independently applied the archived ideal voltage sequence to the intended human K model and default HH, and separately substituted the actual measured recovery delays. No VClamp dynamics are emulated. State updates use analytic constant-voltage exponential steps and report peak proxy over each 5 ms test pulse (excluding endpoints), normalizing by the longest delay for exploratory shape comparison only. The absolute experimental normalization is to the first conditioning pulse and cannot be directly compared. At the measured delays:
+
+| Model | First/longest delayed peak ratio | Mean absolute normalized shape difference |
+|---|---:|---:|
+| Human recording means | 43.75% | -- |
+| Classic HH | 100.00% | 22.06 pp |
+| Published human K gate model | 28.30% | 5.78 pp |
+
+Refining dt=.25 to .125 ms changes normalized ratios by at most 0.0092 pp. The inactivation mechanism reproduces the broad slow recovery shape better, but underestimates early recovery and is not independently validated. Neither model was fitted here. The default HH K gate rapidly deactivates at -80 mV and lacks an inactivation state, so long recovery is absent. Refuse to treat the difference as a precise biological accuracy score.
+
+Recovery row selection in the preceding analysis was finite rec_tau1. The author plotting script instead selects the named K_IKrecv2_1_h0_DA_0 protocol; all 12 human rows and 14 fitted mouse rows match that name, plus one mouse recording with missing fast tau but a measured current ratio. Therefore previous mouse curve is a complete-fast-fit subset, not exact plot reproduction. The human curve is unchanged. Source activation plot also uses voltage >= -10 mV and fit goodness >.8 rather than our exploratory >.9 filter; our summaries remain explicitly separate.
+
+Reproduce: python -m digital_seed.k_recovery_replay experiments/DS-B001/k-recovery-reference.json experiments/DS-B001/k-recovery-replay.json. 4 focused tests PASS. No simulator core change or DANDI holdout access.
