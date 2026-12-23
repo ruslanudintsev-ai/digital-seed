@@ -1,0 +1,245 @@
+{
+  "scope": "verified processed workbook, published fitting outputs only; not raw traces nor independent calibration",
+  "results": {
+    "Human": {
+      "records": [
+        {
+          "recording": "H21.29.190.11.41.01.nwb",
+          "plateau": 0.7360870281348703,
+          "final": 0.7384085943484285,
+          "tau_fast_ms": 227.4771744884583,
+          "tau_slow_ms": 1636.026068449094,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.190.11.41.03.nwb",
+          "plateau": 0.9642460208921587,
+          "final": 0.960721019945018,
+          "tau_fast_ms": 200.1125655548513,
+          "tau_slow_ms": 2157.041037965371,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.190.11.41.04.nwb",
+          "plateau": 0.8188225241742809,
+          "final": 0.7750136984974259,
+          "tau_fast_ms": 383.4392084538181,
+          "tau_slow_ms": null,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.190.11.42.05.nwb",
+          "plateau": 0.8871575010760695,
+          "final": 0.8721859900298166,
+          "tau_fast_ms": 229.5451468779798,
+          "tau_slow_ms": 1337.104326805259,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.190.11.42.06.nwb",
+          "plateau": 0.7757290395703897,
+          "final": 0.7548596706125803,
+          "tau_fast_ms": 9.557640004217953,
+          "tau_slow_ms": 1196.242617362334,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.190.11.45.11.nwb",
+          "plateau": 0.5459652773729283,
+          "final": 0.5389101368608145,
+          "tau_fast_ms": 224.6249341863026,
+          "tau_slow_ms": 2265.135984364608,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.190.11.45.12.nwb",
+          "plateau": 0.5689151391236543,
+          "final": 0.5759077558918871,
+          "tau_fast_ms": 84.57563789044218,
+          "tau_slow_ms": 2018.930965713928,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.191.11.41.01.nwb",
+          "plateau": 0.7087098454991695,
+          "final": 0.7077419898849651,
+          "tau_fast_ms": 335.4822764048467,
+          "tau_slow_ms": 1999.717141078526,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.191.11.41.02.nwb",
+          "plateau": 0.9487505143056051,
+          "final": 0.9126540728768755,
+          "tau_fast_ms": 386.6211753616404,
+          "tau_slow_ms": 4233.96771579582,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.191.11.41.03.nwb",
+          "plateau": 0.9780696513906963,
+          "final": 0.9802238440523254,
+          "tau_fast_ms": 177.4895708567617,
+          "tau_slow_ms": 1071.740040190632,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.191.11.41.04.nwb",
+          "plateau": 0.9999999999999999,
+          "final": 0.892418765621622,
+          "tau_fast_ms": 552.9591072822957,
+          "tau_slow_ms": 7421.631964289116,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "H21.29.191.11.41.05.nwb",
+          "plateau": 0.8983990643976459,
+          "final": 0.8944470449448956,
+          "tau_fast_ms": 242.6009888371871,
+          "tau_slow_ms": 1985.461093063019,
+          "final_delay_ms": 7538.671875
+        }
+      ],
+      "plateau_summary": {
+        "n": 12,
+        "mean": 0.8192376338281224,
+        "sd": 0.1551966550952607
+      },
+      "final_summary": {
+        "n": 12,
+        "mean": 0.8002910486305546,
+        "sd": 0.14366196128400405
+      },
+      "plateau_below_90pct": 8,
+      "final_below_90pct": 9
+    },
+    "Mouse": {
+      "records": [
+        {
+          "recording": "M21.29.31218.43.04.nwb",
+          "plateau": 0.9999999999999997,
+          "final": 0.5816172042355284,
+          "tau_fast_ms": 577.2808444016088,
+          "tau_slow_ms": null,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31218.43.05.nwb",
+          "plateau": 0.712498713929341,
+          "final": 0.6059880714424006,
+          "tau_fast_ms": 346.0306411933421,
+          "tau_slow_ms": 8275.455869859952,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31220.41.01.nwb",
+          "plateau": 0.9999999999999999,
+          "final": 0.6091290107022949,
+          "tau_fast_ms": 649.7054306977141,
+          "tau_slow_ms": null,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31736.41.01.nwb",
+          "plateau": 0.4021467878197764,
+          "final": 0.3945293891606057,
+          "tau_fast_ms": 320.7542361110532,
+          "tau_slow_ms": 1000.000000002863,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31736.42.03.nwb",
+          "plateau": 0.6235884594581143,
+          "final": 0.5996931036446549,
+          "tau_fast_ms": 133.5894867351301,
+          "tau_slow_ms": 2619.592994907778,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31736.42.04.nwb",
+          "plateau": 0.9999999999999999,
+          "final": 0.6362485596662538,
+          "tau_fast_ms": 825.9277850483318,
+          "tau_slow_ms": null,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.41.01.nwb",
+          "plateau": 0.8055620848279998,
+          "final": 0.7800178170420917,
+          "tau_fast_ms": 228.0662235784976,
+          "tau_slow_ms": 1000.0,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.41.02.nwb",
+          "plateau": 0.9999999999999999,
+          "final": 0.7471758609508948,
+          "tau_fast_ms": 283.7373717132402,
+          "tau_slow_ms": null,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.41.03.nwb",
+          "plateau": 0.713818911943901,
+          "final": 0.6864196533394104,
+          "tau_fast_ms": 218.9701668554173,
+          "tau_slow_ms": 4501.618946088722,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.41.04.nwb",
+          "plateau": 0.6861947102035527,
+          "final": 0.6289370745764898,
+          "tau_fast_ms": 225.8516729771331,
+          "tau_slow_ms": 5109.36326924492,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.42.05.nwb",
+          "plateau": 0.7126141714296129,
+          "final": 0.6935350058608244,
+          "tau_fast_ms": 159.7025610786059,
+          "tau_slow_ms": 2658.21405428539,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.42.06.nwb",
+          "plateau": 0.7722792065761822,
+          "final": 0.7932996326619265,
+          "tau_fast_ms": 53.36730779060657,
+          "tau_slow_ms": 1125.934890339907,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.42.07.nwb",
+          "plateau": 0.6628867608272894,
+          "final": 0.64606782023512,
+          "tau_fast_ms": 262.1779562597287,
+          "tau_slow_ms": 2504.096080763026,
+          "final_delay_ms": 7538.671875
+        },
+        {
+          "recording": "M21.29.31735.43.08.nwb",
+          "plateau": 0.5888656698988054,
+          "final": 0.5724959911520563,
+          "tau_fast_ms": 129.2290461679752,
+          "tau_slow_ms": 2003.206113262597,
+          "final_delay_ms": 7538.671875
+        }
+      ],
+      "plateau_summary": {
+        "n": 14,
+        "mean": 0.7628896769224696,
+        "sd": 0.1818656418424905
+      },
+      "final_summary": {
+        "n": 14,
+        "mean": 0.6410824424764681,
+        "sd": 0.10066155297697109
+      },
+      "plateau_below_90pct": 10,
+      "final_below_90pct": 14
+    }
+  }
+}
