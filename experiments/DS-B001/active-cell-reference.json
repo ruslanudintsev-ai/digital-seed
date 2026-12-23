@@ -1,0 +1,42 @@
+{
+  "scope": "descriptive comparison, same stimulation frequency/pulse duration/threshold-scaled current; whole-cell versus small modeled compartment; numerical derivative/filter mismatch",
+  "source": "Wilbers 2023 Fig 1, 10.34894/L5J0SD v3 verified workbook; native-cell-original.json",
+  "recordings": 36,
+  "frequency_hz": 40,
+  "measured": {
+    "upstroke_1(mV/ms)": {
+      "n": 36,
+      "mean": 376.4001635825085,
+      "sd": 53.401570070307415
+    },
+    "downstroke_1(mV/ms)": {
+      "n": 36,
+      "mean": -81.31302704483753,
+      "sd": 15.55479528553268
+    },
+    "upstroke_n_5": {
+      "n": 36,
+      "mean": 0.9220102158861926,
+      "sd": 0.029593760516497595
+    },
+    "downstroke_n_5": {
+      "n": 36,
+      "mean": 0.7627590118178057,
+      "sd": 0.08128263572762492
+    }
+  },
+  "model": {
+    "0.005": {
+      "upstroke_1_mv_ms": 465.08225987829553,
+      "downstroke_1_mv_ms": -86.93513745464188,
+      "upstroke_5_fraction": 0.9421295295212111,
+      "downstroke_5_fraction": 0.9411760957343601
+    },
+    "0.0025": {
+      "upstroke_1_mv_ms": 469.3243429377837,
+      "downstroke_1_mv_ms": -87.16234822722129,
+      "upstroke_5_fraction": 0.941364610483724,
+      "downstroke_5_fraction": 0.9412785942373388
+    }
+  }
+}

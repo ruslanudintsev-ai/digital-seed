@@ -409,3 +409,16 @@ Retrieved and SHA-1 verified archived currentclamp.py, cc_tools.py and gbar_na.c
 At a 3-ms current pulse the bounded 1-pA-grid search gave 20 pA threshold (dt=.1 ms, detection -20 mV), then five 3-ms pulses at 30 pA and 40 Hz. The cell generates five APs without imposing voltage. At dt=.0025 ms: AP1 peak +50.68mV, AP5 +49.53mV, upstroke 469.32→441.81 mV/ms (94.13%), absolute downstroke 87.16→82.04 mV/ms (94.13%). Halving dt from .005 to .0025 ms changes timings <=.005 ms; all trajectories finite. The original and corrected rate-function variants gave exactly identical results at both steps. This establishes executable active behavior, not biological validation: small patch-equivalent geometry and fitted density grid differ from intact human cell. Do not compare the 20 pA threshold directly to whole-cell recordings. All earlier gaps in K voltage clamp remain.
 
 Reproduce: from either compiled MOD directory run python PATH_TO/native-cell.py. Results native-cell-original.json / native-cell-corrected.json. No changes to Digital Seed core or DANDI data. No paid resources.
+
+### Active-cell comparison with biological 40-Hz recordings
+
+Verified Fig. 1 workbook, 36 unique human recording IDs at 40 Hz, 3-ms pulses and 1.5x threshold in the paper. Compared the published processed maximal derivative values and normalized fifth AP, not a global fit. The modeled geometry is a 10-um compartment, not the biological intact soma/dendrite; the biological traces are filtered at 20 kHz and our finite differences are unfiltered. Same source study, not a separate independent validation cohort.
+
+| Measure | Human mean (SD) | Model dt=.0025 ms |
+|---|---:|---:|
+| First maximum upstroke (mV/ms) | 376.40 (53.40) | 469.32 |
+| First maximum downstroke (mV/ms) | -81.31 (15.55) | -87.16 |
+| Fifth/first upstroke | 92.20% (2.96 pp) | 94.14% |
+| Fifth/first downstroke | 76.28% (8.13 pp) | 94.13% |
+
+The model preserves repolarization speed much more than the human measurements do (+17.85 pp). Relative upstroke is closer (+1.94 pp), but first absolute upstroke is too high. The same qualitative problem as the isolated K comparison persists in active firing. This is evidence of a discrepancy, not causally identified: other currents, morphology, filter and calibration differences are plausible. No parameter tuning and no DANDI holdout access. Reproduce: python -m digital_seed.active_cell_reference DATA_DIR experiments/DS-B001/native-cell-original.json experiments/DS-B001/active-cell-reference.json.
