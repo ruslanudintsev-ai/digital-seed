@@ -606,3 +606,19 @@ The small patch geometry explains high input resistance: a unit-area conductance
 ### Geometry scaling of repeated firing (single-compartment limit)
 
 Same active channel densities and membrane parameters, four equivalent areas 314.16/2000/5000/10000 um2, 40 and 70 Hz, 20 pulses, dt=.005ms. Compared 30pA fixed to 30pA times the area ratio (30, 190.99, 477.46, 954.93pA), no adaptation/fitting. All sixteen trajectories finite. Density-scaled input generated all 160 APs with exact equal peak times across areas; max voltage deviation 1.08e-12mV, rise derivative 2.38e-10mV/ms, fall 1.28e-11mV/ms. Fixed 30pA generated 20 APs at both frequencies for smallest area but zero for each larger area. This follows the single-compartment current balance (all membrane currents and capacitance scale with area): scaling area and injection together cannot rectify normalized AP-shape discrepancy. Geometry can explain absolute threshold/current differences but not the waveform under equivalent current density. Realistic spatial morphology or additional verified mechanisms are separate questions; no new stage or morphology implemented. Reproduce native-cell-area-train.py from compiled original MOD directory.
+
+### Paired-pulse excitability and recovery
+
+Existing single-compartment human Na/K cell at 34 C, no changes to channel or geometry parameters. First 1ms current pulse after 100ms relaxation, second 1ms pulse at 14 onset-to-onset intervals (1–100ms), 10 amplitudes (0.5–8 times the isolated 1ms pulse threshold), dt=.01/.005ms. Rest-only 1pA threshold search yielded 49pA at both steps (not long-pulse rheobase); conditioning 74pA gave one peak, at 1.94ms for dt=.005. Event criterion: local maximum >0mV with voltage below -20mV between consecutive maxima. Strong injected currents can directly drive voltage; these event counts do not alone prove a regenerative AP or an absolute refractory period.
+
+280 finite paired trajectories, 132 with two events, zero with >2. All 140 matched conditions agree in event count, maximum peak-time difference .07ms and peak voltage difference .346mV. At dt=.005:
+
+| Interstimulus onset gap | Smallest tested second current with two peaks | Ratio to isolated threshold |
+|---:|---:|---:|
+| 1–3ms | None up to 392pA | >8 (tested range only) |
+| 4ms | 98pA | 2 |
+| 5ms | 74pA | 1.51 |
+| 7ms | 61pA | 1.24 |
+| 10–100ms | 49pA | 1 |
+
+At 5ms the equal 74pA second pulse yields a peak of only 17.07mV versus 50.77mV for initial AP; at 10ms 37.31mV and 100ms 50.81mV. The recovery of the ability to elicit a peak is therefore not identical to recovery of its shape. Interstimulus gap is not the actual AP-to-AP interval. A measured finite-current window is not a universal absolute refractory duration. No matched human paired current-clamp data identified during this pass, so **this is a model characterization, not biological validation**. Wilbers et al. 2023 (https://doi.org/10.1126/sciadv.ade3300) provide human ion-channel recovery and repetitive firing, not a directly interchangeable paired whole-cell threshold protocol. No fitting or new DANDI data access. Reproduce native-cell-paired.py in the existing compiled original MOD directory; native-cell-paired.json retains all results.
