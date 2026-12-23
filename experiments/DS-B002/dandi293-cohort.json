@@ -2,27 +2,26 @@
   "source": "DANDI 000293/0.220708.1652; all available size-complete assets, no raw or individually linked records exported. Same positive square and SI criteria as pilot. Block-like flag is operational: at least one positive peak, no peak in final 100ms, mean >-25mV and range <10mV. Return = first 100ms continuously within 2mV of pre-step median; no-return is right censored by trace length, not infinite. Layer from text, no morphology; unknown layer retained. All summaries are descriptive, sweeps not independent cells.",
   "catalog_count": 121,
   "counts": {
-    "size_complete": 117,
-    "human": 117,
-    "human_with_accepted": 87,
-    "missing_or_partial": 4
+    "size_complete": 121,
+    "human": 121,
+    "human_with_accepted": 91
   },
   "reasons": {
-    "sweeps_seen": 2093,
+    "sweeps_seen": 2177,
     "type_or_unit": 530,
-    "not_positive_square": 680,
-    "accepted": 801,
-    "no_step": 82
+    "not_positive_square": 715,
+    "accepted": 847,
+    "no_step": 85
   },
   "layer_coverage": {
-    "unknown": 41,
-    "L2/3_or_L2": 32,
+    "unknown": 43,
+    "L2/3_or_L2": 34,
     "L5": 44
   },
   "aggregate": {
     "L2/3_or_L2": {
-      "records": 32,
-      "sweeps": 304,
+      "records": 34,
+      "sweeps": 325,
       "block_like_records": 3,
       "block_like_sweeps": 9,
       "return_detected_sweeps": 2,
@@ -46,16 +45,16 @@
         "q95": 86.7
       },
       "strongest_current_pA": {
-        "n": 32,
+        "n": 34,
         "median": 380.157470703125,
-        "q05": 212.59765625,
+        "q05": 188.5986328125,
         "q95": 800.0
       },
       "strongest_current_peaks": {
-        "n": 32,
-        "median": 14.0,
-        "q05": 1.55,
-        "q95": 33.9
+        "n": 34,
+        "median": 15.5,
+        "q05": 1.6500000000000001,
+        "q95": 37.39999999999999
       },
       "block_current_pA": {
         "n": 9,
@@ -121,8 +120,8 @@
       }
     },
     "unknown": {
-      "records": 11,
-      "sweeps": 104,
+      "records": 13,
+      "sweeps": 129,
       "block_like_records": 1,
       "block_like_sweeps": 4,
       "return_detected_sweeps": 4,
@@ -146,16 +145,16 @@
         "q95": 59.0
       },
       "strongest_current_pA": {
-        "n": 11,
-        "median": 400.0244140625,
-        "q05": 145.01953125,
-        "q95": 775.0
+        "n": 13,
+        "median": 450.0,
+        "q05": 156.0302734375,
+        "q95": 769.9999999999999
       },
       "strongest_current_peaks": {
-        "n": 11,
+        "n": 13,
         "median": 20.0,
-        "q05": 1.5,
-        "q95": 27.0
+        "q05": 1.6,
+        "q95": 46.39999999999994
       },
       "block_current_pA": {
         "n": 4,
