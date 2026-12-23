@@ -460,3 +460,22 @@ At fine spatial resolution, Cm=.5, error in somatic impedance and 1ms pulse peak
 | 1148 | six, 150um | +6.25% | +19.12% | +18.62% | +16.86% |
 
 Four-compartment pulse values above at .025ms; six at .0125ms, small numerical protocol difference explicit. At Cm=1 the six 150um reduction short-pulse error remains +7.85/+15.29%, 1000Hz impedance +57.12/+57.10%. Moving the cut outward improves many but not all metrics. Six compartments are useful for coarse passive studies, not yet sufficient for fast AP waveform fidelity. No selection of a cut as universal. Full reconstructed morphology should be used as a scientific reference for active channel integration; reduced cells should be judged against it at relevant frequencies, including phase and local voltages. Next use native full reference for the mechanistic cell experiment rather than adding arbitrary compartments endlessly. Code/results passive-six-compartment.py/0471.json/1148.json.
+
+## Full morphology active screening
+
+Used original two reconstructed dendritic trees plus reference AIS cylinder, 736/849 computational segments, 20um nominal length discretization. Cm=.5uF/cm2, Rm 10000, Ra 200, fixed original total Na/K budgets (not increased to match larger reconstructed areas), Na25 AIS allocation and same joint-two slow Na kinetics. Non-AIS channels either uniformly distributed across soma and dendrites or concentrated in soma, leaving dendrites passive. These are explicit sensitivity hypotheses, not measured human densities; concentrated variants have very large somatic Na/K densities (733-903/244-300pS/um2). Added paired CaV-BK in soma at .312 rodent anchor or absent. 32 simulations (2 cells x 2 spatial distributions x 2 currents x +/-CaV-BK x 2 dt). 500ms pre-equilibration, 1s stimulus, 500ms recovery; each aggregate row checkpointed atomically. No parameter optimization.
+
+At refined .0125ms, all 150pA conditions remain subthreshold; all 700pA conditions produce one positive somatic and one AIS peak and no late firing. Qualitative results and counts identical at .025ms. In both current distributions, the larger morphology returns near baseline following 700pA, while smaller morphology remains depolarized.
+
+| morphology | distribution | CaV-BK | spikes at 700pA | late stimulus mV | post 400-500ms relative to rest mV |
+|---|---|---|---:|---:|---:|
+| 0471 | distributed | no | 1 | -9.46 | +47.14 |
+| 0471 | distributed | yes | 1 | -9.76 | +46.95 |
+| 0471 | concentrated | no | 1 | -14.06 | +47.74 |
+| 0471 | concentrated | yes | 1 | -14.18 | +47.62 |
+| 1148 | distributed | no | 1 | -23.31 | +.012 |
+| 1148 | distributed | yes | 1 | -23.54 | +.012 |
+| 1148 | concentrated | no | 1 | -20.44 | +.030 |
+| 1148 | concentrated | yes | 1 | -20.54 | +.030 |
+
+The physical dendritic load changes recovery even without adding CaV-BK. Neither morphology reproduces native sustained firing. Because area and distributed density differ simultaneously at fixed budget and the actual cells' individual channel distributions are unknown, not evidence morphology alone causes recovery; distinguish passive load from current density and run spatial convergence before interpreting AP features. Next compare each full morphology with documented native channel densities and spatially distributed Na/K; include matched current protocol and passive subthreshold data, rather than select a morphology simply for better recovery. No changes to accepted core. Artifacts active-full-morphology.py/0471.json/1148.json.
