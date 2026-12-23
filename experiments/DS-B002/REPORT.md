@@ -539,3 +539,18 @@ At .0125ms, 0471 dendritic and somatic positive peaks first appear between 200 a
 | 1148 | +12.09 | +7.72 | +3.49 | -18.84 |
 
 mV. 0471 soma responds only intact, 1148 soma remains subthreshold throughout. Thus distributed dendritic Na current contributes to local recruitment and forward transmission near threshold, but the two morphologies differ. The all-apical off case still includes soma/AIS and basal active currents. No physiological TTX waveform equivalence claimed, no spatial refinement yet, no fitting. Next spatial refinement and direct match to human threshold-current protocols; test functional attenuation and stimulus train only after local waveform validated. Artifacts dendrite-threshold-control.py/0471.json/1148.json.
+
+## Passive dendritic voltage transfer against independent human measurements
+
+Gooch et al. 2022 (https://doi.org/10.1016/j.celrep.2022.111500, Fig.2) used 200pA simulated EPSP current waveforms (rise time constant .5ms, decay 5ms). Human somatic response rise 3.47 +/- .10ms and width 21.82 +/- .32ms; 80-192um human dendrite-to-soma transfer .56 +/- .03, soma-to-dendrite .81 +/- .02, somatic impact .80 +/- .02. The fitted distance constants 154/623/613um are pooled human/rat, not human-only. Their measured human membrane capacitance .98 +/- .03uF/cm2 motivates an independent sensitivity to the earlier .5 assumption.
+
+96 paired conditions (192 integrations): two reconstructions, six distances, two deterministic site policies (nearest distance or thickest within +/-10um), two spatial grids and Cm .5/1. Same physical injection locations after threefold grid refinement; Ra200, Rm10000, all passive channels, 200pA peak-normalized double exponential (waveform convention assumed), no fitting. For 120um target at Cm .5:
+
+| Morphology | Site policy | Actual distance um | Diameter um | Dendrite to soma |
+|---|---|---:|---:|---:|
+| 0471 | closest | 120.1 | .65 | .079 |
+| 0471 | thickest | 112.3 | 1.86 | .486 |
+| 1148 | closest | 119.8 | .93 | .054 |
+| 1148 | thickest | 122.4 | 1.95 | .260 |
+
+The same radial distance does not uniquely determine transfer in individual branching morphologies. Branch choice changes transfer about 6.1x and 4.8x, whereas mesh refinement changes any tested ratio by at most .000506 (0.051 percentage points). This is not an isolated diameter manipulation: branch topology, local input resistance and path geometry differ. Some thin branches have large local voltage responses even in the passive diagnostic (not physiological subthreshold responses). Human comparisons should match recording branch geometry and active membrane conditions, not only distance. Cm=1 yields somatic rise 2.54/2.06ms and width 15.71/14.68ms; both narrower/faster than published human means. Nothing was fitted or adopted. Next active subthreshold validation with selected recording sites, including sensitivity to HCN/leak and measured membrane constants; no automatic density correction. Artifacts passive-sepsp-transfer.py and four site-policy JSON files.
