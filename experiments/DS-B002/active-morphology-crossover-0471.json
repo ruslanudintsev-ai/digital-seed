@@ -1,0 +1,56 @@
+{
+  "scope": {
+    "file": "0471.hoc",
+    "protocol": "700pA, same AIS density and two crossed non-AIS Na/K densities from existing distributed cases. Total budget deliberately varies with area; diagnostic only. No CaV-BK or new rates, fixed passive properties. Mesh 20/10um, dt .0125."
+  },
+  "rows": [
+    {
+      "seglen_um": 20,
+      "dt": 0.0125,
+      "na_density": 39.22714882890125,
+      "k_density": 13.036779537011578,
+      "nseg": 736,
+      "spikes": 1,
+      "ais_spikes": 1,
+      "late_spikes": 0,
+      "post400_500_delta_mv": 47.13813044130403,
+      "late_mv": -9.459222196543845
+    },
+    {
+      "seglen_um": 10,
+      "dt": 0.0125,
+      "na_density": 39.22714882890125,
+      "k_density": 13.036779537011578,
+      "nseg": 1354,
+      "spikes": 1,
+      "ais_spikes": 1,
+      "late_spikes": 0,
+      "post400_500_delta_mv": 47.1350642586451,
+      "late_mv": -9.473132448613283
+    },
+    {
+      "seglen_um": 20,
+      "dt": 0.0125,
+      "na_density": 16.208415382867912,
+      "k_density": 5.386716707666329,
+      "nseg": 736,
+      "spikes": 1,
+      "ais_spikes": 1,
+      "late_spikes": 0,
+      "post400_500_delta_mv": 0.008900393236530135,
+      "late_mv": -10.924531583835545
+    },
+    {
+      "seglen_um": 10,
+      "dt": 0.0125,
+      "na_density": 16.208415382867912,
+      "k_density": 5.386716707666329,
+      "nseg": 1354,
+      "spikes": 1,
+      "ais_spikes": 1,
+      "late_spikes": 0,
+      "post400_500_delta_mv": 0.008809781856911059,
+      "late_mv": -10.937367454209102
+    }
+  ]
+}

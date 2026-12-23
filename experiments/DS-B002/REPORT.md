@@ -479,3 +479,16 @@ At refined .0125ms, all 150pA conditions remain subthreshold; all 700pA conditio
 | 1148 | concentrated | yes | 1 | -20.54 | +.030 |
 
 The physical dendritic load changes recovery even without adding CaV-BK. Neither morphology reproduces native sustained firing. Because area and distributed density differ simultaneously at fixed budget and the actual cells' individual channel distributions are unknown, not evidence morphology alone causes recovery; distinguish passive load from current density and run spatial convergence before interpreting AP features. Next compare each full morphology with documented native channel densities and spatially distributed Na/K; include matched current protocol and passive subthreshold data, rather than select a morphology simply for better recovery. No changes to accepted core. Artifacts active-full-morphology.py/0471.json/1148.json.
+
+## Crossed morphology and non-AIS channel density
+
+Repeated 700pA 1s current step with the two reconstructed morphologies, fixed AIS density and swapped non-AIS Na/K densities from previous uniformly distributed frozen-budget simulations. This deliberately varies total channel budget with area to isolate equal density versus equal total budget; not a fitted model. No CaV-BK, no new kinetic mechanism; identical passive properties and stimulus. 8 simulations at .0125ms and nominal dendritic spatial resolution 20/10um. Each condition yields one soma and one AIS positive peak, no late firing. At finer mesh:
+
+| full morphology | non-AIS Na/K pS/um2 | post 400-500ms mV vs rest |
+|---|---|---:|
+| 0471 | 39.227/13.04 | +47.135 |
+| 0471 | 16.208/5.39 | +.0088 |
+| 1148 | 39.227/13.04 | +.0652 |
+| 1148 | 16.208/5.39 | +.0119 |
+
+At equal higher density the two geometries still differ in recovery; lowering density in 0471 restores return near rest but not sustained firing. Hence both spatial morphology/load and current density influence the persistence of block in this diagnostic. It does not isolate dendritic area from soma geometry or individual branch shape, and does not establish human physiological channel distribution. Spatial refinement changes post voltage by <.004mV, with identical counts. Next derive defensible independent native soma/dendrite density constraints and check proximal/distal voltage/calcium dynamics rather than tune density simply for recovery. No change to accepted core. Artifacts active-morphology-crossover.py/0471.json/1148.json.
