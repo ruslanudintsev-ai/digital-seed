@@ -388,3 +388,29 @@ Exploratory passive balance: a buffered excess concentration x satisfies (1+kapp
 Human evidence: DOI 10.3389/fnsyn.2026.1769881 measures apical/oblique dendritic fluorescence in L2/3 cells at ~36C with 100uM OGB-1; it demonstrates compartment- and channel-dependent calcium transients, not calibrated free somatic calcium or somatic clearance after long trains. DOI 10.1117/1.NPh.1.1.011013 demonstrates somatic/dendritic imaging in a small human sample and spike-associated dendritic signals; no directly transferable calibrated native somatic calcium decay found. DOI 10.1093/cercor/bhx226 documents substantial human L2/3 dendritic area (~36,333 um2 average), reinforcing that electrical load is not a cytosolic volume. Next obtain morphology-based volume and independent calcium clearance/buffer constraints, separate local and bulk compartments, and verify SK kinetics independently. No new mechanism adopted into frozen cell.
 
 Code and aggregates: cavbk-calcium-budget.py/.json.
+
+## Causal post-offset current ablation and human soma geometry
+
+Replay four frozen cell protocols at .0125/.00625ms and switch Ca/BK membrane-current multipliers only at stimulus offset (32 trials, identical initial state and pre-offset trajectories within each group, asserted equal spike count and final 10ms mean voltage). Gating is retained; these are diagnostic interventions rather than physical blockers. At 150pA the recovered Na25 cell stays near rest in all four alternatives. At 200/700pA, no intervention restores repolarization within 2s.
+
+| geometry, step | intact | remove inward Ca | remove outward BK | remove both |
+|---|---:|---:|---:|---:|
+| Na25 150pA | +0.029 | +0.028 | +0.042 | +0.042 |
+| Na25 200pA | +41.543 | +41.420 | +42.621 | +42.469 |
+| Na25 700pA | +41.732 | +41.606 | +42.832 | +42.679 |
+| Na50K50 700pA | +40.284 | +40.164 | +41.280 | +41.135 |
+
+Values mV relative to pre-stimulus rest, mean at 1500-2000ms after offset, finer .00625ms. Removing the inward Ca contribution after the stimulus changes late voltage by at most .126mV in blocked trials, while removing BK increases it by about 1mV. Thus continued Ca influx is not necessary to maintain the observed persistent depolarization in this model after onset; it is predominantly a consequence, though these data do not rule out an effect on entry into block or in a future dynamic calcium model. The native Na/K balance remains a candidate cause. All cases have same qualitative outcomes at both timesteps; Na50K50 700pA spike count differs by one. No changes adopted.
+
+Human geometry: Planert et al. (https://doi.org/10.1038/s41593-025-02134-7), processed source archive already obtained for DS-B001. Extracted aggregate cached values from morph_ephys.xlsx sheet Stats AH:AK, n=70, no identifiers. These are measured whole soma volumes, not free cytosolic volume.
+
+| e-type | n | mean um3 | min-max um3 |
+|---|---:|---:|---:|
+| SlowAP | 19 | 2868 | 1061-5860 |
+| FastAP | 13 | 2485 | 1334-4247 |
+| DoubSpk | 16 | 3162 | 1529-5175 |
+| LowRin | 22 | 4041 | 2095-6574 |
+
+Weighted mean across rounded reported group means 3232.7um3. Independently downloaded author ModelDB 236429 (https://doi.org/10.1093/cercor/bhx226, repository commit 70d5a4445ad86b27156d9e75c7382249f92d58dc). Two archived HOC morphologies' soma pt3d frusta yield 2676 and 3620um3, lateral areas 950 and 1171um2, no end caps. These two exemplars are not a population distribution. The electrical model's effective soma ~9824um2 is ~8-10 times their actual soma area. Applying somatic channel density over the entire effective area and then all calcium to a measured soma volume would be internally inconsistent. Need distinguish membrane area and cytosolic compartments, then derive physical exchange/clearance; no new SK or arbitrary bulk volume assigned.
+
+Artifacts: cavbk-offset-ablation.py/.json; human-soma-volume.py/.json. Published aggregate only, no individual human raw observations.
