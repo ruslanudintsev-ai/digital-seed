@@ -393,3 +393,11 @@ Using the same original compiled MOD files and NEURON 8.2.7, directly invoked h.
 | Na | +58.5923560662 | 67.8069097848 | 25.0758372695 |
 
 Native and continuous rates agree closely on both sides of the singularity. Confirms an actual numerical edge-case defect in the source function (wrong guard and prefactor), not merely a transcription concern. Does NOT demonstrate a significant impact on published voltage-clamp simulations: Na uses lookup interpolation; the K and Na five-AP native replay produced finite output and agreed closely with independent stable arithmetic. No source repair has been applied. Reproduce from compiled source as described in native replay: python native-rate-probe.py; see native-rate-probe.json. Author communication would require a concise reproducible report and user approval before sending.
+
+### A/B of numerical correction, no parameter fitting
+
+Compiled a separate copy of exactly the same two verified NMODL files. Only trap0 was changed: use abs((v-th)/q) for its small-argument guard; use the analytic Taylor limit a*q*(1+x/(2*q)+(x/q)^2/12) for x=v-th. All channel parameters remain identical. Original sources and compiled artifacts are preserved.
+
+After correction every one of the eight targeted direct probes is finite and agrees with the stable reference within 2.23e-16 absolute error. However, the native first-five voltage-clamp A/B gives exactly identical normalized peaks in all four combinations (K/Na; dt .008/.004 ms). Thus the defect is real but did not affect this particular simulation. Correcting it does not repair the biological mismatch. Do not extrapolate this result to every possible voltage history or NEURON runtime. No integration into Digital Seed core.
+
+Reproduce: use prepare-corrected.py ORIGINAL_MOD_DIR NEW_MOD_DIR (verifies input SHA-1), compile in the separate directory with nrnivmodl, then invoke native-rate-probe.py and native-ap-replay.py as above. Results corrected-rate.json and corrected-ap.json. Technical supplement with native defect evidence was sent to the corresponding author on 23 Dec; no response yet.
