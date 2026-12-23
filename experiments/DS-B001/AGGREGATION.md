@@ -589,3 +589,16 @@ Source archive 318557-cc_tools.py explore2d_accommodation calculates threshold b
 ### Full 20x20 native grid traversal check
 
 Extended the preceding order-dependence experiment to every exact published grid node (400), lexicographic order matching archive loops and its reverse. 800 node visits, 1600 trajectories of 5 APs, all finite, no missed AP. Independent bounded 1pA search and declared initial density; no interpolation or fitting. 104/400 thresholds differ from fresh in each direction. At 122/400 nodes stale threshold differs between forward and reverse. Correct update order gives exactly equal all spike metrics at all 400 matched nodes. Maximum stale/fresh threshold discrepancy 3 pA; max AP5/AP1 rise delta 1.486 pp, fall .647 pp. This shows order dependence across full grid in present independent implementation. Exact original threshold-search and original mixed starting density/NEURON 7.8 are not reproduced, so do not assert these counts are original plot errors or that scientific conclusions are invalid. Reproduce native-cell-density-grid.py DATA_DIR from verified four-MOD compiled directory; raw JSON contains 1600 trajectory summaries.
+
+### Active-cell geometry and passive membrane sensitivity
+
+Returned to the biological program, not upstream defect hunting. Fixed original Na/K density and passive parameters at the all-human endpoint; varied equivalent equal-length/diameter compartment surface area (314.16, 2000, 5000, 10000 um2). Initial 500ms relaxation then 300ms negative current; compare passive only and active channels, 24 trajectories, dt=.025ms, all finite. No fitting, no DANDI access. Constant-density current (-10pA per 314.16um2) yields the same voltage change for all sizes: passive -31.831mV, active -31.562mV; active rest -70.24mV, passive -70mV. This is a scaling property of the single-compartment equations, not proof of equivalence to complex morphology.
+
+| Area um2 | Active input resistance from -20pA | Time to 63% |
+|---:|---:|---:|
+| 314.16 | 3170.82 MOhm | 10.025ms |
+| 2000 | 490.95 MOhm | 9.80ms |
+| 5000 | 196.99 MOhm | 9.80ms |
+| 10000 | 98.96 MOhm | 9.85ms |
+
+The small patch geometry explains high input resistance: a unit-area conductance does not make the whole-cell resistance comparable. For the smallest area the fixed -20/-70pA commands lead to very negative, nonphysiological voltages; retain as numerical stress tests, not physiological comparison. The known Allen pilot (estimated ~152 MOhm, ~13.1ms) is not an independent validation population; no geometry/tau tuning based on it. The model will need biologically grounded effective geometry, passive properties and potentially morphology when authorized, separately assess before interpreting whole-cell firing. Reproduce native-cell-geometry.py from compiled original MOD directory.
