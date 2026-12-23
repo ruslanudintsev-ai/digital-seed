@@ -13,4 +13,18 @@
 
 First validate individual mechanisms and their interactions against biological observations, then observe emergent abilities. Evolutionary selection is deferred. No paid computation without approval; CPU-first on Ryzen 7 5800H, RTX 3060 6 GB and 32 GB RAM.
 
+## Research status — 23 December 2026
+
+DS-E001–E009 explored spiking, recurrent activity, local plasticity, association and context. They identified interference and unstable retention; general learning has not been demonstrated.
+
+The biology-first programme (DS-B001/B002) now focuses on quantitative cell physiology. The research branch contains:
+- 457 human L2/3 recordings from 98 donors as a reference dataset; separate voltage-clamp and morphology evidence.
+- Independent numerical replays of published ion-channel and calcium/BK models.
+- Comparison of full reconstructed and reduced cell models; explicit distinction between measured membrane geometry and effective electrical load.
+- Negative results on sustained firing, post-stimulus recovery and local dendritic response.
+
+[Current DS-B002 report](experiments/DS-B002/REPORT.md) · [Checkpoint](docs/CHECKPOINT-2026-12-23.ru.md).
+
+Biological equivalence, robust memory, continual learning and research novelty are **not established**. The current work is a reproducible scientific investigation; successful software tests alone do not establish biological validity.
+
 License: [Apache 2.0](LICENSE).
