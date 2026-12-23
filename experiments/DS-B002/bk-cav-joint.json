@@ -1,0 +1,255 @@
+{
+  "source": "https://modeldb.science/266841",
+  "commit": "df4d306ce32505c84da657bf963cbcda59d07483",
+  "hashes": {
+    "data_AP_V1.mat": "8c326fe9c1aff05a0f769e750b4c70996a3c8c30aba5fcf4948faa4b22e5b89d",
+    "Cox_model_AP_V1.mat": "d9a604ecfaee69dc3df851f24c8a9caf4d23f27438bc302d31d69e69d27c584a",
+    "Cox_model_voltage_steps_V1.mat": "e3903a6f856fe9b3ea0f8e9a70631b322ea3e5dea90739a46e24c1f2c733f636"
+  },
+  "ap": {
+    "archive_sensor": {
+      "ca_peak": 0.6913134112329085,
+      "bk_peak": 0.10708820244220343,
+      "ca_reference_peak": 0.692,
+      "bk_reference_peak": 0.114,
+      "ca_rmse_pp": 0.28365204239321773,
+      "bk_rmse_pp": 0.11952728244536512,
+      "ca_peak_ms": 4.020000000000003,
+      "bk_peak_ms": 4.460000000000001,
+      "bk_area_ms": 0.1154952138401608
+    },
+    "consistent": {
+      "ca_peak": 0.6928959790114081,
+      "bk_peak": 0.10803811475563417,
+      "ca_reference_peak": 0.692,
+      "bk_reference_peak": 0.114,
+      "ca_rmse_pp": 0.2926611143595239,
+      "bk_rmse_pp": 0.10793541833331148,
+      "ca_peak_ms": 4.009999999999998,
+      "bk_peak_ms": 4.460000000000001,
+      "bk_area_ms": 0.11721393843292754
+    },
+    "six": {
+      "ca_peak": 0.7482370499237051,
+      "bk_peak": 0.20279477538114568,
+      "ca_reference_peak": 0.692,
+      "bk_reference_peak": 0.114,
+      "ca_rmse_pp": 2.67438124210449,
+      "bk_rmse_pp": 1.3473208814661775,
+      "ca_peak_ms": 3.8800000000000026,
+      "bk_peak_ms": 4.270000000000003,
+      "bk_area_ms": 0.15788479901445665
+    }
+  },
+  "voltage_steps": {
+    "archive_sensor": {
+      "-40": {
+        "ca_peak": 0.0003590589694949948,
+        "bk_peak": 0.0001509146840863537,
+        "ca_reference_peak": 0.003,
+        "bk_reference_peak": 0.002,
+        "ca_rmse_pp": 0.04993145029782186,
+        "bk_rmse_pp": 0.032664757299862235,
+        "ca_peak_ms": 20.0,
+        "bk_peak_ms": 20.0,
+        "bk_area_ms": 0.0030088993367855957
+      },
+      "-20": {
+        "ca_peak": 0.17136631747018977,
+        "bk_peak": 0.06330994939082958,
+        "ca_reference_peak": 0.188,
+        "bk_reference_peak": 0.088,
+        "ca_rmse_pp": 0.9245072901438528,
+        "bk_rmse_pp": 0.7652907127850572,
+        "ca_peak_ms": 4.08,
+        "bk_peak_ms": 5.91,
+        "bk_area_ms": 1.0250204642600564
+      },
+      "0": {
+        "ca_peak": 0.5976068490446472,
+        "bk_peak": 0.33594277873860817,
+        "ca_reference_peak": 0.625,
+        "bk_reference_peak": 0.359,
+        "ca_rmse_pp": 1.2510872399413353,
+        "bk_rmse_pp": 0.9923196797412435,
+        "ca_peak_ms": 1.8800000000000001,
+        "bk_peak_ms": 4.71,
+        "bk_area_ms": 4.619879575108238
+      },
+      "20": {
+        "ca_peak": 0.6948242172590515,
+        "bk_peak": 0.45907858778100114,
+        "ca_reference_peak": 0.727,
+        "bk_reference_peak": 0.449,
+        "ca_rmse_pp": 1.162571906905402,
+        "bk_rmse_pp": 1.2916107863480493,
+        "ca_peak_ms": 0.9400000000000001,
+        "bk_peak_ms": 4.97,
+        "bk_area_ms": 7.007437210472709
+      },
+      "40": {
+        "ca_peak": 0.7192278796757493,
+        "bk_peak": 0.41920007357478306,
+        "ca_reference_peak": 0.748,
+        "bk_reference_peak": 0.463,
+        "ca_rmse_pp": 1.2655503199292681,
+        "bk_rmse_pp": 1.6760928373800161,
+        "ca_peak_ms": 0.51,
+        "bk_peak_ms": 7.62,
+        "bk_area_ms": 7.2263164681863525
+      }
+    },
+    "consistent": {
+      "-40": {
+        "ca_peak": 0.00034109574135695117,
+        "bk_peak": 0.00018329037911695554,
+        "ca_reference_peak": 0.003,
+        "bk_reference_peak": 0.002,
+        "ca_rmse_pp": 0.04997373154359913,
+        "bk_rmse_pp": 0.03294138301548877,
+        "ca_peak_ms": 20.0,
+        "bk_peak_ms": 20.0,
+        "bk_area_ms": 0.003666643383061604
+      },
+      "-20": {
+        "ca_peak": 0.17057703327353457,
+        "bk_peak": 0.06413739626443615,
+        "ca_reference_peak": 0.188,
+        "bk_reference_peak": 0.088,
+        "ca_rmse_pp": 0.9454052657397852,
+        "bk_rmse_pp": 0.7855951296184503,
+        "ca_peak_ms": 4.15,
+        "bk_peak_ms": 6.0600000000000005,
+        "bk_area_ms": 1.046065371811271
+      },
+      "0": {
+        "ca_peak": 0.6000263202990768,
+        "bk_peak": 0.34128386127885163,
+        "ca_reference_peak": 0.625,
+        "bk_reference_peak": 0.359,
+        "ca_rmse_pp": 1.4062126231821732,
+        "bk_rmse_pp": 1.176991359380269,
+        "ca_peak_ms": 1.8900000000000001,
+        "bk_peak_ms": 4.8,
+        "bk_area_ms": 4.7731974574723415
+      },
+      "20": {
+        "ca_peak": 0.6960926045616592,
+        "bk_peak": 0.46556406168913894,
+        "ca_reference_peak": 0.727,
+        "bk_reference_peak": 0.449,
+        "ca_rmse_pp": 1.548178866339441,
+        "bk_rmse_pp": 1.8252830566128038,
+        "ca_peak_ms": 0.9400000000000001,
+        "bk_peak_ms": 5.07,
+        "bk_area_ms": 7.195134328558792
+      },
+      "40": {
+        "ca_peak": 0.7196467560079962,
+        "bk_peak": 0.42584108496676076,
+        "ca_reference_peak": 0.748,
+        "bk_reference_peak": 0.463,
+        "ca_rmse_pp": 1.5848151705068474,
+        "bk_rmse_pp": 1.2175635845923032,
+        "ca_peak_ms": 0.5,
+        "bk_peak_ms": 7.76,
+        "bk_area_ms": 7.370072523059748
+      }
+    },
+    "six": {
+      "-40": {
+        "ca_peak": 0.017396090665058286,
+        "bk_peak": 0.0015916163196591508,
+        "ca_reference_peak": 0.003,
+        "bk_reference_peak": 0.002,
+        "ca_rmse_pp": 1.5111866301533279,
+        "bk_rmse_pp": 0.13237346713823586,
+        "ca_peak_ms": 1.33,
+        "bk_peak_ms": 2.48,
+        "bk_area_ms": 0.03060380725058074
+      },
+      "-20": {
+        "ca_peak": 0.1784226387826901,
+        "bk_peak": 0.05322117435998722,
+        "ca_reference_peak": 0.188,
+        "bk_reference_peak": 0.088,
+        "ca_rmse_pp": 2.312949377227465,
+        "bk_rmse_pp": 1.2983758574469564,
+        "ca_peak_ms": 2.33,
+        "bk_peak_ms": 3.58,
+        "bk_area_ms": 0.8765118295713182
+      },
+      "0": {
+        "ca_peak": 0.5666581493481212,
+        "bk_peak": 0.3298345973545911,
+        "ca_reference_peak": 0.625,
+        "bk_reference_peak": 0.359,
+        "ca_rmse_pp": 3.6638885365380984,
+        "bk_rmse_pp": 3.3286407180638413,
+        "ca_peak_ms": 1.78,
+        "bk_peak_ms": 3.5,
+        "bk_area_ms": 4.4873144270565195
+      },
+      "20": {
+        "ca_peak": 0.7245329259609883,
+        "bk_peak": 0.5295194635432056,
+        "ca_reference_peak": 0.727,
+        "bk_reference_peak": 0.449,
+        "ca_rmse_pp": 4.42044368846122,
+        "bk_rmse_pp": 6.680602663978381,
+        "ca_peak_ms": 0.79,
+        "bk_peak_ms": 3.45,
+        "bk_area_ms": 7.787784414391082
+      },
+      "40": {
+        "ca_peak": 0.7573454224658887,
+        "bk_peak": 0.49736001358953713,
+        "ca_reference_peak": 0.748,
+        "bk_reference_peak": 0.463,
+        "ca_rmse_pp": 5.178168151443682,
+        "bk_rmse_pp": 6.3055959427393145,
+        "ca_peak_ms": 0.31,
+        "bk_peak_ms": 5.5600000000000005,
+        "bk_area_ms": 8.476862013524238
+      }
+    }
+  },
+  "distance": {
+    "13": {
+      "ca_peak": 0.6928959790114081,
+      "bk_peak": 0.10803811475563417,
+      "bk_area_ms": 0.11721393843292754,
+      "max_ca_difference": 0.0
+    },
+    "20": {
+      "ca_peak": 0.6928959820192896,
+      "bk_peak": 0.059486953616574266,
+      "bk_area_ms": 0.06410125343682206,
+      "max_ca_difference": 1.4551591320799417e-07
+    },
+    "30": {
+      "ca_peak": 0.6928958944543318,
+      "bk_peak": 0.028879561752639452,
+      "bk_area_ms": 0.031782271234036596,
+      "max_ca_difference": 3.3119495129740883e-07
+    },
+    "50": {
+      "ca_peak": 0.6928959010834542,
+      "bk_peak": 0.009569657816454668,
+      "bk_area_ms": 0.01194575708961466,
+      "max_ca_difference": 3.1477104889265917e-07
+    }
+  },
+  "mean_field_control": {
+    "ca_peak": 0.6928959790114081,
+    "bk_peak": 0.10858470903067728,
+    "ca_reference_peak": 0.692,
+    "bk_reference_peak": 0.114,
+    "ca_rmse_pp": 0.2926611143595239,
+    "bk_rmse_pp": 0.14811139921022734,
+    "ca_peak_ms": 4.009999999999998,
+    "bk_peak_ms": 4.490000000000002,
+    "bk_area_ms": 0.11650351774149398
+  },
+  "tolerance_refinement_max_pp": 3.053455082113743e-05
+}
