@@ -436,3 +436,17 @@ Used the same native single compartment, 30 pA, 3-ms pulses, dt=.005ms, no param
 | 70 | 89.36% | 71.60% | 63.65% | 82.34% |
 
 At high frequencies the model overly reduces rise speed, yet insufficiently reduces fall speed. The near match at 40 Hz on rise therefore does not establish broad fidelity. Different geometry and filtering remain confounds. Do not tune to this dataset. Numerical refinement at 40 Hz was done separately; other frequencies not yet refined. Reproduce native-cell-frequency.py from the compiled original MOD directory; python -m digital_seed.active_frequency_reference DATA_DIR experiments/DS-B001/native-cell-frequency.json experiments/DS-B001/active-frequency-reference.json.
+
+### Twenty-pulse trains and time-step refinement
+
+Extended the fixed active model to 20 pulses at each of 10/25/40/55/70 Hz, dt=.005 and .0025 ms, retaining identical densities, geometry and 30 pA pulse amplitude. All 200 expected APs across 10 trajectories were generated, finite. The largest change in the twentieth/first derivative ratios when halving dt was 0.122 pp, smaller than the biological discrepancies.
+
+| Hz | Human rise AP20/AP1 | Model | Human fall AP20/AP1 | Model |
+|---:|---:|---:|---:|---:|
+| 10 | 94.02% | 100.25% | 98.82% | 96.87% |
+| 25 | 90.55% | 99.27% | 84.31% | 92.45% |
+| 40 | 88.53% | 92.37% | 74.02% | 87.06% |
+| 55 | 86.82% | 79.20% | 69.37% | 79.98% |
+| 70 | 84.38% | 63.86% | 66.74% | 71.89% |
+
+36 human records per condition, same-study processed observations, not independent donor cohort. Numerical refinement does not resolve discrepancy. Model response at 70 Hz overly loses upstroke speed, while downstroke is closer after longer history. No fit or model modification. Reproduce native-cell-long.py from compiled MOD directory; python -m digital_seed.active_long_reference DATA_DIR experiments/DS-B001/native-cell-long.json experiments/DS-B001/active-long-reference.json.
