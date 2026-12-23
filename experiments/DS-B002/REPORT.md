@@ -367,3 +367,24 @@ Matched replay, 30 previously used held-out human sustained stimuli from DANDI 0
 | Na50K50 .312 | 6.5 | 0 | 15.53 | 15.97 | +51.33/+47.81 | 0 |
 
 Baseline aggregates from previous sustained/AHP replays. Na25 .312 improves spike count MAE by 32% and late voltage MAE by 17%, but 28/30 still lack late firing, and median recovery remains grossly wrong. The within-2mV metric is return near rest, not AHP conformity. No biological adoption. Calcium/BK coupling is a useful mechanism-level diagnostic, not sufficient for native sustained-firing behavior. Next examine why BK current is lost during repeated activation, and longer calcium-dependent outward currents, particularly SK/medium AHP, with human constraints before further whole-cell changes. No fitting density or changing Na/K to force recovery. Artifacts cavbk-native-build.py, cavbk-native-check.py/.json, cavbk-whole-cell.py/.json, cavbk-refine.py/.json, cavbk-matched.py/.json. No individual human recordings published.
+
+## Calcium entry and passive intracellular balance before SK
+
+The preceding diagnostic does not contain a cytosolic calcium state. Its local BK calcium signal is quasi-steady and only tied to open CaV states, while the nonspecific inward Ca current does not update ion concentrations. To avoid enabling SK from an invented calcium level, first recorded actual diagnostic Ca and BK currents in six frozen-cell cases at .0125/.00625ms (12 simulations). No change to voltage dynamics. Converted current density to total effective current (1mA/cm2 = 10pA/um2), integrated in pA*ms=fC, converted charge to amount using 2F. Reported values below are finer-step results. Importantly the effective electrical soma includes dendritic load; its area cannot be treated as measured somatic membrane or assigned a physical cytosolic volume.
+
+| mode | pA | paired density /um2 | spikes | Ca entry during stimulus fC | Ca entry 1s after fC | mean BK first / last 100ms pA |
+|---|---:|---:|---:|---:|---:|---:|
+| Na25 | 150 | .312 | 46 | 10711 | 79 | 183 / 134 |
+| Na25 | 200 | .312 | 20 | 13966 | 9722 | 270 / 159 |
+| Na25 | 700 | .312 | 7 | 15324 | 9721 | 695 / 201 |
+| Na25 | 200 | 1 | 59 | 34451 | 550 | 431 / 320 |
+| Na50K50 | 150 | .312 | 14 | 13837 | 9411 | 212 / 149 |
+| Na50K50 | 700 | .312 | 5 | 15388 | 9387 | 732 / 207 |
+
+Recovered Na25 150pA has little continued calcium entry after the stimulus (<1% of stimulus charge), whereas depolarized Na25 200 and 700pA continue admitting Ca (70% and 63%, respectively). BK late current is not zero; its mean falls, especially at high drive. This is a property of the diagnostic model, which retains a fixed +60mV Ca reversal and local gating; it does not prove native Ca overload or causality. Na50K50 700pA count differs 4 vs 5 with refinement. Charge during stimulus agrees within 0.12% for all six pairs; post charge of the exploratory density 1 case is more sensitive (616 vs 550 fC).
+
+Exploratory passive balance: a buffered excess concentration x satisfies (1+kappa) dx/dt = -I_Ca/(2F*volume) - (1+kappa)*x/tau, with exact interval update for midpoint current. Assumed volumes 2,000/10,000/100,000um3 deliberately span unknown effective geometry; buffer ratio 100/200 anchored in rat proximal dendrites (Helmchen et al. 1996 PMID 8789126), decay 100/450ms illustrative brackets informed by distinct rodent protocols (https://doi.org/10.1152/jn.01017.2004 and PMID 8789126). Not a measured human soma parameter, not a physical pump model, does not represent stores or saturation. Across 144 replay combinations mass-accounting relative numerical residual <=5.1e-11. Na25 150pA at .312 gives peak free excess 0.0004-0.1001uM and late post-window ~0-.0206uM; 700pA gives .0009-.1312uM and .0002-.1152uM. The breadth of the estimate prevents deciding whether native SK would activate. No SK or calcium feedback introduced.
+
+Human evidence: DOI 10.3389/fnsyn.2026.1769881 measures apical/oblique dendritic fluorescence in L2/3 cells at ~36C with 100uM OGB-1; it demonstrates compartment- and channel-dependent calcium transients, not calibrated free somatic calcium or somatic clearance after long trains. DOI 10.1117/1.NPh.1.1.011013 demonstrates somatic/dendritic imaging in a small human sample and spike-associated dendritic signals; no directly transferable calibrated native somatic calcium decay found. DOI 10.1093/cercor/bhx226 documents substantial human L2/3 dendritic area (~36,333 um2 average), reinforcing that electrical load is not a cytosolic volume. Next obtain morphology-based volume and independent calcium clearance/buffer constraints, separate local and bulk compartments, and verify SK kinetics independently. No new mechanism adopted into frozen cell.
+
+Code and aggregates: cavbk-calcium-budget.py/.json.
