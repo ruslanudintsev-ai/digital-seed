@@ -526,3 +526,16 @@ Gooch et al. 2022 (https://doi.org/10.1016/j.celrep.2022.111500, Fig.6/S10) reco
 At .25nA, 0471 active dendritic peak +1.80mV and one somatic spike, vs -33.91mV and no somatic spike with local Na contribution removed. The subtraction has peak 69.79mV, rise 10.70ms and halfwidth 16.50ms because downstream activity also changes; not a match to native TTX-subtracted spike. Dendritic positive peak count changes 1->2 when timestep halved; qualitative somatic response robust. 1148 same stimulus produces +12.00mV vs +7.64mV, but neither produces somatic/axonal positive spike; subtractive peak 15.00mV, rise .75ms, width 1.20ms. So locally active Na does matter, but that small subtracted waveform does not match amplitude of the measured human signal. At .5/1/2nA, positive peaks persist even with local Na disabled, and voltages >reversal at high drive (2nA yields 113/222mV at dendrite; native simulator emits exponential overflow clipping warning in 1148). These high-drive traces are nonphysiological current-driven responses, not proof of regenerative spikes. No claim of numerical stability for high stimuli; exclude them from physiological assessment. Wider blockade, local Na-specific current density and spatial refinement needed before evaluating repeated stimulus behavior. No model tuning or adoption.
 
 Artifacts dendrite-local-spike.py/0471.json/1148.json.
+
+## Weak-current dendritic threshold and Na-block extent
+
+38 simulations with local step amplitude .10/.15/.20/.25/.30nA and intact/local20/all-apical Na off at .0125ms; four .25nA refinements with intact/local20/local50/all-apical off at .00625ms. Same sites and frozen distributed Na/K. Local20/local50 controls apply along selected HOC section, not all branches within Euclidean radius. All-apical is a nonlocal mechanistic control, not a drug application. Positive peak detection a proxy, not by itself a proof of regenerative event.
+
+At .0125ms, 0471 dendritic and somatic positive peaks first appear between 200 and 250pA intact, between 250 and 300pA local20 off, and not through 300pA when entire apical Na removed. 1148 dendritic positive peak first appears between 150 and 200pA intact and between 200 and 250pA local20 off; no somatic positive peak at any tested amplitude; no positive dendritic peak through 300pA all-apical off. These are threshold brackets on sampled grid, not fitted channel densities. The local contribution is reproducible at .25nA with finer time step.
+
+| morphology, .25nA, .00625ms | intact dend peak | local20 off | local50 off | apical off |
+|---|---:|---:|---:|---:|
+| 0471 | +1.87 | -31.56 | -35.91 | -42.15 |
+| 1148 | +12.09 | +7.72 | +3.49 | -18.84 |
+
+mV. 0471 soma responds only intact, 1148 soma remains subthreshold throughout. Thus distributed dendritic Na current contributes to local recruitment and forward transmission near threshold, but the two morphologies differ. The all-apical off case still includes soma/AIS and basal active currents. No physiological TTX waveform equivalence claimed, no spatial refinement yet, no fitting. Next spatial refinement and direct match to human threshold-current protocols; test functional attenuation and stimulus train only after local waveform validated. Artifacts dendrite-threshold-control.py/0471.json/1148.json.
