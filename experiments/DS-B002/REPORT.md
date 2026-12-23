@@ -554,3 +554,18 @@ Gooch et al. 2022 (https://doi.org/10.1016/j.celrep.2022.111500, Fig.2) used 200
 | 1148 | thickest | 122.4 | 1.95 | .260 |
 
 The same radial distance does not uniquely determine transfer in individual branching morphologies. Branch choice changes transfer about 6.1x and 4.8x, whereas mesh refinement changes any tested ratio by at most .000506 (0.051 percentage points). This is not an isolated diameter manipulation: branch topology, local input resistance and path geometry differ. Some thin branches have large local voltage responses even in the passive diagnostic (not physiological subthreshold responses). Human comparisons should match recording branch geometry and active membrane conditions, not only distance. Cm=1 yields somatic rise 2.54/2.06ms and width 15.71/14.68ms; both narrower/faster than published human means. Nothing was fitted or adopted. Next active subthreshold validation with selected recording sites, including sensitivity to HCN/leak and measured membrane constants; no automatic density correction. Artifacts passive-sepsp-transfer.py and four site-policy JSON files.
+
+## Dendritic active-response spatial convergence
+
+24 completed integrations (12 matched pairs) with a 3ms apical point-current pulse of 200/250/300pA, same frozen Na/K settings as above, and dt .00625ms. Exact injection coordinate remains the center of a segment on both grids because the odd segment counts are multiplied by three (736 to 2204 and 849 to 2543 segments). Sites at 200.316 and 199.875um, respectively. Compare intact and same-section Na-off controls with segment centers within +/-20um. Actual removed area differs as boundary segments change: 0471 77.71 -> 89.76um2; 1148 164.91 -> 128.27um2. Effective blocked length changes from 20.55 to 23.97um and 51.46 to 40.03um respectively. Therefore the blocked cases cannot establish strict convergence at exactly equal ablated area.
+
+| Cell | Pulse pA | Intact coarse/fine peak mV | Local Na-off coarse/fine peak mV | Somatic positive peaks intact/off (both grids) |
+|---|---:|---:|---:|---:|
+| 0471 | 200 | -45.836/-45.843 | -46.218/-46.254 | 0/0 |
+| 0471 | 250 | 1.871/1.908 | -31.556/-34.886 | 1/0 |
+| 0471 | 300 | 19.697/19.803 | 17.457/17.225 | 1/1 |
+| 1148 | 200 | 2.238/2.315 | -6.247/-4.486 | 0/0 |
+| 1148 | 250 | 12.089/12.184 | 7.718/8.910 | 0/0 |
+| 1148 | 300 | 19.627/19.732 | 16.400/17.351 | 0/0 |
+
+All 12 matched comparisons preserve positive peak counts in soma, dendrite and AIS. Maximum intact dendritic peak difference .107mV; local block differences reach 3.329mV, partly confounded by actual ablated area. These results support numerical robustness of the qualitative local sodium-sensitive response, not biological accuracy or a proof of a propagating dendritic action potential. At 250pA in 0471 local Na removal prevents somatic recruitment; in 1148 the dendritic response remains local at all three sampled currents. Gooch et al. 2022 Fig.6 (doi:10.1016/j.celrep.2022.111500) measured regenerative sodium-sensitive spikes under local TTX, and repeated recruitment at 10ms intervals; our model has not reproduced the spike waveform or repetitive recruitment quantitatively. Passive transfer comparison was saved separately in 7829dec; together, the geometry and active results motivate testing biophysically constrained active subthreshold transfer and recording site selection before further active-density tuning. No changes to accepted core. Script resumes completed rows by exact grid metadata and condition. Artifacts dendrite-spatial-convergence.py and four JSON files.
