@@ -1,0 +1,53 @@
+{
+  "scope": "30 prior held-out human sustained stimuli; rodent somatic density anchors, fixed 1:1 pairing, no changes to Na/K, no individual rows; single dt .0125ms, refinement separate pilot.",
+  "rows": [
+    {
+      "mode": "Na25",
+      "density_per_um2": 0.056,
+      "n": 30,
+      "median_spikes": 2.5,
+      "late_spiking": 0,
+      "count_mae": 18.533333333333335,
+      "late_mv_mae": 16.98139728263943,
+      "median_post_100_200_mv": 53.44001862201719,
+      "median_post_500_1000_mv": 49.97724486143365,
+      "recovered_within_2mv": 0
+    },
+    {
+      "mode": "Na25",
+      "density_per_um2": 0.312,
+      "n": 30,
+      "median_spikes": 11.5,
+      "late_spiking": 2,
+      "count_mae": 13.233333333333333,
+      "late_mv_mae": 14.224270909950796,
+      "median_post_100_200_mv": 52.38042454205252,
+      "median_post_500_1000_mv": 48.82971969322547,
+      "recovered_within_2mv": 2
+    },
+    {
+      "mode": "Na50K50",
+      "density_per_um2": 0.056,
+      "n": 30,
+      "median_spikes": 2.0,
+      "late_spiking": 0,
+      "count_mae": 19.8,
+      "late_mv_mae": 17.277548993241105,
+      "median_post_100_200_mv": 52.54082962172604,
+      "median_post_500_1000_mv": 48.74965383877656,
+      "recovered_within_2mv": 0
+    },
+    {
+      "mode": "Na50K50",
+      "density_per_um2": 0.312,
+      "n": 30,
+      "median_spikes": 6.5,
+      "late_spiking": 0,
+      "count_mae": 15.533333333333333,
+      "late_mv_mae": 15.970672917119979,
+      "median_post_100_200_mv": 51.32718222317,
+      "median_post_500_1000_mv": 47.80880455565722,
+      "recovered_within_2mv": 0
+    }
+  ]
+}

@@ -331,3 +331,39 @@ AP peak open fraction (reference is archived Monte Carlo simulation):
 The six-state model almost doubles the peak BK response under this short AP compared with the archived 70-state simulation; it is not selected merely because it is faster. Note that the step reference files may use different initialization/Monte Carlo seed from our reconstruction. Under five voltage steps, consistent variant BK waveform RMSE ranges 0.033-1.825pp. The consistent probability generator has nonnegative off-diagonals and conserves probability; tightening ODE tolerance from 1e-7 to 1e-9 and max step from .1 to .05ms changes AP open fraction by at most .000031pp; four constant-voltage comparisons between matrix exponential and BDF agree <1e-8 in state probability.
 
 Distance sensitivity, fixed CaV kinetics, same AP: BK peak 10.80/5.95/2.89/.957% at 13/20/30/50nm, while CaV peak stays 69.29% (max trajectory change <3.4e-7 in probability). Calcium feedback is therefore a local mechanism whose spatial geometry can change outward K current without changing incoming Ca current. Mean-field control, giving every BK channel the identical ensemble-average Ca exposure while keeping the same BK rate law, produced 10.86% peak, vs 10.80% joint, and integrated open probability .11650 vs .11721ms. For this particular AP, mean-field happens to approximate aggregate peak/area well, but the trace RMSE rises from .108 to .148pp. It does not prove a joint model is always necessary; test varying waveforms and sustained currents before adopting a more costly model. Code/output bk-cav-joint.py/.json. No human whole-cell validation, no density tuning, no modification of biological candidate. Next apply a diagnostic coupled current to the frozen cell with clearly labelled density/geometry uncertainty and check actual human post-stimulus records.
+
+## Diagnostic CaV2.1-BK integration in the frozen soma/AIS cell
+
+Generated a 70-state NMODL sparse kinetic mechanism from the consistent reference above (cavbk-native-build.py). Native voltage-clamp replay at five voltages (-40,-20,0,20,40 mV) and three fixed steps .01/.005/.0025ms compared peak open fractions to independent matrix exponential. Worst CaV error decreases .10167/.05122/.02571 pp, BK .03457/.01731/.00866 pp. Joint probability conserved by the solver. This checks native implementation, not human physiology.
+
+Both frozen soma/AIS Na/K geometries (Na25 and Na50K50) retained all previous conductances, slow Na kinetics, reversal potentials and morphology. Added only diagnostic paired CaV/BK channels in soma (effective soma includes dendritic load). 1:1 channel pairing, 13nm separation, 2.8pS CaV and 100pS BK conductance, 60mV calcium reversal, published 37C rates unchanged at 34C. Ca current is nonspecific in this diagnostic and does not update whole-cell Ca mass balance; local quasi-steady diffusion is the same approximation as the independent reference. BK contributes to K current. The .056/.312 per um2 densities are rodent somatic anchors (PMID 8836218), not measured native human L2/3 pairing densities; 1 per um2 is exploratory. No adjustment of density to optimize human spike counts. Ca-only and BK-only remove membrane-current contributions (BK-only retains Ca gating); they are computational controls, not physiological knockouts.
+
+72 pilot simulations: 2 geometries, dt .025/.0125ms, 150/200/700pA, 1s on and 1s off, 6 variants. At .0125ms:
+
+| geometry | density /um2 | spikes at 150/200/700pA | post 500-1000ms mV relative to rest |
+|---|---:|---|---|
+| Na25 | 0 | 4/3/2 | +49.89/+49.92/+50.31 |
+| Na25 | .056 | 9/5/2 | +49.66/+49.64/+50.05 |
+| Na25 | .312 | 46/20/7 | +.03/+48.68/+48.90 |
+| Na25 | 1 | 39/59/23 | +.03/+.04/+46.51 |
+| Na50K50 | 0 | 1/1/1 | +48.68/+48.72/+49.20 |
+| Na50K50 | .056 | 2/2/2 | +48.38/+48.41/+48.88 |
+| Na50K50 | .312 | 14/10/4 | +47.40/+47.22/+47.59 |
+| Na50K50 | 1 | 45/49/19 | +.03/+45.77/+45.05 |
+
+At 150pA Na25 density .312, dt .025ms still fails to recover even though it fires 44 spikes; dt .0125ms yields 46 spikes and recovery. This is a threshold-sensitive result, not established convergence. BK-only paired-gating control gives 45/21/7 spikes with Na25, Ca-only 3/2/2; outward BK contribution is implicated in delayed block here. At 700pA every pilot configuration still fails to repolarize. No change to the accepted cell model. Additional matched replay and finer-step checks pending.
+
+Refinement at .00625/.003125ms confirmed the four selected fine-step pilot outcomes (eight additional simulations): Na25 .312 at 150pA 46 spikes, post 500-1000ms +.0321/+.0320mV; Na25 1.0 at 200pA 59 spikes, +.0393/+.0392mV; Na50K50 1.0 at 150pA 45 spikes, +.0346/+.0345mV; Na25 .312 at 700pA 7 spikes, +48.9027/+48.9027mV. The first three cases return close to rest but do not establish physiological AHP. Numerical sensitivity at coarse step is resolved for these four cases only.
+
+Matched replay, 30 previously used held-out human sustained stimuli from DANDI 000293, four configurations (120 simulations at .0125ms; no parameter fitting, no independent fresh test cohort). Human median spikes 19.5 and late firing 30/30; human median post-offset voltage relative to rest -2.05mV at 100-200ms and -.90mV at 500-1000ms.
+
+| model | median spikes | late firing /30 | count MAE | late voltage MAE mV | post 100-200 / 500-1000 ms mV | within 2mV of rest /30 at 500-1000ms |
+|---|---:|---:|---:|---:|---:|---:|
+| Na25 baseline joint-two | 2 | 0 | 19.47 | 17.22 | +53.67/+50.21 | 0 |
+| Na25 .056 | 2.5 | 0 | 18.53 | 16.98 | +53.44/+49.98 | 0 |
+| Na25 .312 | 11.5 | 2 | 13.23 | 14.22 | +52.38/+48.83 | 2 |
+| Na50K50 baseline joint-two | 1 | 0 | 20.80 | 17.60 | +52.84/+49.07 | 0 |
+| Na50K50 .056 | 2 | 0 | 19.80 | 17.28 | +52.54/+48.75 | 0 |
+| Na50K50 .312 | 6.5 | 0 | 15.53 | 15.97 | +51.33/+47.81 | 0 |
+
+Baseline aggregates from previous sustained/AHP replays. Na25 .312 improves spike count MAE by 32% and late voltage MAE by 17%, but 28/30 still lack late firing, and median recovery remains grossly wrong. The within-2mV metric is return near rest, not AHP conformity. No biological adoption. Calcium/BK coupling is a useful mechanism-level diagnostic, not sufficient for native sustained-firing behavior. Next examine why BK current is lost during repeated activation, and longer calcium-dependent outward currents, particularly SK/medium AHP, with human constraints before further whole-cell changes. No fitting density or changing Na/K to force recovery. Artifacts cavbk-native-build.py, cavbk-native-check.py/.json, cavbk-whole-cell.py/.json, cavbk-refine.py/.json, cavbk-matched.py/.json. No individual human recordings published.
