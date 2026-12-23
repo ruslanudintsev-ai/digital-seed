@@ -483,3 +483,17 @@ Published Fig. 3F in Wilbers et al. (2023), DOI 10.1126/sciadv.ade3300 (https://
 | -75 mV | 17.649 | 17.553 | 8.295 | 43.79 / 70.24% |
 
 The native fitted tau follows the same-study processed means (not independent). At the warmer temperature the same 10-ms recovery has very different current availability. Voltage dependence is strong even without changing any parameters. The effective gate voltage in the prior active-cell experiment includes a -10 mV shift, and its membrane voltage varies over the interspike interval: a fixed clamp cannot directly predict the active-cell response. No calibration or DANDI holdout access. Reproduce native-na-recovery.py from compiled MOD directory; native-na-recovery.json records individual gate states, current peaks, tau, measured clamp voltage and both time steps.
+
+### Native potassium recovery replay
+
+Reimplemented the short archived K_recovery_ss voltage-command procedure (source 326242-channel_tools.py, SHA1 615595a270c6170987757cd35743f5d5b2af0e) in NEURON 8.2.7 with verified original K MOD. 34 C, EK=-101 mV, 2 ms at -120 mV, 5 s conditioning at +40 mV, recovery at -80 mV, 5 ms test at +40 mV. Ten archived recovery delays and ten measured recovery delays, dt=.5/.25/.125 ms, all 60 trajectories finite. For non-grid-aligned biological delays, round command durations as the archived routine does, use exact requested interval for strict test mask; refinement gives maximum .02068 pp change in normalized test-current ratio. Native vs independent ideal-voltage replay differs at most .00348 pp at matched measured delays and .125 ms.
+
+| Recovery time | Human measured peak / initial | Native test peak / conditioning peak |
+|---:|---:|---:|
+| 50 ms | 35.01% | 25.22% |
+| 150 ms | 42.78% | 38.18% |
+| 300 ms | 50.21% | 50.32% |
+| 1368.75 ms | 67.68% | 71.15% |
+| 7538.67 ms | 80.03% | 89.11% |
+
+These denominators are not equivalent: the biological experiment used repeated AP conditioning, the archived fit used one long square pulse. Even when both curves are normalized to their final delay, mean absolute shape difference is 5.784 pp. Thus this confirms native implementation / independently integrated equations agree, not that biological recovery is reproduced. No parameter changes. The next useful comparison is native replay of the measured 200-AP voltage waveform, separating conditioning history from channel kinetics, before modifying the model. Reproduce native-k-recovery.py K-REFERENCE.json from compiled source MOD directory; full results native-k-recovery.json.

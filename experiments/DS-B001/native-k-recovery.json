@@ -1,0 +1,501 @@
+{
+  "scope": "Original native MOD and archived voltage sequence, NEURON8.2.7, not paper7.8. Conditioning pulse differs from biological 200-AP protocol; direct ratios exploratory only. No fit.",
+  "results": {
+    "archive": {
+      "0.5": [
+        {
+          "delay_ms": 4,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.08010490601666816,
+          "ratio_to_first": 0.1733982258394198,
+          "finite": true,
+          "ratio_to_last": 0.19322020036336177
+        },
+        {
+          "delay_ms": 144,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.17346286898946933,
+          "ratio_to_first": 0.37548453930563325,
+          "finite": true,
+          "ratio_to_last": 0.41840795986671214
+        },
+        {
+          "delay_ms": 484,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.2706028923496939,
+          "ratio_to_first": 0.5857576492342296,
+          "finite": true,
+          "ratio_to_last": 0.6527183874085497
+        },
+        {
+          "delay_ms": 1024,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.31489417083284577,
+          "ratio_to_first": 0.6816322902648319,
+          "finite": true,
+          "ratio_to_last": 0.7595529138866574
+        },
+        {
+          "delay_ms": 1764,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.34154474898756715,
+          "ratio_to_first": 0.7393211784917517,
+          "finite": true,
+          "ratio_to_last": 0.8238364928447702
+        },
+        {
+          "delay_ms": 2704,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.3645828753843206,
+          "ratio_to_first": 0.7891904117573163,
+          "finite": true,
+          "ratio_to_last": 0.8794065149536646
+        },
+        {
+          "delay_ms": 3844,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.3837911276085802,
+          "ratio_to_first": 0.8307693489633553,
+          "finite": true,
+          "ratio_to_last": 0.9257385378965435
+        },
+        {
+          "delay_ms": 5184,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.39830435784663576,
+          "ratio_to_first": 0.8621852571719513,
+          "finite": true,
+          "ratio_to_last": 0.9607457477412588
+        },
+        {
+          "delay_ms": 6724,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.4082892634328972,
+          "ratio_to_first": 0.8837989759805294,
+          "finite": true,
+          "ratio_to_last": 0.9848302333729533
+        },
+        {
+          "delay_ms": 8464,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.4145783197927869,
+          "ratio_to_first": 0.897412514392048,
+          "finite": true,
+          "ratio_to_last": 1.0
+        }
+      ],
+      "0.25": [
+        {
+          "delay_ms": 4,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.08044259878858065,
+          "ratio_to_first": 0.1740260759942716,
+          "finite": true,
+          "ratio_to_last": 0.19395951593831437
+        },
+        {
+          "delay_ms": 144,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.1734652337030385,
+          "ratio_to_first": 0.37526726383004894,
+          "finite": true,
+          "ratio_to_last": 0.4182514397576137
+        },
+        {
+          "delay_ms": 484,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.27060335593301293,
+          "ratio_to_first": 0.5854117208181054,
+          "finite": true,
+          "ratio_to_last": 0.6524664384102583
+        },
+        {
+          "delay_ms": 1024,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.3148947075097356,
+          "ratio_to_first": 0.681229735544824,
+          "finite": true,
+          "ratio_to_last": 0.7592597200974026
+        },
+        {
+          "delay_ms": 1764,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.3415453319401656,
+          "ratio_to_first": 0.7388845560288583,
+          "finite": true,
+          "ratio_to_last": 0.8235184871166727
+        },
+        {
+          "delay_ms": 2704,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.36458349861774214,
+          "ratio_to_first": 0.788724339991305,
+          "finite": true,
+          "ratio_to_last": 0.8790670611829208
+        },
+        {
+          "delay_ms": 3844,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.38379178434119315,
+          "ratio_to_first": 0.8302787233823037,
+          "finite": true,
+          "ratio_to_last": 0.9253812014149774
+        },
+        {
+          "delay_ms": 5184,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.39837904305212424,
+          "ratio_to_first": 0.861836174673111,
+          "finite": true,
+          "ratio_to_last": 0.9605533326122205
+        },
+        {
+          "delay_ms": 6724,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.4084167840612552,
+          "ratio_to_first": 0.8835513940465782,
+          "finite": true,
+          "ratio_to_last": 0.9847558747548742
+        },
+        {
+          "delay_ms": 8464,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.41473911913743944,
+          "ratio_to_first": 0.8972288632109071,
+          "finite": true,
+          "ratio_to_last": 1.0
+        }
+      ],
+      "0.125": [
+        {
+          "delay_ms": 4,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.0805316292225919,
+          "ratio_to_first": 0.1742186022367587,
+          "finite": true,
+          "ratio_to_last": 0.19416627189140964
+        },
+        {
+          "delay_ms": 144,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.17350474745784492,
+          "ratio_to_first": 0.37535257730844,
+          "finite": true,
+          "ratio_to_last": 0.41832967114366315
+        },
+        {
+          "delay_ms": 484,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.270603509712294,
+          "ratio_to_first": 0.5854117900946608,
+          "finite": true,
+          "ratio_to_last": 0.6524402293704885
+        },
+        {
+          "delay_ms": 1024,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.31489488185838194,
+          "ratio_to_first": 0.6812298062074509,
+          "finite": true,
+          "ratio_to_last": 0.7592292101669722
+        },
+        {
+          "delay_ms": 1764,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.3415455242795031,
+          "ratio_to_first": 0.7388846396702868,
+          "finite": true,
+          "ratio_to_last": 0.8234854028253529
+        },
+        {
+          "delay_ms": 2704,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.36461652517693766,
+          "ratio_to_first": 0.7887954333218634,
+          "finite": true,
+          "ratio_to_last": 0.8791108791295321
+        },
+        {
+          "delay_ms": 3844,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.38388011420573304,
+          "ratio_to_first": 0.8304694387661566,
+          "finite": true,
+          "ratio_to_last": 0.9255564720111942
+        },
+        {
+          "delay_ms": 5184,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.3984351622223921,
+          "ratio_to_first": 0.8619571926515565,
+          "finite": true,
+          "ratio_to_last": 0.9606495085966545
+        },
+        {
+          "delay_ms": 6724,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.4084488378793034,
+          "ratio_to_first": 0.8836203403245944,
+          "finite": true,
+          "ratio_to_last": 0.9847930418767038
+        },
+        {
+          "delay_ms": 8464,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.4147560152343575,
+          "ratio_to_first": 0.8972650117842971,
+          "finite": true,
+          "ratio_to_last": 1.0
+        }
+      ]
+    },
+    "measured": {
+      "0.5": [
+        {
+          "delay_ms": 50.0,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.11656135005832143,
+          "ratio_to_first": 0.25231327650961716,
+          "finite": true,
+          "ratio_to_last": 0.28310774605361383
+        },
+        {
+          "delay_ms": 150.0,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.1764460086754276,
+          "ratio_to_first": 0.38194196063846264,
+          "finite": true,
+          "ratio_to_last": 0.4285574231189208
+        },
+        {
+          "delay_ms": 300.0,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.23258921929691237,
+          "ratio_to_first": 0.5034717594833505,
+          "finite": true,
+          "ratio_to_last": 0.5649197576947388
+        },
+        {
+          "delay_ms": 525.0,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.2763894531448181,
+          "ratio_to_first": 0.5982834660097676,
+          "finite": true,
+          "ratio_to_last": 0.6713030955258241
+        },
+        {
+          "delay_ms": 862.5,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.3062680412293191,
+          "ratio_to_first": 0.6629598313170468,
+          "finite": true,
+          "ratio_to_last": 0.7438731174381908
+        },
+        {
+          "delay_ms": 1368.75,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.3289037183465912,
+          "ratio_to_first": 0.7119579070652691,
+          "finite": true,
+          "ratio_to_last": 0.7988513372843222
+        },
+        {
+          "delay_ms": 2128.125,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.3514331962713638,
+          "ratio_to_first": 0.7607260998702274,
+          "finite": true,
+          "ratio_to_last": 0.8535716173072943
+        },
+        {
+          "delay_ms": 3267.1875,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.37504811321543763,
+          "ratio_to_first": 0.8118438766090905,
+          "finite": true,
+          "ratio_to_last": 0.9109282445764098
+        },
+        {
+          "delay_ms": 4975.78125,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.39648237142990406,
+          "ratio_to_first": 0.8582413138122392,
+          "finite": true,
+          "ratio_to_last": 0.9629884217139646
+        },
+        {
+          "delay_ms": 7538.671875,
+          "first_peak_mA_cm2": 0.46197073602616623,
+          "test_peak_mA_cm2": 0.4117208083605296,
+          "ratio_to_first": 0.8912270329114733,
+          "finite": true,
+          "ratio_to_last": 1.0
+        }
+      ],
+      "0.25": [
+        {
+          "delay_ms": 50.0,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.1165614712599967,
+          "ratio_to_first": 0.25216409913370236,
+          "finite": true,
+          "ratio_to_last": 0.28300727755144334
+        },
+        {
+          "delay_ms": 150.0,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.17644632363273963,
+          "ratio_to_first": 0.3817164262199339,
+          "finite": true,
+          "ratio_to_last": 0.428405657079246
+        },
+        {
+          "delay_ms": 300.0,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.2325896224183993,
+          "ratio_to_first": 0.5031744363809543,
+          "finite": true,
+          "ratio_to_last": 0.5647196720820732
+        },
+        {
+          "delay_ms": 525.0,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.2763899260472412,
+          "ratio_to_first": 0.5979301389896952,
+          "finite": true,
+          "ratio_to_last": 0.6710653157319859
+        },
+        {
+          "delay_ms": 862.5,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.30626856326558144,
+          "ratio_to_first": 0.6625683042089705,
+          "finite": true,
+          "ratio_to_last": 0.7436096280566683
+        },
+        {
+          "delay_ms": 1368.75,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.32889541613011625,
+          "ratio_to_first": 0.7115182694688411,
+          "finite": true,
+          "ratio_to_last": 0.7985468552512837
+        },
+        {
+          "delay_ms": 2128.125,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.35143379652171036,
+          "ratio_to_first": 0.7602768371665838,
+          "finite": true,
+          "ratio_to_last": 0.853269274298451
+        },
+        {
+          "delay_ms": 3267.1875,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.3750529479998904,
+          "ratio_to_first": 0.8113734987856943,
+          "finite": true,
+          "ratio_to_last": 0.9106157686902813
+        },
+        {
+          "delay_ms": 4975.78125,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.3965451308727004,
+          "ratio_to_first": 0.8578687675392114,
+          "finite": true,
+          "ratio_to_last": 0.9627980558364728
+        },
+        {
+          "delay_ms": 7538.671875,
+          "first_peak_mA_cm2": 0.46224451323736426,
+          "test_peak_mA_cm2": 0.4118673988473985,
+          "ratio_to_first": 0.8910163064194189,
+          "finite": true,
+          "ratio_to_last": 1.0
+        }
+      ],
+      "0.125": [
+        {
+          "delay_ms": 50.0,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.11656154177735822,
+          "ratio_to_first": 0.25216413822801487,
+          "finite": true,
+          "ratio_to_last": 0.2829914214541751
+        },
+        {
+          "delay_ms": 150.0,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.17648224816855002,
+          "ratio_to_first": 0.38179397203726384,
+          "finite": true,
+          "ratio_to_last": 0.42846861416814025
+        },
+        {
+          "delay_ms": 300.0,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.23258976398911552,
+          "ratio_to_first": 0.5031745162482524,
+          "finite": true,
+          "ratio_to_last": 0.5646880345208033
+        },
+        {
+          "delay_ms": 525.0,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.27639008196244846,
+          "ratio_to_first": 0.5979302072544258,
+          "finite": true,
+          "ratio_to_last": 0.6710276904177199
+        },
+        {
+          "delay_ms": 862.5,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.3062687326361417,
+          "ratio_to_first": 0.6625683724988329,
+          "finite": true,
+          "ratio_to_last": 0.7435679270716901
+        },
+        {
+          "delay_ms": 1368.75,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.3288955996050229,
+          "ratio_to_first": 0.7115183462466594,
+          "finite": true,
+          "ratio_to_last": 0.7985020772977471
+        },
+        {
+          "delay_ms": 2128.125,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.35143716082073795,
+          "ratio_to_first": 0.7602837732614466,
+          "finite": true,
+          "ratio_to_last": 0.8532291197935991
+        },
+        {
+          "delay_ms": 3267.1875,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.3751161141200786,
+          "ratio_to_first": 0.8115097845325973,
+          "finite": true,
+          "ratio_to_last": 0.9107175550918106
+        },
+        {
+          "delay_ms": 4975.78125,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.39660564682188043,
+          "ratio_to_first": 0.857999299101846,
+          "finite": true,
+          "ratio_to_last": 0.9628904528841609
+        },
+        {
+          "delay_ms": 7538.671875,
+          "first_peak_mA_cm2": 0.4622447212218557,
+          "test_peak_mA_cm2": 0.4118907250912306,
+          "ratio_to_first": 0.8910663684865369,
+          "finite": true,
+          "ratio_to_last": 1.0
+        }
+      ]
+    }
+  }
+}
