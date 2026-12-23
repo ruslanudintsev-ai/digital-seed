@@ -1,0 +1,79 @@
+{
+  "scope": "single compartment source-inspired current clamp, fixed published density grid endpoint; no fitting; standalone source channels instead of mixed copies",
+  "rheobase_pA": 20,
+  "stimulus_pA": 30.0,
+  "results": {
+    "0.005": {
+      "spikes": [
+        {
+          "time_ms": 5.155,
+          "peak_mv": 50.54446513582013,
+          "up_mv_ms": 465.08225987829553,
+          "down_mv_ms": -86.93513745464188
+        },
+        {
+          "time_ms": 30.14,
+          "peak_mv": 49.3625282919197,
+          "up_mv_ms": 441.23920232665324,
+          "down_mv_ms": -84.18634587949398
+        },
+        {
+          "time_ms": 55.13,
+          "peak_mv": 49.35805063221459,
+          "up_mv_ms": 439.50602102375666,
+          "down_mv_ms": -83.30929244419565
+        },
+        {
+          "time_ms": 80.13,
+          "peak_mv": 49.37589735713229,
+          "up_mv_ms": 438.8159149675275,
+          "down_mv_ms": -82.53502097934984
+        },
+        {
+          "time_ms": 105.125,
+          "peak_mv": 49.391456144935425,
+          "up_mv_ms": 438.1677306878002,
+          "down_mv_ms": -81.82127325168977
+        }
+      ],
+      "finite": true,
+      "baseline_mv": -70.02306521535975
+    },
+    "0.0025": {
+      "spikes": [
+        {
+          "time_ms": 5.1525,
+          "peak_mv": 50.68020402561522,
+          "up_mv_ms": 469.3243429377837,
+          "down_mv_ms": -87.16234822722129
+        },
+        {
+          "time_ms": 30.135,
+          "peak_mv": 49.50003116016131,
+          "up_mv_ms": 444.8996324240859,
+          "down_mv_ms": -84.41478740464987
+        },
+        {
+          "time_ms": 55.13,
+          "peak_mv": 49.496233253987285,
+          "up_mv_ms": 443.3980780745578,
+          "down_mv_ms": -83.53567588158342
+        },
+        {
+          "time_ms": 80.1275,
+          "peak_mv": 49.513141086323074,
+          "up_mv_ms": 442.523269990027,
+          "down_mv_ms": -82.75924554734928
+        },
+        {
+          "time_ms": 105.1225,
+          "peak_mv": 49.528447352355826,
+          "up_mv_ms": 441.80532728015646,
+          "down_mv_ms": -82.04405260974426
+        }
+      ],
+      "finite": true,
+      "baseline_mv": -70.0230680834292
+    }
+  }
+}
