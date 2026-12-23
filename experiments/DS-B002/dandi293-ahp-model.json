@@ -1,0 +1,282 @@
+{
+  "source": "same 30 human superficial sustained protocols used in dandi293-sustained-matched",
+  "method": "two fixed soma/AIS geometries with joint two-population Na slow inactivation; compare fixed post-offset windows to 30ms prestep median; no fit or added calcium",
+  "rows": [
+    {
+      "mode": "Na25",
+      "dt_ms": 0.025,
+      "summary": {
+        "post_5_20_mv": {
+          "n": 30,
+          "median": 54.36681569864297,
+          "q05": 53.75322979906477,
+          "q95": 55.32082728902337,
+          "fraction_below_zero": 0.0
+        },
+        "post_20_50_mv": {
+          "n": 30,
+          "median": 54.270081771194725,
+          "q05": 53.62782136024946,
+          "q95": 55.26261917225945,
+          "fraction_below_zero": 0.0
+        },
+        "post_50_100_mv": {
+          "n": 30,
+          "median": 54.056206830284594,
+          "q05": 53.35201238390816,
+          "q95": 55.100178952954465,
+          "fraction_below_zero": 0.0
+        },
+        "post_100_200_mv": {
+          "n": 30,
+          "median": 53.6718601284163,
+          "q05": 52.87449298606049,
+          "q95": 54.8615898032355,
+          "fraction_below_zero": 0.0
+        },
+        "post_200_500_mv": {
+          "n": 30,
+          "median": 52.619439302278224,
+          "q05": 51.646603657597794,
+          "q95": 54.16562834382588,
+          "fraction_below_zero": 0.0
+        },
+        "post_500_1000_mv": {
+          "n": 30,
+          "median": 50.21225501384761,
+          "q05": 49.021387457506336,
+          "q95": 52.29284108495443,
+          "fraction_below_zero": 0.0
+        },
+        "spikes": {
+          "n": 30,
+          "median": 2.0,
+          "q05": 2.0,
+          "q95": 4.099999999999994,
+          "fraction_below_zero": 0.0
+        },
+        "early_hz": {
+          "n": 30,
+          "median": 20.0,
+          "q05": 20.0,
+          "q95": 30.0,
+          "fraction_below_zero": 0.0
+        },
+        "late_hz": {
+          "n": 30,
+          "median": 0.0,
+          "q05": 0.0,
+          "q95": 0.0,
+          "fraction_below_zero": 0.0
+        }
+      }
+    },
+    {
+      "mode": "Na25",
+      "dt_ms": 0.0125,
+      "summary": {
+        "post_5_20_mv": {
+          "n": 30,
+          "median": 54.36705424364506,
+          "q05": 53.753689340755145,
+          "q95": 55.32045839882173,
+          "fraction_below_zero": 0.0
+        },
+        "post_20_50_mv": {
+          "n": 30,
+          "median": 54.270201659929526,
+          "q05": 53.62787879577516,
+          "q95": 55.262405301961145,
+          "fraction_below_zero": 0.0
+        },
+        "post_50_100_mv": {
+          "n": 30,
+          "median": 54.05634180589678,
+          "q05": 53.35209014494826,
+          "q95": 55.10003266055611,
+          "fraction_below_zero": 0.0
+        },
+        "post_100_200_mv": {
+          "n": 30,
+          "median": 53.67201585635758,
+          "q05": 52.87459375152951,
+          "q95": 54.861727407589456,
+          "fraction_below_zero": 0.0
+        },
+        "post_200_500_mv": {
+          "n": 30,
+          "median": 52.61969504562185,
+          "q05": 51.64681357779466,
+          "q95": 54.16579620387651,
+          "fraction_below_zero": 0.0
+        },
+        "post_500_1000_mv": {
+          "n": 30,
+          "median": 50.21264166021348,
+          "q05": 49.02171691134645,
+          "q95": 52.29312236852015,
+          "fraction_below_zero": 0.0
+        },
+        "spikes": {
+          "n": 30,
+          "median": 2.0,
+          "q05": 2.0,
+          "q95": 4.6499999999999915,
+          "fraction_below_zero": 0.0
+        },
+        "early_hz": {
+          "n": 30,
+          "median": 20.0,
+          "q05": 20.0,
+          "q95": 30.0,
+          "fraction_below_zero": 0.0
+        },
+        "late_hz": {
+          "n": 30,
+          "median": 0.0,
+          "q05": 0.0,
+          "q95": 0.0,
+          "fraction_below_zero": 0.0
+        }
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.025,
+      "summary": {
+        "post_5_20_mv": {
+          "n": 30,
+          "median": 53.58802024129318,
+          "q05": 52.87475365290168,
+          "q95": 54.705355880732974,
+          "fraction_below_zero": 0.0
+        },
+        "post_20_50_mv": {
+          "n": 30,
+          "median": 53.50583670501503,
+          "q05": 52.7899734156999,
+          "q95": 54.66368058415042,
+          "fraction_below_zero": 0.0
+        },
+        "post_50_100_mv": {
+          "n": 30,
+          "median": 53.26774152912215,
+          "q05": 52.49655021487656,
+          "q95": 54.48349118558168,
+          "fraction_below_zero": 0.0
+        },
+        "post_100_200_mv": {
+          "n": 30,
+          "median": 52.84184370081925,
+          "q05": 51.97869799505905,
+          "q95": 54.20771727153711,
+          "fraction_below_zero": 0.0
+        },
+        "post_200_500_mv": {
+          "n": 30,
+          "median": 51.68604688145548,
+          "q05": 50.65314188216814,
+          "q95": 53.39928669426674,
+          "fraction_below_zero": 0.0
+        },
+        "post_500_1000_mv": {
+          "n": 30,
+          "median": 49.06578472738121,
+          "q05": 47.81064381895684,
+          "q95": 51.31202197320637,
+          "fraction_below_zero": 0.0
+        },
+        "spikes": {
+          "n": 30,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0,
+          "fraction_below_zero": 0.0
+        },
+        "early_hz": {
+          "n": 30,
+          "median": 10.0,
+          "q05": 10.0,
+          "q95": 10.0,
+          "fraction_below_zero": 0.0
+        },
+        "late_hz": {
+          "n": 30,
+          "median": 0.0,
+          "q05": 0.0,
+          "q95": 0.0,
+          "fraction_below_zero": 0.0
+        }
+      }
+    },
+    {
+      "mode": "Na50K50",
+      "dt_ms": 0.0125,
+      "summary": {
+        "post_5_20_mv": {
+          "n": 30,
+          "median": 53.58864862529879,
+          "q05": 52.87594044561702,
+          "q95": 54.705577875629245,
+          "fraction_below_zero": 0.0
+        },
+        "post_20_50_mv": {
+          "n": 30,
+          "median": 53.505675087792866,
+          "q05": 52.78980221252631,
+          "q95": 54.66365723557541,
+          "fraction_below_zero": 0.0
+        },
+        "post_50_100_mv": {
+          "n": 30,
+          "median": 53.26758427019431,
+          "q05": 52.49638650359453,
+          "q95": 54.48346594274262,
+          "fraction_below_zero": 0.0
+        },
+        "post_100_200_mv": {
+          "n": 30,
+          "median": 52.841689168616796,
+          "q05": 51.97854359319087,
+          "q95": 54.20761944279456,
+          "fraction_below_zero": 0.0
+        },
+        "post_200_500_mv": {
+          "n": 30,
+          "median": 51.68595437616956,
+          "q05": 50.65307088749948,
+          "q95": 53.39916363458296,
+          "fraction_below_zero": 0.0
+        },
+        "post_500_1000_mv": {
+          "n": 30,
+          "median": 49.065758472139066,
+          "q05": 47.81065592177388,
+          "q95": 51.31192865741732,
+          "fraction_below_zero": 0.0
+        },
+        "spikes": {
+          "n": 30,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0,
+          "fraction_below_zero": 0.0
+        },
+        "early_hz": {
+          "n": 30,
+          "median": 10.0,
+          "q05": 10.0,
+          "q95": 10.0,
+          "fraction_below_zero": 0.0
+        },
+        "late_hz": {
+          "n": 30,
+          "median": 0.0,
+          "q05": 0.0,
+          "q95": 0.0,
+          "fraction_below_zero": 0.0
+        }
+      }
+    }
+  ]
+}
