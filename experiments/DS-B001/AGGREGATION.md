@@ -470,3 +470,16 @@ At identical geometry, conductances, 30 pA stimuli, 40/70 Hz and 20 pulses, rest
 | Published human mean | 89.36% | 63.65% | 84.38% | 66.74% |
 
 Na h availability is a major contributor to excessive upstroke slowing in this compartment; replacing its history also increases the downstroke ratio, worsening the existing repolarization mismatch. Restoring K availability increases the fall ratio, consistent with its contribution to in-model repolarization adaptation; fast K h1 has a larger effect than slow h2 in these conditions. These are coupled effects, not independent additive contributions nor proof about human physiology. At 40 Hz the control AP20 rise/fall ratios are 92.37/87.06%; Na h restoration gives 100.12/90.75%, K h1 gives 94.37/96.18%, K h2 gives 92.93/89.23%. No parameter changes, no holdout data access. Next: isolate realistic paired-pulse recovery curves using verified physiological voltage-clamp protocols before considering additional channel mechanisms. Reproduce native-cell-intervention.py from the compiled original MOD directory; raw native-cell-intervention.json.
+
+### Native sodium recovery at matched voltage and two temperatures
+
+Published Fig. 3F in Wilbers et al. (2023), DOI 10.1126/sciadv.ade3300 (https://pure.knaw.nl/ws/files/1125507062/Wilbers2023.pdf), shows 0 mV conditioning/test and 1–168 ms recovery, with the Na kinetics measured at 25 C. Exact pulse widths are not specified in the accessible figure/methods: used a declared 50-ms conditioning step (initialized at 0 mV) and 5-ms test, a near-ideal SEClamp (0.0001 Mohm), 1/2/5/10/20/40/80/168-ms recovery at -90/-85/-80/-75 mV. Original native MOD, no shift, ENa=141mV (same as archived AP-clamp code; ratio normalized within voltage/temperature). This is a figure-inspired assay, not exact reproduction. 25 C matches biological measurement; 34 C is model extrapolation via Q10=2.3, not biological validation. All 128 runs finite; max peak-ratio change halving dt .01 to .005 ms: .01062 pp.
+
+| Recovery voltage | Human measured mean tau, ms (19 recordings) | Native 25 C tau, ms | Native 34 C tau, ms | 10 ms peak / 168 ms peak (25 C / 34 C) |
+|---:|---:|---:|---:|---:|
+| -90 mV | 5.965 | 6.007 | 2.838 | 81.17 / 97.06% |
+| -85 mV | 8.445 | 8.357 | 3.949 | 69.93 / 92.09% |
+| -80 mV | 11.854 | 12.160 | 5.746 | 56.31 / 82.55% |
+| -75 mV | 17.649 | 17.553 | 8.295 | 43.79 / 70.24% |
+
+The native fitted tau follows the same-study processed means (not independent). At the warmer temperature the same 10-ms recovery has very different current availability. Voltage dependence is strong even without changing any parameters. The effective gate voltage in the prior active-cell experiment includes a -10 mV shift, and its membrane voltage varies over the interspike interval: a fixed clamp cannot directly predict the active-cell response. No calibration or DANDI holdout access. Reproduce native-na-recovery.py from compiled MOD directory; native-na-recovery.json records individual gate states, current peaks, tau, measured clamp voltage and both time steps.
