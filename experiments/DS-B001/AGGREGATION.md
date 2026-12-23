@@ -327,3 +327,18 @@ Refining dt=.25 to .125 ms changes normalized ratios by at most 0.0092 pp. The i
 Recovery row selection in the preceding analysis was finite rec_tau1. The author plotting script instead selects the named K_IKrecv2_1_h0_DA_0 protocol; all 12 human rows and 14 fitted mouse rows match that name, plus one mouse recording with missing fast tau but a measured current ratio. Therefore previous mouse curve is a complete-fast-fit subset, not exact plot reproduction. The human curve is unchanged. Source activation plot also uses voltage >= -10 mV and fit goodness >.8 rather than our exploratory >.9 filter; our summaries remain explicitly separate.
 
 Reproduce: python -m digital_seed.k_recovery_replay experiments/DS-B001/k-recovery-reference.json experiments/DS-B001/k-recovery-replay.json. 4 focused tests PASS. No simulator core change or DANDI holdout access.
+
+### First five APs: archived potassium current replay
+
+Source apclamp_k.py (Dataverse v3 318542, SHA-1 verified) uses H_wide.csv, 125 kHz, crop 199–307 ms, 34 C, EK=-101 mV; the LJP=16 variable is declared but not applied in that script. Our independently implemented ideal voltage replay preserves that raw command and initializes at its first sample, without VClamp dynamics or authors' executable. Peak windows are -1/+2 ms around each voltage AP, normalized to the first peak; the original script uses a global current-peak detector and max normalization. Verified amps_k.csv (318543) human means for these first 5 APs exactly match the 14 human recordings' amp_h_n columns of K_data_fig2.xlsx, although the workbook labels do not establish the exact underlying waveform variant. All comparisons therefore exploratory, not an exact biological replication.
+
+| AP | Human recorded mean | Default HH | Human gate model |
+|---|---:|---:|---:|
+| 1 | 100.0% | 100.0% | 100.0% |
+| 2 | 86.7% | 143.5% | 105.8% |
+| 3 | 79.6% | 138.1% | 100.8% |
+| 4 | 73.7% | 131.9% | 97.0% |
+| 5 | 72.1% | 128.0% | 93.9% |
+| MAE | -- | 45.86 pp | 17.08 pp |
+
+Halving dt .008 to .004 ms changes normalized peaks by at most .035 pp. The published inactivation mechanism improves this exploratory comparison, but neither model reproduces the observed decline adequately. Possible protocol, initialization and peak extraction differences remain; no parameter tuning. No change to DS core. Source: https://doi.org/10.1126/sciadv.ade3300 and https://doi.org/10.34894/L5J0SD. Reproduce: python -m digital_seed.wilbers_k_clamp DATA_DIR experiments/DS-B001/wilbers-k-clamp.json. Numerical test: test_wilbers_k_clamp.py.
