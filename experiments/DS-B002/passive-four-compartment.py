@@ -77,4 +77,3 @@ def full(cm,seglen):
     return dict(steps=steps,cm=cm,seglen_um=seglen,nseg=sum(sec.nseg for sec in sections),area_um2=area,c_pF=c.tolist(),branch_dc_uS=roots,axial_uS=gc,rin_Mohm=zin,reduced_tau_ms=sorted((1/lam).tolist()),freq=freq)
 rows=[full(cm,seglen) for cm in (.5,1.) for seglen in (20,10)]
 print(json.dumps(dict(scope='Passive anatomical 4-compartment DC reduction; two dendritic loads and physical soma/AIS. All passive Rm=10000, Ra=200, uniform Cm sensitivity; no physiological fitting; DC calibrated to simulated full morphology only. AIS appended as separate reference cylinder.',file=file.name,sha256=hashlib.sha256(file.read_bytes()).hexdigest(),geometry=geometry,rows=rows),indent=2,allow_nan=False))
-
