@@ -1,0 +1,3377 @@
+{
+  "scope": "Privileged diagnostic, not self-organization. Same output weights and update, oracle/sham replace hidden activity with three preallocated nonoverlapping four-unit gates (L2 norm sqrt(12)*.2); hidden fixed baseline uses dynamic activations, so active computation and exact feature norm are not matched. W/U allocated but unused in gates. Oracle sees context before prediction; sham random independent label. Frozen probes have different access to context; modal mapping scores differ from stochastic accuracy. Old paired and independent fresh seed groups use the same cyclic balanced environment family. No biological claim.",
+  "rows": [
+    {
+      "group": "paired",
+      "seed": 300007,
+      "mode": "oracle",
+      "accuracy": 0.7958,
+      "logloss": 0.6746700962690091,
+      "return_first5": 0.7564102564102564,
+      "return_late": 0.7975796178343949,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300007,
+      "mode": "sham",
+      "accuracy": 0.3998,
+      "logloss": 1.0854513818267608,
+      "return_first5": 0.2905982905982906,
+      "return_late": 0.4197452229299363,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.2777777777777778,
+            0.2222222222222222,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.9444444444444444,
+            0.0,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.8888888888888888,
+            0.05555555555555555,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.4444444444444444,
+            0.5555555555555556,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.6111111111111112,
+            0.3333333333333333,
+            0.05555555555555555
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300007,
+      "mode": "hidden",
+      "accuracy": 0.4965333333333333,
+      "logloss": 1.0142703292563426,
+      "return_first5": 0.2863247863247863,
+      "return_late": 0.5365605095541401,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.16666666666666666,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300017,
+      "mode": "oracle",
+      "accuracy": 0.796,
+      "logloss": 0.6728967016570927,
+      "return_first5": 0.7728155339805826,
+      "return_late": 0.7999245946964937,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.5,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300017,
+      "mode": "sham",
+      "accuracy": 0.4054,
+      "logloss": 1.0843236308561668,
+      "return_first5": 0.29320388349514565,
+      "return_late": 0.43508860123161996,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3888888888888889,
+            0.2777777777777778
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.5555555555555556,
+            0.4444444444444444
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.7222222222222222,
+            0.2777777777777778,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.7777777777777778,
+            0.0,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.9444444444444444,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300017,
+      "mode": "hidden",
+      "accuracy": 0.4955333333333333,
+      "logloss": 1.0163593104737783,
+      "return_first5": 0.2854368932038835,
+      "return_late": 0.5470654769385447,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300023,
+      "mode": "oracle",
+      "accuracy": 0.7978,
+      "logloss": 0.6709731540065732,
+      "return_first5": 0.7857142857142857,
+      "return_late": 0.8007592616834665,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300023,
+      "mode": "sham",
+      "accuracy": 0.3954,
+      "logloss": 1.0875120189073204,
+      "return_first5": 0.3026315789473684,
+      "return_late": 0.419426626521796,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.2777777777777778,
+            0.16666666666666666,
+            0.5555555555555556
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.6111111111111112,
+            0.2777777777777778
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.5555555555555556,
+            0.1111111111111111
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300023,
+      "mode": "hidden",
+      "accuracy": 0.48593333333333333,
+      "logloss": 1.0307144482392523,
+      "return_first5": 0.29699248120300753,
+      "return_late": 0.5310904568660819,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.16666666666666666,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.5,
+            0.5,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300043,
+      "mode": "oracle",
+      "accuracy": 0.8036,
+      "logloss": 0.6578823715444339,
+      "return_first5": 0.8522427440633246,
+      "return_late": 0.801606329417406,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.0,
+            0.5,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300043,
+      "mode": "sham",
+      "accuracy": 0.4434,
+      "logloss": 1.0623998356549085,
+      "return_first5": 0.32981530343007914,
+      "return_late": 0.470151042915368,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.3333333333333333,
+            0.6111111111111112
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.9444444444444444,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.7777777777777778,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.7777777777777778,
+            0.05555555555555555
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300043,
+      "mode": "hidden",
+      "accuracy": 0.5286333333333333,
+      "logloss": 0.9859456991320541,
+      "return_first5": 0.2559366754617414,
+      "return_late": 0.5726444497722368,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.3333333333333333,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.8333333333333334,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.16666666666666666,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300073,
+      "mode": "oracle",
+      "accuracy": 0.8023,
+      "logloss": 0.6598725203080256,
+      "return_first5": 0.8043912175648703,
+      "return_late": 0.8019814719505919,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300073,
+      "mode": "sham",
+      "accuracy": 0.3936,
+      "logloss": 1.090259331033763,
+      "return_first5": 0.2654690618762475,
+      "return_late": 0.4167524446731858,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.2777777777777778,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.9444444444444444,
+            0.05555555555555555,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.1111111111111111,
+            0.8888888888888888
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.5555555555555556,
+            0.4444444444444444
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.5555555555555556,
+            0.3888888888888889
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300073,
+      "mode": "hidden",
+      "accuracy": 0.4860333333333333,
+      "logloss": 1.02707263055421,
+      "return_first5": 0.25149700598802394,
+      "return_late": 0.5319094184251159,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.5,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300089,
+      "mode": "oracle",
+      "accuracy": 0.7968,
+      "logloss": 0.6704133287588555,
+      "return_first5": 0.7767175572519084,
+      "return_late": 0.8018904570762657,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300089,
+      "mode": "sham",
+      "accuracy": 0.4127,
+      "logloss": 1.0784753652722865,
+      "return_first5": 0.3110687022900763,
+      "return_late": 0.43584099443221547,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.4444444444444444,
+            0.2777777777777778,
+            0.2777777777777778
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.2777777777777778,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.7777777777777778,
+            0.2222222222222222
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300089,
+      "mode": "hidden",
+      "accuracy": 0.4944333333333333,
+      "logloss": 1.0152511301595688,
+      "return_first5": 0.2767175572519084,
+      "return_late": 0.5382623332901723,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300109,
+      "mode": "oracle",
+      "accuracy": 0.7907,
+      "logloss": 0.6828783993633382,
+      "return_first5": 0.7927565392354124,
+      "return_late": 0.7920199501246883,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.0,
+            0.3333333333333333,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300109,
+      "mode": "sham",
+      "accuracy": 0.4339,
+      "logloss": 1.0707628997460525,
+      "return_first5": 0.323943661971831,
+      "return_late": 0.457356608478803,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3888888888888889,
+            0.2777777777777778
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.7222222222222222,
+            0.2777777777777778,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.8333333333333334,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.5,
+            0.4444444444444444,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.7222222222222222,
+            0.2777777777777778,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300109,
+      "mode": "hidden",
+      "accuracy": 0.5148333333333333,
+      "logloss": 1.0084632101718218,
+      "return_first5": 0.289738430583501,
+      "return_late": 0.5608478802992519,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.8333333333333334,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.0,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300119,
+      "mode": "oracle",
+      "accuracy": 0.79,
+      "logloss": 0.6836720059526591,
+      "return_first5": 0.7878151260504201,
+      "return_late": 0.7928190814514082,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.5,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300119,
+      "mode": "sham",
+      "accuracy": 0.4075,
+      "logloss": 1.084041401973481,
+      "return_first5": 0.26260504201680673,
+      "return_late": 0.43643745242324283,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.4444444444444444,
+            0.3333333333333333,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.1111111111111111,
+            0.8888888888888888
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.9444444444444444,
+            0.0,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.2777777777777778,
+            0.6111111111111112,
+            0.1111111111111111
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300119,
+      "mode": "hidden",
+      "accuracy": 0.4986333333333333,
+      "logloss": 1.0204217416362698,
+      "return_first5": 0.23319327731092437,
+      "return_late": 0.5515097690941385,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300137,
+      "mode": "oracle",
+      "accuracy": 0.7998,
+      "logloss": 0.6639231386941692,
+      "return_first5": 0.7986577181208053,
+      "return_late": 0.8034696406443619,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300137,
+      "mode": "sham",
+      "accuracy": 0.4437,
+      "logloss": 1.0634737317805345,
+      "return_first5": 0.3131991051454139,
+      "return_late": 0.4641883519206939,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.4444444444444444,
+            0.3888888888888889
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.3888888888888889,
+            0.0,
+            0.6111111111111112
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.7222222222222222,
+            0.2777777777777778
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.5555555555555556,
+            0.2222222222222222,
+            0.2222222222222222
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300137,
+      "mode": "hidden",
+      "accuracy": 0.5274333333333333,
+      "logloss": 0.990617643073223,
+      "return_first5": 0.27069351230425054,
+      "return_late": 0.5712515489467163,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.6666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.5,
+            0.3333333333333333,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.0,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300149,
+      "mode": "oracle",
+      "accuracy": 0.7965,
+      "logloss": 0.6722175369339689,
+      "return_first5": 0.8155339805825242,
+      "return_late": 0.7962414725189857,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300149,
+      "mode": "sham",
+      "accuracy": 0.3854,
+      "logloss": 1.091504442553728,
+      "return_first5": 0.3067961165048544,
+      "return_late": 0.4041704209035912,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.5555555555555556,
+            0.4444444444444444,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.7222222222222222,
+            0.2777777777777778,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.2222222222222222,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.7777777777777778,
+            0.2222222222222222,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "paired",
+      "seed": 300149,
+      "mode": "hidden",
+      "accuracy": 0.4707333333333333,
+      "logloss": 1.038875155245496,
+      "return_first5": 0.23106796116504855,
+      "return_late": 0.5158965117775776,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.5,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.8333333333333334,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420001,
+      "mode": "oracle",
+      "accuracy": 0.7992,
+      "logloss": 0.6639879613825463,
+      "return_first5": 0.7716346153846154,
+      "return_late": 0.8025399426464563,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420001,
+      "mode": "sham",
+      "accuracy": 0.4317,
+      "logloss": 1.0733431793496826,
+      "return_first5": 0.3125,
+      "return_late": 0.43124402567253856,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.0,
+            0.8888888888888888
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.4444444444444444,
+            0.4444444444444444,
+            0.1111111111111111
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420001,
+      "mode": "hidden",
+      "accuracy": 0.5349333333333333,
+      "logloss": 0.980963154590751,
+      "return_first5": 0.34134615384615385,
+      "return_late": 0.5512767991260412,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420011,
+      "mode": "oracle",
+      "accuracy": 0.796,
+      "logloss": 0.6713455528227482,
+      "return_first5": 0.8181818181818182,
+      "return_late": 0.7953262439280556,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.3333333333333333,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420011,
+      "mode": "sham",
+      "accuracy": 0.4348,
+      "logloss": 1.0718667965625466,
+      "return_first5": 0.2688588007736944,
+      "return_late": 0.47288958907706446,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.7222222222222222,
+            0.2222222222222222,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.8888888888888888,
+            0.1111111111111111
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420011,
+      "mode": "hidden",
+      "accuracy": 0.4865333333333333,
+      "logloss": 1.0223027353857215,
+      "return_first5": 0.24177949709864605,
+      "return_late": 0.5374819482735985,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420023,
+      "mode": "oracle",
+      "accuracy": 0.7926,
+      "logloss": 0.6799559341897948,
+      "return_first5": 0.7873303167420814,
+      "return_late": 0.7933073342558813,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420023,
+      "mode": "sham",
+      "accuracy": 0.4042,
+      "logloss": 1.0849933510637424,
+      "return_first5": 0.251131221719457,
+      "return_late": 0.4180400050320795,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.2777777777777778,
+            0.2777777777777778,
+            0.4444444444444444
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.9444444444444444,
+            0.05555555555555555,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.3888888888888889,
+            0.0,
+            0.6111111111111112
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.7222222222222222,
+            0.0,
+            0.2777777777777778
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.4444444444444444,
+            0.0,
+            0.5555555555555556
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420023,
+      "mode": "hidden",
+      "accuracy": 0.4965333333333333,
+      "logloss": 1.0149889744708516,
+      "return_first5": 0.22171945701357465,
+      "return_late": 0.5327714177884011,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.5,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.0,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.0,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420037,
+      "mode": "oracle",
+      "accuracy": 0.8049,
+      "logloss": 0.6542081983844511,
+      "return_first5": 0.8157303370786517,
+      "return_late": 0.8061875526664259,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420037,
+      "mode": "sham",
+      "accuracy": 0.4432,
+      "logloss": 1.0670602460301624,
+      "return_first5": 0.3258426966292135,
+      "return_late": 0.466955579631636,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.6111111111111112,
+            0.2222222222222222,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.1111111111111111,
+            0.8888888888888888
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.2777777777777778,
+            0.6111111111111112
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.8333333333333334,
+            0.05555555555555555
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420037,
+      "mode": "hidden",
+      "accuracy": 0.5270333333333334,
+      "logloss": 0.9935858164838727,
+      "return_first5": 0.27640449438202247,
+      "return_late": 0.5771036475261827,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.16666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.0,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420047,
+      "mode": "oracle",
+      "accuracy": 0.793,
+      "logloss": 0.676613616546047,
+      "return_first5": 0.8191964285714286,
+      "return_late": 0.7948947032546266,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.16666666666666666,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420047,
+      "mode": "sham",
+      "accuracy": 0.4083,
+      "logloss": 1.0804858601180003,
+      "return_first5": 0.296875,
+      "return_late": 0.42616464582003827,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.4444444444444444
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.7777777777777778,
+            0.0,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.9444444444444444,
+            0.0,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.5,
+            0.4444444444444444,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.05555555555555555,
+            0.7777777777777778
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420047,
+      "mode": "hidden",
+      "accuracy": 0.5052333333333333,
+      "logloss": 1.0059613528144427,
+      "return_first5": 0.24776785714285715,
+      "return_late": 0.5446075303126994,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.8333333333333334,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420061,
+      "mode": "oracle",
+      "accuracy": 0.796,
+      "logloss": 0.673825503211089,
+      "return_first5": 0.7864693446088795,
+      "return_late": 0.7972010496063976,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420061,
+      "mode": "sham",
+      "accuracy": 0.423,
+      "logloss": 1.0731242140174369,
+      "return_first5": 0.3023255813953488,
+      "return_late": 0.4454579532675247,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.4444444444444444
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.7777777777777778,
+            0.0,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.4444444444444444,
+            0.0,
+            0.5555555555555556
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.8888888888888888,
+            0.1111111111111111,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420061,
+      "mode": "hidden",
+      "accuracy": 0.4934333333333333,
+      "logloss": 1.0227356280128885,
+      "return_first5": 0.2642706131078224,
+      "return_late": 0.5330501062101712,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.0,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.5,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420071,
+      "mode": "oracle",
+      "accuracy": 0.8042,
+      "logloss": 0.6561347303331788,
+      "return_first5": 0.796420581655481,
+      "return_late": 0.8050785973397824,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.0
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420071,
+      "mode": "sham",
+      "accuracy": 0.4362,
+      "logloss": 1.0638410707556565,
+      "return_first5": 0.30648769574944074,
+      "return_late": 0.4596130592503023,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5555555555555556,
+            0.2777777777777778,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.9444444444444444,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420071,
+      "mode": "hidden",
+      "accuracy": 0.5210333333333333,
+      "logloss": 0.9975036119410227,
+      "return_first5": 0.2595078299776286,
+      "return_late": 0.5652962515114873,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.8333333333333334,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420089,
+      "mode": "oracle",
+      "accuracy": 0.7953,
+      "logloss": 0.6736527361538296,
+      "return_first5": 0.7905759162303665,
+      "return_late": 0.7964908092623538,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.5,
+            0.3333333333333333,
+            0.5
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420089,
+      "mode": "sham",
+      "accuracy": 0.404,
+      "logloss": 1.0843488226453668,
+      "return_first5": 0.2905759162303665,
+      "return_late": 0.4218190498925758,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.2777777777777778,
+            0.3333333333333333,
+            0.3888888888888889
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.8888888888888888,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.05555555555555555,
+            0.1111111111111111,
+            0.8333333333333334
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420089,
+      "mode": "hidden",
+      "accuracy": 0.4895333333333333,
+      "logloss": 1.0204001122313537,
+      "return_first5": 0.22251308900523561,
+      "return_late": 0.5293626163762234,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.5,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.5,
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420103,
+      "mode": "oracle",
+      "accuracy": 0.7927,
+      "logloss": 0.6771729963858754,
+      "return_first5": 0.7867494824016563,
+      "return_late": 0.7931462627265955,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.16666666666666666,
+            0.3333333333333333,
+            0.0
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420103,
+      "mode": "sham",
+      "accuracy": 0.3939,
+      "logloss": 1.0859652607964727,
+      "return_first5": 0.3022774327122153,
+      "return_late": 0.4201638937174075,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3888888888888889,
+            0.4444444444444444,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.2222222222222222,
+            0.2777777777777778,
+            0.5
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.1111111111111111,
+            0.2222222222222222,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.5555555555555556,
+            0.4444444444444444,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420103,
+      "mode": "hidden",
+      "accuracy": 0.4825333333333333,
+      "logloss": 1.0253621269742397,
+      "return_first5": 0.2277432712215321,
+      "return_late": 0.5340203625527689,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.5,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.8333333333333334,
+            0.16666666666666666,
+            0.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420121,
+      "mode": "oracle",
+      "accuracy": 0.7993,
+      "logloss": 0.6673212778110605,
+      "return_first5": 0.7404021937842779,
+      "return_late": 0.8050221565731167,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420121,
+      "mode": "sham",
+      "accuracy": 0.4426,
+      "logloss": 1.0669113309752638,
+      "return_first5": 0.3053016453382084,
+      "return_late": 0.4718678662548677,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.2777777777777778,
+            0.2777777777777778,
+            0.4444444444444444
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            0.6111111111111112,
+            0.16666666666666666,
+            0.2222222222222222
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.9444444444444444,
+            0.05555555555555555
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            0.9444444444444444,
+            0.05555555555555555,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    },
+    {
+      "group": "fresh",
+      "seed": 420121,
+      "mode": "hidden",
+      "accuracy": 0.5105333333333333,
+      "logloss": 1.005682426430423,
+      "return_first5": 0.27787934186471663,
+      "return_late": 0.5568685376661743,
+      "probe": [
+        {
+          "t": 0,
+          "preferred_probe": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        {
+          "t": 1000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 3000,
+          "preferred_probe": [
+            0.0,
+            0.16666666666666666,
+            0.8333333333333334
+          ]
+        },
+        {
+          "t": 6000,
+          "preferred_probe": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t": 10000,
+          "preferred_probe": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "allocated_params": 468,
+      "trained_params": 216
+    }
+  ],
+  "summary": {
+    "paired": {
+      "oracle": {
+        "accuracy": 0.79693,
+        "logloss": 0.6709399253488126,
+        "return_first5": 0.7943054958974389,
+        "return_late": 0.7988291877398064,
+        "allocated_params": 468.0,
+        "trained_params": 216.0,
+        "probe_steps": [
+          {
+            "t": 0,
+            "mean": 0.32222222222222224
+          },
+          {
+            "t": 1000,
+            "mean": 1.0
+          },
+          {
+            "t": 3000,
+            "mean": 1.0
+          },
+          {
+            "t": 6000,
+            "mean": 1.0
+          },
+          {
+            "t": 10000,
+            "mean": 1.0
+          }
+        ],
+        "accuracy_seed_sd": 0.0043652796779435135
+      },
+      "sham": {
+        "accuracy": 0.4120799999999999,
+        "logloss": 1.0798204039605002,
+        "return_first5": 0.2999330746276113,
+        "return_late": 0.4359157766430452,
+        "allocated_params": 468.0,
+        "trained_params": 216.0,
+        "probe_steps": [
+          {
+            "t": 0,
+            "mean": 0.33333333333333337
+          },
+          {
+            "t": 1000,
+            "mean": 0.3333333333333333
+          },
+          {
+            "t": 3000,
+            "mean": 0.3333333333333333
+          },
+          {
+            "t": 6000,
+            "mean": 0.33333333333333326
+          },
+          {
+            "t": 10000,
+            "mean": 0.33333333333333326
+          }
+        ],
+        "accuracy_seed_sd": 0.021095591956615013
+      },
+      "hidden": {
+        "accuracy": 0.4998733333333333,
+        "logloss": 1.0147991297942016,
+        "return_first5": 0.26775985807970754,
+        "return_late": 0.5457038354963977,
+        "allocated_params": 468.0,
+        "trained_params": 216.0,
+        "probe_steps": [
+          {
+            "t": 0,
+            "mean": 0.3444444444444443
+          },
+          {
+            "t": 1000,
+            "mean": 0.3333333333333333
+          },
+          {
+            "t": 3000,
+            "mean": 0.3277777777777778
+          },
+          {
+            "t": 6000,
+            "mean": 0.3277777777777778
+          },
+          {
+            "t": 10000,
+            "mean": 0.3333333333333333
+          }
+        ],
+        "accuracy_seed_sd": 0.018579032387195094
+      }
+    },
+    "fresh": {
+      "oracle": {
+        "accuracy": 0.7973199999999999,
+        "logloss": 0.6694218507220622,
+        "return_first5": 0.7912691034639256,
+        "return_late": 0.7989194652259691,
+        "allocated_params": 468.0,
+        "trained_params": 216.0,
+        "probe_steps": [
+          {
+            "t": 0,
+            "mean": 0.3333333333333333
+          },
+          {
+            "t": 1000,
+            "mean": 1.0
+          },
+          {
+            "t": 3000,
+            "mean": 1.0
+          },
+          {
+            "t": 6000,
+            "mean": 1.0
+          },
+          {
+            "t": 10000,
+            "mean": 1.0
+          }
+        ],
+        "accuracy_seed_sd": 0.0044980983636297754
+      },
+      "sham": {
+        "accuracy": 0.42218999999999995,
+        "logloss": 1.075194013231433,
+        "return_first5": 0.2962175990547945,
+        "return_late": 0.44342156676160344,
+        "allocated_params": 468.0,
+        "trained_params": 216.0,
+        "probe_steps": [
+          {
+            "t": 0,
+            "mean": 0.33333333333333337
+          },
+          {
+            "t": 1000,
+            "mean": 0.33333333333333326
+          },
+          {
+            "t": 3000,
+            "mean": 0.3333333333333333
+          },
+          {
+            "t": 6000,
+            "mean": 0.33333333333333326
+          },
+          {
+            "t": 10000,
+            "mean": 0.3333333333333333
+          }
+        ],
+        "accuracy_seed_sd": 0.01811122733432374
+      },
+      "hidden": {
+        "accuracy": 0.5047333333333334,
+        "logloss": 1.008948593933557,
+        "return_first5": 0.25809316046601893,
+        "return_late": 0.5461839217343749,
+        "allocated_params": 468.0,
+        "trained_params": 216.0,
+        "probe_steps": [
+          {
+            "t": 0,
+            "mean": 0.3277777777777778
+          },
+          {
+            "t": 1000,
+            "mean": 0.33888888888888885
+          },
+          {
+            "t": 3000,
+            "mean": 0.33333333333333326
+          },
+          {
+            "t": 6000,
+            "mean": 0.3333333333333333
+          },
+          {
+            "t": 10000,
+            "mean": 0.3388888888888889
+          }
+        ],
+        "accuracy_seed_sd": 0.018132107801723803
+      }
+    }
+  }
+}
