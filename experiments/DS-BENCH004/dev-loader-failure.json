@@ -1,0 +1,5 @@
+{
+  "status": "STOPPED",
+  "reason": "E024 loader lacked __file__; fixed before successful dev run",
+  "test_worlds_run": false
+}
