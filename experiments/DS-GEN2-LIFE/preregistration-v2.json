@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "experiments/DS-GEN2-LIFE/experiment.py": "06533781c435f61e7f823610ae7955b573530b4a69cf92d01093164138e646f6",
+    "experiments/DS-GEN2-LIFE/config.json": "a203cd6d76e94cbdcd040f6e5e8050a26c51860e0e4bf842b254cf6478d7f74c",
+    "experiments/DS-GEN2-LIFE/lock.py": "2f6f9dfbe935b4111b8ecf132aad68bffff006707722de0c1f8bd335ab36a146",
+    "experiments/DS-GEN2-LIFE/run.py": "0515bb698970807a5a3398192b754748db9222b9a589b33897f7c32817b78ea6",
+    "experiments/DS-GEN2-LIFE/summarize.py": "df856494c1cde0348ff1bce70a59b59b9ceab8795666810f6e58768211323363",
+    "experiments/DS-GEN2-LIFE/test_experiment.py": "7b7319d7134050fe9e9eccaad1830de72195bd14add62965b288d90191765aa1",
+    "experiments/DS-GEN2-LIFE/PROTOCOL.md": "4d291aa6e35da51d1c8a3d84beed2278d46bf4c40196abf7c40862960a7ac140",
+    "experiments/DS-LIFE001/experiment.py": "6119bf119ca1bdb6984f7a4c78d0cf05cf8e51c9066e2fdeca23c879678723fc",
+    "digital_seed/local_mixture.py": "db8bbbd093c09019bb71d23f068dd639e811e5956ce4297156fcd00b0afc639e",
+    "digital_seed/lifelong.py": "7af7a8bb71ef8126faa5d78a3eb5ad6a5d9af364545f3cc9aceb77bdba177153"
+  }
+}
