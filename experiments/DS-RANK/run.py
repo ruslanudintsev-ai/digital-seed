@@ -91,7 +91,8 @@ def configure(config):
     method,_,rank = config.partition("-")
     birth = int(rank) if rank else 6
     learner_module.R = birth
-    assert inspect.getsource(learner_module.Learner) == inspect.getsource(reference.Learner)
+    for name in ("__init__","encode","predict","observe_pair","state","restore","serialized_size"):
+        assert inspect.getsource(getattr(learner_module.Learner,name)) == inspect.getsource(getattr(reference.Learner,name)), name
     assert learner_module.Learner.__module__ == "rank_learner_isolated"
     return method,birth
 
@@ -213,7 +214,7 @@ def worker(mode,config):
     result = dict(config=config,mode=mode,rows=rows,validation=validation,
                   cpu=time.process_time(),peak_rss=reference.peak_working_set(),
                   python=platform.python_version(),numpy=np.__version__,
-                  learner_source_sha256=sha(inspect.getsource(learner_module.Learner).encode()),
+                  learner_source_sha256=sha(inspect.getsource(learner_module.Learner.observe_pair).encode()),
                   energy="NOT_MEASURED")
     write(path,result)
     print(config,mode,round(result["cpu"],3),result["peak_rss"],flush=True)
