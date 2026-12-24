@@ -1,0 +1,41 @@
+{
+  "cpu_seconds": {
+    "planner": 1.53125,
+    "q": 0.203125,
+    "fresh": 1.484375,
+    "unrelated": 1.375,
+    "random": 0.0
+  },
+  "cpu_seconds_by_width": {
+    "12": {
+      "planner": 0.625,
+      "q": 0.0625,
+      "fresh": 0.59375,
+      "unrelated": 0.5625,
+      "random": 0.0
+    },
+    "24": {
+      "planner": 0.46875,
+      "q": 0.078125,
+      "fresh": 0.5,
+      "unrelated": 0.4375,
+      "random": 0.0
+    },
+    "48": {
+      "planner": 0.4375,
+      "q": 0.0625,
+      "fresh": 0.390625,
+      "unrelated": 0.375,
+      "random": 0.0
+    }
+  },
+  "max_state_bytes": {
+    "planner": 6049,
+    "q": 22601,
+    "fresh": 6049,
+    "unrelated": 6173,
+    "random": 0
+  },
+  "peak_rss_bytes": 26726400,
+  "energy": "NOT_MEASURED"
+}

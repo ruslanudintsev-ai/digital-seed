@@ -29,3 +29,6 @@ experiments/DS-E009-E-PROTOCOL.md text eol=lf
 experiments/DS-LIFE003/*.py text eol=lf
 experiments/DS-LIFE003/*.md text eol=lf
 experiments/DS-LIFE003/preregistration.json text eol=lf
+experiments/DS-LIFE005/*.py text eol=lf
+experiments/DS-LIFE005/*.md text eol=lf
+experiments/DS-LIFE005/lock.json text eol=lf
