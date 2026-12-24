@@ -2,3 +2,13 @@ __pycache__/
 *.py[cod]
 .lab-runs/
 .official-runs/
+
+# Local instance data and atomic writes
+checkpoint.json
+checkpoint.previous.json
+experience.jsonl
+.digital-seed-anchors/
+.writer-lock
+.pending-*
+*.ckpt
+*.safetensors
