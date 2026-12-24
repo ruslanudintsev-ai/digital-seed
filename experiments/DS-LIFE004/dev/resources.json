@@ -1,0 +1,11 @@
+{
+  "cpu_seconds": {
+    "fresh": 0.03125,
+    "planner": 0.265625,
+    "q": 0.0625,
+    "shuffle": 6.609375,
+    "unrelated": 0.265625
+  },
+  "energy": "NOT_MEASURED",
+  "peak_rss_bytes": 51142656
+}

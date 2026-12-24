@@ -1,0 +1,9 @@
+# POPPER · LIFE004 independent review
+
+PASS for the bounded comparison design. STOP the claim of a planner advantage. The empirical planner and fitted Q implement the same finite-horizon Bellman optimum on the observed deterministic transitions. Equal results are expected; this experiment cannot establish an architectural advantage.
+
+I inspected the executable, protocol and complete raw records. Independent recomputation over 16 test worlds gave 100% goal success for both methods at 512 transitions, 96.875% reserved sequence accuracy for both, and paired success difference 0 with bootstrap interval [0,0]. Shuffle 28.6458%, fresh 33.3333%, unrelated 33.3333%. At 16/64/256 transitions both methods achieved 59.8958/95.3125/100% success and 45.3125/52.3438/90.625% reserved sequence accuracy. Test peak RSS 141901824 bytes. Test CPU seconds were 1.21875 for planner and 0.296875 for Q.
+
+The same transition stream and target symbols reach both methods. Q relabels all observed terminal outcomes and uses backward backups. The evaluator alone accesses the graph. Reserved complete sequences are excluded from exploration, although their edges can be observed elsewhere. This is recombination of observed edges. Goal changes repeat frozen policies, so A/B/A measures selection and retention under frozen state, without adaptation. The source checks serialized state before and after evaluation, excluding instrumentation.
+
+Limitations include deterministic layered dynamics, first-action tie breaking, and a single reserved sequence per start. The shuffled control destroys state and action relationships together. CPU timing includes evaluation and is subject to clock resolution. No measured energy or evidence of novelty. The unrelated control can conflict with the test map. No core integration is justified.
