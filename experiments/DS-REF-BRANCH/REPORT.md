@@ -24,3 +24,20 @@ Ten additional single-pattern 40s runs, 0.5/0.25 ms (independent random events f
 ## Next
 
 Audit exact spike pairing conventions, spike-trigger integration and plasticity order, then compare independent implementation with a reference trace or author code if obtainable. Do not tune constants to force matching results. Do not integrate into Digital Seed before reproducing the positive control. Failure of our independent implementation does not establish a defect in the publication.
+## Follow-up audit: 24 December
+
+The same published Table 2 reconstruction on five fresh seeds and its two explicitly reported alternatives were tested (30 training runs, 450 frozen 2s pair probes). The rate-independent control uses the paper's lower STDP constants, and passive attenuation 0.2 is also from the paper. None of the three variants separates all three patterns on any of five seeds, despite single-pattern separation in 4/5, 2/5 and 5/5 respectively. Final 10s single-pattern firing rates are 3.98, 2.76 and 4.10 Hz. No synapse froze in these 30 training runs.
+
+Isolated soma diagnostic: at sustained unreset drive 28.4 mV, the published stochastic soma + reset implementation produces 51.28 Hz over five 100s trials. In 15 5s frozen replay trials of earlier Fig9BSP weights, dendritic active fraction averages only 1.21%; mean unreset somatic drive conditional on active dendrites is 28.41 mV. Thus the soma can produce the expected firing rate at sufficient sustained input; our trained branches rarely supply it. Thirty privileged fixed-state tests confirm capability: initial random weights 0.68 Hz; all active contacts on the largest branch at w_max, branch strength set to (30-7)/9, 41.08 Hz; all contacts on that branch at w_max, including background, 51.10 Hz. These are manually assigned diagnostic weights, not learning.
+
+20 matched ablation runs (5 seeds, 40s one pattern), unchanged published constants, final ten seconds:
+| Plasticity | Mean soma Hz | Max branch duty | Mean frozen synapses |
+|---|---:|---:|---:|
+| Full | 3.98 | 2.858% | 0 |
+| LTD removed | 244.0 | 62.692% | 706.6 |
+| Post-spike LTP removed | 3.90 | 2.852% | 0 |
+| Continuous LTP removed | 0.36 | 0% | 0 |
+
+The current reconstruction is trapped in a low-rate balance between continuous potentiation and post-before-pre depression. Removing LTD demonstrates its causal influence in our code, but causes pathological rates and does not reproduce the intended mechanism. It does not prove that LTD is implemented incorrectly or that the published model is incorrect. Need exact upstream pairing/weight-update semantics or reference trajectory, not another arbitrary coefficient sweep. No original source located. No core model changes.
+
+Files: published-variants.py/json, soma-audit.py/json, oracle-bound.py/json, plasticity-ablation.py/json. Eighty training/ablation/fixed-state runs in follow-up, plus 80 isolated soma clamps and 15 frozen replays (not independent training trials). Four analytic checks passed; no learned-parameter tuning.

@@ -1,0 +1,275 @@
+{
+  "scope": "Privileged fixed weights diagnostic, not learner and not mathematical upper bound on full cell. Max all active contacts on largest active branch; other weights zero. Second variant also max background contacts on same branch. Published branch saturation target at p=7.",
+  "rows": [
+    {
+      "seed": 650001,
+      "mode": "initial",
+      "active_contacts": 53,
+      "mean_drive_mV": 6.981292500000001,
+      "rate": 0.3,
+      "duty": 0.0,
+      "branch": 4
+    },
+    {
+      "seed": 650001,
+      "mode": "oracle_max",
+      "active_contacts": 53,
+      "mean_drive_mV": 6.981292500000001,
+      "rate": 35.8,
+      "duty": 0.48405,
+      "branch": 4
+    },
+    {
+      "seed": 650001,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 53,
+      "mean_drive_mV": 6.981292500000001,
+      "rate": 50.7,
+      "duty": 0.83435,
+      "branch": 4
+    },
+    {
+      "seed": 650002,
+      "mode": "initial",
+      "active_contacts": 55,
+      "mean_drive_mV": 7.2447375,
+      "rate": 1.1,
+      "duty": 0.0,
+      "branch": 0
+    },
+    {
+      "seed": 650002,
+      "mode": "oracle_max",
+      "active_contacts": 55,
+      "mean_drive_mV": 7.2447375,
+      "rate": 39.5,
+      "duty": 0.5685,
+      "branch": 0
+    },
+    {
+      "seed": 650002,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 55,
+      "mean_drive_mV": 7.2447375,
+      "rate": 50.0,
+      "duty": 0.8354,
+      "branch": 0
+    },
+    {
+      "seed": 650003,
+      "mode": "initial",
+      "active_contacts": 58,
+      "mean_drive_mV": 7.639905000000001,
+      "rate": 0.9,
+      "duty": 0.0,
+      "branch": 4
+    },
+    {
+      "seed": 650003,
+      "mode": "oracle_max",
+      "active_contacts": 58,
+      "mean_drive_mV": 7.639905000000001,
+      "rate": 48.5,
+      "duty": 0.7565,
+      "branch": 4
+    },
+    {
+      "seed": 650003,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 58,
+      "mean_drive_mV": 7.639905000000001,
+      "rate": 53.6,
+      "duty": 0.9468,
+      "branch": 4
+    },
+    {
+      "seed": 650004,
+      "mode": "initial",
+      "active_contacts": 54,
+      "mean_drive_mV": 7.113015000000001,
+      "rate": 0.7,
+      "duty": 0.0,
+      "branch": 4
+    },
+    {
+      "seed": 650004,
+      "mode": "oracle_max",
+      "active_contacts": 54,
+      "mean_drive_mV": 7.113015000000001,
+      "rate": 38.8,
+      "duty": 0.5197,
+      "branch": 4
+    },
+    {
+      "seed": 650004,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 54,
+      "mean_drive_mV": 7.113015000000001,
+      "rate": 49.6,
+      "duty": 0.813,
+      "branch": 4
+    },
+    {
+      "seed": 650005,
+      "mode": "initial",
+      "active_contacts": 55,
+      "mean_drive_mV": 7.2447375,
+      "rate": 0.5,
+      "duty": 0.0,
+      "branch": 0
+    },
+    {
+      "seed": 650005,
+      "mode": "oracle_max",
+      "active_contacts": 55,
+      "mean_drive_mV": 7.2447375,
+      "rate": 42.7,
+      "duty": 0.6344,
+      "branch": 0
+    },
+    {
+      "seed": 650005,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 55,
+      "mean_drive_mV": 7.2447375,
+      "rate": 52.1,
+      "duty": 0.87115,
+      "branch": 0
+    },
+    {
+      "seed": 650006,
+      "mode": "initial",
+      "active_contacts": 54,
+      "mean_drive_mV": 7.113015000000001,
+      "rate": 0.6,
+      "duty": 0.0,
+      "branch": 4
+    },
+    {
+      "seed": 650006,
+      "mode": "oracle_max",
+      "active_contacts": 54,
+      "mean_drive_mV": 7.113015000000001,
+      "rate": 40.9,
+      "duty": 0.57305,
+      "branch": 4
+    },
+    {
+      "seed": 650006,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 54,
+      "mean_drive_mV": 7.113015000000001,
+      "rate": 50.8,
+      "duty": 0.8615,
+      "branch": 4
+    },
+    {
+      "seed": 650007,
+      "mode": "initial",
+      "active_contacts": 62,
+      "mean_drive_mV": 8.166794999999999,
+      "rate": 0.8,
+      "duty": 0.0,
+      "branch": 2
+    },
+    {
+      "seed": 650007,
+      "mode": "oracle_max",
+      "active_contacts": 62,
+      "mean_drive_mV": 8.166794999999999,
+      "rate": 53.0,
+      "duty": 0.9095,
+      "branch": 2
+    },
+    {
+      "seed": 650007,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 62,
+      "mean_drive_mV": 8.166794999999999,
+      "rate": 57.5,
+      "duty": 0.97665,
+      "branch": 2
+    },
+    {
+      "seed": 650008,
+      "mode": "initial",
+      "active_contacts": 50,
+      "mean_drive_mV": 6.586125,
+      "rate": 0.5,
+      "duty": 0.0,
+      "branch": 3
+    },
+    {
+      "seed": 650008,
+      "mode": "oracle_max",
+      "active_contacts": 50,
+      "mean_drive_mV": 6.586125,
+      "rate": 23.1,
+      "duty": 0.26815,
+      "branch": 3
+    },
+    {
+      "seed": 650008,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 50,
+      "mean_drive_mV": 6.586125,
+      "rate": 39.9,
+      "duty": 0.5326,
+      "branch": 3
+    },
+    {
+      "seed": 650009,
+      "mode": "initial",
+      "active_contacts": 56,
+      "mean_drive_mV": 7.37646,
+      "rate": 0.7,
+      "duty": 0.0,
+      "branch": 1
+    },
+    {
+      "seed": 650009,
+      "mode": "oracle_max",
+      "active_contacts": 56,
+      "mean_drive_mV": 7.37646,
+      "rate": 42.9,
+      "duty": 0.6451,
+      "branch": 1
+    },
+    {
+      "seed": 650009,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 56,
+      "mean_drive_mV": 7.37646,
+      "rate": 52.5,
+      "duty": 0.90445,
+      "branch": 1
+    },
+    {
+      "seed": 650010,
+      "mode": "initial",
+      "active_contacts": 57,
+      "mean_drive_mV": 7.508182499999999,
+      "rate": 0.7,
+      "duty": 0.0,
+      "branch": 2
+    },
+    {
+      "seed": 650010,
+      "mode": "oracle_max",
+      "active_contacts": 57,
+      "mean_drive_mV": 7.508182499999999,
+      "rate": 45.6,
+      "duty": 0.71295,
+      "branch": 2
+    },
+    {
+      "seed": 650010,
+      "mode": "oracle_all_contacts",
+      "active_contacts": 57,
+      "mean_drive_mV": 7.508182499999999,
+      "rate": 54.3,
+      "duty": 0.9335,
+      "branch": 2
+    }
+  ]
+}
