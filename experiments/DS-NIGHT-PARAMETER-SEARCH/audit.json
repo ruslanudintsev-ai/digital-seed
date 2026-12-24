@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "lives": 232,
+    "worlds": 8,
+    "stream_match": true
+  },
+  "validation": {
+    "lives": 96,
+    "worlds": 16,
+    "stream_match": true
+  }
+}
