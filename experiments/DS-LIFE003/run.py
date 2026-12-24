@@ -39,8 +39,10 @@ def rss_peak():
         c.cb = ctypes.sizeof(c)
         kernel = ctypes.windll.kernel32
         kernel.GetCurrentProcess.restype = wintypes.HANDLE
-        if not ctypes.windll.psapi.GetProcessMemoryInfo(kernel.GetCurrentProcess(),
-                                                         ctypes.byref(c), c.cb):
+        get_memory = ctypes.windll.psapi.GetProcessMemoryInfo
+        get_memory.argtypes = (wintypes.HANDLE, ctypes.POINTER(Counters), wintypes.DWORD)
+        get_memory.restype = wintypes.BOOL
+        if not get_memory(kernel.GetCurrentProcess(), ctypes.byref(c), c.cb):
             raise RuntimeError("GetProcessMemoryInfo failed")
         return c.PeakWorkingSetSize
     import resource
@@ -298,6 +300,9 @@ def main():
     prior = {}
     if args.split == "test":
         prior = json.loads((HERE / "dev" / "complete.json").read_text(encoding="utf-8"))["cpu_by_method"]
+    else:
+        # Conservative charge for the failed Windows RSS call in dev-attempt1.
+        prior = {"oracle": 1.0}
     seeds = range(730000, 730004) if args.split == "dev" else range(731000, 731016)
     totals = {m: prior.get(m, 0.0) for m in ("q", "model", "nearest", "random", "oracle")}
     budgets = {m: Budget(totals[m]) for m in totals}

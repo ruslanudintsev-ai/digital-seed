@@ -1,4 +1,3 @@
-import importlib
 from pathlib import Path
 import pickle
 import sys
@@ -8,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1] / "experiments" / "DS-LIFE003"
 sys.path.insert(0, str(ROOT))
 from learners import Q, Model
 from world import World, Stream
-from run import Session, restart_check, validate_world
+from run import Session, restart_check, validate_world, rss_peak
 
 
 class InteractiveTests(unittest.TestCase):
@@ -44,6 +43,7 @@ class InteractiveTests(unittest.TestCase):
         s.step(False)
         self.assertEqual(before, pickle.dumps(s.policy.table))
         restart_check()
+        self.assertGreater(rss_peak(), 0)
 
 
 if __name__ == "__main__":

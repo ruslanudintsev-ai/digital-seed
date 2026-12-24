@@ -18,10 +18,10 @@
   "quality": 0.8,
   "rss_bytes": 536870912,
   "sha256": {
-    "PROTOCOL.md": "eeb269d34672f99caf9d12877c4974de9af55f22f8d6dac234c62b4d532ea46a",
+    "PROTOCOL.md": "0569c92fdec39f3d9ee0273bd27d4dbe697bbbd4538352771528ad8a278c9c94",
     "audit.py": "e2bb6486ba4cbf1d243202c5c73ca5b9b277f17b6e334f44ad0e4d4eda09959f",
     "learners.py": "6ba51951fea05476f777c551b9cc1c53df45bfc93ca6e0957b5d3231bc94d810",
-    "run.py": "2908163bed4f7ef76533c79cd7c42ad62df356f49e608d0ccdb08850db64e878",
+    "run.py": "2027a9fd423683c2aceb7d6eb9a673f6fae0462d05bd7d79c21c562b70858426",
     "summarize.py": "4bb2f2a79ce0ec8bb4aff96cd4e23a70a465f54b573c3077787cce1472e37eab",
     "world.py": "5fc45e5cebe4ecaee70d41cbecac3c75a4fd340a1db7d1b074712fa9441937ce"
   },
