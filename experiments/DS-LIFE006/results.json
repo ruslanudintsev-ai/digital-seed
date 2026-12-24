@@ -1,0 +1,79 @@
+{
+  "experiment": "DS-LIFE006",
+  "preregistration_commit": "f326ed7062874baa098e5ec276ec871eb35dfcb8",
+  "manifest_sha256": "f21231b865e2c6ed0fdb1d4f0173b536ab11d52f641c686a810930f8415f9cac",
+  "python": "3.12.10",
+  "worlds": [
+    {
+      "seed": 910001,
+      "probe_sha256": "5e66bf5592adfde528045d9d05a9f94a453e6b9a2d0208fc9c83ff0aa771966f",
+      "scored_positions": 128,
+      "loss_bits": {
+        "full": 0.723490488146079,
+        "no_history": 0.7678470246227446,
+        "six": 0.7234909534103863,
+        "six_uniform": 0.7234910261925992
+      },
+      "gain_six_bits": 0.044356071212358295,
+      "six_minus_full_bits": 4.652643073033147e-07,
+      "uniform_minus_six_bits": 7.278221292317255e-08
+    },
+    {
+      "seed": 910002,
+      "probe_sha256": "1d242333eb7d7cf025ae80b3b4681bddf7b99fe3f4fdbb1e3e48c01a09d4505d",
+      "scored_positions": 128,
+      "loss_bits": {
+        "full": 0.9342044279644204,
+        "no_history": 0.9395331777909716,
+        "six": 0.9342054439453562,
+        "six_uniform": 0.9342055931836469
+      },
+      "gain_six_bits": 0.005327733845615357,
+      "six_minus_full_bits": 1.0159809358256666e-06,
+      "uniform_minus_six_bits": 1.4923829072532868e-07
+    },
+    {
+      "seed": 910003,
+      "probe_sha256": "3db6091fd66fe2aa91bd867d64c1a562165ccd8d518418f43bc2336d120cfc1e",
+      "scored_positions": 128,
+      "loss_bits": {
+        "full": 0.9078981695258563,
+        "no_history": 0.9402373599422993,
+        "six": 0.9079101183085928,
+        "six_uniform": 0.9079077891327342
+      },
+      "gain_six_bits": 0.03232724163370648,
+      "six_minus_full_bits": 1.1948782736470598e-05,
+      "uniform_minus_six_bits": -2.329175858628574e-06
+    },
+    {
+      "seed": 910004,
+      "probe_sha256": "93bbb568fdb8ec71857aaf7d8c68c83791de63cf2e66718d0e861098a49f735e",
+      "scored_positions": 128,
+      "loss_bits": {
+        "full": 0.8923344057890538,
+        "no_history": 0.9145555343278565,
+        "six": 0.8923500957740021,
+        "six_uniform": 0.8923577278845657
+      },
+      "gain_six_bits": 0.022205438553854373,
+      "six_minus_full_bits": 1.5689984948386027e-05,
+      "uniform_minus_six_bits": 7.632110563537964e-06
+    }
+  ],
+  "mean_loss_bits": {
+    "full": 0.8644818728563524,
+    "no_history": 0.890543274170968,
+    "six": 0.8644891528595844,
+    "six_uniform": 0.8644905340983865
+  },
+  "mean_gain_six_bits": 0.026054121311383627,
+  "positive_worlds": 4,
+  "gate": "FAIL",
+  "cost": {
+    "cpu_seconds": 0.0625,
+    "wall_seconds": 0.1869887999491766,
+    "peak_rss_bytes": 20226048,
+    "energy": "NOT_MEASURED"
+  }
+}
