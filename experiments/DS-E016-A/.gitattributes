@@ -1,0 +1,3 @@
+# Preserve the exact result bytes recorded in the end records.
+results.json -text whitespace=cr-at-eol
+audit-results.json -text whitespace=cr-at-eol
