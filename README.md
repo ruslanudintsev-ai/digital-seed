@@ -4,7 +4,7 @@
 
 **Mission: investigate intelligence that learns from its own experience rather than being pretrained.** We study acquisition, continual memory, self-organization and transfer through local learning and development. Biological mechanisms and evolution are candidate tools, not ends in themselves. This is a research project, not an established intelligent system.
 
-- [Current research roadmap (Russian)](docs/RESEARCH-ROADMAP-2026-12-24.ru.md) — objectives, evidence and frontier-first methodology.
+- [Canonical project course (Russian)](docs/RESEARCH-ROADMAP-2026-12-24.ru.md) — mission, lifelong local instance, energy efficiency, milestones and course checks.
 
 - [Biology-first methodology](docs/BIOLOGY-FIRST.md) — human biological reference and first validation milestone DS-B001.
 - [Research decisions and 11-stage programme (Russian)](docs/RESEARCH-DECISIONS-2026-12-22.ru.md) — consolidated scientific discussion, findings, limits and hypotheses.
@@ -13,7 +13,7 @@
 - [Research foundations](docs/BRAIN-FOUNDATIONS.md), [historical architecture proposal](docs/ARCHITECTURE.md), [earlier experiments](docs/BRAIN-EXPERIMENTS.md), [reproducibility](docs/REPRODUCIBILITY.md).
 - [Interactive laboratory](docs/LABORATORY.md), start with `python -m digital_seed.laboratory`; separate from scientific runs.
 
-The biology-first experiments are retained as a research foundation. Current priority: literature-led, controlled tests of learning and development; evolutionary selection is not yet running. No paid computation without approval; CPU-first on Ryzen 7 5800H, RTX 3060 6 GB and 32 GB RAM.
+The biology-first experiments are retained as a research foundation. Current priority: a persistent local instance foundation and controlled checks of learnable environments; evolutionary selection is not yet running. No paid computation without approval; CPU-first on Ryzen 7 5800H, RTX 3060 6 GB and 32 GB RAM.
 
 ## Research status — 23 December 2026
 

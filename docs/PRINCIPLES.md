@@ -1,6 +1,6 @@
 # Digital Seed — fundamental architectural principles / Основные принципы
 
-Approved research direction, 2026-12-22.
+Foundational principles from 2026-12-22. The [canonical project course](RESEARCH-ROADMAP-2026-12-24.ru.md) defines the current mission, lifelong instance, milestones and evaluation. Local plasticity is a candidate means, not a substitute for demonstrated learning, memory and efficiency.
 
 1. **Initially untrained.** No pretrained models/weights, learned tokenizers, programmed semantic facts, dictionaries of answers or external intelligence inside the learner.
 2. **Local plasticity.** Acquired state changes through local neural activity, synaptic interaction and bounded modulatory signals; no global backpropagation of task error in the target architecture. Declare generic priors and approximations.
