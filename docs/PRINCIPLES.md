@@ -24,7 +24,7 @@ Approved research direction, 2026-12-22.
 
 
 ## Development and evolution
-See [Learning, development and evolution](DEVELOPMENT-AND-EVOLUTION.md). Evolution is deferred pending characterization of individual cell mechanisms.
+See [Learning, development and evolution](DEVELOPMENT-AND-EVOLUTION.md). Evolutionary experiments are being planned, not yet launched. See [current roadmap](RESEARCH-ROADMAP-2026-12-24.ru.md).
 
 ## Biological reference methodology (2026-12-22)
-[Biology-first research programme](BIOLOGY-FIRST.md) supersedes task-accuracy-driven mechanism selection. Earlier experimental results remain valid within their stated scope.
+[Biology-first research programme](BIOLOGY-FIRST.md) documents the biological reference phase. The [24 December roadmap](RESEARCH-ROADMAP-2026-12-24.ru.md) restores functional learning as the main goal while preserving biological evidence. Earlier results remain valid within their stated scope.
