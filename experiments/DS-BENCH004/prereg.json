@@ -1,0 +1,9 @@
+{
+  "commit": "261df4614bf5502190372ecddba89e1e7cc26804",
+  "sha256": {
+    "experiment.py": "3f9efdf6d2d21ae729f05226b7a2ec911c5d740520eb1cc31b6101db7d21d14f",
+    "config.json": "0934bbe1f80cb8c697ecf6113a23e4933324d0f0e37beb2976090b0f5b9695f9",
+    "PROTOCOL.md": "b81e442432d6a99dc871753f25779774f57b9236251150503fa82621996bc91f",
+    "test_experiment.py": "f2d837f87c1a70c0cb3bd41f8533b0db4501837008066190ee523099ce5219ec"
+  }
+}
