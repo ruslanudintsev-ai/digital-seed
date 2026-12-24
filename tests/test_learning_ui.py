@@ -1,5 +1,6 @@
 """Synthetic interaction and restart checks for the local UI."""
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -90,12 +91,19 @@ class LearningUITests(unittest.TestCase):
             proc = subprocess.Popen([sys.executable, "-m", "digital_seed.learning_ui",
                                      "--state", str(self.path), "--port", "0"],
                                     cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                    text=True, encoding="utf-8")
-            line = proc.stdout.readline()
-            if not line:
-                _, error = proc.communicate(timeout=5)
-                self.fail(error)
-            return proc, line.strip().split()[-1].rstrip("/")
+                                    text=True, encoding="utf-8",
+                                    env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+            try:
+                line = proc.stdout.readline()
+                if not line:
+                    _, error = proc.communicate(timeout=5)
+                    self.fail(error)
+                return proc, line.strip().split()[-1].rstrip("/")
+            except BaseException:
+                if proc.poll() is None:
+                    proc.terminate()
+                proc.communicate(timeout=5)
+                raise
 
         def stop(proc):
             proc.terminate()
