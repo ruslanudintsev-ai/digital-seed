@@ -1,0 +1,89 @@
+{
+  "protocol": "All nine superficial-layer block-like sweeps from three records under unchanged predeclared criterion; 1s current steps ~200-360pA, observation ~1.027s. Match current increment/duration/window but not holding current, cell geometry or baseline. 108 trajectories, two timesteps. No fit. Aggregate only; source extraction script stored alongside code. Right censoring prohibits recovery time comparisons for seven measured sweeps.",
+  "summary": [
+    {
+      "mode": "Na25",
+      "populations": 0,
+      "count": 9,
+      "peaks_model_median": 2.0,
+      "peaks_human_median": 3.0,
+      "peak_mae": 2.2222222222222223,
+      "late_mv_mae": 11.450841546064046,
+      "late_no_peak_model": 9,
+      "model_return_detected": 0,
+      "human_return_detected": 2,
+      "count_pair_agreement": 9,
+      "return_pair_agreement": 9
+    },
+    {
+      "mode": "Na25",
+      "populations": 1,
+      "count": 9,
+      "peaks_model_median": 2.0,
+      "peaks_human_median": 3.0,
+      "peak_mae": 2.2222222222222223,
+      "late_mv_mae": 5.368891297981501,
+      "late_no_peak_model": 9,
+      "model_return_detected": 0,
+      "human_return_detected": 2,
+      "count_pair_agreement": 9,
+      "return_pair_agreement": 9
+    },
+    {
+      "mode": "Na25",
+      "populations": 2,
+      "count": 9,
+      "peaks_model_median": 2.0,
+      "peaks_human_median": 3.0,
+      "peak_mae": 2.2222222222222223,
+      "late_mv_mae": 5.029726634664922,
+      "late_no_peak_model": 9,
+      "model_return_detected": 0,
+      "human_return_detected": 2,
+      "count_pair_agreement": 9,
+      "return_pair_agreement": 9
+    },
+    {
+      "mode": "Na50K50",
+      "populations": 0,
+      "count": 9,
+      "peaks_model_median": 1.0,
+      "peaks_human_median": 3.0,
+      "peak_mae": 3.3333333333333335,
+      "late_mv_mae": 11.592228032761662,
+      "late_no_peak_model": 9,
+      "model_return_detected": 0,
+      "human_return_detected": 2,
+      "count_pair_agreement": 9,
+      "return_pair_agreement": 9
+    },
+    {
+      "mode": "Na50K50",
+      "populations": 1,
+      "count": 9,
+      "peaks_model_median": 1.0,
+      "peaks_human_median": 3.0,
+      "peak_mae": 3.3333333333333335,
+      "late_mv_mae": 5.317089365816882,
+      "late_no_peak_model": 9,
+      "model_return_detected": 0,
+      "human_return_detected": 2,
+      "count_pair_agreement": 9,
+      "return_pair_agreement": 9
+    },
+    {
+      "mode": "Na50K50",
+      "populations": 2,
+      "count": 9,
+      "peaks_model_median": 1.0,
+      "peaks_human_median": 3.0,
+      "peak_mae": 3.3333333333333335,
+      "late_mv_mae": 4.990138074934547,
+      "late_no_peak_model": 9,
+      "model_return_detected": 0,
+      "human_return_detected": 2,
+      "count_pair_agreement": 9,
+      "return_pair_agreement": 9
+    }
+  ]
+}

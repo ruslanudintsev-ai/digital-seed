@@ -1,0 +1,272 @@
+{
+  "1.0": {
+    "baseline": {
+      "counts": [
+        0,
+        0,
+        197,
+        169,
+        102
+      ],
+      "n": 12,
+      "full": 0,
+      "final": {
+        "correct": 102,
+        "ambiguous": 126,
+        "silent": 6,
+        "incorrect": 6,
+        "early": 0
+      },
+      "single": 0
+    },
+    "ltd": {
+      "counts": [
+        0,
+        0,
+        191,
+        166,
+        95
+      ],
+      "n": 12,
+      "full": 0,
+      "final": {
+        "correct": 95,
+        "ambiguous": 127,
+        "silent": 7,
+        "incorrect": 11,
+        "early": 0
+      },
+      "single": 0
+    },
+    "competition": {
+      "counts": [
+        0,
+        0,
+        194,
+        179,
+        163
+      ],
+      "n": 12,
+      "full": 0,
+      "final": {
+        "correct": 163,
+        "ambiguous": 0,
+        "silent": 54,
+        "incorrect": 23,
+        "early": 0
+      },
+      "single": 0
+    },
+    "ltd_competition": {
+      "counts": [
+        0,
+        0,
+        190,
+        183,
+        176
+      ],
+      "n": 12,
+      "full": 2,
+      "final": {
+        "correct": 176,
+        "ambiguous": 0,
+        "silent": 51,
+        "incorrect": 13,
+        "early": 0
+      },
+      "single": 0
+    },
+    "inhibition": {
+      "counts": [
+        0,
+        0,
+        188,
+        177,
+        110
+      ],
+      "n": 12,
+      "full": 0,
+      "final": {
+        "correct": 110,
+        "ambiguous": 116,
+        "silent": 8,
+        "incorrect": 6,
+        "early": 0
+      },
+      "single": 0
+    },
+    "all": {
+      "counts": [
+        0,
+        0,
+        183,
+        175,
+        164
+      ],
+      "n": 12,
+      "full": 1,
+      "final": {
+        "correct": 164,
+        "ambiguous": 0,
+        "silent": 64,
+        "incorrect": 12,
+        "early": 0
+      },
+      "single": 0
+    },
+    "shuffled": {
+      "counts": [
+        0,
+        0,
+        0,
+        2,
+        10
+      ],
+      "n": 12,
+      "full": 0,
+      "final": {
+        "correct": 10,
+        "ambiguous": 0,
+        "silent": 224,
+        "incorrect": 6,
+        "early": 0
+      },
+      "single": 0
+    }
+  },
+  "0.5": {
+    "baseline": {
+      "counts": [
+        0,
+        0,
+        41,
+        53,
+        30
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 30,
+        "ambiguous": 30,
+        "silent": 0,
+        "incorrect": 0,
+        "early": 0
+      },
+      "single": 0
+    },
+    "ltd": {
+      "counts": [
+        0,
+        0,
+        40,
+        51,
+        43
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 43,
+        "ambiguous": 10,
+        "silent": 0,
+        "incorrect": 7,
+        "early": 0
+      },
+      "single": 0
+    },
+    "competition": {
+      "counts": [
+        0,
+        0,
+        44,
+        49,
+        35
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 35,
+        "ambiguous": 0,
+        "silent": 24,
+        "incorrect": 1,
+        "early": 0
+      },
+      "single": 0
+    },
+    "ltd_competition": {
+      "counts": [
+        0,
+        0,
+        41,
+        50,
+        36
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 36,
+        "ambiguous": 0,
+        "silent": 24,
+        "incorrect": 0,
+        "early": 0
+      },
+      "single": 0
+    },
+    "inhibition": {
+      "counts": [
+        0,
+        0,
+        41,
+        53,
+        33
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 33,
+        "ambiguous": 27,
+        "silent": 0,
+        "incorrect": 0,
+        "early": 0
+      },
+      "single": 0
+    },
+    "all": {
+      "counts": [
+        0,
+        0,
+        39,
+        52,
+        36
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 36,
+        "ambiguous": 0,
+        "silent": 24,
+        "incorrect": 0,
+        "early": 0
+      },
+      "single": 0
+    },
+    "shuffled": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 3,
+      "full": 0,
+      "final": {
+        "correct": 0,
+        "ambiguous": 0,
+        "silent": 60,
+        "incorrect": 0,
+        "early": 0
+      },
+      "single": 0
+    }
+  }
+}

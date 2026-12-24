@@ -1,0 +1,182 @@
+{
+  "source": "10.6084/m9.figshare.24793218.v1",
+  "recording_counts": {
+    "activation": 9,
+    "inactivation": 5,
+    "recovery": 5,
+    "toxin": 5,
+    "long": 5
+  },
+  "overlap": {
+    "activation": {
+      "activation": 9,
+      "inactivation": 5,
+      "recovery": 1,
+      "toxin": 4,
+      "long": 1
+    },
+    "inactivation": {
+      "activation": 5,
+      "inactivation": 5,
+      "recovery": 1,
+      "toxin": 1,
+      "long": 1
+    },
+    "recovery": {
+      "activation": 1,
+      "inactivation": 1,
+      "recovery": 5,
+      "toxin": 1,
+      "long": 5
+    },
+    "toxin": {
+      "activation": 4,
+      "inactivation": 1,
+      "recovery": 1,
+      "toxin": 5,
+      "long": 1
+    },
+    "long": {
+      "activation": 1,
+      "inactivation": 1,
+      "recovery": 5,
+      "toxin": 1,
+      "long": 5
+    }
+  },
+  "per_recording": [
+    {
+      "n_pulses": 4,
+      "end_mean": 0.5138933664764919,
+      "tau_slow_ms": 13325.23752538041,
+      "tau_fast_ms": 190.16639376872402,
+      "residual": 5.551115123125783e-16,
+      "slow_tau_at_bound": false,
+      "recovery": [
+        {
+          "delay_ms": 100.0,
+          "normalized": 0.606377711312153
+        },
+        {
+          "delay_ms": 300.0,
+          "normalized": 0.733966166466467
+        },
+        {
+          "delay_ms": 1000.0,
+          "normalized": 0.887262365207451
+        },
+        {
+          "delay_ms": 3000.0,
+          "normalized": 1.05196413583614
+        }
+      ]
+    },
+    {
+      "n_pulses": 4,
+      "end_mean": 0.46115705345612273,
+      "tau_slow_ms": 1582.2340554268544,
+      "tau_fast_ms": 152.34863491120504,
+      "residual": 0.40512774774364035,
+      "slow_tau_at_bound": false,
+      "recovery": [
+        {
+          "delay_ms": 100.0,
+          "normalized": 0.576966745220751
+        },
+        {
+          "delay_ms": 300.0,
+          "normalized": 0.712703943966997
+        },
+        {
+          "delay_ms": 1000.0,
+          "normalized": 0.783708191963652
+        },
+        {
+          "delay_ms": 3000.0,
+          "normalized": 0.985113912746582
+        }
+      ]
+    },
+    {
+      "n_pulses": 4,
+      "end_mean": 0.31887589280295164,
+      "tau_slow_ms": 1058.4046701918835,
+      "tau_fast_ms": 75.60728061860273,
+      "residual": 0.2913268267514765,
+      "slow_tau_at_bound": false,
+      "recovery": [
+        {
+          "delay_ms": 100.0,
+          "normalized": 0.490561577363204
+        },
+        {
+          "delay_ms": 300.0,
+          "normalized": 0.590444615370772
+        },
+        {
+          "delay_ms": 1000.0,
+          "normalized": 0.790867655492905
+        },
+        {
+          "delay_ms": 3000.0,
+          "normalized": 0.916053342398254
+        }
+      ]
+    },
+    {
+      "n_pulses": 4,
+      "end_mean": 0.5337834508308725,
+      "tau_slow_ms": 804.5694764064261,
+      "tau_fast_ms": 119.87804212098348,
+      "residual": 0.5240074478557545,
+      "slow_tau_at_bound": false,
+      "recovery": [
+        {
+          "delay_ms": 100.0,
+          "normalized": 0.667390391504139
+        },
+        {
+          "delay_ms": 300.0,
+          "normalized": 0.858118153159433
+        },
+        {
+          "delay_ms": 1000.0,
+          "normalized": 1.06792088610713
+        },
+        {
+          "delay_ms": 3000.0,
+          "normalized": 1.14052726079898
+        }
+      ]
+    },
+    {
+      "n_pulses": 4,
+      "end_mean": 0.38424808537561866,
+      "tau_slow_ms": 1335.4579839620033,
+      "tau_fast_ms": 54.205912937114896,
+      "residual": 0.3328549629157285,
+      "slow_tau_at_bound": false,
+      "recovery": [
+        {
+          "delay_ms": 100.0,
+          "normalized": 0.657544468310296
+        },
+        {
+          "delay_ms": 300.0,
+          "normalized": 0.757802234036745
+        },
+        {
+          "delay_ms": 1000.0,
+          "normalized": 0.813333380798031
+        },
+        {
+          "delay_ms": 3000.0,
+          "normalized": 0.837905923017468
+        }
+      ],
+      "inactivation_0_over_minus80": 0.20053050095610947,
+      "toxin_block": 0.580759118076341
+    }
+  ],
+  "protocol": "Per-recording average time series, bounded nonnegative exponential amplitudes and tau; no identifiers. Same experiment ID is not proof of identical cells across protocols. Per-recording fits exploratory."
+}

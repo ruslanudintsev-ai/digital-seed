@@ -1,0 +1,202 @@
+{
+  "doi": "10.6084/m9.figshare.24793218.v1",
+  "source_figure": "Mittermaier et al. 2024 Fig 1/2/4, processed values; uncorrected source voltage coordinates and published chord normalization. Distance >=50um filter per Methods; no donor metadata exported.",
+  "activation": {
+    "recordings": 9,
+    "curve": [
+      {
+        "voltage_mv": -90.0,
+        "n": 9,
+        "mean": 0.0191569429917165,
+        "sem": 0.022620830205523666
+      },
+      {
+        "voltage_mv": -70.0,
+        "n": 9,
+        "mean": 0.011664141852594043,
+        "sem": 0.008834927536437548
+      },
+      {
+        "voltage_mv": -50.0,
+        "n": 9,
+        "mean": 0.08876454245811638,
+        "sem": 0.01553609687160204
+      },
+      {
+        "voltage_mv": -30.0,
+        "n": 9,
+        "mean": 0.2783633167090805,
+        "sem": 0.03160299259677189
+      },
+      {
+        "voltage_mv": -10.0,
+        "n": 9,
+        "mean": 0.46782209812898023,
+        "sem": 0.034914552292848205
+      },
+      {
+        "voltage_mv": 10.0,
+        "n": 9,
+        "mean": 0.6636212464735981,
+        "sem": 0.030375187577551702
+      },
+      {
+        "voltage_mv": 30.0,
+        "n": 9,
+        "mean": 0.8374887597405402,
+        "sem": 0.028680822799237785
+      },
+      {
+        "voltage_mv": 50.0,
+        "n": 9,
+        "mean": 0.9393208403759848,
+        "sem": 0.01494129228282611
+      },
+      {
+        "voltage_mv": 70.0,
+        "n": 9,
+        "mean": 0.9957238888665192,
+        "sem": 0.0042761111334807715
+      }
+    ]
+  },
+  "inactivation": {
+    "recordings": 5,
+    "curve": [
+      {
+        "voltage_mv": -110.0,
+        "n": 5,
+        "mean": 0.9788057624357234,
+        "sem": 0.01162680583322186
+      },
+      {
+        "voltage_mv": -100.0,
+        "n": 5,
+        "mean": 0.9752660494133752,
+        "sem": 0.012904597811881328
+      },
+      {
+        "voltage_mv": -90.0,
+        "n": 5,
+        "mean": 0.9609620555595352,
+        "sem": 0.011902282163215316
+      },
+      {
+        "voltage_mv": -80.0,
+        "n": 5,
+        "mean": 0.9571310894793555,
+        "sem": 0.01654797705735152
+      },
+      {
+        "voltage_mv": -70.0,
+        "n": 5,
+        "mean": 0.9384768767069437,
+        "sem": 0.02226267928282647
+      },
+      {
+        "voltage_mv": -60.0,
+        "n": 5,
+        "mean": 0.8005970004793974,
+        "sem": 0.03131856717768909
+      },
+      {
+        "voltage_mv": -50.0,
+        "n": 5,
+        "mean": 0.6623136076756178,
+        "sem": 0.0245190140916832
+      },
+      {
+        "voltage_mv": -40.0,
+        "n": 5,
+        "mean": 0.516309713482918,
+        "sem": 0.03220225994068364
+      },
+      {
+        "voltage_mv": -30.0,
+        "n": 5,
+        "mean": 0.36413569716571137,
+        "sem": 0.030947210954157145
+      },
+      {
+        "voltage_mv": -20.0,
+        "n": 5,
+        "mean": 0.2818828316354524,
+        "sem": 0.028327584815399796
+      },
+      {
+        "voltage_mv": -10.0,
+        "n": 5,
+        "mean": 0.20440309954637942,
+        "sem": 0.02484581796449441
+      },
+      {
+        "voltage_mv": 0.0,
+        "n": 5,
+        "mean": 0.16096486862162682,
+        "sem": 0.026639978293271055
+      }
+    ]
+  },
+  "recovery": [
+    {
+      "delay_ms": 100.0,
+      "n": 5,
+      "mean": 0.5997681787421086,
+      "sem": 0.03193785870346875
+    },
+    {
+      "delay_ms": 300.0,
+      "n": 5,
+      "mean": 0.7306070226000828,
+      "sem": 0.042997658316460144
+    },
+    {
+      "delay_ms": 1000.0,
+      "n": 5,
+      "mean": 0.8686184959138339,
+      "sem": 0.053094459906584866
+    },
+    {
+      "delay_ms": 3000.0,
+      "n": 5,
+      "mean": 0.9863129149594848,
+      "sem": 0.052466478662747146
+    }
+  ],
+  "toxin_block": {
+    "n": 5,
+    "mean": 0.5462597768243089,
+    "sem": 0.05968543626901876
+  },
+  "ap_shape": {
+    "hd_ratio_depol_to_control": {
+      "n": 13,
+      "mean": 1.1340870018543108,
+      "sem": 0.02236018686741397
+    },
+    "hd_ratio_200ms_to_control": {
+      "n": 13,
+      "mean": 1.0636853400039845,
+      "sem": 0.011429246605484984
+    },
+    "overshoot_ratio_depol_to_control": {
+      "n": 13,
+      "mean": 0.8533699738273907,
+      "sem": 0.039339402331302974
+    },
+    "overshoot_ratio_200ms_to_control": {
+      "n": 13,
+      "mean": 0.999889155604164,
+      "sem": 0.013055405087647843
+    }
+  },
+  "file_md5": {
+    "t_axon_AP_hyperpol_diff_length_psd.csv": "09dff0fd074e6292441a8651acfe6f74",
+    "t_axon_AP_psd.csv": "49c90b86259296556779e518f590f229",
+    "t_axon_passive_sig_psd.csv": "16d7a63bdfef99a35b5272a2381dbcb7",
+    "t_Kv_activation_voltage_psd.csv": "e6b8cee0cf7467dc198ea14504b18b1c",
+    "t_Kv_inactivation_voltage_psd.csv": "429d47c2df71edd5f3da2ff12bb40efe",
+    "t_Kv_recovery_psd.csv": "01bccaad8e6166416256309a5477b247",
+    "t_Kv_toxin_psd.csv": "7b3d5b744189a4b5c9a1be043fea6637"
+  }
+}

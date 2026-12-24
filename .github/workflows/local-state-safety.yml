@@ -1,0 +1,16 @@
+name: Local state safety
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  synthetic-checks:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python scripts/check_private_artifacts.py --tracked
+      - run: python -m unittest discover -s tests -p test_lifelong.py -v

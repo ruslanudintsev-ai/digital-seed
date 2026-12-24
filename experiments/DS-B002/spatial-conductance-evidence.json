@@ -1,0 +1,49 @@
+{
+  "scope": "Different experimental/model definitions; ratios are numerical comparisons, not conversion factors or proof that a patch detects all channels.",
+  "measured_patch": {
+    "Na": {
+      "mean": 5.9,
+      "sem": 0.8,
+      "n": 17
+    },
+    "K": {
+      "mean": 31.2,
+      "sem": 4.2,
+      "n": 13
+    }
+  },
+  "source_wilbers": "10.1126/sciadv.ade3300 Fig5H Table S3",
+  "wilbers_single_compartment_fitted_coefficients": {
+    "Na": 114.47654963753565,
+    "K": 29.045736151752504,
+    "Na_sha256": "b488e45ad87b03cc876f287e7a598d218899f63a85d9de6d8a108b01b05b9991",
+    "K_sha256": "6682854d3c2e72a5a29c5115a193d5db00adf1eda177bae24204c04e3d3531d0"
+  },
+  "eyal_fitted_coefficients_pS_um2": {
+    "soma_Na": 3300,
+    "axon_Na": 49000,
+    "axon_Kv3_1": 19000,
+    "axon_persistent_K": 190,
+    "soma_persistent_K": 2
+  },
+  "source_eyal": "10.3389/fncel.2018.00181 Discussion; rodent-derived kinetics optimized against somatic firing",
+  "fitted_Na_to_patch_numeric_ratio": 19.402805023311128,
+  "fitted_K_to_patch_numeric_ratio": 0.9309530817869393,
+  "eyal_soma_Na_to_patch_numeric_ratio": 559.3220338983051,
+  "soma_totals": [
+    {
+      "area_um2": 950.3607502096003,
+      "volume_um3": 2675.989171486725,
+      "patch_Na_nS": 5.607128426236642,
+      "patch_K_nS": 29.651255406539526,
+      "eyal_fitted_soma_Na_nS": 3136.1904756916806
+    },
+    {
+      "area_um2": 1170.7598769731935,
+      "volume_um3": 3619.613604063661,
+      "patch_Na_nS": 6.907483274141843,
+      "patch_K_nS": 36.52770816156364,
+      "eyal_fitted_soma_Na_nS": 3863.5075940115385
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source": "10.6084/m9.figshare.24793218.v1, Fig2b; uncorrected source coordinates; no adjustment to cell model",
+  "results": {
+    "activation": {
+      "n_recordings": 9,
+      "n_points": 81,
+      "half_voltage_source_mv": -6.629034845234627,
+      "slope_mv": 24.239523746645588,
+      "low_voltage_asymptote": -0.0402564753718817,
+      "high_voltage_asymptote": 1.0346257907885834,
+      "rmse": 0.06890671459781617
+    },
+    "inactivation": {
+      "n_recordings": 5,
+      "n_points": 60,
+      "half_voltage_source_mv": -43.341968522805466,
+      "slope_mv": 12.623360627124116,
+      "low_voltage_asymptote": 0.9915643905913596,
+      "high_voltage_asymptote": 0.14783412253070335,
+      "rmse": 0.05034645212522911
+    }
+  }
+}

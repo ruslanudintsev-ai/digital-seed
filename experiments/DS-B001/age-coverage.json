@@ -1,0 +1,169 @@
+{
+  "scope": "metadata only, frozen split unchanged",
+  "subjects": 98,
+  "known": 98,
+  "rows": [
+    {
+      "partition": "development",
+      "age_group": "infant",
+      "donors": 4,
+      "catalog_files": 44
+    },
+    {
+      "partition": "development",
+      "age_group": "early_childhood",
+      "donors": 4,
+      "catalog_files": 20
+    },
+    {
+      "partition": "development",
+      "age_group": "late_childhood",
+      "donors": 6,
+      "catalog_files": 40
+    },
+    {
+      "partition": "development",
+      "age_group": "adolescence",
+      "donors": 8,
+      "catalog_files": 44
+    },
+    {
+      "partition": "development",
+      "age_group": "young_adulthood",
+      "donors": 14,
+      "catalog_files": 56
+    },
+    {
+      "partition": "development",
+      "age_group": "middle_adulthood",
+      "donors": 13,
+      "catalog_files": 36
+    },
+    {
+      "partition": "development",
+      "age_group": "late_adulthood",
+      "donors": 21,
+      "catalog_files": 79
+    },
+    {
+      "partition": "development",
+      "age_group": "unknown",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "development",
+      "age_group": "conflict",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "holdout",
+      "age_group": "infant",
+      "donors": 2,
+      "catalog_files": 28
+    },
+    {
+      "partition": "holdout",
+      "age_group": "early_childhood",
+      "donors": 1,
+      "catalog_files": 8
+    },
+    {
+      "partition": "holdout",
+      "age_group": "late_childhood",
+      "donors": 1,
+      "catalog_files": 5
+    },
+    {
+      "partition": "holdout",
+      "age_group": "adolescence",
+      "donors": 3,
+      "catalog_files": 10
+    },
+    {
+      "partition": "holdout",
+      "age_group": "young_adulthood",
+      "donors": 7,
+      "catalog_files": 25
+    },
+    {
+      "partition": "holdout",
+      "age_group": "middle_adulthood",
+      "donors": 5,
+      "catalog_files": 20
+    },
+    {
+      "partition": "holdout",
+      "age_group": "late_adulthood",
+      "donors": 5,
+      "catalog_files": 16
+    },
+    {
+      "partition": "holdout",
+      "age_group": "unknown",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "holdout",
+      "age_group": "conflict",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "infant",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "early_childhood",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "late_childhood",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "adolescence",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "young_adulthood",
+      "donors": 1,
+      "catalog_files": 8
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "middle_adulthood",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "late_adulthood",
+      "donors": 3,
+      "catalog_files": 18
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "unknown",
+      "donors": 0,
+      "catalog_files": 0
+    },
+    {
+      "partition": "pilot_excluded",
+      "age_group": "conflict",
+      "donors": 0,
+      "catalog_files": 0
+    }
+  ]
+}

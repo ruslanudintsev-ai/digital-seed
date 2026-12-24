@@ -1,0 +1,1 @@
+Pilot 12345, 128 units, 896 edges: fixed clean/noise/missing/both 48/47/48/46, static 48/48/48/48, rewire 21/25/18/17. Old clean fixed/static 36/36, rewire 14/36. Rewire 457 births/deaths. Negative, no parameter adjustment.

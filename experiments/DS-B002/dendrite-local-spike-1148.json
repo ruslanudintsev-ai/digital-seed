@@ -1,0 +1,305 @@
+{
+  "scope": "Diagnostic 3ms local current pulse, not matched to individual human recording. Tested .25/0.5/1/2nA, apical site closest to 200um, same frozen distributed Na/K, local Na current disabled on selected section segments within 20um; no CaV-BK. TTX-like manipulation not physiological drug simulation. Difference waveform sampled 0.05ms.",
+  "file": "1148.hoc",
+  "distance_um": 199.87524493864925,
+  "site_diameter_um": 1.0199999809265132,
+  "blocked_segments": 3,
+  "rows": [
+    {
+      "amp_nA": 0.25,
+      "local_na_off": false,
+      "dt": 0.025,
+      "rest_mv": -70.05232323916054,
+      "dend_peak_mv": 11.81652564698236,
+      "soma_peak_mv": -67.23765259366031,
+      "ais_peak_mv": -67.20576711957449,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.05631467306354917,
+      "subtracted_peak_mv": 14.797476271020253,
+      "subtracted_halfwidth_ms": 1.2499999999988631,
+      "subtracted_rise_ms": 0.6999999999993634
+    },
+    {
+      "amp_nA": 0.25,
+      "local_na_off": false,
+      "dt": 0.0125,
+      "rest_mv": -70.05232323918018,
+      "dend_peak_mv": 12.00375005868378,
+      "soma_peak_mv": -67.23333112525347,
+      "ais_peak_mv": -67.20127486060807,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.05641842781932168,
+      "subtracted_peak_mv": 14.999233649585946,
+      "subtracted_halfwidth_ms": 1.2000000000043656,
+      "subtracted_rise_ms": 0.7500000000027285
+    },
+    {
+      "amp_nA": 0.25,
+      "local_na_off": true,
+      "dt": 0.025,
+      "rest_mv": -70.05413103736534,
+      "dend_peak_mv": 7.46668928995012,
+      "soma_peak_mv": -67.40820787941338,
+      "ais_peak_mv": -67.37761157461631,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 0.25,
+      "local_na_off": true,
+      "dt": 0.0125,
+      "rest_mv": -70.05413103738074,
+      "dend_peak_mv": 7.637987535947631,
+      "soma_peak_mv": -67.40264579180963,
+      "ais_peak_mv": -67.37188916849536,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 0.5,
+      "local_na_off": false,
+      "dt": 0.025,
+      "rest_mv": -70.05232323916054,
+      "dend_peak_mv": 44.53808729615961,
+      "soma_peak_mv": -66.16297379378318,
+      "ais_peak_mv": -66.12162030055605,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.08360280155779055,
+      "subtracted_peak_mv": 11.697598333347651,
+      "subtracted_halfwidth_ms": 0.7499999999993179,
+      "subtracted_rise_ms": 0.3499999999996817
+    },
+    {
+      "amp_nA": 0.5,
+      "local_na_off": false,
+      "dt": 0.0125,
+      "rest_mv": -70.05232323918018,
+      "dend_peak_mv": 44.7139578014357,
+      "soma_peak_mv": -66.15858026963323,
+      "ais_peak_mv": -66.11673533149646,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.0832028495337052,
+      "subtracted_peak_mv": 11.84639527581663,
+      "subtracted_halfwidth_ms": 0.7500000000027285,
+      "subtracted_rise_ms": 0.3000000000010914
+    },
+    {
+      "amp_nA": 0.5,
+      "local_na_off": true,
+      "dt": 0.025,
+      "rest_mv": -70.05413103736534,
+      "dend_peak_mv": 43.746182709394446,
+      "soma_peak_mv": -66.21327601336681,
+      "ais_peak_mv": -66.17240941593118,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 0.5,
+      "local_na_off": true,
+      "dt": 0.0125,
+      "rest_mv": -70.05413103738074,
+      "dend_peak_mv": 43.9097689782468,
+      "soma_peak_mv": -66.2092287073997,
+      "ais_peak_mv": -66.1679641786054,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 1.0,
+      "local_na_off": false,
+      "dt": 0.025,
+      "rest_mv": -70.05232323916054,
+      "dend_peak_mv": 102.11784094329445,
+      "soma_peak_mv": -64.29022770250477,
+      "ais_peak_mv": -64.21792297071889,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.07492598536486902,
+      "subtracted_peak_mv": 6.41028101611932,
+      "subtracted_halfwidth_ms": 0.3499999999996817,
+      "subtracted_rise_ms": 0.14999999999986358
+    },
+    {
+      "amp_nA": 1.0,
+      "local_na_off": false,
+      "dt": 0.0125,
+      "rest_mv": -70.05232323918018,
+      "dend_peak_mv": 102.26896793322545,
+      "soma_peak_mv": -64.28138679618506,
+      "ais_peak_mv": -64.20793119771616,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.07374903767837311,
+      "subtracted_peak_mv": 6.558975482131601,
+      "subtracted_halfwidth_ms": 0.3500000000012733,
+      "subtracted_rise_ms": 0.1500000000005457
+    },
+    {
+      "amp_nA": 1.0,
+      "local_na_off": true,
+      "dt": 0.025,
+      "rest_mv": -70.05413103736534,
+      "dend_peak_mv": 102.15865327772687,
+      "soma_peak_mv": -64.30882337009594,
+      "ais_peak_mv": -64.23694678821631,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 1.0,
+      "local_na_off": true,
+      "dt": 0.0125,
+      "rest_mv": -70.05413103738074,
+      "dend_peak_mv": 102.31420004013285,
+      "soma_peak_mv": -64.30027862884079,
+      "ais_peak_mv": -64.22727665057587,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 2.0,
+      "local_na_off": false,
+      "dt": 0.025,
+      "rest_mv": -70.05232323916054,
+      "dend_peak_mv": 222.05207145490843,
+      "soma_peak_mv": -59.52052854893056,
+      "ais_peak_mv": -59.18132041438022,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.03495247161758798,
+      "subtracted_peak_mv": 1.16386059317783,
+      "subtracted_halfwidth_ms": 0.049999999999954525,
+      "subtracted_rise_ms": 0.049999999999954525
+    },
+    {
+      "amp_nA": 2.0,
+      "local_na_off": false,
+      "dt": 0.0125,
+      "rest_mv": -70.05232323918018,
+      "dend_peak_mv": 222.2104528733371,
+      "soma_peak_mv": -59.48576885029272,
+      "ais_peak_mv": -59.141253198560726,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.03256862226947512,
+      "subtracted_peak_mv": 1.394516964515148,
+      "subtracted_halfwidth_ms": 0.1000000000003638,
+      "subtracted_rise_ms": 0.1000000000003638
+    },
+    {
+      "amp_nA": 2.0,
+      "local_na_off": true,
+      "dt": 0.025,
+      "rest_mv": -70.05413103736534,
+      "dend_peak_mv": 222.0758138786173,
+      "soma_peak_mv": -59.52067188712036,
+      "ais_peak_mv": -59.18147790264406,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 0.024999999682165708,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 2.0,
+      "local_na_off": true,
+      "dt": 0.0125,
+      "rest_mv": -70.05413103738074,
+      "dend_peak_mv": 222.23411375319472,
+      "soma_peak_mv": -59.4868093707542,
+      "ais_peak_mv": -59.14240244525785,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 7.232756615849212e-10,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    }
+  ]
+}

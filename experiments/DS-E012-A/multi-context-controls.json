@@ -1,0 +1,1361 @@
+{
+  "scope": "Environment solvability only, no Digital Seed learning. Cue identity is observable, hidden context is never exposed except privileged oracles. Known filter knows mapping probabilities and transition rate; learned oracle receives labels but learns mappings online. Per-cue recency stores X*Y probabilities. Random mapping is a cyclic permutation, balanced across outcomes and contexts. Controls not proof of general context recognition.",
+  "rows": [
+    {
+      "seed": 300007,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.3802833333333333,
+          "logloss": 1.0962014589649853,
+          "return_first5": 0.36752136752136755,
+          "return_late": 0.3835031847133758
+        },
+        "known_filter": {
+          "accuracy": 0.7677333333333333,
+          "logloss": 0.6930465885239434,
+          "return_first5": 0.27136752136752135,
+          "return_late": 0.7952866242038217
+        },
+        "known_oracle": {
+          "accuracy": 0.7976,
+          "logloss": 0.6440225193502083,
+          "return_first5": 0.7542735042735043,
+          "return_late": 0.7978343949044586
+        },
+        "learned_oracle": {
+          "accuracy": 0.7960166666666666,
+          "logloss": 0.6539647494245928,
+          "return_first5": 0.7549857549857549,
+          "return_late": 0.7976857749469214
+        },
+        "recency_0.01": {
+          "accuracy": 0.4404,
+          "logloss": 1.0603365656165977,
+          "return_first5": 0.2948717948717949,
+          "return_late": 0.4694267515923567
+        },
+        "recency_0.03": {
+          "accuracy": 0.5153,
+          "logloss": 0.9977148405303811,
+          "return_first5": 0.24786324786324787,
+          "return_late": 0.5694267515923567
+        },
+        "recency_0.1": {
+          "accuracy": 0.6178,
+          "logloss": 0.9282386165290689,
+          "return_first5": 0.19444444444444445,
+          "return_late": 0.7025477707006369
+        },
+        "recency_0.3": {
+          "accuracy": 0.684,
+          "logloss": 1.125610966604057,
+          "return_first5": 0.17094017094017094,
+          "return_late": 0.7512101910828025
+        }
+      },
+      "filter_context_accuracy": 0.9641,
+      "switches": 97
+    },
+    {
+      "seed": 300017,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.3502,
+          "logloss": 1.1012448115690887,
+          "return_first5": 0.3271844660194175,
+          "return_late": 0.3606258640191027
+        },
+        "known_filter": {
+          "accuracy": 0.7659333333333334,
+          "logloss": 0.6954437441446769,
+          "return_first5": 0.29514563106796116,
+          "return_late": 0.7964056805328641
+        },
+        "known_oracle": {
+          "accuracy": 0.7977,
+          "logloss": 0.6438145751960405,
+          "return_first5": 0.7747572815533981,
+          "return_late": 0.7999245946964937
+        },
+        "learned_oracle": {
+          "accuracy": 0.796,
+          "logloss": 0.6528165257258107,
+          "return_first5": 0.773462783171521,
+          "return_late": 0.7997989191906497
+        },
+        "recency_0.01": {
+          "accuracy": 0.4407,
+          "logloss": 1.0610386460968035,
+          "return_first5": 0.283495145631068,
+          "return_late": 0.4812115118763353
+        },
+        "recency_0.03": {
+          "accuracy": 0.5138,
+          "logloss": 1.0022162044056346,
+          "return_first5": 0.2796116504854369,
+          "return_late": 0.5763478698001759
+        },
+        "recency_0.1": {
+          "accuracy": 0.6212,
+          "logloss": 0.9264435463152663,
+          "return_first5": 0.22330097087378642,
+          "return_late": 0.70918687947719
+        },
+        "recency_0.3": {
+          "accuracy": 0.6848,
+          "logloss": 1.1232345299028519,
+          "return_first5": 0.20970873786407768,
+          "return_late": 0.7532989820284026
+        }
+      },
+      "filter_context_accuracy": 0.9626,
+      "switches": 106
+    },
+    {
+      "seed": 300023,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.36433333333333334,
+          "logloss": 1.0990099990237727,
+          "return_first5": 0.3298872180451128,
+          "return_late": 0.3731291181219182
+        },
+        "known_filter": {
+          "accuracy": 0.7674333333333333,
+          "logloss": 0.6948536015094467,
+          "return_first5": 0.30639097744360905,
+          "return_late": 0.798533839507789
+        },
+        "known_oracle": {
+          "accuracy": 0.7991,
+          "logloss": 0.6409033570376887,
+          "return_first5": 0.7857142857142857,
+          "return_late": 0.8007592616834665
+        },
+        "learned_oracle": {
+          "accuracy": 0.7975,
+          "logloss": 0.6501602831622855,
+          "return_first5": 0.7857142857142857,
+          "return_late": 0.8007592616834665
+        },
+        "recency_0.01": {
+          "accuracy": 0.4339,
+          "logloss": 1.0661592999380587,
+          "return_first5": 0.3233082706766917,
+          "return_late": 0.46668412095824063
+        },
+        "recency_0.03": {
+          "accuracy": 0.5013,
+          "logloss": 1.015465064711527,
+          "return_first5": 0.27631578947368424,
+          "return_late": 0.560806388270716
+        },
+        "recency_0.1": {
+          "accuracy": 0.6043,
+          "logloss": 0.9414720511444662,
+          "return_first5": 0.18045112781954886,
+          "return_late": 0.6970807697342584
+        },
+        "recency_0.3": {
+          "accuracy": 0.6818,
+          "logloss": 1.1264174853376168,
+          "return_first5": 0.19172932330827067,
+          "return_late": 0.7555962822358947
+        }
+      },
+      "filter_context_accuracy": 0.9634,
+      "switches": 110
+    },
+    {
+      "seed": 300043,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333337,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.40515,
+          "logloss": 1.0896539273487014,
+          "return_first5": 0.341688654353562,
+          "return_late": 0.42010309278350516
+        },
+        "known_filter": {
+          "accuracy": 0.7799333333333333,
+          "logloss": 0.6710535988297823,
+          "return_first5": 0.3113456464379947,
+          "return_late": 0.7984895708463198
+        },
+        "known_oracle": {
+          "accuracy": 0.8051,
+          "logloss": 0.6284267077876097,
+          "return_first5": 0.8522427440633246,
+          "return_late": 0.801606329417406
+        },
+        "learned_oracle": {
+          "accuracy": 0.80345,
+          "logloss": 0.6382594689968684,
+          "return_first5": 0.8522427440633246,
+          "return_late": 0.801606329417406
+        },
+        "recency_0.01": {
+          "accuracy": 0.4802,
+          "logloss": 1.0310453483927342,
+          "return_first5": 0.2955145118733509,
+          "return_late": 0.5201390553824023
+        },
+        "recency_0.03": {
+          "accuracy": 0.5552,
+          "logloss": 0.9570424756152228,
+          "return_first5": 0.24010554089709762,
+          "return_late": 0.6094461759769839
+        },
+        "recency_0.1": {
+          "accuracy": 0.6485,
+          "logloss": 0.8889645919785065,
+          "return_first5": 0.13984168865435356,
+          "return_late": 0.7257252457444258
+        },
+        "recency_0.3": {
+          "accuracy": 0.7061,
+          "logloss": 1.105744699834907,
+          "return_first5": 0.1662269129287599,
+          "return_late": 0.7613282186526013
+        }
+      },
+      "filter_context_accuracy": 0.9763,
+      "switches": 80
+    },
+    {
+      "seed": 300073,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.3460833333333333,
+          "logloss": 1.1014600424413077,
+          "return_first5": 0.26447105788423153,
+          "return_late": 0.35252616229198835
+        },
+        "known_filter": {
+          "accuracy": 0.7739333333333333,
+          "logloss": 0.6806161226011672,
+          "return_first5": 0.3273453093812375,
+          "return_late": 0.7979927946474524
+        },
+        "known_oracle": {
+          "accuracy": 0.8043,
+          "logloss": 0.6300902610209534,
+          "return_first5": 0.810379241516966,
+          "return_late": 0.8021101389603705
+        },
+        "learned_oracle": {
+          "accuracy": 0.8024333333333333,
+          "logloss": 0.6392599345224402,
+          "return_first5": 0.8063872255489022,
+          "return_late": 0.8020458054554812
+        },
+        "recency_0.01": {
+          "accuracy": 0.4348,
+          "logloss": 1.0673548345761308,
+          "return_first5": 0.26746506986027946,
+          "return_late": 0.4671899125064333
+        },
+        "recency_0.03": {
+          "accuracy": 0.5138,
+          "logloss": 1.0078481449333978,
+          "return_first5": 0.2315369261477046,
+          "return_late": 0.5728255275347401
+        },
+        "recency_0.1": {
+          "accuracy": 0.6221,
+          "logloss": 0.9248409296479778,
+          "return_first5": 0.18962075848303392,
+          "return_late": 0.7088265568708183
+        },
+        "recency_0.3": {
+          "accuracy": 0.6932,
+          "logloss": 1.1184034981575794,
+          "return_first5": 0.2055888223552894,
+          "return_late": 0.7606793618116315
+        }
+      },
+      "filter_context_accuracy": 0.9656,
+      "switches": 104
+    },
+    {
+      "seed": 300089,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.36751666666666666,
+          "logloss": 1.0972015263182568,
+          "return_first5": 0.3568702290076336,
+          "return_late": 0.3663731710475204
+        },
+        "known_filter": {
+          "accuracy": 0.7654333333333333,
+          "logloss": 0.6956864567337944,
+          "return_first5": 0.2824427480916031,
+          "return_late": 0.7990418231257284
+        },
+        "known_oracle": {
+          "accuracy": 0.7984,
+          "logloss": 0.6423589661168646,
+          "return_first5": 0.7805343511450382,
+          "return_late": 0.8021494237990419
+        },
+        "learned_oracle": {
+          "accuracy": 0.7969666666666666,
+          "logloss": 0.6513603902425162,
+          "return_first5": 0.7779898218829516,
+          "return_late": 0.8018257153955717
+        },
+        "recency_0.01": {
+          "accuracy": 0.4493,
+          "logloss": 1.0542511752798782,
+          "return_first5": 0.3015267175572519,
+          "return_late": 0.4809012041952609
+        },
+        "recency_0.03": {
+          "accuracy": 0.5213,
+          "logloss": 0.9950114485659344,
+          "return_first5": 0.26145038167938933,
+          "return_late": 0.5802149423799042
+        },
+        "recency_0.1": {
+          "accuracy": 0.6143,
+          "logloss": 0.9297117758612161,
+          "return_first5": 0.20229007633587787,
+          "return_late": 0.7056843195649359
+        },
+        "recency_0.3": {
+          "accuracy": 0.6796,
+          "logloss": 1.1279269441481024,
+          "return_first5": 0.1965648854961832,
+          "return_late": 0.7546290301696232
+        }
+      },
+      "filter_context_accuracy": 0.9611,
+      "switches": 109
+    },
+    {
+      "seed": 300109,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.38383333333333336,
+          "logloss": 1.09139718659618,
+          "return_first5": 0.3611670020120724,
+          "return_late": 0.39137572734829595
+        },
+        "known_filter": {
+          "accuracy": 0.7628333333333333,
+          "logloss": 0.7034753571234138,
+          "return_first5": 0.32796780684104626,
+          "return_late": 0.7884039900249377
+        },
+        "known_oracle": {
+          "accuracy": 0.7925,
+          "logloss": 0.6546276712127755,
+          "return_first5": 0.7947686116700201,
+          "return_late": 0.7920199501246883
+        },
+        "learned_oracle": {
+          "accuracy": 0.791,
+          "logloss": 0.6637712227456816,
+          "return_first5": 0.7934272300469484,
+          "return_late": 0.7920199501246883
+        },
+        "recency_0.01": {
+          "accuracy": 0.4638,
+          "logloss": 1.046609317221646,
+          "return_first5": 0.30985915492957744,
+          "return_late": 0.4942643391521197
+        },
+        "recency_0.03": {
+          "accuracy": 0.534,
+          "logloss": 0.985462271337731,
+          "return_first5": 0.2917505030181087,
+          "return_late": 0.5885286783042394
+        },
+        "recency_0.1": {
+          "accuracy": 0.6243,
+          "logloss": 0.9242775034789055,
+          "return_first5": 0.23340040241448692,
+          "return_late": 0.7071072319201995
+        },
+        "recency_0.3": {
+          "accuracy": 0.6821,
+          "logloss": 1.1307263041029265,
+          "return_first5": 0.22937625754527163,
+          "return_late": 0.7478802992518703
+        }
+      },
+      "filter_context_accuracy": 0.9669,
+      "switches": 105
+    },
+    {
+      "seed": 300119,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.34365,
+          "logloss": 1.101483722651557,
+          "return_first5": 0.32037815126050423,
+          "return_late": 0.34591474245115456
+        },
+        "known_filter": {
+          "accuracy": 0.7614333333333333,
+          "logloss": 0.705350031617864,
+          "return_first5": 0.3025210084033613,
+          "return_late": 0.7881248414108094
+        },
+        "known_oracle": {
+          "accuracy": 0.7916,
+          "logloss": 0.6564991686002876,
+          "return_first5": 0.7878151260504201,
+          "return_late": 0.7928190814514082
+        },
+        "learned_oracle": {
+          "accuracy": 0.7899333333333333,
+          "logloss": 0.6659297473350493,
+          "return_first5": 0.7878151260504201,
+          "return_late": 0.792755645775184
+        },
+        "recency_0.01": {
+          "accuracy": 0.4491,
+          "logloss": 1.0575004692330054,
+          "return_first5": 0.25210084033613445,
+          "return_late": 0.49086526262369956
+        },
+        "recency_0.03": {
+          "accuracy": 0.522,
+          "logloss": 1.0001163791410173,
+          "return_first5": 0.226890756302521,
+          "return_late": 0.5832276072062929
+        },
+        "recency_0.1": {
+          "accuracy": 0.6199,
+          "logloss": 0.9328609138737795,
+          "return_first5": 0.19117647058823528,
+          "return_late": 0.7045166201471708
+        },
+        "recency_0.3": {
+          "accuracy": 0.6795,
+          "logloss": 1.129211738976917,
+          "return_first5": 0.18907563025210083,
+          "return_late": 0.7463841664552144
+        }
+      },
+      "filter_context_accuracy": 0.966,
+      "switches": 99
+    },
+    {
+      "seed": 300137,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.3781333333333333,
+          "logloss": 1.0919258871028308,
+          "return_first5": 0.319910514541387,
+          "return_late": 0.37670384138785623
+        },
+        "known_filter": {
+          "accuracy": 0.7730333333333334,
+          "logloss": 0.6839547977681405,
+          "return_first5": 0.29977628635346754,
+          "return_late": 0.7998760842627014
+        },
+        "known_oracle": {
+          "accuracy": 0.8012,
+          "logloss": 0.636536529800161,
+          "return_first5": 0.8008948545861297,
+          "return_late": 0.8034696406443619
+        },
+        "learned_oracle": {
+          "accuracy": 0.79975,
+          "logloss": 0.6462001834320663,
+          "return_first5": 0.7979120059656973,
+          "return_late": 0.8034696406443619
+        },
+        "recency_0.01": {
+          "accuracy": 0.4793,
+          "logloss": 1.035143320701084,
+          "return_first5": 0.2953020134228188,
+          "return_late": 0.5081784386617101
+        },
+        "recency_0.03": {
+          "accuracy": 0.5498,
+          "logloss": 0.966715136869673,
+          "return_first5": 0.2550335570469799,
+          "return_late": 0.6019826517967782
+        },
+        "recency_0.1": {
+          "accuracy": 0.6481,
+          "logloss": 0.8932568440937246,
+          "return_first5": 0.20134228187919462,
+          "return_late": 0.730359355638166
+        },
+        "recency_0.3": {
+          "accuracy": 0.6983,
+          "logloss": 1.1084209597938781,
+          "return_first5": 0.19910514541387025,
+          "return_late": 0.7617100371747212
+        }
+      },
+      "filter_context_accuracy": 0.9689,
+      "switches": 92
+    },
+    {
+      "seed": 300149,
+      "identifiable": true,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.3681,
+          "logloss": 1.098031306165802,
+          "return_first5": 0.2961165048543689,
+          "return_late": 0.3794997211138284
+        },
+        "known_filter": {
+          "accuracy": 0.7641333333333333,
+          "logloss": 0.6982389296231175,
+          "return_first5": 0.29320388349514565,
+          "return_late": 0.7918651049041061
+        },
+        "known_oracle": {
+          "accuracy": 0.7981,
+          "logloss": 0.6429827985793685,
+          "return_first5": 0.8155339805825242,
+          "return_late": 0.7962414725189857
+        },
+        "learned_oracle": {
+          "accuracy": 0.7963166666666666,
+          "logloss": 0.6528541636675511,
+          "return_first5": 0.8155339805825242,
+          "return_late": 0.7961771141717081
+        },
+        "recency_0.01": {
+          "accuracy": 0.4186,
+          "logloss": 1.0722609849804539,
+          "return_first5": 0.2563106796116505,
+          "return_late": 0.4523104646672673
+        },
+        "recency_0.03": {
+          "accuracy": 0.4962,
+          "logloss": 1.0139129577387906,
+          "return_first5": 0.22135922330097088,
+          "return_late": 0.5520659029476123
+        },
+        "recency_0.1": {
+          "accuracy": 0.6088,
+          "logloss": 0.938150576368037,
+          "return_first5": 0.1669902912621359,
+          "return_late": 0.6995752349079676
+        },
+        "recency_0.3": {
+          "accuracy": 0.6798,
+          "logloss": 1.124384287732088,
+          "return_first5": 0.19029126213592232,
+          "return_late": 0.7479727120607543
+        }
+      },
+      "filter_context_accuracy": 0.9634,
+      "switches": 106
+    },
+    {
+      "seed": 300007,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.33731666666666665,
+          "logloss": 1.1020613434712943,
+          "return_first5": 0.33760683760683763,
+          "return_late": 0.3384925690021231
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "learned_oracle": {
+          "accuracy": 0.3254,
+          "logloss": 1.1071752186791248,
+          "return_first5": 0.33760683760683763,
+          "return_late": 0.3267940552016985
+        },
+        "recency_0.01": {
+          "accuracy": 0.3325,
+          "logloss": 1.1037367266675007,
+          "return_first5": 0.33547008547008544,
+          "return_late": 0.3319745222929936
+        },
+        "recency_0.03": {
+          "accuracy": 0.3324,
+          "logloss": 1.114873984522725,
+          "return_first5": 0.3055555555555556,
+          "return_late": 0.3310828025477707
+        },
+        "recency_0.1": {
+          "accuracy": 0.3316,
+          "logloss": 1.159570074408672,
+          "return_first5": 0.32051282051282054,
+          "return_late": 0.3323566878980892
+        },
+        "recency_0.3": {
+          "accuracy": 0.3302,
+          "logloss": 1.3775282088043417,
+          "return_first5": 0.2777777777777778,
+          "return_late": 0.3347770700636943
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 97
+    },
+    {
+      "seed": 300017,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.3356333333333333,
+          "logloss": 1.1017537328234661,
+          "return_first5": 0.3718446601941748,
+          "return_late": 0.33448535880356917
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "learned_oracle": {
+          "accuracy": 0.3295,
+          "logloss": 1.1065736328060154,
+          "return_first5": 0.35857605177993523,
+          "return_late": 0.32675631519416865
+        },
+        "recency_0.01": {
+          "accuracy": 0.3313,
+          "logloss": 1.1034140272629958,
+          "return_first5": 0.3533980582524272,
+          "return_late": 0.3306522558753299
+        },
+        "recency_0.03": {
+          "accuracy": 0.3312,
+          "logloss": 1.1144113509636828,
+          "return_first5": 0.3378640776699029,
+          "return_late": 0.3326630639688325
+        },
+        "recency_0.1": {
+          "accuracy": 0.3304,
+          "logloss": 1.1577951977701586,
+          "return_first5": 0.3339805825242718,
+          "return_late": 0.32914414980520296
+        },
+        "recency_0.3": {
+          "accuracy": 0.3371,
+          "logloss": 1.3745499171451951,
+          "return_first5": 0.34951456310679613,
+          "return_late": 0.33668468015583763
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 106
+    },
+    {
+      "seed": 300023,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.3322333333333333,
+          "logloss": 1.1020048477060922,
+          "return_first5": 0.2951127819548872,
+          "return_late": 0.33592965920495704
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "learned_oracle": {
+          "accuracy": 0.33231666666666665,
+          "logloss": 1.1063241507385646,
+          "return_first5": 0.3142230576441103,
+          "return_late": 0.33599511279835925
+        },
+        "recency_0.01": {
+          "accuracy": 0.3291,
+          "logloss": 1.103371650863511,
+          "return_first5": 0.32894736842105265,
+          "return_late": 0.33276606885718024
+        },
+        "recency_0.03": {
+          "accuracy": 0.3327,
+          "logloss": 1.1137549978864765,
+          "return_first5": 0.3308270676691729,
+          "return_late": 0.3355151197800759
+        },
+        "recency_0.1": {
+          "accuracy": 0.3409,
+          "logloss": 1.1563726438996793,
+          "return_first5": 0.3308270676691729,
+          "return_late": 0.34048959287864905
+        },
+        "recency_0.3": {
+          "accuracy": 0.3333,
+          "logloss": 1.3729893738564147,
+          "return_first5": 0.33458646616541354,
+          "return_late": 0.33171881136274384
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 110
+    },
+    {
+      "seed": 300043,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333337,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.3318,
+          "logloss": 1.101983035855427,
+          "return_first5": 0.3496042216358839,
+          "return_late": 0.33273395668504757
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333337,
+          "return_late": 0.33333333333333326
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333337,
+          "return_late": 0.33333333333333326
+        },
+        "learned_oracle": {
+          "accuracy": 0.3309,
+          "logloss": 1.1066739404521015,
+          "return_first5": 0.3302550571679859,
+          "return_late": 0.3340925437544953
+        },
+        "recency_0.01": {
+          "accuracy": 0.3307,
+          "logloss": 1.1040614561220985,
+          "return_first5": 0.31926121372031663,
+          "return_late": 0.332294413809638
+        },
+        "recency_0.03": {
+          "accuracy": 0.332,
+          "logloss": 1.11519214285633,
+          "return_first5": 0.32981530343007914,
+          "return_late": 0.3344521697434668
+        },
+        "recency_0.1": {
+          "accuracy": 0.3302,
+          "logloss": 1.1600433586378418,
+          "return_first5": 0.32717678100263853,
+          "return_late": 0.3333732917765524
+        },
+        "recency_0.3": {
+          "accuracy": 0.3267,
+          "logloss": 1.3797214763630974,
+          "return_first5": 0.316622691292876,
+          "return_late": 0.32929753056820904
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 80
+    },
+    {
+      "seed": 300073,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.32348333333333334,
+          "logloss": 1.1021582361970022,
+          "return_first5": 0.2847638057218896,
+          "return_late": 0.3228255275347401
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "learned_oracle": {
+          "accuracy": 0.3370166666666667,
+          "logloss": 1.1055217465321614,
+          "return_first5": 0.34231536926147704,
+          "return_late": 0.33723623262995367
+        },
+        "recency_0.01": {
+          "accuracy": 0.3245,
+          "logloss": 1.1048048022402577,
+          "return_first5": 0.2894211576846307,
+          "return_late": 0.3248841996911992
+        },
+        "recency_0.03": {
+          "accuracy": 0.3293,
+          "logloss": 1.1159983505110194,
+          "return_first5": 0.3193612774451098,
+          "return_late": 0.32732887287699436
+        },
+        "recency_0.1": {
+          "accuracy": 0.3298,
+          "logloss": 1.1599031093726,
+          "return_first5": 0.3093812375249501,
+          "return_late": 0.32707153885743695
+        },
+        "recency_0.3": {
+          "accuracy": 0.3291,
+          "logloss": 1.377653619736187,
+          "return_first5": 0.3393213572854291,
+          "return_late": 0.3246268656716418
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 104
+    },
+    {
+      "seed": 300089,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.3290333333333333,
+          "logloss": 1.101916131323111,
+          "return_first5": 0.29961832061068705,
+          "return_late": 0.3302473132202512
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "learned_oracle": {
+          "accuracy": 0.3308,
+          "logloss": 1.1067008849782909,
+          "return_first5": 0.3365139949109414,
+          "return_late": 0.33093789114765415
+        },
+        "recency_0.01": {
+          "accuracy": 0.3341,
+          "logloss": 1.103363766895566,
+          "return_first5": 0.33969465648854963,
+          "return_late": 0.33147740515343777
+        },
+        "recency_0.03": {
+          "accuracy": 0.3357,
+          "logloss": 1.114282050328363,
+          "return_first5": 0.32251908396946566,
+          "return_late": 0.33626828952479604
+        },
+        "recency_0.1": {
+          "accuracy": 0.3311,
+          "logloss": 1.1584124175780794,
+          "return_first5": 0.29389312977099236,
+          "return_late": 0.33225430532176614
+        },
+        "recency_0.3": {
+          "accuracy": 0.3369,
+          "logloss": 1.3766593905005249,
+          "return_first5": 0.30343511450381677,
+          "return_late": 0.3367862229703483
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 109
+    },
+    {
+      "seed": 300109,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.329,
+          "logloss": 1.101899980201093,
+          "return_first5": 0.358148893360161,
+          "return_late": 0.3293640897755611
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.3333333333333333
+        },
+        "learned_oracle": {
+          "accuracy": 0.3391166666666667,
+          "logloss": 1.1061772254840434,
+          "return_first5": 0.3474178403755868,
+          "return_late": 0.3408146300914381
+        },
+        "recency_0.01": {
+          "accuracy": 0.3319,
+          "logloss": 1.1026733559068842,
+          "return_first5": 0.34808853118712274,
+          "return_late": 0.3327930174563591
+        },
+        "recency_0.03": {
+          "accuracy": 0.3347,
+          "logloss": 1.1127699662233768,
+          "return_first5": 0.3299798792756539,
+          "return_late": 0.33553615960099753
+        },
+        "recency_0.1": {
+          "accuracy": 0.337,
+          "logloss": 1.1555580207467755,
+          "return_first5": 0.323943661971831,
+          "return_late": 0.33952618453865335
+        },
+        "recency_0.3": {
+          "accuracy": 0.3342,
+          "logloss": 1.3724676882363802,
+          "return_first5": 0.358148893360161,
+          "return_late": 0.3351620947630923
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 105
+    },
+    {
+      "seed": 300119,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "shared_counts": {
+          "accuracy": 0.3334833333333333,
+          "logloss": 1.101739390333678,
+          "return_first5": 0.3487394957983193,
+          "return_late": 0.33496151568975724
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.3333333333333333
+        },
+        "learned_oracle": {
+          "accuracy": 0.33346666666666663,
+          "logloss": 1.1062335156410692,
+          "return_first5": 0.36064425770308123,
+          "return_late": 0.33278355747272265
+        },
+        "recency_0.01": {
+          "accuracy": 0.3409,
+          "logloss": 1.103418044097277,
+          "return_first5": 0.3319327731092437,
+          "return_late": 0.3428063943161634
+        },
+        "recency_0.03": {
+          "accuracy": 0.3389,
+          "logloss": 1.1136523601803001,
+          "return_first5": 0.3088235294117647,
+          "return_late": 0.3428063943161634
+        },
+        "recency_0.1": {
+          "accuracy": 0.3375,
+          "logloss": 1.1568953182179325,
+          "return_first5": 0.31512605042016806,
+          "return_late": 0.3391271250951535
+        },
+        "recency_0.3": {
+          "accuracy": 0.3386,
+          "logloss": 1.3738162306241712,
+          "return_first5": 0.3235294117647059,
+          "return_late": 0.3346866277594519
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 99
+    },
+    {
+      "seed": 300137,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.33335,
+          "logloss": 1.1019673213685615,
+          "return_first5": 0.3243847874720358,
+          "return_late": 0.3330028913672037
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.33333333333333326
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.3333333333333333,
+          "return_late": 0.33333333333333326
+        },
+        "learned_oracle": {
+          "accuracy": 0.3388666666666667,
+          "logloss": 1.1062660066609507,
+          "return_first5": 0.3243847874720358,
+          "return_late": 0.34149111937216026
+        },
+        "recency_0.01": {
+          "accuracy": 0.3377,
+          "logloss": 1.1035968346077654,
+          "return_first5": 0.3400447427293065,
+          "return_late": 0.3372986369268897
+        },
+        "recency_0.03": {
+          "accuracy": 0.3328,
+          "logloss": 1.1144233032150983,
+          "return_first5": 0.3243847874720358,
+          "return_late": 0.3339529120198265
+        },
+        "recency_0.1": {
+          "accuracy": 0.3314,
+          "logloss": 1.1593192931662488,
+          "return_first5": 0.34675615212527966,
+          "return_late": 0.33073110285006196
+        },
+        "recency_0.3": {
+          "accuracy": 0.3323,
+          "logloss": 1.3776828022041,
+          "return_first5": 0.31543624161073824,
+          "return_late": 0.3338289962825279
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 92
+    },
+    {
+      "seed": 300149,
+      "identifiable": false,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "shared_counts": {
+          "accuracy": 0.3339833333333333,
+          "logloss": 1.101800185491694,
+          "return_first5": 0.3462783171521035,
+          "return_late": 0.33552151714077316
+        },
+        "known_filter": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "known_oracle": {
+          "accuracy": 0.33333333333333337,
+          "logloss": 1.0986122886681096,
+          "return_first5": 0.33333333333333326,
+          "return_late": 0.33333333333333326
+        },
+        "learned_oracle": {
+          "accuracy": 0.3382666666666667,
+          "logloss": 1.1059086912094473,
+          "return_first5": 0.35113268608414233,
+          "return_late": 0.3367014201741966
+        },
+        "recency_0.01": {
+          "accuracy": 0.3349,
+          "logloss": 1.1020550183124866,
+          "return_first5": 0.3048543689320388,
+          "return_late": 0.33942592354228346
+        },
+        "recency_0.03": {
+          "accuracy": 0.339,
+          "logloss": 1.1122450351906057,
+          "return_first5": 0.32427184466019415,
+          "return_late": 0.33929720684772813
+        },
+        "recency_0.1": {
+          "accuracy": 0.3421,
+          "logloss": 1.1559323898144325,
+          "return_first5": 0.3359223300970874,
+          "return_late": 0.33865362337495175
+        },
+        "recency_0.3": {
+          "accuracy": 0.3357,
+          "logloss": 1.3751452638222317,
+          "return_first5": 0.34563106796116505,
+          "return_late": 0.3324752220362981
+        }
+      },
+      "filter_context_accuracy": 0.33333333333333337,
+      "switches": 106
+    }
+  ],
+  "summary": {
+    "True": {
+      "chance": {
+        "accuracy": 0.33333333333333337,
+        "logloss": 1.0986122886681096,
+        "return_first5": 0.3333333333333333,
+        "return_late": 0.3333333333333332
+      },
+      "shared_counts": {
+        "accuracy": 0.3687283333333333,
+        "logloss": 1.0967609868182482,
+        "return_first5": 0.32851951654996575,
+        "return_late": 0.3749754625278546
+      },
+      "known_filter": {
+        "accuracy": 0.7681833333333332,
+        "logloss": 0.6921719228475347,
+        "return_first5": 0.3017506818882948,
+        "return_late": 0.7954020353466531
+      },
+      "known_oracle": {
+        "accuracy": 0.7985599999999999,
+        "logloss": 0.6420262554701958,
+        "return_first5": 0.795691398115561,
+        "return_late": 0.7988934288200682
+      },
+      "learned_oracle": {
+        "accuracy": 0.7969366666666666,
+        "logloss": 0.6514576669254862,
+        "return_first5": 0.794547095801233,
+        "return_late": 0.7988144156805439
+      },
+      "recency_0.01": {
+        "accuracy": 0.44901,
+        "logloss": 1.0551699962036394,
+        "return_first5": 0.28797541987706177,
+        "return_late": 0.48311710616158254
+      },
+      "recency_0.03": {
+        "accuracy": 0.52227,
+        "logloss": 0.994150492384931,
+        "return_first5": 0.253191757621514,
+        "return_late": 0.57948724958098
+      },
+      "recency_0.1": {
+        "accuracy": 0.62293,
+        "logloss": 0.9228217349290947,
+        "return_first5": 0.19228585127550976,
+        "return_late": 0.7090609984705768
+      },
+      "recency_0.3": {
+        "accuracy": 0.68692,
+        "logloss": 1.1220081414590926,
+        "return_first5": 0.1948607148239917,
+        "return_late": 0.7540689280923516
+      },
+      "context_decode": 0.9658299999999999
+    },
+    "False": {
+      "chance": {
+        "accuracy": 0.33333333333333337,
+        "logloss": 1.0986122886681096,
+        "return_first5": 0.3333333333333333,
+        "return_late": 0.3333333333333332
+      },
+      "shared_counts": {
+        "accuracy": 0.3319316666666666,
+        "logloss": 1.101928420477142,
+        "return_first5": 0.33161021215069797,
+        "return_late": 0.33275643984239833
+      },
+      "known_filter": {
+        "accuracy": 0.33333333333333337,
+        "logloss": 1.0986122886681096,
+        "return_first5": 0.3333333333333333,
+        "return_late": 0.3333333333333332
+      },
+      "known_oracle": {
+        "accuracy": 0.33333333333333337,
+        "logloss": 1.0986122886681096,
+        "return_first5": 0.3333333333333333,
+        "return_late": 0.3333333333333332
+      },
+      "learned_oracle": {
+        "accuracy": 0.333565,
+        "logloss": 1.106355501318177,
+        "return_first5": 0.34030699400061337,
+        "return_late": 0.3343602877836847
+      },
+      "recency_0.01": {
+        "accuracy": 0.33275999999999994,
+        "logloss": 1.1034495682976342,
+        "return_first5": 0.3291112955994774,
+        "return_late": 0.3336372837921474
+      },
+      "recency_0.03": {
+        "accuracy": 0.33387,
+        "logloss": 1.1141603541877978,
+        "return_first5": 0.32334024065589345,
+        "return_late": 0.33489029912266516
+      },
+      "recency_0.1": {
+        "accuracy": 0.33419999999999994,
+        "logloss": 1.1579801823612421,
+        "return_first5": 0.32375198136192124,
+        "return_late": 0.33427276023965175
+      },
+      "recency_0.3": {
+        "accuracy": 0.33341000000000004,
+        "logloss": 1.3758213971292643,
+        "return_first5": 0.32640035848288795,
+        "return_late": 0.3330044121633845
+      },
+      "context_decode": 0.33333333333333337
+    }
+  }
+}

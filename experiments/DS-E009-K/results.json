@@ -1,0 +1,8441 @@
+{
+  "commit": "99226a0ed32cbbe426164bc86ecfa0bf04990dab",
+  "protocol_sha256": "3fe53b4204633b9df9108d8cb85ad99d4c84c3a88c922f7127e7ace853221f12",
+  "wall_s": 32.820326399989426,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "numba": "0.68.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rows": [
+    {
+      "name": "20270731-familiar-1.0",
+      "seed": 20270731,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            18,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            15,
+            19,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            7,
+            5,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            8,
+            5,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            10,
+            5,
+            4
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-naive-1.0",
+      "seed": 20270731,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            18,
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-novel-1.0",
+      "seed": 20270731,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            11,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            5,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            11,
+            5,
+            9
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-repeat-1.0",
+      "seed": 20270731,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            18,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            20,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            20,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            20,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            20,
+            5,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            20,
+            5,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-no_exposure-1.0",
+      "seed": 20270731,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            18,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            15,
+            19,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-familiar-1.0",
+      "seed": 20270732,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            16,
+            6,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            8,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            20,
+            15,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            17,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            20,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            13,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            14,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-naive-1.0",
+      "seed": 20270732,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            16,
+            6,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-novel-1.0",
+      "seed": 20270732,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            7,
+            20,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            15,
+            12
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            13,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            14,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            12,
+            15,
+            12
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            14,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            18,
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-repeat-1.0",
+      "seed": 20270732,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            16,
+            6,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            4,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            4,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            6,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            15,
+            6,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            15,
+            7,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            18,
+            12,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            12,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            16,
+            12,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-no_exposure-1.0",
+      "seed": 20270732,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            16,
+            6,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            8,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-familiar-1.0",
+      "seed": 20270733,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            16,
+            2,
+            10
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            14,
+            11
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            15,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            15,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            8,
+            15,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            7,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            10,
+            9,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            12,
+            10,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-naive-1.0",
+      "seed": 20270733,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            18,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            16,
+            2,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-novel-1.0",
+      "seed": 20270733,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            2,
+            20,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            20,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            20,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            11,
+            15,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            5,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            13,
+            20,
+            16
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            14,
+            15,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            9,
+            11,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-repeat-1.0",
+      "seed": 20270733,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            16,
+            2,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            11,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            6,
+            2,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            7,
+            5,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            7,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-no_exposure-1.0",
+      "seed": 20270733,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            16,
+            2,
+            10
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            14,
+            11
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            15,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            15,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            15,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270734-familiar-1.0",
+      "seed": 20270734,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            7,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            7,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            13,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            13,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            7,
+            7,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            10,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            5,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270734-naive-1.0",
+      "seed": 20270734,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            7,
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270734-novel-1.0",
+      "seed": 20270734,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            18,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            8,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            8,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            10,
+            20
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            3,
+            11,
+            20
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            6,
+            13,
+            20
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            10,
+            7,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            12,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270734-repeat-1.0",
+      "seed": 20270734,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            7,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            11,
+            4,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            11,
+            4,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            14,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            15,
+            3,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            15,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270734-no_exposure-1.0",
+      "seed": 20270734,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            7,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            7,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            13,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            13,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            5,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270735-familiar-1.0",
+      "seed": 20270735,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            12,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            15,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            14,
+            1
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            10,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            2,
+            6,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            9,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            5,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            3,
+            0,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            3,
+            0,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270735-naive-1.0",
+      "seed": 20270735,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            12,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270735-novel-1.0",
+      "seed": 20270735,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            17,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            20,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            20,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            15,
+            9
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            16,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            3,
+            13,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            15,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            5,
+            15,
+            9
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            5,
+            10,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270735-repeat-1.0",
+      "seed": 20270735,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            12,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            15,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            19,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            19,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            20,
+            10,
+            3
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            15,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            18,
+            8,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            20,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            17,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            18,
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270735-no_exposure-1.0",
+      "seed": 20270735,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            12,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            15,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            14,
+            1
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            10,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270736-familiar-1.0",
+      "seed": 20270736,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            11,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            17,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            9,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            13,
+            10,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            13,
+            10,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            14,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            15,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            12,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            20,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270736-naive-1.0",
+      "seed": 20270736,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            11,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            17,
+            15,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270736-novel-1.0",
+      "seed": 20270736,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            3,
+            20,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            10,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            11,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            6,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            18,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            14,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            19,
+            15,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270736-repeat-1.0",
+      "seed": 20270736,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            11,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            17,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            14,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            14,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            12,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            10,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            14,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            11,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            7,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            9,
+            10,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270736-no_exposure-1.0",
+      "seed": 20270736,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            11,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            17,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            9,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            13,
+            10,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            13,
+            10,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            10,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270737-familiar-1.0",
+      "seed": 20270737,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            2,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            2,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            19
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            5,
+            19
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            5,
+            16
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            10,
+            5,
+            18
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            14,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            10,
+            10,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            13,
+            15,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            10,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270737-naive-1.0",
+      "seed": 20270737,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            2,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            20,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270737-novel-1.0",
+      "seed": 20270737,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            2,
+            13,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            10,
+            14
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            7,
+            10,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            11,
+            15,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            15,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            7,
+            10,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            4,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            17,
+            2,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270737-repeat-1.0",
+      "seed": 20270737,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            2,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            2,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            17,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            17,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            18,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            20,
+            7,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            12,
+            2,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            13,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            9,
+            3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270737-no_exposure-1.0",
+      "seed": 20270737,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            2,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            2,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            19
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            5,
+            19
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270738-familiar-1.0",
+      "seed": 20270738,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            13,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            20,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            5,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            7,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            9,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            10,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270738-naive-1.0",
+      "seed": 20270738,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270738-novel-1.0",
+      "seed": 20270738,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            0,
+            10,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            10,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            13,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            15,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            7,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            8,
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270738-repeat-1.0",
+      "seed": 20270738,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            13,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            20,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            20,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            20,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            20,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            20,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            20,
+            7,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270738-no_exposure-1.0",
+      "seed": 20270738,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            13,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            20,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270739-familiar-1.0",
+      "seed": 20270739,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            9,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            9,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            3,
+            8,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            8,
+            6,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            5,
+            12
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            8,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            11,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270739-naive-1.0",
+      "seed": 20270739,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            9,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270739-novel-1.0",
+      "seed": 20270739,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            13,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            14,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            14,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            10,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            4,
+            10,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            9,
+            7,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            6,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            11,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            8,
+            11,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270739-repeat-1.0",
+      "seed": 20270739,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            9,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            12,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            12,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            14,
+            12,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            14,
+            9,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            14,
+            8,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            13,
+            7,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            13,
+            10,
+            3
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            9,
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270739-no_exposure-1.0",
+      "seed": 20270739,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            9,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270740-familiar-1.0",
+      "seed": 20270740,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            17,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            8,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            8,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            8,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            5,
+            9
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            10,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270740-naive-1.0",
+      "seed": 20270740,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            18,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            17,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270740-novel-1.0",
+      "seed": 20270740,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            9,
+            7,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            5,
+            9
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            5,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270740-repeat-1.0",
+      "seed": 20270740,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            17,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            18,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            18,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            16,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            16,
+            9,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            16,
+            9,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            17,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            18,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            18,
+            6,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270740-no_exposure-1.0",
+      "seed": 20270740,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            17,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            8,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            8,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            8,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270741-familiar-1.0",
+      "seed": 20270741,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            14,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            5,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            6,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            2,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270741-naive-1.0",
+      "seed": 20270741,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270741-novel-1.0",
+      "seed": 20270741,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            12,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            2,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            2,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            5,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            5,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            8,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            1,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270741-repeat-1.0",
+      "seed": 20270741,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            17,
+            1,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            17,
+            1,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            14,
+            0,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            18,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            15,
+            0,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            12,
+            2,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            0,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            1,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270741-no_exposure-1.0",
+      "seed": 20270741,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            14,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            0,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270742-familiar-1.0",
+      "seed": 20270742,
+      "mode": "familiar",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            13,
+            13,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            3
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            5,
+            3
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            10,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            7,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            7,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            9,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            8,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            8,
+            8,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270742-naive-1.0",
+      "seed": 20270742,
+      "mode": "naive",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            13,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270742-novel-1.0",
+      "seed": 20270742,
+      "mode": "novel",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            13,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            2,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            2,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            2,
+            5,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            2,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            7,
+            10,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            7,
+            12,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270742-repeat-1.0",
+      "seed": 20270742,
+      "mode": "repeat",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            13,
+            13,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            13,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            13,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            13,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            13,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            12,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            14,
+            10,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            10,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270742-no_exposure-1.0",
+      "seed": 20270742,
+      "mode": "no_exposure",
+      "dt": 1.0,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            13,
+            13,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            3
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            5,
+            3
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-familiar-0.5",
+      "seed": 20270731,
+      "mode": "familiar",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            9,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            9,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            2,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-naive-0.5",
+      "seed": 20270731,
+      "mode": "naive",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            20,
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-novel-0.5",
+      "seed": 20270731,
+      "mode": "novel",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            4,
+            12,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            5,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            5,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            0,
+            5,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-repeat-0.5",
+      "seed": 20270731,
+      "mode": "repeat",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            0,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            0,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            18,
+            0,
+            1
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            18,
+            0,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            20,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            20,
+            0,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            18,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270731-no_exposure-0.5",
+      "seed": 20270731,
+      "mode": "no_exposure",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            0,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            9,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            9,
+            5,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            9,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-familiar-0.5",
+      "seed": 20270732,
+      "mode": "familiar",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            15,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            12,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-naive-0.5",
+      "seed": 20270732,
+      "mode": "naive",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-novel-0.5",
+      "seed": 20270732,
+      "mode": "novel",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            13,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            13,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            15,
+            15,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            16,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            13,
+            13,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            13,
+            13,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            13,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-repeat-0.5",
+      "seed": 20270732,
+      "mode": "repeat",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            17,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            20,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            14,
+            15,
+            13
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            15,
+            7,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            10,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270732-no_exposure-0.5",
+      "seed": 20270732,
+      "mode": "no_exposure",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            20,
+            5,
+            5
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            5,
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-familiar-0.5",
+      "seed": 20270733,
+      "mode": "familiar",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            9,
+            17
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            9,
+            3,
+            10
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            10,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            10,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            11,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            6,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            11,
+            10,
+            10
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            12,
+            10,
+            11
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            10,
+            5,
+            7
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            8,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-naive-0.5",
+      "seed": 20270733,
+      "mode": "naive",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            18,
+            9,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            9,
+            3,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-novel-0.5",
+      "seed": 20270733,
+      "mode": "novel",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            0,
+            20,
+            5
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            10,
+            20,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            10,
+            20,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            14,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            10,
+            16,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            11,
+            16,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            18,
+            15,
+            17
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            4,
+            9,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-repeat-0.5",
+      "seed": 20270733,
+      "mode": "repeat",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            9,
+            17
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            9,
+            3,
+            10
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 16,
+          "per": [
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 32,
+          "per": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 64,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 128,
+          "per": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 256,
+          "per": [
+            5,
+            0,
+            2
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            2,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20270733-no_exposure-0.5",
+      "seed": 20270733,
+      "mode": "no_exposure",
+      "dt": 0.5,
+      "stages": [
+        {
+          "phase": "first",
+          "experience": 0,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 16,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 32,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 64,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 128,
+          "per": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 256,
+          "per": [
+            18,
+            9,
+            17
+          ]
+        },
+        {
+          "phase": "first",
+          "experience": 512,
+          "per": [
+            9,
+            3,
+            10
+          ]
+        },
+        {
+          "phase": "after_B",
+          "experience": 512,
+          "per": [
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "phase": "after_C",
+          "experience": 512,
+          "per": [
+            5,
+            10,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 0,
+          "per": [
+            5,
+            10,
+            8
+          ]
+        },
+        {
+          "phase": "probe",
+          "experience": 512,
+          "per": [
+            5,
+            10,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

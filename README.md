@@ -1,29 +1,33 @@
-# Digital Seed 🌱
+# Digital Seed research overview
 
 [Русская версия](README.ru.md)
 
-**Research phase 1 — activity-dependent plasticity (DS-E004), completed.**
+**Mission: investigate intelligence that learns from its own experience rather than being pretrained.** We study acquisition, continual memory, self-organization and transfer through local learning and development. Biological mechanisms and evolution are candidate tools, not ends in themselves. This is a research project, not an established intelligent system.
 
-Digital Seed is an open investigation of whether an initially untrained artificial nervous system can acquire functional representations, memories, adaptation and abstractions through experience. The reference is the human brain, not a language model or chatbot. No claim of consciousness or intelligence has been established.
+- [Canonical project course (Russian)](docs/RESEARCH-ROADMAP-2026-12-24.ru.md) — mission, lifelong local instance, energy efficiency, milestones and course checks.
 
-## Research principles
+- [Research laboratory roles and task template (Russian)](research/agents/README.md).
+- [Biology-first methodology](docs/BIOLOGY-FIRST.md) — human biological reference and first validation milestone DS-B001.
+- [Research decisions and 11-stage programme (Russian)](docs/RESEARCH-DECISIONS-2026-12-22.ru.md) — consolidated scientific discussion, findings, limits and hypotheses.
+- [Fundamental principles](docs/PRINCIPLES.md) and [learning, development and evolution](docs/DEVELOPMENT-AND-EVOLUTION.md).
+- [Latest benchmarks and audits](experiments/README.md#latest-benchmarks-and-audits) · [Experiment register](experiments/README.md) — includes negative results.
+- [Research foundations](docs/BRAIN-FOUNDATIONS.md), [historical architecture proposal](docs/ARCHITECTURE.md), [earlier experiments](docs/BRAIN-EXPERIMENTS.md), [reproducibility](docs/REPRODUCIBILITY.md).
+- [Interactive laboratory](docs/LABORATORY.md), start with `python -m digital_seed.laboratory`; separate from scientific runs.
 
-- No pretrained models, learned tokenizers, embeddings or preloaded semantic/factual knowledge; initial generic topology and learning mechanisms are explicit.
-- Modality-independent sensory and action events, recurrent neural dynamics, plasticity, homeostasis, memory and feedback.
-- Text chat is a possible sensory/action channel, not the architecture or objective. Start with nonlinguistic stimuli and simple controlled environment.
-- Test mechanisms independently; compare controls, retain negative results and publish reproducible evidence.
-- CPU-first; Ryzen 7 5800H, RTX 3060 6 GB, 32 GB RAM. No paid resources without permission.
+The biology-first experiments are retained as a research foundation. Current priority: a persistent local instance foundation and controlled checks of learnable environments; evolutionary selection is not yet running. No paid computation without approval; CPU-first on Ryzen 7 5800H, RTX 3060 6 GB and 32 GB RAM.
 
-## Research documents
+## Research status — 23 December 2026
 
-- [Neuroscience and neuromorphic evidence](docs/BRAIN-FOUNDATIONS.md)
-- [Architecture proposal v0.2](docs/ARCHITECTURE.md)
-- [Falsifiable brain-inspired experiments](docs/BRAIN-EXPERIMENTS.md)
-- [Safety and reproducibility](docs/REPRODUCIBILITY.md)
-- [Experiment register](experiments/README.md)
+DS-E001–E009 explored spiking, recurrent activity, local plasticity, association and context. They identified interference and unstable retention; general learning has not been demonstrated.
 
-Earlier [learning literature](docs/LITERATURE.md) and [text-first protocol](docs/EXPERIMENT-PROTOCOL.md) are historical/control material. The exact-pair chat demo on an unmerged draft is only a retrieval baseline, not the target system.
+The biology-first programme (DS-B001/B002) now focuses on quantitative cell physiology. The research branch contains:
+- 457 human L2/3 recordings from 98 donors as a reference dataset; separate voltage-clamp and morphology evidence.
+- Independent numerical replays of published ion-channel and calcium/BK models.
+- Comparison of full reconstructed and reduced cell models; explicit distinction between measured membrane geometry and effective electrical load.
+- Negative results on sustained firing, post-stimulus recovery and local dendritic response.
 
-[Single-neuron laboratory](docs/LABORATORY.md) · [DS-E001 report](experiments/DS-E001/REPORT.ru.md) (Russian). Start the exploratory laboratory with `python -m digital_seed.laboratory`. The official results are separate from interactive sessions. [DS-E002 report](experiments/DS-E002/REPORT.ru.md). [DS-E003 report](experiments/DS-E003/REPORT.ru.md). [DS-E004 report](experiments/DS-E004/REPORT.ru.md). Memory experiments await review of DS-E004.
+[Current DS-B002 report](experiments/DS-B002/REPORT.md) · [Checkpoint](docs/CHECKPOINT-2026-12-23.ru.md).
+
+Biological equivalence, robust memory, continual learning and research novelty are **not established**. The current work is a reproducible scientific investigation; successful software tests alone do not establish biological validity.
 
 License: [Apache 2.0](LICENSE).

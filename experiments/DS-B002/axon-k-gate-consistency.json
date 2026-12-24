@@ -1,0 +1,34 @@
+{
+  "hypothesis": "Shared monotone availability curve, two parallel relaxation populations with measured time constants, fixed initial -80mV state, normalized current proportional to availability at +20mV; no activation transient or cohort difference accounted for.",
+  "availability_minus80": 0.9477267025922252,
+  "availability_plus20": 0.15338190692256592,
+  "weight_fast": 0.2966209430140826,
+  "predicted_at_2900": 0.22848959354966694,
+  "observed_at_2900": 0.44239156978841154,
+  "optimistic_upper_bound_2900": 0.27609148531655703,
+  "rmse_inactivation": 0.1601117490447378,
+  "rmse_recovery": 0.11818965810642688,
+  "recovery": [
+    {
+      "delay_ms": 100.0,
+      "predicted": 0.4211325828693342,
+      "observed": 0.5997681787421086
+    },
+    {
+      "delay_ms": 300.0,
+      "predicted": 0.5909552569496385,
+      "observed": 0.7306070226000828
+    },
+    {
+      "delay_ms": 1000.0,
+      "predicted": 0.803232059282521,
+      "observed": 0.8686184959138339
+    },
+    {
+      "delay_ms": 3000.0,
+      "predicted": 0.9726562947404189,
+      "observed": 0.9863129149594848
+    }
+  ],
+  "limitations": "Different protocols and recording cohorts; normalization to peak, finite prepulses, activation dependence and extra slow states can invalidate compatibility assumptions. Failure does not imply source artifact or a specific missing molecular channel."
+}

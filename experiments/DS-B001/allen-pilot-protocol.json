@@ -1,0 +1,443 @@
+{
+  "source": "DANDI 000023 v0.210914.1900",
+  "sha256": "1dbb96d916233e9971910ac60f378b6d4cfb8fc902820acecba50d4a490b46a8",
+  "scope": "protocol-only pilot; no response scoring",
+  "sweeps": [
+    {
+      "sweep": 4,
+      "protocol": "subthreshold_171_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": -109.99999956046169,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 151000
+        }
+      }
+    },
+    {
+      "sweep": 5,
+      "protocol": "subthreshold_171_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": -89.99999964037775,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 151000
+        }
+      }
+    },
+    {
+      "sweep": 6,
+      "protocol": "subthreshold_171_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": -69.9999997202938,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 151000
+        }
+      }
+    },
+    {
+      "sweep": 7,
+      "protocol": "subthreshold_171_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": -49.999999800209864,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 151000
+        }
+      }
+    },
+    {
+      "sweep": 8,
+      "protocol": "subthreshold_171_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": -29.999999880125916,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 151000
+        }
+      }
+    },
+    {
+      "sweep": 9,
+      "protocol": "Rheobase_finder_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 21,
+      "classification": "unsupported",
+      "phases": null
+    },
+    {
+      "sweep": 10,
+      "protocol": "C1LSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 69.9999997202938,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 4000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 301000
+        }
+      }
+    },
+    {
+      "sweep": 11,
+      "protocol": "C1LSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 79.99999968033578,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 4000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 301000
+        }
+      }
+    },
+    {
+      "sweep": 12,
+      "protocol": "C1LSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 119.99999952050366,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 4000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 301000
+        }
+      }
+    },
+    {
+      "sweep": 13,
+      "protocol": "C1LSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 159.99999936067155,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 4000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 301000
+        }
+      }
+    },
+    {
+      "sweep": 14,
+      "protocol": "C1LSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 1000.0,
+          "current_pA": 239.99999904100733,
+          "start_index": 51000,
+          "end_index": 101000
+        },
+        "recovery": {
+          "start_ms": 2020.0,
+          "duration_ms": 4000.0,
+          "current_pA": 0.0,
+          "start_index": 101000,
+          "end_index": 301000
+        }
+      }
+    },
+    {
+      "sweep": 15,
+      "protocol": "Blip_finder_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 43,
+      "classification": "unsupported",
+      "phases": null
+    },
+    {
+      "sweep": 16,
+      "protocol": "C1SSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 3.0,
+          "current_pA": 849.9999966035676,
+          "start_index": 51000,
+          "end_index": 51150
+        },
+        "recovery": {
+          "start_ms": 1023.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 51150,
+          "end_index": 101150
+        }
+      }
+    },
+    {
+      "sweep": 17,
+      "protocol": "C1SSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 3.0,
+          "current_pA": 869.9999965236516,
+          "start_index": 51000,
+          "end_index": 51150
+        },
+        "recovery": {
+          "start_ms": 1023.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 51150,
+          "end_index": 101150
+        }
+      }
+    },
+    {
+      "sweep": 18,
+      "protocol": "C1SSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 3.0,
+          "current_pA": 889.9999964437355,
+          "start_index": 51000,
+          "end_index": 51150
+        },
+        "recovery": {
+          "start_ms": 1023.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 51150,
+          "end_index": 101150
+        }
+      }
+    },
+    {
+      "sweep": 19,
+      "protocol": "C1SSFINEST150112_DA_0",
+      "rate_hz": 50000.0,
+      "segment_count": 5,
+      "classification": "recognized",
+      "phases": {
+        "prepulse": {
+          "start_ms": 5.0,
+          "duration_ms": 10.02,
+          "current_pA": 49.999999800209864,
+          "start_index": 250,
+          "end_index": 751
+        },
+        "main": {
+          "start_ms": 1020.0,
+          "duration_ms": 3.0,
+          "current_pA": 909.9999963638195,
+          "start_index": 51000,
+          "end_index": 51150
+        },
+        "recovery": {
+          "start_ms": 1023.0,
+          "duration_ms": 1000.0,
+          "current_pA": 0.0,
+          "start_index": 51150,
+          "end_index": 101150
+        }
+      }
+    }
+  ]
+}

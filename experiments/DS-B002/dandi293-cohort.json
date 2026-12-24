@@ -1,0 +1,173 @@
+{
+  "source": "DANDI 000293/0.220708.1652; all available size-complete assets, no raw or individually linked records exported. Same positive square and SI criteria as pilot. Block-like flag is operational: at least one positive peak, no peak in final 100ms, mean >-25mV and range <10mV. Return = first 100ms continuously within 2mV of pre-step median; no-return is right censored by trace length, not infinite. Layer from text, no morphology; unknown layer retained. All summaries are descriptive, sweeps not independent cells.",
+  "catalog_count": 121,
+  "counts": {
+    "size_complete": 121,
+    "human": 121,
+    "human_with_accepted": 91
+  },
+  "reasons": {
+    "sweeps_seen": 2177,
+    "type_or_unit": 530,
+    "not_positive_square": 715,
+    "accepted": 847,
+    "no_step": 85
+  },
+  "layer_coverage": {
+    "unknown": 43,
+    "L2/3_or_L2": 34,
+    "L5": 44
+  },
+  "aggregate": {
+    "L2/3_or_L2": {
+      "records": 34,
+      "sweeps": 325,
+      "block_like_records": 3,
+      "block_like_sweeps": 9,
+      "return_detected_sweeps": 2,
+      "return_not_detected_sweeps": 7,
+      "blocked_return_ms": {
+        "n": 2,
+        "median": 457.4,
+        "q05": 123.77,
+        "q95": 791.0299999999999
+      },
+      "blocked_available_post_ms": {
+        "n": 9,
+        "median": 1027.1999999999998,
+        "q05": 1027.1999999999998,
+        "q95": 1027.1999999999998
+      },
+      "cell_min_return_ms": {
+        "n": 1,
+        "median": 86.7,
+        "q05": 86.7,
+        "q95": 86.7
+      },
+      "strongest_current_pA": {
+        "n": 34,
+        "median": 380.157470703125,
+        "q05": 188.5986328125,
+        "q95": 800.0
+      },
+      "strongest_current_peaks": {
+        "n": 34,
+        "median": 15.5,
+        "q05": 1.6500000000000001,
+        "q95": 37.39999999999999
+      },
+      "block_current_pA": {
+        "n": 9,
+        "median": 280.2734375,
+        "q05": 216.162109375,
+        "q95": 352.1728515625
+      },
+      "block_duration_ms": {
+        "n": 9,
+        "median": 1000.0,
+        "q05": 1000.0,
+        "q95": 1000.0
+      }
+    },
+    "L5": {
+      "records": 44,
+      "sweeps": 393,
+      "block_like_records": 5,
+      "block_like_sweeps": 8,
+      "return_detected_sweeps": 8,
+      "return_not_detected_sweeps": 0,
+      "blocked_return_ms": {
+        "n": 8,
+        "median": 350.79999999999995,
+        "q05": 49.075,
+        "q95": 791.0923202080995
+      },
+      "blocked_available_post_ms": {
+        "n": 8,
+        "median": 4006.376711210854,
+        "q05": 3560.6,
+        "q95": 4380.6
+      },
+      "cell_min_return_ms": {
+        "n": 5,
+        "median": 412.2,
+        "q05": 41.5,
+        "q95": 813.4290094868918
+      },
+      "strongest_current_pA": {
+        "n": 44,
+        "median": 400.146484375,
+        "q05": 215.00732421875,
+        "q95": 800.0
+      },
+      "strongest_current_peaks": {
+        "n": 44,
+        "median": 13.5,
+        "q05": 1.0,
+        "q95": 49.95000000000001
+      },
+      "block_current_pA": {
+        "n": 8,
+        "median": 450.0732421875,
+        "q05": 317.32177734375,
+        "q95": 782.5
+      },
+      "block_duration_ms": {
+        "n": 8,
+        "median": 900.0,
+        "q05": 600.0,
+        "q95": 1215.6747934305827
+      }
+    },
+    "unknown": {
+      "records": 13,
+      "sweeps": 129,
+      "block_like_records": 1,
+      "block_like_sweeps": 4,
+      "return_detected_sweeps": 4,
+      "return_not_detected_sweeps": 0,
+      "blocked_return_ms": {
+        "n": 4,
+        "median": 59.150000000000006,
+        "q05": 59.015,
+        "q95": 63.11
+      },
+      "blocked_available_post_ms": {
+        "n": 4,
+        "median": 4380.6,
+        "q05": 4380.6,
+        "q95": 4380.6
+      },
+      "cell_min_return_ms": {
+        "n": 1,
+        "median": 59.0,
+        "q05": 59.0,
+        "q95": 59.0
+      },
+      "strongest_current_pA": {
+        "n": 13,
+        "median": 450.0,
+        "q05": 156.0302734375,
+        "q95": 769.9999999999999
+      },
+      "strongest_current_peaks": {
+        "n": 13,
+        "median": 20.0,
+        "q05": 1.6,
+        "q95": 46.39999999999994
+      },
+      "block_current_pA": {
+        "n": 4,
+        "median": 324.8291015625,
+        "q05": 257.470703125,
+        "q95": 392.498779296875
+      },
+      "block_duration_ms": {
+        "n": 4,
+        "median": 600.0,
+        "q05": 600.0,
+        "q95": 600.0
+      }
+    }
+  }
+}

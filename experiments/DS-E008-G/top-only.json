@@ -1,0 +1,398 @@
+[
+  {
+    "seed": 20270421,
+    "mode": "narrow-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 83,
+      "shift": 14,
+      "scale": 17,
+      "rotate": 49
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "narrow-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 92,
+      "shift": 21,
+      "scale": 21,
+      "rotate": 35
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "overlap-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 75,
+      "shift": 26,
+      "scale": 18,
+      "rotate": 42
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "overlap-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 92,
+      "shift": 24,
+      "scale": 21,
+      "rotate": 48
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "feedback-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 59,
+      "shift": 29,
+      "scale": 28,
+      "rotate": 45
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "feedback-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 79,
+      "shift": 26,
+      "scale": 12,
+      "rotate": 18
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "narrow-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 83,
+      "shift": 16,
+      "scale": 27,
+      "rotate": 50
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "narrow-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 80,
+      "shift": 21,
+      "scale": 29,
+      "rotate": 35
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "overlap-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 86,
+      "shift": 22,
+      "scale": 22,
+      "rotate": 35
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "overlap-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 93,
+      "shift": 20,
+      "scale": 26,
+      "rotate": 33
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "feedback-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 74,
+      "shift": 19,
+      "scale": 17,
+      "rotate": 39
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "feedback-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 86,
+      "shift": 22,
+      "scale": 11,
+      "rotate": 10
+    }
+  },
+  {
+    "seed": 20270423,
+    "mode": "narrow-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 70,
+      "shift": 20,
+      "scale": 16,
+      "rotate": 38
+    }
+  },
+  {
+    "seed": 20270423,
+    "mode": "narrow-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 87,
+      "shift": 33,
+      "scale": 24,
+      "rotate": 70
+    }
+  },
+  {
+    "seed": 20270423,
+    "mode": "overlap-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 81,
+      "shift": 32,
+      "scale": 31,
+      "rotate": 28
+    }
+  },
+  {
+    "seed": 20270423,
+    "mode": "overlap-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 91,
+      "shift": 28,
+      "scale": 29,
+      "rotate": 36
+    }
+  },
+  {
+    "seed": 20270423,
+    "mode": "feedback-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 75,
+      "shift": 10,
+      "scale": 19,
+      "rotate": 3
+    }
+  },
+  {
+    "seed": 20270423,
+    "mode": "feedback-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 91,
+      "shift": 24,
+      "scale": 16,
+      "rotate": 43
+    }
+  },
+  {
+    "seed": 20270424,
+    "mode": "narrow-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 82,
+      "shift": 28,
+      "scale": 22,
+      "rotate": 35
+    }
+  },
+  {
+    "seed": 20270424,
+    "mode": "narrow-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 82,
+      "shift": 12,
+      "scale": 23,
+      "rotate": 30
+    }
+  },
+  {
+    "seed": 20270424,
+    "mode": "overlap-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 87,
+      "shift": 12,
+      "scale": 26,
+      "rotate": 34
+    }
+  },
+  {
+    "seed": 20270424,
+    "mode": "overlap-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 94,
+      "shift": 22,
+      "scale": 22,
+      "rotate": 20
+    }
+  },
+  {
+    "seed": 20270424,
+    "mode": "feedback-fixed",
+    "dt": 1.0,
+    "metrics": {
+      "center": 79,
+      "shift": 26,
+      "scale": 41,
+      "rotate": 15
+    }
+  },
+  {
+    "seed": 20270424,
+    "mode": "feedback-learn",
+    "dt": 1.0,
+    "metrics": {
+      "center": 94,
+      "shift": 6,
+      "scale": 9,
+      "rotate": 39
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "narrow-fixed",
+    "dt": 0.5,
+    "metrics": {
+      "center": 92,
+      "shift": 16,
+      "scale": 10,
+      "rotate": 46
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "narrow-learn",
+    "dt": 0.5,
+    "metrics": {
+      "center": 83,
+      "shift": 30,
+      "scale": 35,
+      "rotate": 53
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "overlap-fixed",
+    "dt": 0.5,
+    "metrics": {
+      "center": 84,
+      "shift": 27,
+      "scale": 25,
+      "rotate": 48
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "overlap-learn",
+    "dt": 0.5,
+    "metrics": {
+      "center": 92,
+      "shift": 23,
+      "scale": 35,
+      "rotate": 48
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "feedback-fixed",
+    "dt": 0.5,
+    "metrics": {
+      "center": 68,
+      "shift": 28,
+      "scale": 24,
+      "rotate": 39
+    }
+  },
+  {
+    "seed": 20270421,
+    "mode": "feedback-learn",
+    "dt": 0.5,
+    "metrics": {
+      "center": 79,
+      "shift": 20,
+      "scale": 14,
+      "rotate": 30
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "narrow-fixed",
+    "dt": 0.5,
+    "metrics": {
+      "center": 79,
+      "shift": 16,
+      "scale": 9,
+      "rotate": 25
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "narrow-learn",
+    "dt": 0.5,
+    "metrics": {
+      "center": 83,
+      "shift": 20,
+      "scale": 29,
+      "rotate": 56
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "overlap-fixed",
+    "dt": 0.5,
+    "metrics": {
+      "center": 86,
+      "shift": 17,
+      "scale": 34,
+      "rotate": 35
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "overlap-learn",
+    "dt": 0.5,
+    "metrics": {
+      "center": 83,
+      "shift": 19,
+      "scale": 29,
+      "rotate": 23
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "feedback-fixed",
+    "dt": 0.5,
+    "metrics": {
+      "center": 72,
+      "shift": 25,
+      "scale": 17,
+      "rotate": 37
+    }
+  },
+  {
+    "seed": 20270422,
+    "mode": "feedback-learn",
+    "dt": 0.5,
+    "metrics": {
+      "center": 86,
+      "shift": 22,
+      "scale": 11,
+      "rotate": 26
+    }
+  }
+]

@@ -1,0 +1,799 @@
+{
+  "commit": "69e48cc1e3e8afe38c37665b783b66ec00195299",
+  "protocol_sha256": "bd8d0f61e294634ea64c1f605615cc02d3e603f86dc98fc36e37954d5e372e1a",
+  "wall_s": 27.188982099993154,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "pillow": "12.3.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "font_sha256": {
+    "arial.ttf": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+    "times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+    "cour.ttf": "e4a66a0259718d0c8f4b6e14319b4803ced45afbddf3abba8b8c3e2006856206",
+    "calibri.ttf": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+    "georgia.ttf": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+    "verdana.ttf": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105"
+  },
+  "rows": [
+    {
+      "name": "20270301-fixed-1.0",
+      "mode": "fixed",
+      "seed": 20270301,
+      "dt": 1.0,
+      "wall_s": 1.745570900005987,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "pixel": 28,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "total": 48,
+              "pixel": 30,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 33,
+          "active": 81,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 72,
+              "pixel": 29,
+              "old": 24,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 27,
+              "total": 72,
+              "pixel": 33,
+              "old": 21,
+              "old_total": 48,
+              "new": 6,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 66,
+          "active": 92,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270301-static-1.0",
+      "mode": "static",
+      "seed": 20270301,
+      "dt": 1.0,
+      "wall_s": 1.8513633999973536,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 27,
+              "total": 48,
+              "pixel": 28,
+              "old": 27,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "total": 48,
+              "pixel": 30,
+              "old": 32,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 121,
+          "active": 125,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 27,
+              "total": 72,
+              "pixel": 29,
+              "old": 17,
+              "old_total": 48,
+              "new": 10,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 34,
+              "total": 72,
+              "pixel": 33,
+              "old": 18,
+              "old_total": 48,
+              "new": 13,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 128,
+          "active": 128,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270302-fixed-1.0",
+      "mode": "fixed",
+      "seed": 20270302,
+      "dt": 1.0,
+      "wall_s": 1.6768626999983098,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 34,
+              "total": 48,
+              "pixel": 32,
+              "old": 34,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "pixel": 26,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 50,
+          "active": 87,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 72,
+              "pixel": 31,
+              "old": 28,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 31,
+              "total": 72,
+              "pixel": 28,
+              "old": 23,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 82,
+          "active": 106,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270302-static-1.0",
+      "mode": "static",
+      "seed": 20270302,
+      "dt": 1.0,
+      "wall_s": 1.8311180000018794,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 48,
+              "pixel": 32,
+              "old": 35,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "total": 48,
+              "pixel": 26,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 123,
+          "active": 124,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 72,
+              "pixel": 31,
+              "old": 21,
+              "old_total": 48,
+              "new": 13,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "total": 72,
+              "pixel": 28,
+              "old": 16,
+              "old_total": 48,
+              "new": 11,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 127,
+          "active": 127,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270303-fixed-1.0",
+      "mode": "fixed",
+      "seed": 20270303,
+      "dt": 1.0,
+      "wall_s": 1.6936206000100356,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 26,
+              "total": 48,
+              "pixel": 30,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "pixel": 37,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 37,
+          "active": 72,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 72,
+              "pixel": 33,
+              "old": 18,
+              "old_total": 48,
+              "new": 14,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 36,
+              "total": 72,
+              "pixel": 37,
+              "old": 19,
+              "old_total": 48,
+              "new": 17,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 65,
+          "active": 92,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270303-static-1.0",
+      "mode": "static",
+      "seed": 20270303,
+      "dt": 1.0,
+      "wall_s": 1.830368199996883,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 26,
+              "total": 48,
+              "pixel": 30,
+              "old": 26,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 27,
+              "total": 48,
+              "pixel": 37,
+              "old": 27,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 116,
+          "active": 122,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 32,
+              "total": 72,
+              "pixel": 33,
+              "old": 16,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "total": 72,
+              "pixel": 37,
+              "old": 16,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 124,
+          "active": 126,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270304-fixed-1.0",
+      "mode": "fixed",
+      "seed": 20270304,
+      "dt": 1.0,
+      "wall_s": 1.731457700021565,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 48,
+              "pixel": 31,
+              "old": 36,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 27,
+              "total": 48,
+              "pixel": 29,
+              "old": 27,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 43,
+          "active": 84,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 39,
+              "total": 72,
+              "pixel": 31,
+              "old": 31,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 24,
+              "total": 72,
+              "pixel": 29,
+              "old": 17,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 77,
+          "active": 96,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270304-static-1.0",
+      "mode": "static",
+      "seed": 20270304,
+      "dt": 1.0,
+      "wall_s": 1.900406100001419,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 28,
+              "total": 48,
+              "pixel": 31,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "total": 48,
+              "pixel": 29,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 120,
+          "active": 123,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 72,
+              "pixel": 31,
+              "old": 20,
+              "old_total": 48,
+              "new": 9,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 26,
+              "total": 72,
+              "pixel": 29,
+              "old": 14,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 126,
+          "active": 126,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270301-fixed-0.5",
+      "mode": "fixed",
+      "seed": 20270301,
+      "dt": 0.5,
+      "wall_s": 3.1609179000079166,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "pixel": 28,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 30,
+              "total": 48,
+              "pixel": 30,
+              "old": 30,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 33,
+          "active": 81,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 31,
+              "total": 72,
+              "pixel": 29,
+              "old": 24,
+              "old_total": 48,
+              "new": 7,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "total": 72,
+              "pixel": 33,
+              "old": 21,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 66,
+          "active": 92,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270301-static-0.5",
+      "mode": "static",
+      "seed": 20270301,
+      "dt": 0.5,
+      "wall_s": 3.2695864999841433,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 27,
+              "total": 48,
+              "pixel": 28,
+              "old": 27,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 32,
+              "total": 48,
+              "pixel": 30,
+              "old": 32,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 123,
+          "active": 127,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 25,
+              "total": 72,
+              "pixel": 29,
+              "old": 17,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 35,
+              "total": 72,
+              "pixel": 33,
+              "old": 17,
+              "old_total": 48,
+              "new": 13,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 128,
+          "active": 128,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270302-fixed-0.5",
+      "mode": "fixed",
+      "seed": 20270302,
+      "dt": 0.5,
+      "wall_s": 3.133669500006363,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 35,
+              "total": 48,
+              "pixel": 32,
+              "old": 35,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 28,
+              "total": 48,
+              "pixel": 26,
+              "old": 28,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 52,
+          "active": 94,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 72,
+              "pixel": 31,
+              "old": 28,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 31,
+              "total": 72,
+              "pixel": 28,
+              "old": 23,
+              "old_total": 48,
+              "new": 8,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 86,
+          "active": 109,
+          "edges": 4096
+        }
+      ]
+    },
+    {
+      "name": "20270302-static-0.5",
+      "mode": "static",
+      "seed": 20270302,
+      "dt": 0.5,
+      "wall_s": 3.33712710000691,
+      "stages": [
+        {
+          "stage": 0,
+          "metrics": {
+            "clean": {
+              "correct": 36,
+              "total": 48,
+              "pixel": 32,
+              "old": 36,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "total": 48,
+              "pixel": 26,
+              "old": 29,
+              "old_total": 48,
+              "new": 0,
+              "new_total": 0,
+              "silent": 0
+            }
+          },
+          "shared": 124,
+          "active": 127,
+          "edges": 4096
+        },
+        {
+          "stage": 1,
+          "metrics": {
+            "clean": {
+              "correct": 34,
+              "total": 72,
+              "pixel": 31,
+              "old": 22,
+              "old_total": 48,
+              "new": 13,
+              "new_total": 24,
+              "silent": 0
+            },
+            "stress": {
+              "correct": 29,
+              "total": 72,
+              "pixel": 28,
+              "old": 15,
+              "old_total": 48,
+              "new": 12,
+              "new_total": 24,
+              "silent": 0
+            }
+          },
+          "shared": 127,
+          "active": 127,
+          "edges": 4096
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4825 @@
+{
+  "scope": "first 200 of 240 identifiable AP peaks in SHA-verified archived human H_wide voltage command; Na command -10mV shift, original MOD, 34C, ENa=141mV; full preceding history vs 199ms crop, no parameter fitting",
+  "results": {
+    "0ms-0.008": {
+      "finite": true,
+      "spikes": [
+        {
+          "ap": 1,
+          "time_ms": 202.216,
+          "peak_current_mA_cm2": 0.4508699002395106,
+          "ratio_to_first": 1.0
+        },
+        {
+          "ap": 2,
+          "time_ms": 226.584,
+          "peak_current_mA_cm2": 0.3097379652182158,
+          "ratio_to_first": 0.6869785830761316
+        },
+        {
+          "ap": 3,
+          "time_ms": 251.768,
+          "peak_current_mA_cm2": 0.32532411684098095,
+          "ratio_to_first": 0.7215476497059631
+        },
+        {
+          "ap": 4,
+          "time_ms": 276.968,
+          "peak_current_mA_cm2": 0.34572797651438103,
+          "ratio_to_first": 0.766802078228606
+        },
+        {
+          "ap": 5,
+          "time_ms": 302.12,
+          "peak_current_mA_cm2": 0.3578894925230832,
+          "ratio_to_first": 0.7937755266718083
+        },
+        {
+          "ap": 6,
+          "time_ms": 327.184,
+          "peak_current_mA_cm2": 0.3634871650074674,
+          "ratio_to_first": 0.8061907987523145
+        },
+        {
+          "ap": 7,
+          "time_ms": 352.208,
+          "peak_current_mA_cm2": 0.36891626816919726,
+          "ratio_to_first": 0.818232195081601
+        },
+        {
+          "ap": 8,
+          "time_ms": 377.296,
+          "peak_current_mA_cm2": 0.3705045801107136,
+          "ratio_to_first": 0.8217549672619409
+        },
+        {
+          "ap": 9,
+          "time_ms": 402.264,
+          "peak_current_mA_cm2": 0.3734482115385095,
+          "ratio_to_first": 0.8282837495697245
+        },
+        {
+          "ap": 10,
+          "time_ms": 427.296,
+          "peak_current_mA_cm2": 0.37557831149962306,
+          "ratio_to_first": 0.8330081722024663
+        },
+        {
+          "ap": 11,
+          "time_ms": 452.288,
+          "peak_current_mA_cm2": 0.37452800154878696,
+          "ratio_to_first": 0.8306786533095925
+        },
+        {
+          "ap": 12,
+          "time_ms": 477.272,
+          "peak_current_mA_cm2": 0.3769850711992523,
+          "ratio_to_first": 0.8361282733644244
+        },
+        {
+          "ap": 13,
+          "time_ms": 502.256,
+          "peak_current_mA_cm2": 0.3760064590644483,
+          "ratio_to_first": 0.833957775546131
+        },
+        {
+          "ap": 14,
+          "time_ms": 527.272,
+          "peak_current_mA_cm2": 0.37955128506080066,
+          "ratio_to_first": 0.8418199681530655
+        },
+        {
+          "ap": 15,
+          "time_ms": 552.296,
+          "peak_current_mA_cm2": 0.3792900106025587,
+          "ratio_to_first": 0.841240478464126
+        },
+        {
+          "ap": 16,
+          "time_ms": 577.336,
+          "peak_current_mA_cm2": 0.38014254726629165,
+          "ratio_to_first": 0.8431313491194528
+        },
+        {
+          "ap": 17,
+          "time_ms": 602.328,
+          "peak_current_mA_cm2": 0.3808812098184035,
+          "ratio_to_first": 0.8447696544304071
+        },
+        {
+          "ap": 18,
+          "time_ms": 627.376,
+          "peak_current_mA_cm2": 0.3789797310011014,
+          "ratio_to_first": 0.8405522985672368
+        },
+        {
+          "ap": 19,
+          "time_ms": 652.336,
+          "peak_current_mA_cm2": 0.3795424686283679,
+          "ratio_to_first": 0.8418004138815826
+        },
+        {
+          "ap": 20,
+          "time_ms": 677.336,
+          "peak_current_mA_cm2": 0.37970632660028997,
+          "ratio_to_first": 0.8421638401644971
+        },
+        {
+          "ap": 21,
+          "time_ms": 702.368,
+          "peak_current_mA_cm2": 0.38166819140924746,
+          "ratio_to_first": 0.8465151282143654
+        },
+        {
+          "ap": 22,
+          "time_ms": 727.304,
+          "peak_current_mA_cm2": 0.3829397229277222,
+          "ratio_to_first": 0.8493353021000013
+        },
+        {
+          "ap": 23,
+          "time_ms": 752.392,
+          "peak_current_mA_cm2": 0.3816413616339617,
+          "ratio_to_first": 0.846455621524583
+        },
+        {
+          "ap": 24,
+          "time_ms": 777.368,
+          "peak_current_mA_cm2": 0.3813520832548678,
+          "ratio_to_first": 0.8458140209676591
+        },
+        {
+          "ap": 25,
+          "time_ms": 802.344,
+          "peak_current_mA_cm2": 0.3827531638710353,
+          "ratio_to_first": 0.8489215262933045
+        },
+        {
+          "ap": 26,
+          "time_ms": 827.416,
+          "peak_current_mA_cm2": 0.381269295332187,
+          "ratio_to_first": 0.8456304027606402
+        },
+        {
+          "ap": 27,
+          "time_ms": 852.336,
+          "peak_current_mA_cm2": 0.3809617772831683,
+          "ratio_to_first": 0.8449483478067492
+        },
+        {
+          "ap": 28,
+          "time_ms": 877.328,
+          "peak_current_mA_cm2": 0.3830105279624224,
+          "ratio_to_first": 0.8494923430438802
+        },
+        {
+          "ap": 29,
+          "time_ms": 902.36,
+          "peak_current_mA_cm2": 0.3843523590627478,
+          "ratio_to_first": 0.8524684368119774
+        },
+        {
+          "ap": 30,
+          "time_ms": 927.344,
+          "peak_current_mA_cm2": 0.382806146390483,
+          "ratio_to_first": 0.8490390380620422
+        },
+        {
+          "ap": 31,
+          "time_ms": 952.392,
+          "peak_current_mA_cm2": 0.3819027457576129,
+          "ratio_to_first": 0.8470353544442397
+        },
+        {
+          "ap": 32,
+          "time_ms": 977.4,
+          "peak_current_mA_cm2": 0.3836239038002646,
+          "ratio_to_first": 0.850852770602953
+        },
+        {
+          "ap": 33,
+          "time_ms": 1002.424,
+          "peak_current_mA_cm2": 0.3838227549946634,
+          "ratio_to_first": 0.8512938095685019
+        },
+        {
+          "ap": 34,
+          "time_ms": 1027.384,
+          "peak_current_mA_cm2": 0.3840022501640101,
+          "ratio_to_first": 0.8516919181343018
+        },
+        {
+          "ap": 35,
+          "time_ms": 1052.44,
+          "peak_current_mA_cm2": 0.3849539723218526,
+          "ratio_to_first": 0.8538027757394266
+        },
+        {
+          "ap": 36,
+          "time_ms": 1077.424,
+          "peak_current_mA_cm2": 0.3882153606603104,
+          "ratio_to_first": 0.8610363221276982
+        },
+        {
+          "ap": 37,
+          "time_ms": 1102.456,
+          "peak_current_mA_cm2": 0.38717159033046755,
+          "ratio_to_first": 0.8587213076871947
+        },
+        {
+          "ap": 38,
+          "time_ms": 1127.432,
+          "peak_current_mA_cm2": 0.38641657911838384,
+          "ratio_to_first": 0.8570467421158787
+        },
+        {
+          "ap": 39,
+          "time_ms": 1152.408,
+          "peak_current_mA_cm2": 0.3848389981688963,
+          "ratio_to_first": 0.8535477705751982
+        },
+        {
+          "ap": 40,
+          "time_ms": 1177.384,
+          "peak_current_mA_cm2": 0.3836808889560087,
+          "ratio_to_first": 0.8509791599576512
+        },
+        {
+          "ap": 41,
+          "time_ms": 1202.376,
+          "peak_current_mA_cm2": 0.38286076891893406,
+          "ratio_to_first": 0.8491601872636678
+        },
+        {
+          "ap": 42,
+          "time_ms": 1227.408,
+          "peak_current_mA_cm2": 0.38627212841932806,
+          "ratio_to_first": 0.8567263598970191
+        },
+        {
+          "ap": 43,
+          "time_ms": 1252.44,
+          "peak_current_mA_cm2": 0.38597361608644554,
+          "ratio_to_first": 0.8560642790335062
+        },
+        {
+          "ap": 44,
+          "time_ms": 1277.448,
+          "peak_current_mA_cm2": 0.3859921403918625,
+          "ratio_to_first": 0.8561053647334103
+        },
+        {
+          "ap": 45,
+          "time_ms": 1302.416,
+          "peak_current_mA_cm2": 0.38622539914772497,
+          "ratio_to_first": 0.8566227174237063
+        },
+        {
+          "ap": 46,
+          "time_ms": 1327.432,
+          "peak_current_mA_cm2": 0.38686638202652984,
+          "ratio_to_first": 0.8580443755970827
+        },
+        {
+          "ap": 47,
+          "time_ms": 1352.464,
+          "peak_current_mA_cm2": 0.38702290550214596,
+          "ratio_to_first": 0.8583915344460832
+        },
+        {
+          "ap": 48,
+          "time_ms": 1377.472,
+          "peak_current_mA_cm2": 0.3877268903116512,
+          "ratio_to_first": 0.8599529267881563
+        },
+        {
+          "ap": 49,
+          "time_ms": 1402.464,
+          "peak_current_mA_cm2": 0.38492686263613807,
+          "ratio_to_first": 0.8537426482265896
+        },
+        {
+          "ap": 50,
+          "time_ms": 1427.456,
+          "peak_current_mA_cm2": 0.3863362572831206,
+          "ratio_to_first": 0.8568685935297332
+        },
+        {
+          "ap": 51,
+          "time_ms": 1452.416,
+          "peak_current_mA_cm2": 0.38789857766353003,
+          "ratio_to_first": 0.8603337181246097
+        },
+        {
+          "ap": 52,
+          "time_ms": 1477.408,
+          "peak_current_mA_cm2": 0.3883084612051594,
+          "ratio_to_first": 0.8612428130573422
+        },
+        {
+          "ap": 53,
+          "time_ms": 1502.432,
+          "peak_current_mA_cm2": 0.387036752538709,
+          "ratio_to_first": 0.8584222462690629
+        },
+        {
+          "ap": 54,
+          "time_ms": 1527.44,
+          "peak_current_mA_cm2": 0.38632525431902925,
+          "ratio_to_first": 0.8568441896737972
+        },
+        {
+          "ap": 55,
+          "time_ms": 1552.464,
+          "peak_current_mA_cm2": 0.38567608845580004,
+          "ratio_to_first": 0.8554043821752607
+        },
+        {
+          "ap": 56,
+          "time_ms": 1577.496,
+          "peak_current_mA_cm2": 0.38580427683612756,
+          "ratio_to_first": 0.8556886956329998
+        },
+        {
+          "ap": 57,
+          "time_ms": 1602.432,
+          "peak_current_mA_cm2": 0.38895009549495846,
+          "ratio_to_first": 0.862665916017771
+        },
+        {
+          "ap": 58,
+          "time_ms": 1627.496,
+          "peak_current_mA_cm2": 0.387673745238409,
+          "ratio_to_first": 0.8598350544857161
+        },
+        {
+          "ap": 59,
+          "time_ms": 1652.456,
+          "peak_current_mA_cm2": 0.3892792321934743,
+          "ratio_to_first": 0.8633959197246962
+        },
+        {
+          "ap": 60,
+          "time_ms": 1677.44,
+          "peak_current_mA_cm2": 0.3886829069968714,
+          "ratio_to_first": 0.8620733093746016
+        },
+        {
+          "ap": 61,
+          "time_ms": 1702.456,
+          "peak_current_mA_cm2": 0.38739875552846004,
+          "ratio_to_first": 0.859225145264003
+        },
+        {
+          "ap": 62,
+          "time_ms": 1727.472,
+          "peak_current_mA_cm2": 0.3868679393900116,
+          "ratio_to_first": 0.8580478297276
+        },
+        {
+          "ap": 63,
+          "time_ms": 1752.504,
+          "peak_current_mA_cm2": 0.38699532350292426,
+          "ratio_to_first": 0.858330359372726
+        },
+        {
+          "ap": 64,
+          "time_ms": 1777.448,
+          "peak_current_mA_cm2": 0.3894558143398695,
+          "ratio_to_first": 0.8637875673957902
+        },
+        {
+          "ap": 65,
+          "time_ms": 1802.472,
+          "peak_current_mA_cm2": 0.38770392192557557,
+          "ratio_to_first": 0.8599019844075195
+        },
+        {
+          "ap": 66,
+          "time_ms": 1827.472,
+          "peak_current_mA_cm2": 0.3881623916517858,
+          "ratio_to_first": 0.8609188403253057
+        },
+        {
+          "ap": 67,
+          "time_ms": 1852.456,
+          "peak_current_mA_cm2": 0.3894243987423963,
+          "ratio_to_first": 0.8637178896518191
+        },
+        {
+          "ap": 68,
+          "time_ms": 1877.464,
+          "peak_current_mA_cm2": 0.390416899297172,
+          "ratio_to_first": 0.8659191910787905
+        },
+        {
+          "ap": 69,
+          "time_ms": 1902.472,
+          "peak_current_mA_cm2": 0.38901974770567754,
+          "ratio_to_first": 0.8628204000733314
+        },
+        {
+          "ap": 70,
+          "time_ms": 1927.464,
+          "peak_current_mA_cm2": 0.3899388229782747,
+          "ratio_to_first": 0.8648588490186012
+        },
+        {
+          "ap": 71,
+          "time_ms": 1952.464,
+          "peak_current_mA_cm2": 0.3897131020548429,
+          "ratio_to_first": 0.8643582147484672
+        },
+        {
+          "ap": 72,
+          "time_ms": 1977.416,
+          "peak_current_mA_cm2": 0.3901235278333454,
+          "ratio_to_first": 0.86526851232718
+        },
+        {
+          "ap": 73,
+          "time_ms": 2002.448,
+          "peak_current_mA_cm2": 0.3918879844355615,
+          "ratio_to_first": 0.8691819618639062
+        },
+        {
+          "ap": 74,
+          "time_ms": 2027.512,
+          "peak_current_mA_cm2": 0.3894997397660423,
+          "ratio_to_first": 0.8638849911230105
+        },
+        {
+          "ap": 75,
+          "time_ms": 2052.456,
+          "peak_current_mA_cm2": 0.39154168476068835,
+          "ratio_to_first": 0.8684138917960458
+        },
+        {
+          "ap": 76,
+          "time_ms": 2077.48,
+          "peak_current_mA_cm2": 0.3896567601967614,
+          "ratio_to_first": 0.8642332521859817
+        },
+        {
+          "ap": 77,
+          "time_ms": 2102.52,
+          "peak_current_mA_cm2": 0.3906639318280178,
+          "ratio_to_first": 0.866467093102666
+        },
+        {
+          "ap": 78,
+          "time_ms": 2127.504,
+          "peak_current_mA_cm2": 0.38952241718162983,
+          "ratio_to_first": 0.863935288150103
+        },
+        {
+          "ap": 79,
+          "time_ms": 2152.512,
+          "peak_current_mA_cm2": 0.38910676767590663,
+          "ratio_to_first": 0.8630134046854886
+        },
+        {
+          "ap": 80,
+          "time_ms": 2177.48,
+          "peak_current_mA_cm2": 0.39145037564607493,
+          "ratio_to_first": 0.868211374141696
+        },
+        {
+          "ap": 81,
+          "time_ms": 2202.496,
+          "peak_current_mA_cm2": 0.3912317721331415,
+          "ratio_to_first": 0.867726525823329
+        },
+        {
+          "ap": 82,
+          "time_ms": 2227.488,
+          "peak_current_mA_cm2": 0.39100038839742574,
+          "ratio_to_first": 0.8672133318052923
+        },
+        {
+          "ap": 83,
+          "time_ms": 2252.448,
+          "peak_current_mA_cm2": 0.39451615608758583,
+          "ratio_to_first": 0.8750110749864016
+        },
+        {
+          "ap": 84,
+          "time_ms": 2277.504,
+          "peak_current_mA_cm2": 0.39363717364683304,
+          "ratio_to_first": 0.8730615493243739
+        },
+        {
+          "ap": 85,
+          "time_ms": 2302.52,
+          "peak_current_mA_cm2": 0.39184242843146017,
+          "ratio_to_first": 0.8690809216213059
+        },
+        {
+          "ap": 86,
+          "time_ms": 2327.504,
+          "peak_current_mA_cm2": 0.3908897399378708,
+          "ratio_to_first": 0.8669679207465896
+        },
+        {
+          "ap": 87,
+          "time_ms": 2352.504,
+          "peak_current_mA_cm2": 0.39218134448238445,
+          "ratio_to_first": 0.869832615293348
+        },
+        {
+          "ap": 88,
+          "time_ms": 2377.472,
+          "peak_current_mA_cm2": 0.39310167090222065,
+          "ratio_to_first": 0.8718738392015027
+        },
+        {
+          "ap": 89,
+          "time_ms": 2402.512,
+          "peak_current_mA_cm2": 0.3902347327704607,
+          "ratio_to_first": 0.8655151576167773
+        },
+        {
+          "ap": 90,
+          "time_ms": 2427.456,
+          "peak_current_mA_cm2": 0.3916413487704768,
+          "ratio_to_first": 0.8686349400623761
+        },
+        {
+          "ap": 91,
+          "time_ms": 2452.504,
+          "peak_current_mA_cm2": 0.39276733858794755,
+          "ratio_to_first": 0.8711323119580662
+        },
+        {
+          "ap": 92,
+          "time_ms": 2477.504,
+          "peak_current_mA_cm2": 0.39531902411532815,
+          "ratio_to_first": 0.8767917838501245
+        },
+        {
+          "ap": 93,
+          "time_ms": 2502.52,
+          "peak_current_mA_cm2": 0.39275673648767667,
+          "ratio_to_first": 0.8711087971919103
+        },
+        {
+          "ap": 94,
+          "time_ms": 2527.504,
+          "peak_current_mA_cm2": 0.3932011290381189,
+          "ratio_to_first": 0.8720944308529867
+        },
+        {
+          "ap": 95,
+          "time_ms": 2552.48,
+          "peak_current_mA_cm2": 0.3919855974864672,
+          "ratio_to_first": 0.8693984612373482
+        },
+        {
+          "ap": 96,
+          "time_ms": 2577.536,
+          "peak_current_mA_cm2": 0.3917445154849413,
+          "ratio_to_first": 0.8688637570989751
+        },
+        {
+          "ap": 97,
+          "time_ms": 2602.48,
+          "peak_current_mA_cm2": 0.3925220327131243,
+          "ratio_to_first": 0.8705882395445098
+        },
+        {
+          "ap": 98,
+          "time_ms": 2627.496,
+          "peak_current_mA_cm2": 0.3935685844879567,
+          "ratio_to_first": 0.8729094230483907
+        },
+        {
+          "ap": 99,
+          "time_ms": 2652.488,
+          "peak_current_mA_cm2": 0.39444574280739225,
+          "ratio_to_first": 0.8748549029284395
+        },
+        {
+          "ap": 100,
+          "time_ms": 2677.52,
+          "peak_current_mA_cm2": 0.3931899131809664,
+          "ratio_to_first": 0.8720695548141415
+        },
+        {
+          "ap": 101,
+          "time_ms": 2702.496,
+          "peak_current_mA_cm2": 0.39590411765023764,
+          "ratio_to_first": 0.878089483107934
+        },
+        {
+          "ap": 102,
+          "time_ms": 2727.544,
+          "peak_current_mA_cm2": 0.3930128026174547,
+          "ratio_to_first": 0.8716767351483851
+        },
+        {
+          "ap": 103,
+          "time_ms": 2752.48,
+          "peak_current_mA_cm2": 0.3962477523724424,
+          "ratio_to_first": 0.8788516424847791
+        },
+        {
+          "ap": 104,
+          "time_ms": 2777.512,
+          "peak_current_mA_cm2": 0.39624187841921343,
+          "ratio_to_first": 0.8788386144400463
+        },
+        {
+          "ap": 105,
+          "time_ms": 2802.512,
+          "peak_current_mA_cm2": 0.396820948919493,
+          "ratio_to_first": 0.8801229550003098
+        },
+        {
+          "ap": 106,
+          "time_ms": 2827.504,
+          "peak_current_mA_cm2": 0.396635470516157,
+          "ratio_to_first": 0.8797115760121861
+        },
+        {
+          "ap": 107,
+          "time_ms": 2852.552,
+          "peak_current_mA_cm2": 0.3951413976078749,
+          "ratio_to_first": 0.8763978198543934
+        },
+        {
+          "ap": 108,
+          "time_ms": 2877.536,
+          "peak_current_mA_cm2": 0.39308344954001834,
+          "ratio_to_first": 0.8718334254098687
+        },
+        {
+          "ap": 109,
+          "time_ms": 2902.496,
+          "peak_current_mA_cm2": 0.3958267758743268,
+          "ratio_to_first": 0.8779179440988545
+        },
+        {
+          "ap": 110,
+          "time_ms": 2927.504,
+          "peak_current_mA_cm2": 0.3959410440664485,
+          "ratio_to_first": 0.8781713834880464
+        },
+        {
+          "ap": 111,
+          "time_ms": 2952.56,
+          "peak_current_mA_cm2": 0.39682212417230983,
+          "ratio_to_first": 0.8801255616343215
+        },
+        {
+          "ap": 112,
+          "time_ms": 2977.56,
+          "peak_current_mA_cm2": 0.39593915685984926,
+          "ratio_to_first": 0.878167197787031
+        },
+        {
+          "ap": 113,
+          "time_ms": 3002.528,
+          "peak_current_mA_cm2": 0.3988910138120813,
+          "ratio_to_first": 0.8847142237709433
+        },
+        {
+          "ap": 114,
+          "time_ms": 3027.536,
+          "peak_current_mA_cm2": 0.3978592521361451,
+          "ratio_to_first": 0.8824258437407215
+        },
+        {
+          "ap": 115,
+          "time_ms": 3052.536,
+          "peak_current_mA_cm2": 0.39591756526765487,
+          "ratio_to_first": 0.8781193090453276
+        },
+        {
+          "ap": 116,
+          "time_ms": 3077.56,
+          "peak_current_mA_cm2": 0.3978638073350589,
+          "ratio_to_first": 0.8824359468744889
+        },
+        {
+          "ap": 117,
+          "time_ms": 3102.536,
+          "peak_current_mA_cm2": 0.3962428716335124,
+          "ratio_to_first": 0.8788408173245114
+        },
+        {
+          "ap": 118,
+          "time_ms": 3127.536,
+          "peak_current_mA_cm2": 0.3964949234240905,
+          "ratio_to_first": 0.8793998517387497
+        },
+        {
+          "ap": 119,
+          "time_ms": 3152.536,
+          "peak_current_mA_cm2": 0.3974886870432551,
+          "ratio_to_first": 0.8816039545600661
+        },
+        {
+          "ap": 120,
+          "time_ms": 3177.576,
+          "peak_current_mA_cm2": 0.3953073900538827,
+          "ratio_to_first": 0.8767659802614634
+        },
+        {
+          "ap": 121,
+          "time_ms": 3202.56,
+          "peak_current_mA_cm2": 0.3971795145666813,
+          "ratio_to_first": 0.8809182301938808
+        },
+        {
+          "ap": 122,
+          "time_ms": 3227.536,
+          "peak_current_mA_cm2": 0.3987499863282948,
+          "ratio_to_first": 0.8844014340200382
+        },
+        {
+          "ap": 123,
+          "time_ms": 3252.552,
+          "peak_current_mA_cm2": 0.3975485640702153,
+          "ratio_to_first": 0.8817367578963022
+        },
+        {
+          "ap": 124,
+          "time_ms": 3277.544,
+          "peak_current_mA_cm2": 0.3975721229732251,
+          "ratio_to_first": 0.8817890100049421
+        },
+        {
+          "ap": 125,
+          "time_ms": 3302.56,
+          "peak_current_mA_cm2": 0.395480876363923,
+          "ratio_to_first": 0.8771507615696591
+        },
+        {
+          "ap": 126,
+          "time_ms": 3327.504,
+          "peak_current_mA_cm2": 0.3958287678822836,
+          "ratio_to_first": 0.8779223622424381
+        },
+        {
+          "ap": 127,
+          "time_ms": 3352.528,
+          "peak_current_mA_cm2": 0.3985297897240521,
+          "ratio_to_first": 0.8839130523291654
+        },
+        {
+          "ap": 128,
+          "time_ms": 3377.536,
+          "peak_current_mA_cm2": 0.3972526621010348,
+          "ratio_to_first": 0.8810804666490415
+        },
+        {
+          "ap": 129,
+          "time_ms": 3402.56,
+          "peak_current_mA_cm2": 0.3981718718428895,
+          "ratio_to_first": 0.8831192138383446
+        },
+        {
+          "ap": 130,
+          "time_ms": 3427.568,
+          "peak_current_mA_cm2": 0.39899406465063725,
+          "ratio_to_first": 0.8849427838023431
+        },
+        {
+          "ap": 131,
+          "time_ms": 3452.536,
+          "peak_current_mA_cm2": 0.3995163797549776,
+          "ratio_to_first": 0.8861012446001539
+        },
+        {
+          "ap": 132,
+          "time_ms": 3477.544,
+          "peak_current_mA_cm2": 0.3975424333277448,
+          "ratio_to_first": 0.8817231603097984
+        },
+        {
+          "ap": 133,
+          "time_ms": 3502.536,
+          "peak_current_mA_cm2": 0.39773073047982255,
+          "ratio_to_first": 0.8821407910985862
+        },
+        {
+          "ap": 134,
+          "time_ms": 3527.56,
+          "peak_current_mA_cm2": 0.39537376450603573,
+          "ratio_to_first": 0.8769131944625395
+        },
+        {
+          "ap": 135,
+          "time_ms": 3552.584,
+          "peak_current_mA_cm2": 0.39558719571217626,
+          "ratio_to_first": 0.8773865709421562
+        },
+        {
+          "ap": 136,
+          "time_ms": 3577.496,
+          "peak_current_mA_cm2": 0.39790763722140177,
+          "ratio_to_first": 0.8825331587006046
+        },
+        {
+          "ap": 137,
+          "time_ms": 3602.536,
+          "peak_current_mA_cm2": 0.3988979624184516,
+          "ratio_to_first": 0.884729635326176
+        },
+        {
+          "ap": 138,
+          "time_ms": 3627.544,
+          "peak_current_mA_cm2": 0.3983154435265961,
+          "ratio_to_first": 0.8834376464585535
+        },
+        {
+          "ap": 139,
+          "time_ms": 3652.536,
+          "peak_current_mA_cm2": 0.39846497753199067,
+          "ratio_to_first": 0.8837693031189674
+        },
+        {
+          "ap": 140,
+          "time_ms": 3677.568,
+          "peak_current_mA_cm2": 0.39784207694476326,
+          "ratio_to_first": 0.8823877502876595
+        },
+        {
+          "ap": 141,
+          "time_ms": 3702.528,
+          "peak_current_mA_cm2": 0.39850801209379616,
+          "ratio_to_first": 0.8838647509671884
+        },
+        {
+          "ap": 142,
+          "time_ms": 3727.536,
+          "peak_current_mA_cm2": 0.39892466681743616,
+          "ratio_to_first": 0.8847888639395085
+        },
+        {
+          "ap": 143,
+          "time_ms": 3752.56,
+          "peak_current_mA_cm2": 0.39890849763431224,
+          "ratio_to_first": 0.8847530017470772
+        },
+        {
+          "ap": 144,
+          "time_ms": 3777.536,
+          "peak_current_mA_cm2": 0.40034692889954254,
+          "ratio_to_first": 0.8879433483736011
+        },
+        {
+          "ap": 145,
+          "time_ms": 3802.536,
+          "peak_current_mA_cm2": 0.39909318205560035,
+          "ratio_to_first": 0.8851626197348603
+        },
+        {
+          "ap": 146,
+          "time_ms": 3827.552,
+          "peak_current_mA_cm2": 0.39773160707237,
+          "ratio_to_first": 0.8821427353236209
+        },
+        {
+          "ap": 147,
+          "time_ms": 3852.592,
+          "peak_current_mA_cm2": 0.3974735936322058,
+          "ratio_to_first": 0.8815704783598557
+        },
+        {
+          "ap": 148,
+          "time_ms": 3877.56,
+          "peak_current_mA_cm2": 0.3961425217282048,
+          "ratio_to_first": 0.8786182477867038
+        },
+        {
+          "ap": 149,
+          "time_ms": 3902.528,
+          "peak_current_mA_cm2": 0.3990879408674085,
+          "ratio_to_first": 0.8851509951216647
+        },
+        {
+          "ap": 150,
+          "time_ms": 3927.496,
+          "peak_current_mA_cm2": 0.4019862270272717,
+          "ratio_to_first": 0.8915792045859106
+        },
+        {
+          "ap": 151,
+          "time_ms": 3952.552,
+          "peak_current_mA_cm2": 0.39930525858873916,
+          "ratio_to_first": 0.8856329916382102
+        },
+        {
+          "ap": 152,
+          "time_ms": 3977.52,
+          "peak_current_mA_cm2": 0.3984493192042304,
+          "ratio_to_first": 0.8837345739703771
+        },
+        {
+          "ap": 153,
+          "time_ms": 4002.52,
+          "peak_current_mA_cm2": 0.3996256751580097,
+          "ratio_to_first": 0.8863436546678343
+        },
+        {
+          "ap": 154,
+          "time_ms": 4027.496,
+          "peak_current_mA_cm2": 0.4008072413791273,
+          "ratio_to_first": 0.8889642913980528
+        },
+        {
+          "ap": 155,
+          "time_ms": 4052.568,
+          "peak_current_mA_cm2": 0.3990296491373764,
+          "ratio_to_first": 0.885021707870506
+        },
+        {
+          "ap": 156,
+          "time_ms": 4077.552,
+          "peak_current_mA_cm2": 0.39857616598704754,
+          "ratio_to_first": 0.8840159118524353
+        },
+        {
+          "ap": 157,
+          "time_ms": 4102.56,
+          "peak_current_mA_cm2": 0.3990872738671615,
+          "ratio_to_first": 0.8851495157586673
+        },
+        {
+          "ap": 158,
+          "time_ms": 4127.512,
+          "peak_current_mA_cm2": 0.39895947596179326,
+          "ratio_to_first": 0.8848660683488927
+        },
+        {
+          "ap": 159,
+          "time_ms": 4152.56,
+          "peak_current_mA_cm2": 0.3989274268186751,
+          "ratio_to_first": 0.8847949854420473
+        },
+        {
+          "ap": 160,
+          "time_ms": 4177.592,
+          "peak_current_mA_cm2": 0.3984165311372451,
+          "ratio_to_first": 0.8836618521786411
+        },
+        {
+          "ap": 161,
+          "time_ms": 4202.512,
+          "peak_current_mA_cm2": 0.3990295650841459,
+          "ratio_to_first": 0.8850215214459289
+        },
+        {
+          "ap": 162,
+          "time_ms": 4227.52,
+          "peak_current_mA_cm2": 0.3991959099304866,
+          "ratio_to_first": 0.885390463453928
+        },
+        {
+          "ap": 163,
+          "time_ms": 4252.536,
+          "peak_current_mA_cm2": 0.4000742632417655,
+          "ratio_to_first": 0.8873385937478604
+        },
+        {
+          "ap": 164,
+          "time_ms": 4277.536,
+          "peak_current_mA_cm2": 0.39937889521800507,
+          "ratio_to_first": 0.885796312873952
+        },
+        {
+          "ap": 165,
+          "time_ms": 4302.544,
+          "peak_current_mA_cm2": 0.4007862760413085,
+          "ratio_to_first": 0.8889177916476644
+        },
+        {
+          "ap": 166,
+          "time_ms": 4327.48,
+          "peak_current_mA_cm2": 0.40314544762839505,
+          "ratio_to_first": 0.8941502801899984
+        },
+        {
+          "ap": 167,
+          "time_ms": 4352.568,
+          "peak_current_mA_cm2": 0.3995155450832508,
+          "ratio_to_first": 0.8860993933527623
+        },
+        {
+          "ap": 168,
+          "time_ms": 4377.56,
+          "peak_current_mA_cm2": 0.39954756826037735,
+          "ratio_to_first": 0.8861704186687338
+        },
+        {
+          "ap": 169,
+          "time_ms": 4402.544,
+          "peak_current_mA_cm2": 0.401067648663036,
+          "ratio_to_first": 0.8895418577509416
+        },
+        {
+          "ap": 170,
+          "time_ms": 4427.52,
+          "peak_current_mA_cm2": 0.40008367120556243,
+          "ratio_to_first": 0.8873594599972862
+        },
+        {
+          "ap": 171,
+          "time_ms": 4452.552,
+          "peak_current_mA_cm2": 0.40065309060200477,
+          "ratio_to_first": 0.88862239503939
+        },
+        {
+          "ap": 172,
+          "time_ms": 4477.584,
+          "peak_current_mA_cm2": 0.40147387124258443,
+          "ratio_to_first": 0.8904428329088145
+        },
+        {
+          "ap": 173,
+          "time_ms": 4502.544,
+          "peak_current_mA_cm2": 0.4018341111047019,
+          "ratio_to_first": 0.8912418214017835
+        },
+        {
+          "ap": 174,
+          "time_ms": 4527.536,
+          "peak_current_mA_cm2": 0.4012277395694183,
+          "ratio_to_first": 0.8898969289284526
+        },
+        {
+          "ap": 175,
+          "time_ms": 4552.568,
+          "peak_current_mA_cm2": 0.4011748133103847,
+          "ratio_to_first": 0.88977954194164
+        },
+        {
+          "ap": 176,
+          "time_ms": 4577.504,
+          "peak_current_mA_cm2": 0.40175026750027704,
+          "ratio_to_first": 0.8910558617615851
+        },
+        {
+          "ap": 177,
+          "time_ms": 4602.544,
+          "peak_current_mA_cm2": 0.40205866394997297,
+          "ratio_to_first": 0.8917398649508246
+        },
+        {
+          "ap": 178,
+          "time_ms": 4627.568,
+          "peak_current_mA_cm2": 0.39957156550030876,
+          "ratio_to_first": 0.8862236429800454
+        },
+        {
+          "ap": 179,
+          "time_ms": 4652.504,
+          "peak_current_mA_cm2": 0.40187776128255037,
+          "ratio_to_first": 0.8913386346461923
+        },
+        {
+          "ap": 180,
+          "time_ms": 4677.584,
+          "peak_current_mA_cm2": 0.3992427387854722,
+          "ratio_to_first": 0.8854943267966809
+        },
+        {
+          "ap": 181,
+          "time_ms": 4702.568,
+          "peak_current_mA_cm2": 0.3995432985997653,
+          "ratio_to_first": 0.886160948840276
+        },
+        {
+          "ap": 182,
+          "time_ms": 4727.568,
+          "peak_current_mA_cm2": 0.4009471574042514,
+          "ratio_to_first": 0.8892746160062153
+        },
+        {
+          "ap": 183,
+          "time_ms": 4752.52,
+          "peak_current_mA_cm2": 0.4024639722931525,
+          "ratio_to_first": 0.8926388123921247
+        },
+        {
+          "ap": 184,
+          "time_ms": 4777.488,
+          "peak_current_mA_cm2": 0.3999932306519935,
+          "ratio_to_first": 0.8871588687546219
+        },
+        {
+          "ap": 185,
+          "time_ms": 4802.528,
+          "peak_current_mA_cm2": 0.4013385042613824,
+          "ratio_to_first": 0.8901425977830496
+        },
+        {
+          "ap": 186,
+          "time_ms": 4827.488,
+          "peak_current_mA_cm2": 0.40251967700237196,
+          "ratio_to_first": 0.8927623618000357
+        },
+        {
+          "ap": 187,
+          "time_ms": 4852.544,
+          "peak_current_mA_cm2": 0.4022191427948388,
+          "ratio_to_first": 0.8920957965505623
+        },
+        {
+          "ap": 188,
+          "time_ms": 4877.568,
+          "peak_current_mA_cm2": 0.39734622349839244,
+          "ratio_to_first": 0.8812879797194592
+        },
+        {
+          "ap": 189,
+          "time_ms": 4902.592,
+          "peak_current_mA_cm2": 0.3985306840706284,
+          "ratio_to_first": 0.8839150359314768
+        },
+        {
+          "ap": 190,
+          "time_ms": 4927.536,
+          "peak_current_mA_cm2": 0.4027582687157312,
+          "ratio_to_first": 0.893291542641854
+        },
+        {
+          "ap": 191,
+          "time_ms": 4952.536,
+          "peak_current_mA_cm2": 0.40542030725510747,
+          "ratio_to_first": 0.8991957703092189
+        },
+        {
+          "ap": 192,
+          "time_ms": 4977.568,
+          "peak_current_mA_cm2": 0.40386665169616265,
+          "ratio_to_first": 0.8957498637225972
+        },
+        {
+          "ap": 193,
+          "time_ms": 5002.52,
+          "peak_current_mA_cm2": 0.40301719647905077,
+          "ratio_to_first": 0.8938658275146786
+        },
+        {
+          "ap": 194,
+          "time_ms": 5027.528,
+          "peak_current_mA_cm2": 0.40327050762385097,
+          "ratio_to_first": 0.8944276550943544
+        },
+        {
+          "ap": 195,
+          "time_ms": 5052.56,
+          "peak_current_mA_cm2": 0.40237576676045034,
+          "ratio_to_first": 0.8924431782798113
+        },
+        {
+          "ap": 196,
+          "time_ms": 5077.56,
+          "peak_current_mA_cm2": 0.40292334576681055,
+          "ratio_to_first": 0.8936576727627417
+        },
+        {
+          "ap": 197,
+          "time_ms": 5102.568,
+          "peak_current_mA_cm2": 0.40191083918903453,
+          "ratio_to_first": 0.8914119992830124
+        },
+        {
+          "ap": 198,
+          "time_ms": 5127.56,
+          "peak_current_mA_cm2": 0.4036068250980965,
+          "ratio_to_first": 0.8951735852929923
+        },
+        {
+          "ap": 199,
+          "time_ms": 5152.544,
+          "peak_current_mA_cm2": 0.40485365532022277,
+          "ratio_to_first": 0.8979389733161536
+        },
+        {
+          "ap": 200,
+          "time_ms": 5177.568,
+          "peak_current_mA_cm2": 0.4027493961780838,
+          "ratio_to_first": 0.8932718639326682
+        }
+      ]
+    },
+    "0ms-0.004": {
+      "finite": true,
+      "spikes": [
+        {
+          "ap": 1,
+          "time_ms": 202.216,
+          "peak_current_mA_cm2": 0.44918755280699835,
+          "ratio_to_first": 1.0
+        },
+        {
+          "ap": 2,
+          "time_ms": 226.584,
+          "peak_current_mA_cm2": 0.3084690857681067,
+          "ratio_to_first": 0.6867266998839705
+        },
+        {
+          "ap": 3,
+          "time_ms": 251.768,
+          "peak_current_mA_cm2": 0.3238407974734094,
+          "ratio_to_first": 0.7209478433890476
+        },
+        {
+          "ap": 4,
+          "time_ms": 276.968,
+          "peak_current_mA_cm2": 0.3441929096388845,
+          "ratio_to_first": 0.7662565614029231
+        },
+        {
+          "ap": 5,
+          "time_ms": 302.12,
+          "peak_current_mA_cm2": 0.356711146619821,
+          "ratio_to_first": 0.794125180875367
+        },
+        {
+          "ap": 6,
+          "time_ms": 327.184,
+          "peak_current_mA_cm2": 0.36189460416988734,
+          "ratio_to_first": 0.8056648095175112
+        },
+        {
+          "ap": 7,
+          "time_ms": 352.208,
+          "peak_current_mA_cm2": 0.36747981016355263,
+          "ratio_to_first": 0.818098827242987
+        },
+        {
+          "ap": 8,
+          "time_ms": 377.296,
+          "peak_current_mA_cm2": 0.369060368489779,
+          "ratio_to_first": 0.8216175318828404
+        },
+        {
+          "ap": 9,
+          "time_ms": 402.264,
+          "peak_current_mA_cm2": 0.37189463766731934,
+          "ratio_to_first": 0.8279272997288745
+        },
+        {
+          "ap": 10,
+          "time_ms": 427.296,
+          "peak_current_mA_cm2": 0.374289682645927,
+          "ratio_to_first": 0.8332592484074184
+        },
+        {
+          "ap": 11,
+          "time_ms": 452.288,
+          "peak_current_mA_cm2": 0.37305414817796495,
+          "ratio_to_first": 0.8305086502213352
+        },
+        {
+          "ap": 12,
+          "time_ms": 477.272,
+          "peak_current_mA_cm2": 0.3755294116346223,
+          "ratio_to_first": 0.836019184609898
+        },
+        {
+          "ap": 13,
+          "time_ms": 502.256,
+          "peak_current_mA_cm2": 0.3747189355331309,
+          "ratio_to_first": 0.8342148690262924
+        },
+        {
+          "ap": 14,
+          "time_ms": 527.272,
+          "peak_current_mA_cm2": 0.3779821363246301,
+          "ratio_to_first": 0.841479542259349
+        },
+        {
+          "ap": 15,
+          "time_ms": 552.296,
+          "peak_current_mA_cm2": 0.37810395902756117,
+          "ratio_to_first": 0.8417507490240284
+        },
+        {
+          "ap": 16,
+          "time_ms": 577.336,
+          "peak_current_mA_cm2": 0.3786478026073897,
+          "ratio_to_first": 0.8429614762056479
+        },
+        {
+          "ap": 17,
+          "time_ms": 602.328,
+          "peak_current_mA_cm2": 0.37940109559182794,
+          "ratio_to_first": 0.8446384883573222
+        },
+        {
+          "ap": 18,
+          "time_ms": 627.376,
+          "peak_current_mA_cm2": 0.37759655353959237,
+          "ratio_to_first": 0.8406211418370126
+        },
+        {
+          "ap": 19,
+          "time_ms": 652.336,
+          "peak_current_mA_cm2": 0.37819245607101537,
+          "ratio_to_first": 0.8419477648204394
+        },
+        {
+          "ap": 20,
+          "time_ms": 677.336,
+          "peak_current_mA_cm2": 0.37817623626935104,
+          "ratio_to_first": 0.8419116556238178
+        },
+        {
+          "ap": 21,
+          "time_ms": 702.368,
+          "peak_current_mA_cm2": 0.38026640830717257,
+          "ratio_to_first": 0.846564883489906
+        },
+        {
+          "ap": 22,
+          "time_ms": 727.304,
+          "peak_current_mA_cm2": 0.3814040692818053,
+          "ratio_to_first": 0.8490975916371453
+        },
+        {
+          "ap": 23,
+          "time_ms": 752.392,
+          "peak_current_mA_cm2": 0.3802641387311261,
+          "ratio_to_first": 0.8465598308653791
+        },
+        {
+          "ap": 24,
+          "time_ms": 777.368,
+          "peak_current_mA_cm2": 0.3797249350052478,
+          "ratio_to_first": 0.8453594331194737
+        },
+        {
+          "ap": 25,
+          "time_ms": 802.344,
+          "peak_current_mA_cm2": 0.38139638557524275,
+          "ratio_to_first": 0.8490804858502317
+        },
+        {
+          "ap": 26,
+          "time_ms": 827.416,
+          "peak_current_mA_cm2": 0.3799012589919837,
+          "ratio_to_first": 0.8457519729074399
+        },
+        {
+          "ap": 27,
+          "time_ms": 852.336,
+          "peak_current_mA_cm2": 0.37962965417687533,
+          "ratio_to_first": 0.8451473149791178
+        },
+        {
+          "ap": 28,
+          "time_ms": 877.328,
+          "peak_current_mA_cm2": 0.381629652447012,
+          "ratio_to_first": 0.8495997942556217
+        },
+        {
+          "ap": 29,
+          "time_ms": 902.36,
+          "peak_current_mA_cm2": 0.3829163462574497,
+          "ratio_to_first": 0.8524642854963007
+        },
+        {
+          "ap": 30,
+          "time_ms": 927.344,
+          "peak_current_mA_cm2": 0.3813138111185048,
+          "ratio_to_first": 0.8488966551625335
+        },
+        {
+          "ap": 31,
+          "time_ms": 952.392,
+          "peak_current_mA_cm2": 0.3804820968301958,
+          "ratio_to_first": 0.8470450582446947
+        },
+        {
+          "ap": 32,
+          "time_ms": 977.4,
+          "peak_current_mA_cm2": 0.38219014701963994,
+          "ratio_to_first": 0.8508475905694897
+        },
+        {
+          "ap": 33,
+          "time_ms": 1002.424,
+          "peak_current_mA_cm2": 0.38242268954096353,
+          "ratio_to_first": 0.8513652863958108
+        },
+        {
+          "ap": 34,
+          "time_ms": 1027.384,
+          "peak_current_mA_cm2": 0.38277366391852513,
+          "ratio_to_first": 0.8521466401429668
+        },
+        {
+          "ap": 35,
+          "time_ms": 1052.44,
+          "peak_current_mA_cm2": 0.38339152873798443,
+          "ratio_to_first": 0.8535221564848562
+        },
+        {
+          "ap": 36,
+          "time_ms": 1077.424,
+          "peak_current_mA_cm2": 0.3870283760285932,
+          "ratio_to_first": 0.8616186570843983
+        },
+        {
+          "ap": 37,
+          "time_ms": 1102.456,
+          "peak_current_mA_cm2": 0.38567570068072715,
+          "ratio_to_first": 0.858607275002653
+        },
+        {
+          "ap": 38,
+          "time_ms": 1127.432,
+          "peak_current_mA_cm2": 0.385025969808501,
+          "ratio_to_first": 0.8571608171296199
+        },
+        {
+          "ap": 39,
+          "time_ms": 1152.408,
+          "peak_current_mA_cm2": 0.3834948504842456,
+          "ratio_to_first": 0.8537521756508271
+        },
+        {
+          "ap": 40,
+          "time_ms": 1177.384,
+          "peak_current_mA_cm2": 0.3823001839798285,
+          "ratio_to_first": 0.8510925594238156
+        },
+        {
+          "ap": 41,
+          "time_ms": 1202.376,
+          "peak_current_mA_cm2": 0.3816732383943,
+          "ratio_to_first": 0.8496968271030718
+        },
+        {
+          "ap": 42,
+          "time_ms": 1227.408,
+          "peak_current_mA_cm2": 0.3846163677077899,
+          "ratio_to_first": 0.8562489439083976
+        },
+        {
+          "ap": 43,
+          "time_ms": 1252.44,
+          "peak_current_mA_cm2": 0.3846158555265374,
+          "ratio_to_first": 0.856247803669205
+        },
+        {
+          "ap": 44,
+          "time_ms": 1277.448,
+          "peak_current_mA_cm2": 0.384504844177374,
+          "ratio_to_first": 0.8560006655896442
+        },
+        {
+          "ap": 45,
+          "time_ms": 1302.416,
+          "peak_current_mA_cm2": 0.38486303709447756,
+          "ratio_to_first": 0.8567980895495584
+        },
+        {
+          "ap": 46,
+          "time_ms": 1327.432,
+          "peak_current_mA_cm2": 0.3856680800575795,
+          "ratio_to_first": 0.8585903096546597
+        },
+        {
+          "ap": 47,
+          "time_ms": 1352.464,
+          "peak_current_mA_cm2": 0.3856041105765633,
+          "ratio_to_first": 0.8584478981372068
+        },
+        {
+          "ap": 48,
+          "time_ms": 1377.472,
+          "peak_current_mA_cm2": 0.38651622413729475,
+          "ratio_to_first": 0.8604784832570116
+        },
+        {
+          "ap": 49,
+          "time_ms": 1402.464,
+          "peak_current_mA_cm2": 0.38371695082442614,
+          "ratio_to_first": 0.8542466246594708
+        },
+        {
+          "ap": 50,
+          "time_ms": 1427.456,
+          "peak_current_mA_cm2": 0.38512627940966015,
+          "ratio_to_first": 0.8573841305329685
+        },
+        {
+          "ap": 51,
+          "time_ms": 1452.416,
+          "peak_current_mA_cm2": 0.3866673258155529,
+          "ratio_to_first": 0.8608148720935097
+        },
+        {
+          "ap": 52,
+          "time_ms": 1477.408,
+          "peak_current_mA_cm2": 0.38677140828603335,
+          "ratio_to_first": 0.8610465848153561
+        },
+        {
+          "ap": 53,
+          "time_ms": 1502.432,
+          "peak_current_mA_cm2": 0.38550629032170336,
+          "ratio_to_first": 0.8582301266200562
+        },
+        {
+          "ap": 54,
+          "time_ms": 1527.44,
+          "peak_current_mA_cm2": 0.38496976887180734,
+          "ratio_to_first": 0.857035700268428
+        },
+        {
+          "ap": 55,
+          "time_ms": 1552.464,
+          "peak_current_mA_cm2": 0.3843686301452377,
+          "ratio_to_first": 0.8556974202497296
+        },
+        {
+          "ap": 56,
+          "time_ms": 1577.496,
+          "peak_current_mA_cm2": 0.38425049097354524,
+          "ratio_to_first": 0.8554344139153952
+        },
+        {
+          "ap": 57,
+          "time_ms": 1602.432,
+          "peak_current_mA_cm2": 0.3874294163464917,
+          "ratio_to_first": 0.862511469708863
+        },
+        {
+          "ap": 58,
+          "time_ms": 1627.496,
+          "peak_current_mA_cm2": 0.3860635198345771,
+          "ratio_to_first": 0.859470654122191
+        },
+        {
+          "ap": 59,
+          "time_ms": 1652.456,
+          "peak_current_mA_cm2": 0.387692549847598,
+          "ratio_to_first": 0.8630972684458538
+        },
+        {
+          "ap": 60,
+          "time_ms": 1677.44,
+          "peak_current_mA_cm2": 0.3874452219122795,
+          "ratio_to_first": 0.8625466567163592
+        },
+        {
+          "ap": 61,
+          "time_ms": 1702.456,
+          "peak_current_mA_cm2": 0.3862258656129926,
+          "ratio_to_first": 0.8598320750418069
+        },
+        {
+          "ap": 62,
+          "time_ms": 1727.472,
+          "peak_current_mA_cm2": 0.38557693796843373,
+          "ratio_to_first": 0.858387405347592
+        },
+        {
+          "ap": 63,
+          "time_ms": 1752.504,
+          "peak_current_mA_cm2": 0.38556623451422195,
+          "ratio_to_first": 0.8583635768729494
+        },
+        {
+          "ap": 64,
+          "time_ms": 1777.448,
+          "peak_current_mA_cm2": 0.38791638238143833,
+          "ratio_to_first": 0.8635955737360196
+        },
+        {
+          "ap": 65,
+          "time_ms": 1802.472,
+          "peak_current_mA_cm2": 0.38614452225242984,
+          "ratio_to_first": 0.859650985071583
+        },
+        {
+          "ap": 66,
+          "time_ms": 1827.472,
+          "peak_current_mA_cm2": 0.3868763177209114,
+          "ratio_to_first": 0.8612801385597163
+        },
+        {
+          "ap": 67,
+          "time_ms": 1852.456,
+          "peak_current_mA_cm2": 0.38819096095004735,
+          "ratio_to_first": 0.8642068519579853
+        },
+        {
+          "ap": 68,
+          "time_ms": 1877.464,
+          "peak_current_mA_cm2": 0.38907935827061857,
+          "ratio_to_first": 0.8661846389982085
+        },
+        {
+          "ap": 69,
+          "time_ms": 1902.472,
+          "peak_current_mA_cm2": 0.3877173827245394,
+          "ratio_to_first": 0.8631525524286495
+        },
+        {
+          "ap": 70,
+          "time_ms": 1927.464,
+          "peak_current_mA_cm2": 0.38851959985287554,
+          "ratio_to_first": 0.8649384815429427
+        },
+        {
+          "ap": 71,
+          "time_ms": 1952.464,
+          "peak_current_mA_cm2": 0.3881496765895002,
+          "ratio_to_first": 0.8641149429986005
+        },
+        {
+          "ap": 72,
+          "time_ms": 1977.416,
+          "peak_current_mA_cm2": 0.38854869546654164,
+          "ratio_to_first": 0.8650032554074104
+        },
+        {
+          "ap": 73,
+          "time_ms": 2002.448,
+          "peak_current_mA_cm2": 0.39032906804716266,
+          "ratio_to_first": 0.8689667948454366
+        },
+        {
+          "ap": 74,
+          "time_ms": 2027.512,
+          "peak_current_mA_cm2": 0.388175494942587,
+          "ratio_to_first": 0.8641724208893511
+        },
+        {
+          "ap": 75,
+          "time_ms": 2052.456,
+          "peak_current_mA_cm2": 0.3900929198439217,
+          "ratio_to_first": 0.8684410719001652
+        },
+        {
+          "ap": 76,
+          "time_ms": 2077.48,
+          "peak_current_mA_cm2": 0.38827549046840454,
+          "ratio_to_first": 0.8643950350851201
+        },
+        {
+          "ap": 77,
+          "time_ms": 2102.52,
+          "peak_current_mA_cm2": 0.3890661752720312,
+          "ratio_to_first": 0.8661552904588178
+        },
+        {
+          "ap": 78,
+          "time_ms": 2127.504,
+          "peak_current_mA_cm2": 0.38809450852281424,
+          "ratio_to_first": 0.8639921255555497
+        },
+        {
+          "ap": 79,
+          "time_ms": 2152.512,
+          "peak_current_mA_cm2": 0.38792523011686453,
+          "ratio_to_first": 0.8636152709323709
+        },
+        {
+          "ap": 80,
+          "time_ms": 2177.48,
+          "peak_current_mA_cm2": 0.39000965023039935,
+          "ratio_to_first": 0.8682556936255402
+        },
+        {
+          "ap": 81,
+          "time_ms": 2202.496,
+          "peak_current_mA_cm2": 0.3897234366215094,
+          "ratio_to_first": 0.8676185129933046
+        },
+        {
+          "ap": 82,
+          "time_ms": 2227.488,
+          "peak_current_mA_cm2": 0.38967373498362345,
+          "ratio_to_first": 0.867507865141254
+        },
+        {
+          "ap": 83,
+          "time_ms": 2252.448,
+          "peak_current_mA_cm2": 0.3933443756060255,
+          "ratio_to_first": 0.8756795978606137
+        },
+        {
+          "ap": 84,
+          "time_ms": 2277.504,
+          "peak_current_mA_cm2": 0.39230407001619316,
+          "ratio_to_first": 0.8733636263174768
+        },
+        {
+          "ap": 85,
+          "time_ms": 2302.52,
+          "peak_current_mA_cm2": 0.39043279081396404,
+          "ratio_to_first": 0.8691977067800021
+        },
+        {
+          "ap": 86,
+          "time_ms": 2327.504,
+          "peak_current_mA_cm2": 0.38967089451488757,
+          "ratio_to_first": 0.8675015415716936
+        },
+        {
+          "ap": 87,
+          "time_ms": 2352.504,
+          "peak_current_mA_cm2": 0.3908695421363517,
+          "ratio_to_first": 0.8701700207269456
+        },
+        {
+          "ap": 88,
+          "time_ms": 2377.472,
+          "peak_current_mA_cm2": 0.3918755972894833,
+          "ratio_to_first": 0.872409742524321
+        },
+        {
+          "ap": 89,
+          "time_ms": 2402.512,
+          "peak_current_mA_cm2": 0.3889209457479283,
+          "ratio_to_first": 0.8658319744559692
+        },
+        {
+          "ap": 90,
+          "time_ms": 2427.456,
+          "peak_current_mA_cm2": 0.3904575699377238,
+          "ratio_to_first": 0.8692528710952305
+        },
+        {
+          "ap": 91,
+          "time_ms": 2452.504,
+          "peak_current_mA_cm2": 0.3913417128415687,
+          "ratio_to_first": 0.8712211867761078
+        },
+        {
+          "ap": 92,
+          "time_ms": 2477.504,
+          "peak_current_mA_cm2": 0.39403770990440984,
+          "ratio_to_first": 0.8772231274932842
+        },
+        {
+          "ap": 93,
+          "time_ms": 2502.52,
+          "peak_current_mA_cm2": 0.3912658279559637,
+          "ratio_to_first": 0.8710522486897099
+        },
+        {
+          "ap": 94,
+          "time_ms": 2527.504,
+          "peak_current_mA_cm2": 0.3916700243656743,
+          "ratio_to_first": 0.8719520875369458
+        },
+        {
+          "ap": 95,
+          "time_ms": 2552.48,
+          "peak_current_mA_cm2": 0.3904229476288267,
+          "ratio_to_first": 0.8691757934721291
+        },
+        {
+          "ap": 96,
+          "time_ms": 2577.536,
+          "peak_current_mA_cm2": 0.39022267330871235,
+          "ratio_to_first": 0.868729934456529
+        },
+        {
+          "ap": 97,
+          "time_ms": 2602.48,
+          "peak_current_mA_cm2": 0.3913461267975398,
+          "ratio_to_first": 0.8712310133083514
+        },
+        {
+          "ap": 98,
+          "time_ms": 2627.496,
+          "peak_current_mA_cm2": 0.3920338335104829,
+          "ratio_to_first": 0.8727620145764088
+        },
+        {
+          "ap": 99,
+          "time_ms": 2652.488,
+          "peak_current_mA_cm2": 0.3928238515992346,
+          "ratio_to_first": 0.8745207856817407
+        },
+        {
+          "ap": 100,
+          "time_ms": 2677.52,
+          "peak_current_mA_cm2": 0.39166433774707987,
+          "ratio_to_first": 0.8719394277502734
+        },
+        {
+          "ap": 101,
+          "time_ms": 2702.496,
+          "peak_current_mA_cm2": 0.3945056668056054,
+          "ratio_to_first": 0.8782649125967922
+        },
+        {
+          "ap": 102,
+          "time_ms": 2727.544,
+          "peak_current_mA_cm2": 0.39179418296599416,
+          "ratio_to_first": 0.872228494573481
+        },
+        {
+          "ap": 103,
+          "time_ms": 2752.48,
+          "peak_current_mA_cm2": 0.39495775368109937,
+          "ratio_to_first": 0.8792713671894649
+        },
+        {
+          "ap": 104,
+          "time_ms": 2777.512,
+          "peak_current_mA_cm2": 0.3950593872885888,
+          "ratio_to_first": 0.8794976281507366
+        },
+        {
+          "ap": 105,
+          "time_ms": 2802.512,
+          "peak_current_mA_cm2": 0.3955864873747067,
+          "ratio_to_first": 0.8806710802707342
+        },
+        {
+          "ap": 106,
+          "time_ms": 2827.504,
+          "peak_current_mA_cm2": 0.3950579269835664,
+          "ratio_to_first": 0.8794943771589999
+        },
+        {
+          "ap": 107,
+          "time_ms": 2852.552,
+          "peak_current_mA_cm2": 0.39364068047945844,
+          "ratio_to_first": 0.8763392440854063
+        },
+        {
+          "ap": 108,
+          "time_ms": 2877.536,
+          "peak_current_mA_cm2": 0.39188569454671696,
+          "ratio_to_first": 0.872432221458055
+        },
+        {
+          "ap": 109,
+          "time_ms": 2902.496,
+          "peak_current_mA_cm2": 0.39461333492970024,
+          "ratio_to_first": 0.8785046078497484
+        },
+        {
+          "ap": 110,
+          "time_ms": 2927.504,
+          "peak_current_mA_cm2": 0.3944739673166133,
+          "ratio_to_first": 0.8781943418768469
+        },
+        {
+          "ap": 111,
+          "time_ms": 2952.56,
+          "peak_current_mA_cm2": 0.3955013152948596,
+          "ratio_to_first": 0.8804814666465034
+        },
+        {
+          "ap": 112,
+          "time_ms": 2977.56,
+          "peak_current_mA_cm2": 0.39455152805948257,
+          "ratio_to_first": 0.8783670108263415
+        },
+        {
+          "ap": 113,
+          "time_ms": 3002.528,
+          "peak_current_mA_cm2": 0.39772075706531906,
+          "ratio_to_first": 0.8854224801643314
+        },
+        {
+          "ap": 114,
+          "time_ms": 3027.536,
+          "peak_current_mA_cm2": 0.39641027176609905,
+          "ratio_to_first": 0.8825050233224605
+        },
+        {
+          "ap": 115,
+          "time_ms": 3052.536,
+          "peak_current_mA_cm2": 0.39448434480871225,
+          "ratio_to_first": 0.8782174446810855
+        },
+        {
+          "ap": 116,
+          "time_ms": 3077.56,
+          "peak_current_mA_cm2": 0.39628114623240235,
+          "ratio_to_first": 0.8822175586923973
+        },
+        {
+          "ap": 117,
+          "time_ms": 3102.536,
+          "peak_current_mA_cm2": 0.3950834505499386,
+          "ratio_to_first": 0.8795511987833141
+        },
+        {
+          "ap": 118,
+          "time_ms": 3127.536,
+          "peak_current_mA_cm2": 0.39518400697433065,
+          "ratio_to_first": 0.8797750616748027
+        },
+        {
+          "ap": 119,
+          "time_ms": 3152.536,
+          "peak_current_mA_cm2": 0.39626193243862534,
+          "ratio_to_first": 0.8821747841460926
+        },
+        {
+          "ap": 120,
+          "time_ms": 3177.576,
+          "peak_current_mA_cm2": 0.39384294759511435,
+          "ratio_to_first": 0.8767895395452692
+        },
+        {
+          "ap": 121,
+          "time_ms": 3202.56,
+          "peak_current_mA_cm2": 0.39585291083799823,
+          "ratio_to_first": 0.881264203258285
+        },
+        {
+          "ap": 122,
+          "time_ms": 3227.536,
+          "peak_current_mA_cm2": 0.39749264932613815,
+          "ratio_to_first": 0.8849146572343427
+        },
+        {
+          "ap": 123,
+          "time_ms": 3252.552,
+          "peak_current_mA_cm2": 0.39608428283031977,
+          "ratio_to_first": 0.8817792932042902
+        },
+        {
+          "ap": 124,
+          "time_ms": 3277.544,
+          "peak_current_mA_cm2": 0.39621465267300804,
+          "ratio_to_first": 0.8820695279667488
+        },
+        {
+          "ap": 125,
+          "time_ms": 3302.56,
+          "peak_current_mA_cm2": 0.3942898023213718,
+          "ratio_to_first": 0.8777843461098433
+        },
+        {
+          "ap": 126,
+          "time_ms": 3327.504,
+          "peak_current_mA_cm2": 0.39440420074191573,
+          "ratio_to_first": 0.8780390246284913
+        },
+        {
+          "ap": 127,
+          "time_ms": 3352.528,
+          "peak_current_mA_cm2": 0.3971978084290712,
+          "ratio_to_first": 0.8842582701745846
+        },
+        {
+          "ap": 128,
+          "time_ms": 3377.536,
+          "peak_current_mA_cm2": 0.3958083740888128,
+          "ratio_to_first": 0.881165053696132
+        },
+        {
+          "ap": 129,
+          "time_ms": 3402.56,
+          "peak_current_mA_cm2": 0.3967548177075511,
+          "ratio_to_first": 0.8832720658179593
+        },
+        {
+          "ap": 130,
+          "time_ms": 3427.568,
+          "peak_current_mA_cm2": 0.39756846072510993,
+          "ratio_to_first": 0.8850834317217434
+        },
+        {
+          "ap": 131,
+          "time_ms": 3452.536,
+          "peak_current_mA_cm2": 0.39832414624611323,
+          "ratio_to_first": 0.8867657702377619
+        },
+        {
+          "ap": 132,
+          "time_ms": 3477.544,
+          "peak_current_mA_cm2": 0.39631726448121396,
+          "ratio_to_first": 0.8822979666391133
+        },
+        {
+          "ap": 133,
+          "time_ms": 3502.536,
+          "peak_current_mA_cm2": 0.39647677127363856,
+          "ratio_to_first": 0.8826530672901172
+        },
+        {
+          "ap": 134,
+          "time_ms": 3527.56,
+          "peak_current_mA_cm2": 0.3941740618069148,
+          "ratio_to_first": 0.8775266797659438
+        },
+        {
+          "ap": 135,
+          "time_ms": 3552.584,
+          "peak_current_mA_cm2": 0.39430770245566554,
+          "ratio_to_first": 0.8778241961328057
+        },
+        {
+          "ap": 136,
+          "time_ms": 3577.496,
+          "peak_current_mA_cm2": 0.3964835370187405,
+          "ratio_to_first": 0.8826681294730732
+        },
+        {
+          "ap": 137,
+          "time_ms": 3602.536,
+          "peak_current_mA_cm2": 0.39757147980553553,
+          "ratio_to_first": 0.8850901529240713
+        },
+        {
+          "ap": 138,
+          "time_ms": 3627.544,
+          "peak_current_mA_cm2": 0.39684534605825506,
+          "ratio_to_first": 0.8834736037949986
+        },
+        {
+          "ap": 139,
+          "time_ms": 3652.536,
+          "peak_current_mA_cm2": 0.3972543348739467,
+          "ratio_to_first": 0.8843841116956201
+        },
+        {
+          "ap": 140,
+          "time_ms": 3677.568,
+          "peak_current_mA_cm2": 0.39643664528778716,
+          "ratio_to_first": 0.8825637371526264
+        },
+        {
+          "ap": 141,
+          "time_ms": 3702.528,
+          "peak_current_mA_cm2": 0.3972469580587955,
+          "ratio_to_first": 0.8843676891231221
+        },
+        {
+          "ap": 142,
+          "time_ms": 3727.536,
+          "peak_current_mA_cm2": 0.3977491722573899,
+          "ratio_to_first": 0.8854857392459629
+        },
+        {
+          "ap": 143,
+          "time_ms": 3752.56,
+          "peak_current_mA_cm2": 0.3976298034224117,
+          "ratio_to_first": 0.8852199953841122
+        },
+        {
+          "ap": 144,
+          "time_ms": 3777.536,
+          "peak_current_mA_cm2": 0.3990967442720084,
+          "ratio_to_first": 0.8884857600751186
+        },
+        {
+          "ap": 145,
+          "time_ms": 3802.536,
+          "peak_current_mA_cm2": 0.3977507420328062,
+          "ratio_to_first": 0.8854892339452404
+        },
+        {
+          "ap": 146,
+          "time_ms": 3827.552,
+          "peak_current_mA_cm2": 0.3965326825931878,
+          "ratio_to_first": 0.8827775393935845
+        },
+        {
+          "ap": 147,
+          "time_ms": 3852.592,
+          "peak_current_mA_cm2": 0.3962078428223754,
+          "ratio_to_first": 0.8820543675942271
+        },
+        {
+          "ap": 148,
+          "time_ms": 3877.56,
+          "peak_current_mA_cm2": 0.3946221087772656,
+          "ratio_to_first": 0.8785241405538728
+        },
+        {
+          "ap": 149,
+          "time_ms": 3902.528,
+          "peak_current_mA_cm2": 0.3979376140532182,
+          "ratio_to_first": 0.8859052562041927
+        },
+        {
+          "ap": 150,
+          "time_ms": 3927.496,
+          "peak_current_mA_cm2": 0.4004970581010635,
+          "ratio_to_first": 0.8916031969237233
+        },
+        {
+          "ap": 151,
+          "time_ms": 3952.552,
+          "peak_current_mA_cm2": 0.3981728204228363,
+          "ratio_to_first": 0.8864288824003067
+        },
+        {
+          "ap": 152,
+          "time_ms": 3977.52,
+          "peak_current_mA_cm2": 0.39729828150887003,
+          "ratio_to_first": 0.8844819475208756
+        },
+        {
+          "ap": 153,
+          "time_ms": 4002.52,
+          "peak_current_mA_cm2": 0.3984134796035744,
+          "ratio_to_first": 0.8869646478711757
+        },
+        {
+          "ap": 154,
+          "time_ms": 4027.496,
+          "peak_current_mA_cm2": 0.3993370428994206,
+          "ratio_to_first": 0.8890207228671875
+        },
+        {
+          "ap": 155,
+          "time_ms": 4052.568,
+          "peak_current_mA_cm2": 0.39788493565085403,
+          "ratio_to_first": 0.8857879813553351
+        },
+        {
+          "ap": 156,
+          "time_ms": 4077.552,
+          "peak_current_mA_cm2": 0.3973425770573529,
+          "ratio_to_first": 0.8845805601119994
+        },
+        {
+          "ap": 157,
+          "time_ms": 4102.56,
+          "peak_current_mA_cm2": 0.3975445628345913,
+          "ratio_to_first": 0.8850302292445836
+        },
+        {
+          "ap": 158,
+          "time_ms": 4127.512,
+          "peak_current_mA_cm2": 0.3978239609316579,
+          "ratio_to_first": 0.8856522369011196
+        },
+        {
+          "ap": 159,
+          "time_ms": 4152.56,
+          "peak_current_mA_cm2": 0.39759142850871426,
+          "ratio_to_first": 0.8851345635562317
+        },
+        {
+          "ap": 160,
+          "time_ms": 4177.592,
+          "peak_current_mA_cm2": 0.3970902816825673,
+          "ratio_to_first": 0.8840188896622976
+        },
+        {
+          "ap": 161,
+          "time_ms": 4202.512,
+          "peak_current_mA_cm2": 0.39782662287723697,
+          "ratio_to_first": 0.8856581630350083
+        },
+        {
+          "ap": 162,
+          "time_ms": 4227.52,
+          "peak_current_mA_cm2": 0.3977881831940617,
+          "ratio_to_first": 0.8855725870146243
+        },
+        {
+          "ap": 163,
+          "time_ms": 4252.536,
+          "peak_current_mA_cm2": 0.39871169747861507,
+          "ratio_to_first": 0.8876285528996589
+        },
+        {
+          "ap": 164,
+          "time_ms": 4277.536,
+          "peak_current_mA_cm2": 0.39817092253034453,
+          "ratio_to_first": 0.8864246572331579
+        },
+        {
+          "ap": 165,
+          "time_ms": 4302.544,
+          "peak_current_mA_cm2": 0.39931930052272,
+          "ratio_to_first": 0.888981224050736
+        },
+        {
+          "ap": 166,
+          "time_ms": 4327.48,
+          "peak_current_mA_cm2": 0.40168575065940204,
+          "ratio_to_first": 0.8942495137036749
+        },
+        {
+          "ap": 167,
+          "time_ms": 4352.568,
+          "peak_current_mA_cm2": 0.3981920107147342,
+          "ratio_to_first": 0.8864716046257513
+        },
+        {
+          "ap": 168,
+          "time_ms": 4377.56,
+          "peak_current_mA_cm2": 0.3981482414956672,
+          "ratio_to_first": 0.8863741637710493
+        },
+        {
+          "ap": 169,
+          "time_ms": 4402.544,
+          "peak_current_mA_cm2": 0.3995753133404008,
+          "ratio_to_first": 0.8895511704263223
+        },
+        {
+          "ap": 170,
+          "time_ms": 4427.52,
+          "peak_current_mA_cm2": 0.398698476043628,
+          "ratio_to_first": 0.8875991187915577
+        },
+        {
+          "ap": 171,
+          "time_ms": 4452.552,
+          "peak_current_mA_cm2": 0.39914778153548935,
+          "ratio_to_first": 0.8885993813523825
+        },
+        {
+          "ap": 172,
+          "time_ms": 4477.584,
+          "peak_current_mA_cm2": 0.40012804559774173,
+          "ratio_to_first": 0.8907816859512669
+        },
+        {
+          "ap": 173,
+          "time_ms": 4502.544,
+          "peak_current_mA_cm2": 0.40032300191952536,
+          "ratio_to_first": 0.891215705817947
+        },
+        {
+          "ap": 174,
+          "time_ms": 4527.536,
+          "peak_current_mA_cm2": 0.3996767505085652,
+          "ratio_to_first": 0.8897769940662039
+        },
+        {
+          "ap": 175,
+          "time_ms": 4552.568,
+          "peak_current_mA_cm2": 0.3997710368559736,
+          "ratio_to_first": 0.8899868982517032
+        },
+        {
+          "ap": 176,
+          "time_ms": 4577.504,
+          "peak_current_mA_cm2": 0.4004794148773943,
+          "ratio_to_first": 0.8915639188458715
+        },
+        {
+          "ap": 177,
+          "time_ms": 4602.544,
+          "peak_current_mA_cm2": 0.400880600001976,
+          "ratio_to_first": 0.8924570538449931
+        },
+        {
+          "ap": 178,
+          "time_ms": 4627.568,
+          "peak_current_mA_cm2": 0.39833684694188903,
+          "ratio_to_first": 0.8867940450545871
+        },
+        {
+          "ap": 179,
+          "time_ms": 4652.504,
+          "peak_current_mA_cm2": 0.400394294858877,
+          "ratio_to_first": 0.891374421122737
+        },
+        {
+          "ap": 180,
+          "time_ms": 4677.584,
+          "peak_current_mA_cm2": 0.3978517353057405,
+          "ratio_to_first": 0.8857140693671108
+        },
+        {
+          "ap": 181,
+          "time_ms": 4702.568,
+          "peak_current_mA_cm2": 0.39812776576627285,
+          "ratio_to_first": 0.8863285798512225
+        },
+        {
+          "ap": 182,
+          "time_ms": 4727.568,
+          "peak_current_mA_cm2": 0.3996119240779506,
+          "ratio_to_first": 0.8896326747719369
+        },
+        {
+          "ap": 183,
+          "time_ms": 4752.52,
+          "peak_current_mA_cm2": 0.4012823910060676,
+          "ratio_to_first": 0.8933515376782623
+        },
+        {
+          "ap": 184,
+          "time_ms": 4777.488,
+          "peak_current_mA_cm2": 0.3984609990108653,
+          "ratio_to_first": 0.8870704375507737
+        },
+        {
+          "ap": 185,
+          "time_ms": 4802.528,
+          "peak_current_mA_cm2": 0.4000046522128774,
+          "ratio_to_first": 0.8905069824691841
+        },
+        {
+          "ap": 186,
+          "time_ms": 4827.488,
+          "peak_current_mA_cm2": 0.4012777933107516,
+          "ratio_to_first": 0.893341302097852
+        },
+        {
+          "ap": 187,
+          "time_ms": 4852.544,
+          "peak_current_mA_cm2": 0.40084407183946547,
+          "ratio_to_first": 0.8923757333313629
+        },
+        {
+          "ap": 188,
+          "time_ms": 4877.568,
+          "peak_current_mA_cm2": 0.39605782548873963,
+          "ratio_to_first": 0.8817203927707968
+        },
+        {
+          "ap": 189,
+          "time_ms": 4902.592,
+          "peak_current_mA_cm2": 0.3971310164374638,
+          "ratio_to_first": 0.8841095750667393
+        },
+        {
+          "ap": 190,
+          "time_ms": 4927.536,
+          "peak_current_mA_cm2": 0.40139020724951746,
+          "ratio_to_first": 0.893591562680683
+        },
+        {
+          "ap": 191,
+          "time_ms": 4952.536,
+          "peak_current_mA_cm2": 0.4042551320799839,
+          "ratio_to_first": 0.8999695774154266
+        },
+        {
+          "ap": 192,
+          "time_ms": 4977.568,
+          "peak_current_mA_cm2": 0.40270825955058365,
+          "ratio_to_first": 0.8965258654965772
+        },
+        {
+          "ap": 193,
+          "time_ms": 5002.52,
+          "peak_current_mA_cm2": 0.4014940184666992,
+          "ratio_to_first": 0.8938226715271614
+        },
+        {
+          "ap": 194,
+          "time_ms": 5027.528,
+          "peak_current_mA_cm2": 0.4019290338392922,
+          "ratio_to_first": 0.8947911208305194
+        },
+        {
+          "ap": 195,
+          "time_ms": 5052.56,
+          "peak_current_mA_cm2": 0.4009374367953176,
+          "ratio_to_first": 0.8925835862766832
+        },
+        {
+          "ap": 196,
+          "time_ms": 5077.56,
+          "peak_current_mA_cm2": 0.401566910008866,
+          "ratio_to_first": 0.8939849457079827
+        },
+        {
+          "ap": 197,
+          "time_ms": 5102.568,
+          "peak_current_mA_cm2": 0.4005052262698714,
+          "ratio_to_first": 0.8916213812406235
+        },
+        {
+          "ap": 198,
+          "time_ms": 5127.56,
+          "peak_current_mA_cm2": 0.40225187825671305,
+          "ratio_to_first": 0.8955098504912221
+        },
+        {
+          "ap": 199,
+          "time_ms": 5152.544,
+          "peak_current_mA_cm2": 0.4035134542531005,
+          "ratio_to_first": 0.8983184234102707
+        },
+        {
+          "ap": 200,
+          "time_ms": 5177.568,
+          "peak_current_mA_cm2": 0.4012760193604196,
+          "ratio_to_first": 0.8933373528558909
+        }
+      ]
+    },
+    "199ms-0.008": {
+      "finite": true,
+      "spikes": [
+        {
+          "ap": 1,
+          "time_ms": 202.216,
+          "peak_current_mA_cm2": 0.4509346950552164,
+          "ratio_to_first": 1.0
+        },
+        {
+          "ap": 2,
+          "time_ms": 226.584,
+          "peak_current_mA_cm2": 0.30973797649961593,
+          "ratio_to_first": 0.6868798961270631
+        },
+        {
+          "ap": 3,
+          "time_ms": 251.768,
+          "peak_current_mA_cm2": 0.32532411684204077,
+          "ratio_to_first": 0.7214439705115289
+        },
+        {
+          "ap": 4,
+          "time_ms": 276.968,
+          "peak_current_mA_cm2": 0.3457279765143812,
+          "ratio_to_first": 0.7666918964220467
+        },
+        {
+          "ap": 5,
+          "time_ms": 302.12,
+          "peak_current_mA_cm2": 0.3578894925230832,
+          "ratio_to_first": 0.7936614690498812
+        },
+        {
+          "ap": 6,
+          "time_ms": 327.184,
+          "peak_current_mA_cm2": 0.3634871650074674,
+          "ratio_to_first": 0.806074957179684
+        },
+        {
+          "ap": 7,
+          "time_ms": 352.208,
+          "peak_current_mA_cm2": 0.36891626816919726,
+          "ratio_to_first": 0.8181146232804817
+        },
+        {
+          "ap": 8,
+          "time_ms": 377.296,
+          "peak_current_mA_cm2": 0.3705045801107136,
+          "ratio_to_first": 0.8216368892736137
+        },
+        {
+          "ap": 9,
+          "time_ms": 402.264,
+          "peak_current_mA_cm2": 0.3734482115385095,
+          "ratio_to_first": 0.8281647334605319
+        },
+        {
+          "ap": 10,
+          "time_ms": 427.296,
+          "peak_current_mA_cm2": 0.37557831149962306,
+          "ratio_to_first": 0.8328884772408873
+        },
+        {
+          "ap": 11,
+          "time_ms": 452.288,
+          "peak_current_mA_cm2": 0.37452800154878696,
+          "ratio_to_first": 0.8305592930766316
+        },
+        {
+          "ap": 12,
+          "time_ms": 477.272,
+          "peak_current_mA_cm2": 0.3769850711992523,
+          "ratio_to_first": 0.8360081300754446
+        },
+        {
+          "ap": 13,
+          "time_ms": 502.256,
+          "peak_current_mA_cm2": 0.3760064590644483,
+          "ratio_to_first": 0.8338379441360279
+        },
+        {
+          "ap": 14,
+          "time_ms": 527.272,
+          "peak_current_mA_cm2": 0.37955128506080066,
+          "ratio_to_first": 0.8416990070243433
+        },
+        {
+          "ap": 15,
+          "time_ms": 552.296,
+          "peak_current_mA_cm2": 0.3792900106025587,
+          "ratio_to_first": 0.8411196006022892
+        },
+        {
+          "ap": 16,
+          "time_ms": 577.336,
+          "peak_current_mA_cm2": 0.38014254726629165,
+          "ratio_to_first": 0.8430101995583722
+        },
+        {
+          "ap": 17,
+          "time_ms": 602.328,
+          "peak_current_mA_cm2": 0.3808812098184035,
+          "ratio_to_first": 0.8446482694612023
+        },
+        {
+          "ap": 18,
+          "time_ms": 627.376,
+          "peak_current_mA_cm2": 0.3789797310011014,
+          "ratio_to_first": 0.8404315195899836
+        },
+        {
+          "ap": 19,
+          "time_ms": 652.336,
+          "peak_current_mA_cm2": 0.3795424686283679,
+          "ratio_to_first": 0.8416794555626139
+        },
+        {
+          "ap": 20,
+          "time_ms": 677.336,
+          "peak_current_mA_cm2": 0.37970632660028997,
+          "ratio_to_first": 0.8420428296247984
+        },
+        {
+          "ap": 21,
+          "time_ms": 702.368,
+          "peak_current_mA_cm2": 0.38166819140924746,
+          "ratio_to_first": 0.8463934924379963
+        },
+        {
+          "ap": 22,
+          "time_ms": 727.304,
+          "peak_current_mA_cm2": 0.3829397229277222,
+          "ratio_to_first": 0.849213261092788
+        },
+        {
+          "ap": 23,
+          "time_ms": 752.392,
+          "peak_current_mA_cm2": 0.3816413616339617,
+          "ratio_to_first": 0.8463339942987314
+        },
+        {
+          "ap": 24,
+          "time_ms": 777.368,
+          "peak_current_mA_cm2": 0.3813520832548678,
+          "ratio_to_first": 0.8456924859334048
+        },
+        {
+          "ap": 25,
+          "time_ms": 802.344,
+          "peak_current_mA_cm2": 0.3827531638710353,
+          "ratio_to_first": 0.8487995447415455
+        },
+        {
+          "ap": 26,
+          "time_ms": 827.416,
+          "peak_current_mA_cm2": 0.381269295332187,
+          "ratio_to_first": 0.8455088941104899
+        },
+        {
+          "ap": 27,
+          "time_ms": 852.336,
+          "peak_current_mA_cm2": 0.3809617772831683,
+          "ratio_to_first": 0.8448269371610895
+        },
+        {
+          "ap": 28,
+          "time_ms": 877.328,
+          "peak_current_mA_cm2": 0.3830105279624224,
+          "ratio_to_first": 0.8493702794714504
+        },
+        {
+          "ap": 29,
+          "time_ms": 902.36,
+          "peak_current_mA_cm2": 0.3843523590627478,
+          "ratio_to_first": 0.8523459456045721
+        },
+        {
+          "ap": 30,
+          "time_ms": 927.344,
+          "peak_current_mA_cm2": 0.382806146390483,
+          "ratio_to_first": 0.8489170396250146
+        },
+        {
+          "ap": 31,
+          "time_ms": 952.392,
+          "peak_current_mA_cm2": 0.3819027457576129,
+          "ratio_to_first": 0.8469136439165529
+        },
+        {
+          "ap": 32,
+          "time_ms": 977.4,
+          "peak_current_mA_cm2": 0.3836239038002646,
+          "ratio_to_first": 0.8507305115506589
+        },
+        {
+          "ap": 33,
+          "time_ms": 1002.424,
+          "peak_current_mA_cm2": 0.3838227549946634,
+          "ratio_to_first": 0.8511714871433097
+        },
+        {
+          "ap": 34,
+          "time_ms": 1027.384,
+          "peak_current_mA_cm2": 0.3840022501640101,
+          "ratio_to_first": 0.8515695385048815
+        },
+        {
+          "ap": 35,
+          "time_ms": 1052.44,
+          "peak_current_mA_cm2": 0.3849539723218526,
+          "ratio_to_first": 0.8536800928008332
+        },
+        {
+          "ap": 36,
+          "time_ms": 1077.424,
+          "peak_current_mA_cm2": 0.3882153606603104,
+          "ratio_to_first": 0.8609125998006739
+        },
+        {
+          "ap": 37,
+          "time_ms": 1102.456,
+          "peak_current_mA_cm2": 0.38717159033046755,
+          "ratio_to_first": 0.8585979180046434
+        },
+        {
+          "ap": 38,
+          "time_ms": 1127.432,
+          "peak_current_mA_cm2": 0.38641657911838384,
+          "ratio_to_first": 0.8569235930516893
+        },
+        {
+          "ap": 39,
+          "time_ms": 1152.408,
+          "peak_current_mA_cm2": 0.3848389981688963,
+          "ratio_to_first": 0.8534251242783021
+        },
+        {
+          "ap": 40,
+          "time_ms": 1177.384,
+          "peak_current_mA_cm2": 0.3836808889560087,
+          "ratio_to_first": 0.850856882744468
+        },
+        {
+          "ap": 41,
+          "time_ms": 1202.376,
+          "peak_current_mA_cm2": 0.38286076891893406,
+          "ratio_to_first": 0.849038171418709
+        },
+        {
+          "ap": 42,
+          "time_ms": 1227.408,
+          "peak_current_mA_cm2": 0.38627212841932806,
+          "ratio_to_first": 0.8566032568685573
+        },
+        {
+          "ap": 43,
+          "time_ms": 1252.44,
+          "peak_current_mA_cm2": 0.38597361608644554,
+          "ratio_to_first": 0.8559412711394575
+        },
+        {
+          "ap": 44,
+          "time_ms": 1277.448,
+          "peak_current_mA_cm2": 0.3859921403918625,
+          "ratio_to_first": 0.8559823509357564
+        },
+        {
+          "ap": 45,
+          "time_ms": 1302.416,
+          "peak_current_mA_cm2": 0.38622539914772497,
+          "ratio_to_first": 0.8564996292876337
+        },
+        {
+          "ap": 46,
+          "time_ms": 1327.432,
+          "peak_current_mA_cm2": 0.38686638202652984,
+          "ratio_to_first": 0.8579210831829175
+        },
+        {
+          "ap": 47,
+          "time_ms": 1352.464,
+          "peak_current_mA_cm2": 0.38702290550214596,
+          "ratio_to_first": 0.8582681921486558
+        },
+        {
+          "ap": 48,
+          "time_ms": 1377.472,
+          "peak_current_mA_cm2": 0.3877268903116512,
+          "ratio_to_first": 0.8598293601342308
+        },
+        {
+          "ap": 49,
+          "time_ms": 1402.464,
+          "peak_current_mA_cm2": 0.38492686263613807,
+          "ratio_to_first": 0.8536199739277197
+        },
+        {
+          "ap": 50,
+          "time_ms": 1427.456,
+          "peak_current_mA_cm2": 0.3863362572831206,
+          "ratio_to_first": 0.8567454700637178
+        },
+        {
+          "ap": 51,
+          "time_ms": 1452.416,
+          "peak_current_mA_cm2": 0.38789857766353003,
+          "ratio_to_first": 0.8602100967547692
+        },
+        {
+          "ap": 52,
+          "time_ms": 1477.408,
+          "peak_current_mA_cm2": 0.3883084612051594,
+          "ratio_to_first": 0.861119061059632
+        },
+        {
+          "ap": 53,
+          "time_ms": 1502.432,
+          "peak_current_mA_cm2": 0.387036752538709,
+          "ratio_to_first": 0.858298899558653
+        },
+        {
+          "ap": 54,
+          "time_ms": 1527.44,
+          "peak_current_mA_cm2": 0.38632525431902925,
+          "ratio_to_first": 0.8567210697143723
+        },
+        {
+          "ap": 55,
+          "time_ms": 1552.464,
+          "peak_current_mA_cm2": 0.38567608845580004,
+          "ratio_to_first": 0.8552814691018052
+        },
+        {
+          "ap": 56,
+          "time_ms": 1577.496,
+          "peak_current_mA_cm2": 0.38580427683612756,
+          "ratio_to_first": 0.8555657417065377
+        },
+        {
+          "ap": 57,
+          "time_ms": 1602.432,
+          "peak_current_mA_cm2": 0.38895009549495846,
+          "ratio_to_first": 0.8625419595343667
+        },
+        {
+          "ap": 58,
+          "time_ms": 1627.496,
+          "peak_current_mA_cm2": 0.387673745238409,
+          "ratio_to_first": 0.8597115047688642
+        },
+        {
+          "ap": 59,
+          "time_ms": 1652.456,
+          "peak_current_mA_cm2": 0.3892792321934743,
+          "ratio_to_first": 0.8632718583470442
+        },
+        {
+          "ap": 60,
+          "time_ms": 1677.44,
+          "peak_current_mA_cm2": 0.3886829069968714,
+          "ratio_to_first": 0.8619494380428583
+        },
+        {
+          "ap": 61,
+          "time_ms": 1702.456,
+          "peak_current_mA_cm2": 0.38739875552846004,
+          "ratio_to_first": 0.8591016831850198
+        },
+        {
+          "ap": 62,
+          "time_ms": 1727.472,
+          "peak_current_mA_cm2": 0.3868679393900116,
+          "ratio_to_first": 0.8579245368171107
+        },
+        {
+          "ap": 63,
+          "time_ms": 1752.504,
+          "peak_current_mA_cm2": 0.38699532350292426,
+          "ratio_to_first": 0.8582070258655462
+        },
+        {
+          "ap": 64,
+          "time_ms": 1777.448,
+          "peak_current_mA_cm2": 0.3894558143398695,
+          "ratio_to_first": 0.8636634497422762
+        },
+        {
+          "ap": 65,
+          "time_ms": 1802.472,
+          "peak_current_mA_cm2": 0.38770392192557557,
+          "ratio_to_first": 0.8597784250735059
+        },
+        {
+          "ap": 66,
+          "time_ms": 1827.472,
+          "peak_current_mA_cm2": 0.3881623916517858,
+          "ratio_to_first": 0.8607951348792441
+        },
+        {
+          "ap": 67,
+          "time_ms": 1852.456,
+          "peak_current_mA_cm2": 0.3894243987423963,
+          "ratio_to_first": 0.8635937820103015
+        },
+        {
+          "ap": 68,
+          "time_ms": 1877.464,
+          "peak_current_mA_cm2": 0.390416899297172,
+          "ratio_to_first": 0.865794767132225
+        },
+        {
+          "ap": 69,
+          "time_ms": 1902.472,
+          "peak_current_mA_cm2": 0.38901974770567754,
+          "ratio_to_first": 0.8626964213921099
+        },
+        {
+          "ap": 70,
+          "time_ms": 1927.464,
+          "peak_current_mA_cm2": 0.3899388229782747,
+          "ratio_to_first": 0.8647345774326085
+        },
+        {
+          "ap": 71,
+          "time_ms": 1952.464,
+          "peak_current_mA_cm2": 0.3897131020548429,
+          "ratio_to_first": 0.8642340150986231
+        },
+        {
+          "ap": 72,
+          "time_ms": 1977.416,
+          "peak_current_mA_cm2": 0.3901235278333454,
+          "ratio_to_first": 0.865144181876658
+        },
+        {
+          "ap": 73,
+          "time_ms": 2002.448,
+          "peak_current_mA_cm2": 0.3918879844355615,
+          "ratio_to_first": 0.8690570690897388
+        },
+        {
+          "ap": 74,
+          "time_ms": 2027.512,
+          "peak_current_mA_cm2": 0.3894997397660423,
+          "ratio_to_first": 0.8637608594706792
+        },
+        {
+          "ap": 75,
+          "time_ms": 2052.456,
+          "peak_current_mA_cm2": 0.39154168476068835,
+          "ratio_to_first": 0.8682891093858826
+        },
+        {
+          "ap": 76,
+          "time_ms": 2077.48,
+          "peak_current_mA_cm2": 0.3896567601967614,
+          "ratio_to_first": 0.8641090704920108
+        },
+        {
+          "ap": 77,
+          "time_ms": 2102.52,
+          "peak_current_mA_cm2": 0.3906639318280178,
+          "ratio_to_first": 0.8663425904280474
+        },
+        {
+          "ap": 78,
+          "time_ms": 2127.504,
+          "peak_current_mA_cm2": 0.38952241718162983,
+          "ratio_to_first": 0.8638111492705908
+        },
+        {
+          "ap": 79,
+          "time_ms": 2152.512,
+          "peak_current_mA_cm2": 0.38910676767590663,
+          "ratio_to_first": 0.8628893982714304
+        },
+        {
+          "ap": 80,
+          "time_ms": 2177.48,
+          "peak_current_mA_cm2": 0.39145037564607493,
+          "ratio_to_first": 0.8680866208312987
+        },
+        {
+          "ap": 81,
+          "time_ms": 2202.496,
+          "peak_current_mA_cm2": 0.3912317721331415,
+          "ratio_to_first": 0.8676018421807966
+        },
+        {
+          "ap": 82,
+          "time_ms": 2227.488,
+          "peak_current_mA_cm2": 0.39100038839742574,
+          "ratio_to_first": 0.867088721903619
+        },
+        {
+          "ap": 83,
+          "time_ms": 2252.448,
+          "peak_current_mA_cm2": 0.39451615608758583,
+          "ratio_to_first": 0.8748853446268485
+        },
+        {
+          "ap": 84,
+          "time_ms": 2277.504,
+          "peak_current_mA_cm2": 0.39363717364683304,
+          "ratio_to_first": 0.8729360990922037
+        },
+        {
+          "ap": 85,
+          "time_ms": 2302.52,
+          "peak_current_mA_cm2": 0.39184242843146017,
+          "ratio_to_first": 0.8689560433656132
+        },
+        {
+          "ap": 86,
+          "time_ms": 2327.504,
+          "peak_current_mA_cm2": 0.3908897399378708,
+          "ratio_to_first": 0.8668433461080364
+        },
+        {
+          "ap": 87,
+          "time_ms": 2352.504,
+          "peak_current_mA_cm2": 0.39218134448238445,
+          "ratio_to_first": 0.8697076290267759
+        },
+        {
+          "ap": 88,
+          "time_ms": 2377.472,
+          "peak_current_mA_cm2": 0.39310167090222065,
+          "ratio_to_first": 0.8717485596314247
+        },
+        {
+          "ap": 89,
+          "time_ms": 2402.512,
+          "peak_current_mA_cm2": 0.3902347327704607,
+          "ratio_to_first": 0.8653907917257885
+        },
+        {
+          "ap": 90,
+          "time_ms": 2427.456,
+          "peak_current_mA_cm2": 0.3916413487704768,
+          "ratio_to_first": 0.8685101258897828
+        },
+        {
+          "ap": 91,
+          "time_ms": 2452.504,
+          "peak_current_mA_cm2": 0.39276733858794755,
+          "ratio_to_first": 0.8710071389380533
+        },
+        {
+          "ap": 92,
+          "time_ms": 2477.504,
+          "peak_current_mA_cm2": 0.39531902411532815,
+          "ratio_to_first": 0.8766657976204777
+        },
+        {
+          "ap": 93,
+          "time_ms": 2502.52,
+          "peak_current_mA_cm2": 0.39275673648767667,
+          "ratio_to_first": 0.8709836275507346
+        },
+        {
+          "ap": 94,
+          "time_ms": 2527.504,
+          "peak_current_mA_cm2": 0.3932011290381189,
+          "ratio_to_first": 0.8719691195860897
+        },
+        {
+          "ap": 95,
+          "time_ms": 2552.48,
+          "peak_current_mA_cm2": 0.3919855974864672,
+          "ratio_to_first": 0.8692735373543814
+        },
+        {
+          "ap": 96,
+          "time_ms": 2577.536,
+          "peak_current_mA_cm2": 0.3917445154849413,
+          "ratio_to_first": 0.8687389100476571
+        },
+        {
+          "ap": 97,
+          "time_ms": 2602.48,
+          "peak_current_mA_cm2": 0.3925220327131243,
+          "ratio_to_first": 0.8704631447022733
+        },
+        {
+          "ap": 98,
+          "time_ms": 2627.496,
+          "peak_current_mA_cm2": 0.3935685844879567,
+          "ratio_to_first": 0.8727839946752483
+        },
+        {
+          "ap": 99,
+          "time_ms": 2652.488,
+          "peak_current_mA_cm2": 0.39444574280739225,
+          "ratio_to_first": 0.8747291950092526
+        },
+        {
+          "ap": 100,
+          "time_ms": 2677.52,
+          "peak_current_mA_cm2": 0.3931899131809664,
+          "ratio_to_first": 0.8719442471216831
+        },
+        {
+          "ap": 101,
+          "time_ms": 2702.496,
+          "peak_current_mA_cm2": 0.39590411765023764,
+          "ratio_to_first": 0.8779633104118539
+        },
+        {
+          "ap": 102,
+          "time_ms": 2727.544,
+          "peak_current_mA_cm2": 0.3930128026174547,
+          "ratio_to_first": 0.8715514839001927
+        },
+        {
+          "ap": 103,
+          "time_ms": 2752.48,
+          "peak_current_mA_cm2": 0.3962477523724424,
+          "ratio_to_first": 0.8787253602740024
+        },
+        {
+          "ap": 104,
+          "time_ms": 2777.512,
+          "peak_current_mA_cm2": 0.39624187841921343,
+          "ratio_to_first": 0.8787123341012696
+        },
+        {
+          "ap": 105,
+          "time_ms": 2802.512,
+          "peak_current_mA_cm2": 0.396820948919493,
+          "ratio_to_first": 0.8799964901146113
+        },
+        {
+          "ap": 106,
+          "time_ms": 2827.504,
+          "peak_current_mA_cm2": 0.396635470516157,
+          "ratio_to_first": 0.8795851702375429
+        },
+        {
+          "ap": 107,
+          "time_ms": 2852.552,
+          "peak_current_mA_cm2": 0.3951413976078749,
+          "ratio_to_first": 0.8762718902334413
+        },
+        {
+          "ap": 108,
+          "time_ms": 2877.536,
+          "peak_current_mA_cm2": 0.39308344954001834,
+          "ratio_to_first": 0.8717081516468493
+        },
+        {
+          "ap": 109,
+          "time_ms": 2902.496,
+          "peak_current_mA_cm2": 0.3958267758743268,
+          "ratio_to_first": 0.8777917960512183
+        },
+        {
+          "ap": 110,
+          "time_ms": 2927.504,
+          "peak_current_mA_cm2": 0.3959410440664485,
+          "ratio_to_first": 0.8780451990236989
+        },
+        {
+          "ap": 111,
+          "time_ms": 2952.56,
+          "peak_current_mA_cm2": 0.39682212417230983,
+          "ratio_to_first": 0.8799990963740758
+        },
+        {
+          "ap": 112,
+          "time_ms": 2977.56,
+          "peak_current_mA_cm2": 0.39593915685984926,
+          "ratio_to_first": 0.8780410139241271
+        },
+        {
+          "ap": 113,
+          "time_ms": 3002.528,
+          "peak_current_mA_cm2": 0.3988910138120813,
+          "ratio_to_first": 0.8845870991657397
+        },
+        {
+          "ap": 114,
+          "time_ms": 3027.536,
+          "peak_current_mA_cm2": 0.3978592521361451,
+          "ratio_to_first": 0.882299047952892
+        },
+        {
+          "ap": 115,
+          "time_ms": 3052.536,
+          "peak_current_mA_cm2": 0.39591756526765487,
+          "ratio_to_first": 0.877993132063558
+        },
+        {
+          "ap": 116,
+          "time_ms": 3077.56,
+          "peak_current_mA_cm2": 0.3978638073350589,
+          "ratio_to_first": 0.8823091496349399
+        },
+        {
+          "ap": 117,
+          "time_ms": 3102.536,
+          "peak_current_mA_cm2": 0.3962428716335124,
+          "ratio_to_first": 0.8787145366692021
+        },
+        {
+          "ap": 118,
+          "time_ms": 3127.536,
+          "peak_current_mA_cm2": 0.3964949234240905,
+          "ratio_to_first": 0.8792734907557738
+        },
+        {
+          "ap": 119,
+          "time_ms": 3152.536,
+          "peak_current_mA_cm2": 0.3974886870432551,
+          "ratio_to_first": 0.88147727686951
+        },
+        {
+          "ap": 120,
+          "time_ms": 3177.576,
+          "peak_current_mA_cm2": 0.3953073900538827,
+          "ratio_to_first": 0.8766399977395348
+        },
+        {
+          "ap": 121,
+          "time_ms": 3202.56,
+          "peak_current_mA_cm2": 0.3971795145666813,
+          "ratio_to_first": 0.8807916510350733
+        },
+        {
+          "ap": 122,
+          "time_ms": 3227.536,
+          "peak_current_mA_cm2": 0.3987499863282948,
+          "ratio_to_first": 0.8842743543596004
+        },
+        {
+          "ap": 123,
+          "time_ms": 3252.552,
+          "peak_current_mA_cm2": 0.3975485640702153,
+          "ratio_to_first": 0.881610061123232
+        },
+        {
+          "ap": 124,
+          "time_ms": 3277.544,
+          "peak_current_mA_cm2": 0.3975721229732251,
+          "ratio_to_first": 0.8816623057237654
+        },
+        {
+          "ap": 125,
+          "time_ms": 3302.56,
+          "peak_current_mA_cm2": 0.395480876363923,
+          "ratio_to_first": 0.8770247237584965
+        },
+        {
+          "ap": 126,
+          "time_ms": 3327.504,
+          "peak_current_mA_cm2": 0.3958287678822836,
+          "ratio_to_first": 0.8777962135599587
+        },
+        {
+          "ap": 127,
+          "time_ms": 3352.528,
+          "peak_current_mA_cm2": 0.3985297897240521,
+          "ratio_to_first": 0.8837860428443028
+        },
+        {
+          "ap": 128,
+          "time_ms": 3377.536,
+          "peak_current_mA_cm2": 0.3972526621010348,
+          "ratio_to_first": 0.8809538641784743
+        },
+        {
+          "ap": 129,
+          "time_ms": 3402.56,
+          "peak_current_mA_cm2": 0.3981718718428895,
+          "ratio_to_first": 0.8829923184201514
+        },
+        {
+          "ap": 130,
+          "time_ms": 3427.568,
+          "peak_current_mA_cm2": 0.39899406465063725,
+          "ratio_to_first": 0.8848156263553438
+        },
+        {
+          "ap": 131,
+          "time_ms": 3452.536,
+          "peak_current_mA_cm2": 0.3995163797549776,
+          "ratio_to_first": 0.8859739206938986
+        },
+        {
+          "ap": 132,
+          "time_ms": 3477.544,
+          "peak_current_mA_cm2": 0.3975424333277448,
+          "ratio_to_first": 0.8815964654905656
+        },
+        {
+          "ap": 133,
+          "time_ms": 3502.536,
+          "peak_current_mA_cm2": 0.39773073047982255,
+          "ratio_to_first": 0.8820140362699768
+        },
+        {
+          "ap": 134,
+          "time_ms": 3527.56,
+          "peak_current_mA_cm2": 0.39537376450603573,
+          "ratio_to_first": 0.8767871907873993
+        },
+        {
+          "ap": 135,
+          "time_ms": 3552.584,
+          "peak_current_mA_cm2": 0.39558719571217626,
+          "ratio_to_first": 0.8772604992475399
+        },
+        {
+          "ap": 136,
+          "time_ms": 3577.496,
+          "peak_current_mA_cm2": 0.39790763722140177,
+          "ratio_to_first": 0.8824063474926862
+        },
+        {
+          "ap": 137,
+          "time_ms": 3602.536,
+          "peak_current_mA_cm2": 0.3988979624184516,
+          "ratio_to_first": 0.8846025085064857
+        },
+        {
+          "ap": 138,
+          "time_ms": 3627.544,
+          "peak_current_mA_cm2": 0.3983154435265961,
+          "ratio_to_first": 0.8833107052847705
+        },
+        {
+          "ap": 139,
+          "time_ms": 3652.536,
+          "peak_current_mA_cm2": 0.39846497753199067,
+          "ratio_to_first": 0.883642314289432
+        },
+        {
+          "ap": 140,
+          "time_ms": 3677.568,
+          "peak_current_mA_cm2": 0.39784207694476326,
+          "ratio_to_first": 0.8822609599734791
+        },
+        {
+          "ap": 141,
+          "time_ms": 3702.528,
+          "peak_current_mA_cm2": 0.39850801209379616,
+          "ratio_to_first": 0.8837377484227497
+        },
+        {
+          "ap": 142,
+          "time_ms": 3727.536,
+          "peak_current_mA_cm2": 0.39892466681743616,
+          "ratio_to_first": 0.8846617286092576
+        },
+        {
+          "ap": 143,
+          "time_ms": 3752.56,
+          "peak_current_mA_cm2": 0.39890849763431224,
+          "ratio_to_first": 0.8846258715698654
+        },
+        {
+          "ap": 144,
+          "time_ms": 3777.536,
+          "peak_current_mA_cm2": 0.40034692889954254,
+          "ratio_to_first": 0.8878157597754162
+        },
+        {
+          "ap": 145,
+          "time_ms": 3802.536,
+          "peak_current_mA_cm2": 0.39909318205560035,
+          "ratio_to_first": 0.8850354306996313
+        },
+        {
+          "ap": 146,
+          "time_ms": 3827.552,
+          "peak_current_mA_cm2": 0.39773160707237,
+          "ratio_to_first": 0.8820159802156458
+        },
+        {
+          "ap": 147,
+          "time_ms": 3852.592,
+          "peak_current_mA_cm2": 0.3974735936322058,
+          "ratio_to_first": 0.8814438054794955
+        },
+        {
+          "ap": 148,
+          "time_ms": 3877.56,
+          "peak_current_mA_cm2": 0.3961425217282048,
+          "ratio_to_first": 0.8784919991124162
+        },
+        {
+          "ap": 149,
+          "time_ms": 3902.528,
+          "peak_current_mA_cm2": 0.3990879408674085,
+          "ratio_to_first": 0.8850238077567766
+        },
+        {
+          "ap": 150,
+          "time_ms": 3927.496,
+          "peak_current_mA_cm2": 0.4019862270272717,
+          "ratio_to_first": 0.8914510935514709
+        },
+        {
+          "ap": 151,
+          "time_ms": 3952.552,
+          "peak_current_mA_cm2": 0.39930525858873916,
+          "ratio_to_first": 0.8855057350152327
+        },
+        {
+          "ap": 152,
+          "time_ms": 3977.52,
+          "peak_current_mA_cm2": 0.3984493192042304,
+          "ratio_to_first": 0.8836075901310738
+        },
+        {
+          "ap": 153,
+          "time_ms": 4002.52,
+          "peak_current_mA_cm2": 0.3996256751580097,
+          "ratio_to_first": 0.8862162959296712
+        },
+        {
+          "ap": 154,
+          "time_ms": 4027.496,
+          "peak_current_mA_cm2": 0.4008072413791273,
+          "ratio_to_first": 0.8888365561005436
+        },
+        {
+          "ap": 155,
+          "time_ms": 4052.568,
+          "peak_current_mA_cm2": 0.3990296491373764,
+          "ratio_to_first": 0.8848945390829058
+        },
+        {
+          "ap": 156,
+          "time_ms": 4077.552,
+          "peak_current_mA_cm2": 0.39857616598704754,
+          "ratio_to_first": 0.8838888875876858
+        },
+        {
+          "ap": 157,
+          "time_ms": 4102.56,
+          "peak_current_mA_cm2": 0.3990872738671615,
+          "ratio_to_first": 0.885022328606349
+        },
+        {
+          "ap": 158,
+          "time_ms": 4127.512,
+          "peak_current_mA_cm2": 0.39895947596179326,
+          "ratio_to_first": 0.8847389219251386
+        },
+        {
+          "ap": 159,
+          "time_ms": 4152.56,
+          "peak_current_mA_cm2": 0.3989274268186751,
+          "ratio_to_first": 0.8846678492321974
+        },
+        {
+          "ap": 160,
+          "time_ms": 4177.592,
+          "peak_current_mA_cm2": 0.3984165311372451,
+          "ratio_to_first": 0.8835348787887335
+        },
+        {
+          "ap": 161,
+          "time_ms": 4202.512,
+          "peak_current_mA_cm2": 0.3990295650841459,
+          "ratio_to_first": 0.8848943526851161
+        },
+        {
+          "ap": 162,
+          "time_ms": 4227.52,
+          "peak_current_mA_cm2": 0.3991959099304866,
+          "ratio_to_first": 0.8852632416798303
+        },
+        {
+          "ap": 163,
+          "time_ms": 4252.536,
+          "peak_current_mA_cm2": 0.4000742632417655,
+          "ratio_to_first": 0.8872110920468803
+        },
+        {
+          "ap": 164,
+          "time_ms": 4277.536,
+          "peak_current_mA_cm2": 0.39937889521800507,
+          "ratio_to_first": 0.8856690327833426
+        },
+        {
+          "ap": 165,
+          "time_ms": 4302.544,
+          "peak_current_mA_cm2": 0.4007862760413085,
+          "ratio_to_first": 0.8887900630317052
+        },
+        {
+          "ap": 166,
+          "time_ms": 4327.48,
+          "peak_current_mA_cm2": 0.40314544762839505,
+          "ratio_to_first": 0.8940217997176518
+        },
+        {
+          "ap": 167,
+          "time_ms": 4352.568,
+          "peak_current_mA_cm2": 0.3995155450832508,
+          "ratio_to_first": 0.8859720697125127
+        },
+        {
+          "ap": 168,
+          "time_ms": 4377.56,
+          "peak_current_mA_cm2": 0.39954756826037735,
+          "ratio_to_first": 0.886043084822855
+        },
+        {
+          "ap": 169,
+          "time_ms": 4402.544,
+          "peak_current_mA_cm2": 0.401067648663036,
+          "ratio_to_first": 0.8894140394629111
+        },
+        {
+          "ap": 170,
+          "time_ms": 4427.52,
+          "peak_current_mA_cm2": 0.40008367120556243,
+          "ratio_to_first": 0.8872319552980342
+        },
+        {
+          "ap": 171,
+          "time_ms": 4452.552,
+          "peak_current_mA_cm2": 0.40065309060200477,
+          "ratio_to_first": 0.8884947088689756
+        },
+        {
+          "ap": 172,
+          "time_ms": 4477.584,
+          "peak_current_mA_cm2": 0.40147387124258443,
+          "ratio_to_first": 0.8903148851596449
+        },
+        {
+          "ap": 173,
+          "time_ms": 4502.544,
+          "peak_current_mA_cm2": 0.4018341111047019,
+          "ratio_to_first": 0.8911137588459407
+        },
+        {
+          "ap": 174,
+          "time_ms": 4527.536,
+          "peak_current_mA_cm2": 0.4012277395694183,
+          "ratio_to_first": 0.8897690596202372
+        },
+        {
+          "ap": 175,
+          "time_ms": 4552.568,
+          "peak_current_mA_cm2": 0.4011748133103847,
+          "ratio_to_first": 0.8896516895007631
+        },
+        {
+          "ap": 176,
+          "time_ms": 4577.504,
+          "peak_current_mA_cm2": 0.40175026750027704,
+          "ratio_to_first": 0.8909278259262868
+        },
+        {
+          "ap": 177,
+          "time_ms": 4602.544,
+          "peak_current_mA_cm2": 0.40205866394997297,
+          "ratio_to_first": 0.8916117308310938
+        },
+        {
+          "ap": 178,
+          "time_ms": 4627.568,
+          "peak_current_mA_cm2": 0.39957156550030876,
+          "ratio_to_first": 0.8860963014863643
+        },
+        {
+          "ap": 179,
+          "time_ms": 4652.504,
+          "peak_current_mA_cm2": 0.40187776128255037,
+          "ratio_to_first": 0.8912105581792524
+        },
+        {
+          "ap": 180,
+          "time_ms": 4677.584,
+          "peak_current_mA_cm2": 0.3992427387854722,
+          "ratio_to_first": 0.8853670900984574
+        },
+        {
+          "ap": 181,
+          "time_ms": 4702.568,
+          "peak_current_mA_cm2": 0.3995432985997653,
+          "ratio_to_first": 0.886033616355117
+        },
+        {
+          "ap": 182,
+          "time_ms": 4727.568,
+          "peak_current_mA_cm2": 0.4009471574042514,
+          "ratio_to_first": 0.8891468361181566
+        },
+        {
+          "ap": 183,
+          "time_ms": 4752.52,
+          "peak_current_mA_cm2": 0.4024639722931525,
+          "ratio_to_first": 0.8925105491026174
+        },
+        {
+          "ap": 184,
+          "time_ms": 4777.488,
+          "peak_current_mA_cm2": 0.3999932306519935,
+          "ratio_to_first": 0.8870313928783298
+        },
+        {
+          "ap": 185,
+          "time_ms": 4802.528,
+          "peak_current_mA_cm2": 0.4013385042613824,
+          "ratio_to_first": 0.8900146931746713
+        },
+        {
+          "ap": 186,
+          "time_ms": 4827.488,
+          "peak_current_mA_cm2": 0.40251967700237196,
+          "ratio_to_first": 0.8926340807577113
+        },
+        {
+          "ap": 187,
+          "time_ms": 4852.544,
+          "peak_current_mA_cm2": 0.4022191427948388,
+          "ratio_to_first": 0.8919676112870125
+        },
+        {
+          "ap": 188,
+          "time_ms": 4877.568,
+          "peak_current_mA_cm2": 0.39734622349839244,
+          "ratio_to_first": 0.8811613474313346
+        },
+        {
+          "ap": 189,
+          "time_ms": 4902.592,
+          "peak_current_mA_cm2": 0.3985306840706284,
+          "ratio_to_first": 0.8837880261615905
+        },
+        {
+          "ap": 190,
+          "time_ms": 4927.536,
+          "peak_current_mA_cm2": 0.4027582687157312,
+          "ratio_to_first": 0.8931631855615234
+        },
+        {
+          "ap": 191,
+          "time_ms": 4952.536,
+          "peak_current_mA_cm2": 0.40542030725510747,
+          "ratio_to_first": 0.8990665648502922
+        },
+        {
+          "ap": 192,
+          "time_ms": 4977.568,
+          "peak_current_mA_cm2": 0.40386665169616265,
+          "ratio_to_first": 0.8956211534060596
+        },
+        {
+          "ap": 193,
+          "time_ms": 5002.52,
+          "peak_current_mA_cm2": 0.40301719647905077,
+          "ratio_to_first": 0.8937373879153429
+        },
+        {
+          "ap": 194,
+          "time_ms": 5027.528,
+          "peak_current_mA_cm2": 0.40327050762385097,
+          "ratio_to_first": 0.894299134766002
+        },
+        {
+          "ap": 195,
+          "time_ms": 5052.56,
+          "peak_current_mA_cm2": 0.40237576676045034,
+          "ratio_to_first": 0.8923149431009737
+        },
+        {
+          "ap": 196,
+          "time_ms": 5077.56,
+          "peak_current_mA_cm2": 0.40292334576681055,
+          "ratio_to_first": 0.8935292630731665
+        },
+        {
+          "ap": 197,
+          "time_ms": 5102.568,
+          "peak_current_mA_cm2": 0.40191083918903453,
+          "ratio_to_first": 0.8912839122743063
+        },
+        {
+          "ap": 198,
+          "time_ms": 5127.56,
+          "peak_current_mA_cm2": 0.4036068250980965,
+          "ratio_to_first": 0.8950449577819142
+        },
+        {
+          "ap": 199,
+          "time_ms": 5152.544,
+          "peak_current_mA_cm2": 0.40485365532022277,
+          "ratio_to_first": 0.8978099484464129
+        },
+        {
+          "ap": 200,
+          "time_ms": 5177.568,
+          "peak_current_mA_cm2": 0.4027493961780838,
+          "ratio_to_first": 0.8931435096799718
+        }
+      ]
+    },
+    "199ms-0.004": {
+      "finite": true,
+      "spikes": [
+        {
+          "ap": 1,
+          "time_ms": 202.216,
+          "peak_current_mA_cm2": 0.4492521124145321,
+          "ratio_to_first": 1.0
+        },
+        {
+          "ap": 2,
+          "time_ms": 226.584,
+          "peak_current_mA_cm2": 0.30846909700413294,
+          "ratio_to_first": 0.686628039089783
+        },
+        {
+          "ap": 3,
+          "time_ms": 251.768,
+          "peak_current_mA_cm2": 0.32384079747446387,
+          "ratio_to_first": 0.7208442398500083
+        },
+        {
+          "ap": 4,
+          "time_ms": 276.968,
+          "peak_current_mA_cm2": 0.34419290963886684,
+          "ratio_to_first": 0.766146446789046
+        },
+        {
+          "ap": 5,
+          "time_ms": 302.12,
+          "peak_current_mA_cm2": 0.35671114661981773,
+          "ratio_to_first": 0.7940110614119376
+        },
+        {
+          "ap": 6,
+          "time_ms": 327.184,
+          "peak_current_mA_cm2": 0.36189460416989194,
+          "ratio_to_first": 0.8055490317560622
+        },
+        {
+          "ap": 7,
+          "time_ms": 352.208,
+          "peak_current_mA_cm2": 0.36747981016355585,
+          "ratio_to_first": 0.8179812626556474
+        },
+        {
+          "ap": 8,
+          "time_ms": 377.296,
+          "peak_current_mA_cm2": 0.3690603684897519,
+          "ratio_to_first": 0.8214994616412933
+        },
+        {
+          "ap": 9,
+          "time_ms": 402.264,
+          "peak_current_mA_cm2": 0.3718946376673203,
+          "ratio_to_first": 0.827808322744551
+        },
+        {
+          "ap": 10,
+          "time_ms": 427.296,
+          "peak_current_mA_cm2": 0.37428968264592327,
+          "ratio_to_first": 0.833139505197385
+        },
+        {
+          "ap": 11,
+          "time_ms": 452.288,
+          "peak_current_mA_cm2": 0.3730541481779643,
+          "ratio_to_first": 0.8303893022849969
+        },
+        {
+          "ap": 12,
+          "time_ms": 477.272,
+          "peak_current_mA_cm2": 0.3755294116346244,
+          "ratio_to_first": 0.8358990447842733
+        },
+        {
+          "ap": 13,
+          "time_ms": 502.256,
+          "peak_current_mA_cm2": 0.3747189355331128,
+          "ratio_to_first": 0.8340949884891218
+        },
+        {
+          "ap": 14,
+          "time_ms": 527.272,
+          "peak_current_mA_cm2": 0.377982136324625,
+          "ratio_to_first": 0.8413586177550454
+        },
+        {
+          "ap": 15,
+          "time_ms": 552.296,
+          "peak_current_mA_cm2": 0.3781039590275711,
+          "ratio_to_first": 0.8416297855460911
+        },
+        {
+          "ap": 16,
+          "time_ms": 577.336,
+          "peak_current_mA_cm2": 0.3786478026074009,
+          "ratio_to_first": 0.8428403387406145
+        },
+        {
+          "ap": 17,
+          "time_ms": 602.328,
+          "peak_current_mA_cm2": 0.3794010955918564,
+          "ratio_to_first": 0.8445171098979206
+        },
+        {
+          "ap": 18,
+          "time_ms": 627.376,
+          "peak_current_mA_cm2": 0.37759655353958194,
+          "ratio_to_first": 0.8405003406888103
+        },
+        {
+          "ap": 19,
+          "time_ms": 652.336,
+          "peak_current_mA_cm2": 0.37819245607102475,
+          "ratio_to_first": 0.8418267730304193
+        },
+        {
+          "ap": 20,
+          "time_ms": 677.336,
+          "peak_current_mA_cm2": 0.3781762362693784,
+          "ratio_to_first": 0.8417906690228963
+        },
+        {
+          "ap": 21,
+          "time_ms": 702.368,
+          "peak_current_mA_cm2": 0.38026640830718356,
+          "ratio_to_first": 0.8464432281985703
+        },
+        {
+          "ap": 22,
+          "time_ms": 727.304,
+          "peak_current_mA_cm2": 0.38140406928180404,
+          "ratio_to_first": 0.848975572383901
+        },
+        {
+          "ap": 23,
+          "time_ms": 752.392,
+          "peak_current_mA_cm2": 0.38026413873112574,
+          "ratio_to_first": 0.8464381763001038
+        },
+        {
+          "ap": 24,
+          "time_ms": 777.368,
+          "peak_current_mA_cm2": 0.37972493500524557,
+          "ratio_to_first": 0.8452379510569052
+        },
+        {
+          "ap": 25,
+          "time_ms": 802.344,
+          "peak_current_mA_cm2": 0.38139638557524175,
+          "ratio_to_first": 0.8489584690551687
+        },
+        {
+          "ap": 26,
+          "time_ms": 827.416,
+          "peak_current_mA_cm2": 0.37990125899198335,
+          "ratio_to_first": 0.8456304344350914
+        },
+        {
+          "ap": 27,
+          "time_ms": 852.336,
+          "peak_current_mA_cm2": 0.3796296541768767,
+          "ratio_to_first": 0.8450258633989157
+        },
+        {
+          "ap": 28,
+          "time_ms": 877.328,
+          "peak_current_mA_cm2": 0.38162965244701413,
+          "ratio_to_first": 0.8494777028335447
+        },
+        {
+          "ap": 29,
+          "time_ms": 902.36,
+          "peak_current_mA_cm2": 0.38291634625745086,
+          "ratio_to_first": 0.8523417824335744
+        },
+        {
+          "ap": 30,
+          "time_ms": 927.344,
+          "peak_current_mA_cm2": 0.3813138111185075,
+          "ratio_to_first": 0.8487746647847993
+        },
+        {
+          "ap": 31,
+          "time_ms": 952.392,
+          "peak_current_mA_cm2": 0.3804820968301957,
+          "ratio_to_first": 0.84692333395
+        },
+        {
+          "ap": 32,
+          "time_ms": 977.4,
+          "peak_current_mA_cm2": 0.38219014701963994,
+          "ratio_to_first": 0.8507253198333032
+        },
+        {
+          "ap": 33,
+          "time_ms": 1002.424,
+          "peak_current_mA_cm2": 0.38242268954096376,
+          "ratio_to_first": 0.851242941264339
+        },
+        {
+          "ap": 34,
+          "time_ms": 1027.384,
+          "peak_current_mA_cm2": 0.3827736639185428,
+          "ratio_to_first": 0.8520241827273844
+        },
+        {
+          "ap": 35,
+          "time_ms": 1052.44,
+          "peak_current_mA_cm2": 0.38339152873806753,
+          "ratio_to_first": 0.8533995014013558
+        },
+        {
+          "ap": 36,
+          "time_ms": 1077.424,
+          "peak_current_mA_cm2": 0.38702837602853807,
+          "ratio_to_first": 0.8614948384959864
+        },
+        {
+          "ap": 37,
+          "time_ms": 1102.456,
+          "peak_current_mA_cm2": 0.3856757006807222,
+          "ratio_to_first": 0.8584838891638935
+        },
+        {
+          "ap": 38,
+          "time_ms": 1127.432,
+          "peak_current_mA_cm2": 0.38502596980855136,
+          "ratio_to_first": 0.8570376391536736
+        },
+        {
+          "ap": 39,
+          "time_ms": 1152.408,
+          "peak_current_mA_cm2": 0.3834948504842316,
+          "ratio_to_first": 0.853629487512292
+        },
+        {
+          "ap": 40,
+          "time_ms": 1177.384,
+          "peak_current_mA_cm2": 0.38230018397986854,
+          "ratio_to_first": 0.8509702534845602
+        },
+        {
+          "ap": 41,
+          "time_ms": 1202.376,
+          "peak_current_mA_cm2": 0.38167323839429756,
+          "ratio_to_first": 0.8495747217369154
+        },
+        {
+          "ap": 42,
+          "time_ms": 1227.408,
+          "peak_current_mA_cm2": 0.3846163677077983,
+          "ratio_to_first": 0.8561258969727594
+        },
+        {
+          "ap": 43,
+          "time_ms": 1252.44,
+          "peak_current_mA_cm2": 0.384615855526524,
+          "ratio_to_first": 0.8561247568973761
+        },
+        {
+          "ap": 44,
+          "time_ms": 1277.448,
+          "peak_current_mA_cm2": 0.38450484417750264,
+          "ratio_to_first": 0.8558776543330171
+        },
+        {
+          "ap": 45,
+          "time_ms": 1302.416,
+          "peak_current_mA_cm2": 0.3848630370944683,
+          "ratio_to_first": 0.8566749636991111
+        },
+        {
+          "ap": 46,
+          "time_ms": 1327.432,
+          "peak_current_mA_cm2": 0.3856680800575697,
+          "ratio_to_first": 0.8584669262538883
+        },
+        {
+          "ap": 47,
+          "time_ms": 1352.464,
+          "peak_current_mA_cm2": 0.3856041105765463,
+          "ratio_to_first": 0.8583245352016136
+        },
+        {
+          "ap": 48,
+          "time_ms": 1377.472,
+          "peak_current_mA_cm2": 0.3865162241372832,
+          "ratio_to_first": 0.860354828516952
+        },
+        {
+          "ap": 49,
+          "time_ms": 1402.464,
+          "peak_current_mA_cm2": 0.38371695082441754,
+          "ratio_to_first": 0.854123865466337
+        },
+        {
+          "ap": 50,
+          "time_ms": 1427.456,
+          "peak_current_mA_cm2": 0.38512627940965477,
+          "ratio_to_first": 0.8572609204657285
+        },
+        {
+          "ap": 51,
+          "time_ms": 1452.416,
+          "peak_current_mA_cm2": 0.38666732581555263,
+          "ratio_to_first": 0.8606911690128426
+        },
+        {
+          "ap": 52,
+          "time_ms": 1477.408,
+          "peak_current_mA_cm2": 0.38677140828603335,
+          "ratio_to_first": 0.8609228484364992
+        },
+        {
+          "ap": 53,
+          "time_ms": 1502.432,
+          "peak_current_mA_cm2": 0.38550629032170336,
+          "ratio_to_first": 0.8581067949792756
+        },
+        {
+          "ap": 54,
+          "time_ms": 1527.44,
+          "peak_current_mA_cm2": 0.38496976887180734,
+          "ratio_to_first": 0.8569125402722415
+        },
+        {
+          "ap": 55,
+          "time_ms": 1552.464,
+          "peak_current_mA_cm2": 0.3843686301452379,
+          "ratio_to_first": 0.8555744525705754
+        },
+        {
+          "ap": 56,
+          "time_ms": 1577.496,
+          "peak_current_mA_cm2": 0.384250490973545,
+          "ratio_to_first": 0.8553114840314673
+        },
+        {
+          "ap": 57,
+          "time_ms": 1602.432,
+          "peak_current_mA_cm2": 0.3874294163464917,
+          "ratio_to_first": 0.8623875228192681
+        },
+        {
+          "ap": 58,
+          "time_ms": 1627.496,
+          "peak_current_mA_cm2": 0.386063519834576,
+          "ratio_to_first": 0.8593471442118652
+        },
+        {
+          "ap": 59,
+          "time_ms": 1652.456,
+          "peak_current_mA_cm2": 0.38769254984759777,
+          "ratio_to_first": 0.8629732373742689
+        },
+        {
+          "ap": 60,
+          "time_ms": 1677.44,
+          "peak_current_mA_cm2": 0.3874452219122795,
+          "ratio_to_first": 0.8624227047702284
+        },
+        {
+          "ap": 61,
+          "time_ms": 1702.456,
+          "peak_current_mA_cm2": 0.38622586561299194,
+          "ratio_to_first": 0.8597085131936233
+        },
+        {
+          "ap": 62,
+          "time_ms": 1727.472,
+          "peak_current_mA_cm2": 0.3855769379684334,
+          "ratio_to_first": 0.8582640511051296
+        },
+        {
+          "ap": 63,
+          "time_ms": 1752.504,
+          "peak_current_mA_cm2": 0.38556623451422173,
+          "ratio_to_first": 0.8582402260547494
+        },
+        {
+          "ap": 64,
+          "time_ms": 1777.448,
+          "peak_current_mA_cm2": 0.38791638238143816,
+          "ratio_to_first": 0.8634714710556586
+        },
+        {
+          "ap": 65,
+          "time_ms": 1802.472,
+          "peak_current_mA_cm2": 0.38614452225242923,
+          "ratio_to_first": 0.8595274492468663
+        },
+        {
+          "ap": 66,
+          "time_ms": 1827.472,
+          "peak_current_mA_cm2": 0.3868763177209108,
+          "ratio_to_first": 0.8611563686181042
+        },
+        {
+          "ap": 67,
+          "time_ms": 1852.456,
+          "peak_current_mA_cm2": 0.3881909609500466,
+          "ratio_to_first": 0.8640826614341139
+        },
+        {
+          "ap": 68,
+          "time_ms": 1877.464,
+          "peak_current_mA_cm2": 0.38907935827061796,
+          "ratio_to_first": 0.8660601642571871
+        },
+        {
+          "ap": 69,
+          "time_ms": 1902.472,
+          "peak_current_mA_cm2": 0.3877173827245387,
+          "ratio_to_first": 0.8630285134124994
+        },
+        {
+          "ap": 70,
+          "time_ms": 1927.464,
+          "peak_current_mA_cm2": 0.38851959985287465,
+          "ratio_to_first": 0.8648141858805138
+        },
+        {
+          "ap": 71,
+          "time_ms": 1952.464,
+          "peak_current_mA_cm2": 0.3881496765894994,
+          "ratio_to_first": 0.8639907656824716
+        },
+        {
+          "ap": 72,
+          "time_ms": 1977.416,
+          "peak_current_mA_cm2": 0.38854869546654797,
+          "ratio_to_first": 0.8648789504366935
+        },
+        {
+          "ap": 73,
+          "time_ms": 2002.448,
+          "peak_current_mA_cm2": 0.3903290680471643,
+          "ratio_to_first": 0.8688419202957501
+        },
+        {
+          "ap": 74,
+          "time_ms": 2027.512,
+          "peak_current_mA_cm2": 0.3881754949425864,
+          "ratio_to_first": 0.8640482353133838
+        },
+        {
+          "ap": 75,
+          "time_ms": 2052.456,
+          "peak_current_mA_cm2": 0.3900929198441448,
+          "ratio_to_first": 0.8683162728997917
+        },
+        {
+          "ap": 76,
+          "time_ms": 2077.48,
+          "peak_current_mA_cm2": 0.38827549046841725,
+          "ratio_to_first": 0.8642708175184922
+        },
+        {
+          "ap": 77,
+          "time_ms": 2102.52,
+          "peak_current_mA_cm2": 0.3890661752720308,
+          "ratio_to_first": 0.8660308199353178
+        },
+        {
+          "ap": 78,
+          "time_ms": 2127.504,
+          "peak_current_mA_cm2": 0.3880945085227458,
+          "ratio_to_first": 0.8638679658887052
+        },
+        {
+          "ap": 79,
+          "time_ms": 2152.512,
+          "peak_current_mA_cm2": 0.3879252301169404,
+          "ratio_to_first": 0.863491165421601
+        },
+        {
+          "ap": 80,
+          "time_ms": 2177.48,
+          "peak_current_mA_cm2": 0.3900096502304125,
+          "ratio_to_first": 0.8681309212644155
+        },
+        {
+          "ap": 81,
+          "time_ms": 2202.496,
+          "peak_current_mA_cm2": 0.3897234366214908,
+          "ratio_to_first": 0.8674938321979145
+        },
+        {
+          "ap": 82,
+          "time_ms": 2227.488,
+          "peak_current_mA_cm2": 0.38967373498361857,
+          "ratio_to_first": 0.867383200246503
+        },
+        {
+          "ap": 83,
+          "time_ms": 2252.448,
+          "peak_current_mA_cm2": 0.3933443756060255,
+          "ratio_to_first": 0.8755537586500658
+        },
+        {
+          "ap": 84,
+          "time_ms": 2277.504,
+          "peak_current_mA_cm2": 0.3923040700162076,
+          "ratio_to_first": 0.8732381199227892
+        },
+        {
+          "ap": 85,
+          "time_ms": 2302.52,
+          "peak_current_mA_cm2": 0.3904327908139763,
+          "ratio_to_first": 0.8690727990472257
+        },
+        {
+          "ap": 86,
+          "time_ms": 2327.504,
+          "peak_current_mA_cm2": 0.38967089451490544,
+          "ratio_to_first": 0.8673768775857194
+        },
+        {
+          "ap": 87,
+          "time_ms": 2352.504,
+          "peak_current_mA_cm2": 0.39086954213636876,
+          "ratio_to_first": 0.8700449732681661
+        },
+        {
+          "ap": 88,
+          "time_ms": 2377.472,
+          "peak_current_mA_cm2": 0.3918755972895023,
+          "ratio_to_first": 0.872284373207159
+        },
+        {
+          "ap": 89,
+          "time_ms": 2402.512,
+          "peak_current_mA_cm2": 0.3889209457479283,
+          "ratio_to_first": 0.8657075503944759
+        },
+        {
+          "ap": 90,
+          "time_ms": 2427.456,
+          "peak_current_mA_cm2": 0.3904575699377238,
+          "ratio_to_first": 0.8691279554350595
+        },
+        {
+          "ap": 91,
+          "time_ms": 2452.504,
+          "peak_current_mA_cm2": 0.39134171284156827,
+          "ratio_to_first": 0.8710959882598638
+        },
+        {
+          "ap": 92,
+          "time_ms": 2477.504,
+          "peak_current_mA_cm2": 0.3940377099044099,
+          "ratio_to_first": 0.8770970664703853
+        },
+        {
+          "ap": 93,
+          "time_ms": 2502.52,
+          "peak_current_mA_cm2": 0.3912658279559638,
+          "ratio_to_first": 0.8709270744506519
+        },
+        {
+          "ap": 94,
+          "time_ms": 2527.504,
+          "peak_current_mA_cm2": 0.3916700243656743,
+          "ratio_to_first": 0.871826783986881
+        },
+        {
+          "ap": 95,
+          "time_ms": 2552.48,
+          "peak_current_mA_cm2": 0.3904229476288271,
+          "ratio_to_first": 0.8690508888883701
+        },
+        {
+          "ap": 96,
+          "time_ms": 2577.536,
+          "peak_current_mA_cm2": 0.39022267330871296,
+          "ratio_to_first": 0.8686050939447743
+        },
+        {
+          "ap": 97,
+          "time_ms": 2602.48,
+          "peak_current_mA_cm2": 0.3913461267975399,
+          "ratio_to_first": 0.8711058133799904
+        },
+        {
+          "ap": 98,
+          "time_ms": 2627.496,
+          "peak_current_mA_cm2": 0.3920338335104827,
+          "ratio_to_first": 0.87263659463608
+        },
+        {
+          "ap": 99,
+          "time_ms": 2652.488,
+          "peak_current_mA_cm2": 0.3928238515992346,
+          "ratio_to_first": 0.8743951129978655
+        },
+        {
+          "ap": 100,
+          "time_ms": 2677.52,
+          "peak_current_mA_cm2": 0.3916643377470801,
+          "ratio_to_first": 0.8718141260194792
+        },
+        {
+          "ap": 101,
+          "time_ms": 2702.496,
+          "peak_current_mA_cm2": 0.3945056668056054,
+          "ratio_to_first": 0.8781387018645529
+        },
+        {
+          "ap": 102,
+          "time_ms": 2727.544,
+          "peak_current_mA_cm2": 0.39179418296599394,
+          "ratio_to_first": 0.8721031513024454
+        },
+        {
+          "ap": 103,
+          "time_ms": 2752.48,
+          "peak_current_mA_cm2": 0.3949577536811001,
+          "ratio_to_first": 0.8791450118250446
+        },
+        {
+          "ap": 104,
+          "time_ms": 2777.512,
+          "peak_current_mA_cm2": 0.39505938728858936,
+          "ratio_to_first": 0.8793712402715688
+        },
+        {
+          "ap": 105,
+          "time_ms": 2802.512,
+          "peak_current_mA_cm2": 0.3955864873747074,
+          "ratio_to_first": 0.8805445237610667
+        },
+        {
+          "ap": 106,
+          "time_ms": 2827.504,
+          "peak_current_mA_cm2": 0.39505792698356723,
+          "ratio_to_first": 0.8793679897470152
+        },
+        {
+          "ap": 107,
+          "time_ms": 2852.552,
+          "peak_current_mA_cm2": 0.39364068047945916,
+          "ratio_to_first": 0.8762133100806448
+        },
+        {
+          "ap": 108,
+          "time_ms": 2877.536,
+          "peak_current_mA_cm2": 0.39188569454671746,
+          "ratio_to_first": 0.872306848910525
+        },
+        {
+          "ap": 109,
+          "time_ms": 2902.496,
+          "peak_current_mA_cm2": 0.39461333492969963,
+          "ratio_to_first": 0.8783783626721906
+        },
+        {
+          "ap": 110,
+          "time_ms": 2927.504,
+          "peak_current_mA_cm2": 0.39447396731661327,
+          "ratio_to_first": 0.8780681412859465
+        },
+        {
+          "ap": 111,
+          "time_ms": 2952.56,
+          "peak_current_mA_cm2": 0.3955013152948608,
+          "ratio_to_first": 0.8803549373851923
+        },
+        {
+          "ap": 112,
+          "time_ms": 2977.56,
+          "peak_current_mA_cm2": 0.3945515280594834,
+          "ratio_to_first": 0.8782407854221159
+        },
+        {
+          "ap": 113,
+          "time_ms": 3002.528,
+          "peak_current_mA_cm2": 0.3977207570653182,
+          "ratio_to_first": 0.8852952408565079
+        },
+        {
+          "ap": 114,
+          "time_ms": 3027.536,
+          "peak_current_mA_cm2": 0.39641027176609944,
+          "ratio_to_first": 0.882378203266689
+        },
+        {
+          "ap": 115,
+          "time_ms": 3052.536,
+          "peak_current_mA_cm2": 0.39448434480871303,
+          "ratio_to_first": 0.8780912407702071
+        },
+        {
+          "ap": 116,
+          "time_ms": 3077.56,
+          "peak_current_mA_cm2": 0.3962811462323991,
+          "ratio_to_first": 0.8820907799466152
+        },
+        {
+          "ap": 117,
+          "time_ms": 3102.536,
+          "peak_current_mA_cm2": 0.39508345054993016,
+          "ratio_to_first": 0.8794248032057784
+        },
+        {
+          "ap": 118,
+          "time_ms": 3127.536,
+          "peak_current_mA_cm2": 0.39518400697432354,
+          "ratio_to_first": 0.8796486339271365
+        },
+        {
+          "ap": 119,
+          "time_ms": 3152.536,
+          "peak_current_mA_cm2": 0.39626193243861885,
+          "ratio_to_first": 0.8820480115472037
+        },
+        {
+          "ap": 120,
+          "time_ms": 3177.576,
+          "peak_current_mA_cm2": 0.39384294759511274,
+          "ratio_to_first": 0.8766635408309612
+        },
+        {
+          "ap": 121,
+          "time_ms": 3202.56,
+          "peak_current_mA_cm2": 0.39585291083799434,
+          "ratio_to_first": 0.8811375615140893
+        },
+        {
+          "ap": 122,
+          "time_ms": 3227.536,
+          "peak_current_mA_cm2": 0.3974926493261332,
+          "ratio_to_first": 0.8847874909030152
+        },
+        {
+          "ap": 123,
+          "time_ms": 3252.552,
+          "peak_current_mA_cm2": 0.39608428283029845,
+          "ratio_to_first": 0.8816525774392467
+        },
+        {
+          "ap": 124,
+          "time_ms": 3277.544,
+          "peak_current_mA_cm2": 0.396214652673044,
+          "ratio_to_first": 0.8819427704937544
+        },
+        {
+          "ap": 125,
+          "time_ms": 3302.56,
+          "peak_current_mA_cm2": 0.3942898023213498,
+          "ratio_to_first": 0.8776582044371831
+        },
+        {
+          "ap": 126,
+          "time_ms": 3327.504,
+          "peak_current_mA_cm2": 0.39440420074191573,
+          "ratio_to_first": 0.8779128463573982
+        },
+        {
+          "ap": 127,
+          "time_ms": 3352.528,
+          "peak_current_mA_cm2": 0.3971978084290712,
+          "ratio_to_first": 0.8841311981691261
+        },
+        {
+          "ap": 128,
+          "time_ms": 3377.536,
+          "peak_current_mA_cm2": 0.3958083740888127,
+          "ratio_to_first": 0.8810384262001956
+        },
+        {
+          "ap": 129,
+          "time_ms": 3402.56,
+          "peak_current_mA_cm2": 0.3967548177075306,
+          "ratio_to_first": 0.8831451355345851
+        },
+        {
+          "ap": 130,
+          "time_ms": 3427.568,
+          "peak_current_mA_cm2": 0.39756846072509056,
+          "ratio_to_first": 0.8849562411367089
+        },
+        {
+          "ap": 131,
+          "time_ms": 3452.536,
+          "peak_current_mA_cm2": 0.3983241462461131,
+          "ratio_to_first": 0.8866383378929403
+        },
+        {
+          "ap": 132,
+          "time_ms": 3477.544,
+          "peak_current_mA_cm2": 0.3963172644812138,
+          "ratio_to_first": 0.8821711763383441
+        },
+        {
+          "ap": 133,
+          "time_ms": 3502.536,
+          "peak_current_mA_cm2": 0.39647677127363856,
+          "ratio_to_first": 0.8825262259597415
+        },
+        {
+          "ap": 134,
+          "time_ms": 3527.56,
+          "peak_current_mA_cm2": 0.3941740618069146,
+          "ratio_to_first": 0.8774005751211781
+        },
+        {
+          "ap": 135,
+          "time_ms": 3552.584,
+          "peak_current_mA_cm2": 0.39430770245566543,
+          "ratio_to_first": 0.8776980487335615
+        },
+        {
+          "ap": 136,
+          "time_ms": 3577.496,
+          "peak_current_mA_cm2": 0.3964835370187405,
+          "ratio_to_first": 0.8825412859781921
+        },
+        {
+          "ap": 137,
+          "time_ms": 3602.536,
+          "peak_current_mA_cm2": 0.39757147980553553,
+          "ratio_to_first": 0.8849629613732122
+        },
+        {
+          "ap": 138,
+          "time_ms": 3627.544,
+          "peak_current_mA_cm2": 0.3968453460582547,
+          "ratio_to_first": 0.8833466445497293
+        },
+        {
+          "ap": 139,
+          "time_ms": 3652.536,
+          "peak_current_mA_cm2": 0.3972543348739463,
+          "ratio_to_first": 0.8842570216061518
+        },
+        {
+          "ap": 140,
+          "time_ms": 3677.568,
+          "peak_current_mA_cm2": 0.3964366452877871,
+          "ratio_to_first": 0.8824369086594047
+        },
+        {
+          "ap": 141,
+          "time_ms": 3702.528,
+          "peak_current_mA_cm2": 0.3972469580587952,
+          "ratio_to_first": 0.8842406013936537
+        },
+        {
+          "ap": 142,
+          "time_ms": 3727.536,
+          "peak_current_mA_cm2": 0.3977491722573897,
+          "ratio_to_first": 0.885358490847518
+        },
+        {
+          "ap": 143,
+          "time_ms": 3752.56,
+          "peak_current_mA_cm2": 0.39762980342241144,
+          "ratio_to_first": 0.88509278517429
+        },
+        {
+          "ap": 144,
+          "time_ms": 3777.536,
+          "peak_current_mA_cm2": 0.3990967442720069,
+          "ratio_to_first": 0.8883580805597948
+        },
+        {
+          "ap": 145,
+          "time_ms": 3802.536,
+          "peak_current_mA_cm2": 0.3977507420328051,
+          "ratio_to_first": 0.8853619850445892
+        },
+        {
+          "ap": 146,
+          "time_ms": 3827.552,
+          "peak_current_mA_cm2": 0.39653268259318697,
+          "ratio_to_first": 0.8826506801759897
+        },
+        {
+          "ap": 147,
+          "time_ms": 3852.592,
+          "peak_current_mA_cm2": 0.3962078428223744,
+          "ratio_to_first": 0.8819276122997661
+        },
+        {
+          "ap": 148,
+          "time_ms": 3877.56,
+          "peak_current_mA_cm2": 0.39462210877726484,
+          "ratio_to_first": 0.8783978925693747
+        },
+        {
+          "ap": 149,
+          "time_ms": 3902.528,
+          "peak_current_mA_cm2": 0.39793761405321765,
+          "ratio_to_first": 0.8857779475192189
+        },
+        {
+          "ap": 150,
+          "time_ms": 3927.496,
+          "peak_current_mA_cm2": 0.4004970581010634,
+          "ratio_to_first": 0.891475069418301
+        },
+        {
+          "ap": 151,
+          "time_ms": 3952.552,
+          "peak_current_mA_cm2": 0.39817282042283864,
+          "ratio_to_first": 0.8863014984678318
+        },
+        {
+          "ap": 152,
+          "time_ms": 3977.52,
+          "peak_current_mA_cm2": 0.3972982815088766,
+          "ratio_to_first": 0.8843548433719619
+        },
+        {
+          "ap": 153,
+          "time_ms": 4002.52,
+          "peak_current_mA_cm2": 0.3984134796035807,
+          "ratio_to_first": 0.8868371869467321
+        },
+        {
+          "ap": 154,
+          "time_ms": 4027.496,
+          "peak_current_mA_cm2": 0.3993370428994298,
+          "ratio_to_first": 0.8888929664752586
+        },
+        {
+          "ap": 155,
+          "time_ms": 4052.568,
+          "peak_current_mA_cm2": 0.39788493565085564,
+          "ratio_to_first": 0.8856606895233046
+        },
+        {
+          "ap": 156,
+          "time_ms": 4077.552,
+          "peak_current_mA_cm2": 0.39734257705735593,
+          "ratio_to_first": 0.8844534417919923
+        },
+        {
+          "ap": 157,
+          "time_ms": 4102.56,
+          "peak_current_mA_cm2": 0.3975445628346665,
+          "ratio_to_first": 0.8849030463052019
+        },
+        {
+          "ap": 158,
+          "time_ms": 4127.512,
+          "peak_current_mA_cm2": 0.39782396093140243,
+          "ratio_to_first": 0.8855249645756231
+        },
+        {
+          "ap": 159,
+          "time_ms": 4152.56,
+          "peak_current_mA_cm2": 0.39759142850876156,
+          "ratio_to_first": 0.8850073656234644
+        },
+        {
+          "ap": 160,
+          "time_ms": 4177.592,
+          "peak_current_mA_cm2": 0.3970902816826434,
+          "ratio_to_first": 0.8838918520570958
+        },
+        {
+          "ap": 161,
+          "time_ms": 4202.512,
+          "peak_current_mA_cm2": 0.39782662287697435,
+          "ratio_to_first": 0.8855308898578831
+        },
+        {
+          "ap": 162,
+          "time_ms": 4227.52,
+          "peak_current_mA_cm2": 0.39778818319407905,
+          "ratio_to_first": 0.8854453261357924
+        },
+        {
+          "ap": 163,
+          "time_ms": 4252.536,
+          "peak_current_mA_cm2": 0.3987116974786151,
+          "ratio_to_first": 0.8875009965689765
+        },
+        {
+          "ap": 164,
+          "time_ms": 4277.536,
+          "peak_current_mA_cm2": 0.3981709225303697,
+          "ratio_to_first": 0.8862972739079098
+        },
+        {
+          "ap": 165,
+          "time_ms": 4302.544,
+          "peak_current_mA_cm2": 0.39931930052272,
+          "ratio_to_first": 0.8888534733349495
+        },
+        {
+          "ap": 166,
+          "time_ms": 4327.48,
+          "peak_current_mA_cm2": 0.40168575065940204,
+          "ratio_to_first": 0.8941210059102853
+        },
+        {
+          "ap": 167,
+          "time_ms": 4352.568,
+          "peak_current_mA_cm2": 0.3981920107147342,
+          "ratio_to_first": 0.8863442145538897
+        },
+        {
+          "ap": 168,
+          "time_ms": 4377.56,
+          "peak_current_mA_cm2": 0.39814824149566724,
+          "ratio_to_first": 0.8862467877018895
+        },
+        {
+          "ap": 169,
+          "time_ms": 4402.544,
+          "peak_current_mA_cm2": 0.39957531334040075,
+          "ratio_to_first": 0.8894233378066039
+        },
+        {
+          "ap": 170,
+          "time_ms": 4427.52,
+          "peak_current_mA_cm2": 0.3986984760436282,
+          "ratio_to_first": 0.887471566690693
+        },
+        {
+          "ap": 171,
+          "time_ms": 4452.552,
+          "peak_current_mA_cm2": 0.39914778153548947,
+          "ratio_to_first": 0.8884716855091589
+        },
+        {
+          "ap": 172,
+          "time_ms": 4477.584,
+          "peak_current_mA_cm2": 0.40012804559774173,
+          "ratio_to_first": 0.8906536765007733
+        },
+        {
+          "ap": 173,
+          "time_ms": 4502.544,
+          "peak_current_mA_cm2": 0.4003230019195254,
+          "ratio_to_first": 0.8910876339967901
+        },
+        {
+          "ap": 174,
+          "time_ms": 4527.536,
+          "peak_current_mA_cm2": 0.3996767505085656,
+          "ratio_to_first": 0.8896491289945844
+        },
+        {
+          "ap": 175,
+          "time_ms": 4552.568,
+          "peak_current_mA_cm2": 0.3997710368559745,
+          "ratio_to_first": 0.8898590030158819
+        },
+        {
+          "ap": 176,
+          "time_ms": 4577.504,
+          "peak_current_mA_cm2": 0.4004794148773944,
+          "ratio_to_first": 0.8914357969848913
+        },
+        {
+          "ap": 177,
+          "time_ms": 4602.544,
+          "peak_current_mA_cm2": 0.400880600001976,
+          "ratio_to_first": 0.8923288036363801
+        },
+        {
+          "ap": 178,
+          "time_ms": 4627.568,
+          "peak_current_mA_cm2": 0.39833684694188903,
+          "ratio_to_first": 0.8866666086465438
+        },
+        {
+          "ap": 179,
+          "time_ms": 4652.504,
+          "peak_current_mA_cm2": 0.400394294858877,
+          "ratio_to_first": 0.8912463264934563
+        },
+        {
+          "ap": 180,
+          "time_ms": 4677.584,
+          "peak_current_mA_cm2": 0.3978517353057405,
+          "ratio_to_first": 0.8855867881565714
+        },
+        {
+          "ap": 181,
+          "time_ms": 4702.568,
+          "peak_current_mA_cm2": 0.39812776576627285,
+          "ratio_to_first": 0.8862012103326828
+        },
+        {
+          "ap": 182,
+          "time_ms": 4727.568,
+          "peak_current_mA_cm2": 0.39961192407795326,
+          "ratio_to_first": 0.8895048304396729
+        },
+        {
+          "ap": 183,
+          "time_ms": 4752.52,
+          "peak_current_mA_cm2": 0.40128239100606866,
+          "ratio_to_first": 0.8932231589281855
+        },
+        {
+          "ap": 184,
+          "time_ms": 4777.488,
+          "peak_current_mA_cm2": 0.39846099901086374,
+          "ratio_to_first": 0.8869429614238461
+        },
+        {
+          "ap": 185,
+          "time_ms": 4802.528,
+          "peak_current_mA_cm2": 0.40000465221287773,
+          "ratio_to_first": 0.8903790124948529
+        },
+        {
+          "ap": 186,
+          "time_ms": 4827.488,
+          "peak_current_mA_cm2": 0.4012777933107468,
+          "ratio_to_first": 0.8932129248186625
+        },
+        {
+          "ap": 187,
+          "time_ms": 4852.544,
+          "peak_current_mA_cm2": 0.4008440718394676,
+          "ratio_to_first": 0.8922474948088888
+        },
+        {
+          "ap": 188,
+          "time_ms": 4877.568,
+          "peak_current_mA_cm2": 0.39605782548874163,
+          "ratio_to_first": 0.8815936854700702
+        },
+        {
+          "ap": 189,
+          "time_ms": 4902.592,
+          "peak_current_mA_cm2": 0.39713101643746573,
+          "ratio_to_first": 0.8839825244294602
+        },
+        {
+          "ap": 190,
+          "time_ms": 4927.536,
+          "peak_current_mA_cm2": 0.40139020724951746,
+          "ratio_to_first": 0.8934631494379003
+        },
+        {
+          "ap": 191,
+          "time_ms": 4952.536,
+          "peak_current_mA_cm2": 0.4042551320799839,
+          "ratio_to_first": 0.8998402476224113
+        },
+        {
+          "ap": 192,
+          "time_ms": 4977.568,
+          "peak_current_mA_cm2": 0.40270825955058365,
+          "ratio_to_first": 0.8963970305809008
+        },
+        {
+          "ap": 193,
+          "time_ms": 5002.52,
+          "peak_current_mA_cm2": 0.4014940184666992,
+          "ratio_to_first": 0.893694225072968
+        },
+        {
+          "ap": 194,
+          "time_ms": 5027.528,
+          "peak_current_mA_cm2": 0.4019290338392922,
+          "ratio_to_first": 0.8946625352056794
+        },
+        {
+          "ap": 195,
+          "time_ms": 5052.56,
+          "peak_current_mA_cm2": 0.4009374367953176,
+          "ratio_to_first": 0.8924553178847743
+        },
+        {
+          "ap": 196,
+          "time_ms": 5077.56,
+          "peak_current_mA_cm2": 0.40156691000893374,
+          "ratio_to_first": 0.8938564759343892
+        },
+        {
+          "ap": 197,
+          "time_ms": 5102.568,
+          "peak_current_mA_cm2": 0.40050522626983065,
+          "ratio_to_first": 0.8914932511219403
+        },
+        {
+          "ap": 198,
+          "time_ms": 5127.56,
+          "peak_current_mA_cm2": 0.4022518782566904,
+          "ratio_to_first": 0.8953811615815535
+        },
+        {
+          "ap": 199,
+          "time_ms": 5152.544,
+          "peak_current_mA_cm2": 0.4035134542531005,
+          "ratio_to_first": 0.898189330895727
+        },
+        {
+          "ap": 200,
+          "time_ms": 5177.568,
+          "peak_current_mA_cm2": 0.4012760193603836,
+          "ratio_to_first": 0.8932089761441562
+        }
+      ]
+    }
+  }
+}

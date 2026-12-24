@@ -1,0 +1,3542 @@
+{
+  "selection": {
+    "base": "https://api.dandiarchive.org/api/dandisets/001281/versions/0.251110.1752/",
+    "rule": "first eligible file per first four unique subjects in first page, <=40MB",
+    "assets": [
+      {
+        "asset_id": "e2368028-435a-495f-8f9b-b95d199103d9",
+        "blob": "b84b9cfd-fedd-40c3-a926-5ef48e65baec",
+        "zarr": null,
+        "path": "sub-131008/sub-131008_ses-1310081kg-1-1-4_icephys.nwb",
+        "size": 17854448,
+        "created": "2025-02-12T14:48:57.330619Z",
+        "modified": "2025-11-10T17:52:17.625552Z"
+      },
+      {
+        "asset_id": "d32faae9-f188-4f58-bb79-97cf59097a76",
+        "blob": "a2a0715f-34d1-4353-aed1-8372484d383c",
+        "zarr": null,
+        "path": "sub-131113/sub-131113_ses-1311131ls-2-1-1_icephys.nwb",
+        "size": 13385592,
+        "created": "2025-02-12T14:50:13.927204Z",
+        "modified": "2025-11-10T17:52:17.667437Z"
+      },
+      {
+        "asset_id": "ec5685d6-7dc4-4f7c-ba2f-ccbbb674fda4",
+        "blob": "abcb5fda-eeed-4605-80c6-d1130996631a",
+        "zarr": null,
+        "path": "sub-140202/sub-140202_ses-1402023ls-1-1-1_icephys.nwb",
+        "size": 39433592,
+        "created": "2025-02-12T15:00:15.428655Z",
+        "modified": "2025-11-10T17:52:17.744536Z"
+      },
+      {
+        "asset_id": "fd0c5bb9-3ed0-473e-8c6c-95f8f28e49ee",
+        "blob": "b6eb4965-f0f4-470d-b794-7d9efb3322d0",
+        "zarr": null,
+        "path": "sub-140207/sub-140207_ses-1402071pi-1-1-1_icephys.nwb",
+        "size": 7452104,
+        "created": "2025-02-12T15:03:11.514596Z",
+        "modified": "2025-11-10T17:52:17.770569Z"
+      }
+    ]
+  },
+  "files": [
+    {
+      "asset_id": "e2368028-435a-495f-8f9b-b95d199103d9",
+      "path": "sub-131008/sub-131008_ses-1310081kg-1-1-4_icephys.nwb",
+      "sha256": "8ddb9afafff582b1805e21403379dea0d41a6bac7cce6668faff45df5fe3864b",
+      "age": "P62.0Y",
+      "rows": [
+        {
+          "amp_pA": -100.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -69.01595741510391,
+          "steady_mv": -89.26146477460861,
+          "resistance_MOhm": 202.45507359504697,
+          "tau_ms": 8.170000000000002,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -67.9849311709404,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 0,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.09060491621494293,
+              -0.06739131361246109
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -9.060491621494293e-11,
+              -6.73913136124611e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -80.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.20319253206253,
+          "steady_mv": -84.45003628730774,
+          "resistance_MOhm": 178.08554694056508,
+          "tau_ms": 6.210000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -64.95435535907745,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 1,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.088824063539505,
+              -0.06439197808504105
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -8.8824063539505e-11,
+              -6.439197808504104e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -60.000000000000014,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -69.26590204238892,
+          "steady_mv": -81.294484436512,
+          "resistance_MOhm": 200.47637323538459,
+          "tau_ms": 8.120000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -67.17260926961899,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 2,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.08454376459121704,
+              -0.06626656651496887
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -8.454376459121703e-11,
+              -6.626656651496887e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -40.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -69.23465430736542,
+          "steady_mv": -78.73255014419556,
+          "resistance_MOhm": 237.44739592075345,
+          "tau_ms": 9.180000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -68.422332406044,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 3,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.08051340281963348,
+              -0.06720385700464249
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -8.051340281963348e-11,
+              -6.72038570046425e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -20.000000000000004,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -68.57854872941971,
+          "steady_mv": -74.6709480881691,
+          "resistance_MOhm": 304.6199679374694,
+          "tau_ms": 13.270000000000003,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -68.62541660666466,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 4,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07595191895961761,
+              -0.0677037462592125
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.595191895961761e-11,
+              -6.77037462592125e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 19.999999999999993,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.60935348272324,
+          "steady_mv": -64.04830515384674,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -71.07799500226974,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 6,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07176534831523895,
+              -0.062298692762851715
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.176534831523895e-11,
+              -6.229869276285171e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 40.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.95302641391754,
+          "steady_mv": -58.268334716558456,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -72.01529294252396,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 7,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07270263880491257,
+              -0.055550187826156616
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.270263880491258e-11,
+              -5.555018782615661e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 60.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.42188942432404,
+          "steady_mv": -49.86394941806793,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -72.64015078544617,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 8,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07376490533351898,
+              -0.046770885586738586
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.376490533351898e-11,
+              -4.677088558673858e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 80.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.98426669836044,
+          "steady_mv": -48.23930934071541,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 4,
+          "latency_ms": 72.25000000000001,
+          "adapt": 0.036871125780967344,
+          "ap": [
+            {
+              "threshold": -30.493242666125298,
+              "peak": 44.583868235349655,
+              "amplitude": 75.07711090147495,
+              "half_width": 0.5900000000000001,
+              "upstroke": 393.6627879738807
+            },
+            {
+              "threshold": -30.68070113658905,
+              "peak": 43.45911741256714,
+              "amplitude": 74.13981854915619,
+              "half_width": 0.6300000000000001,
+              "upstroke": 396.7870026826858
+            },
+            {
+              "threshold": -32.68025815486908,
+              "peak": 43.64657774567604,
+              "amplitude": 76.32683590054512,
+              "half_width": 0.6300000000000001,
+              "upstroke": 390.5383870005607
+            },
+            {
+              "threshold": -31.39929100871086,
+              "peak": 42.95922815799713,
+              "amplitude": 74.35851916670799,
+              "half_width": 0.6400000000000001,
+              "upstroke": 340.5496478080749
+            }
+          ],
+          "raw_peak_indices": [
+            8726,
+            27273,
+            50310,
+            71822
+          ],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -74.10857826471329,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 9,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0747021958231926,
+              0.044583868235349655
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.47021958231926e-11,
+              4.4583868235349654e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 100.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -71.60913199186325,
+          "steady_mv": -49.301572144031525,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 7,
+          "latency_ms": 39.42000000000001,
+          "adapt": 0.055625875899292486,
+          "ap": [
+            {
+              "threshold": -32.961443066596985,
+              "peak": 44.92754116654396,
+              "amplitude": 77.88898423314095,
+              "half_width": 0.5800000000000001,
+              "upstroke": 390.5383870005607
+            },
+            {
+              "threshold": -30.118325725197792,
+              "peak": 43.865278363227844,
+              "amplitude": 73.98360408842564,
+              "half_width": 0.6500000000000001,
+              "upstroke": 374.91694092750544
+            },
+            {
+              "threshold": -30.368270352482796,
+              "peak": 42.27188229560852,
+              "amplitude": 72.64015264809132,
+              "half_width": 0.6400000000000001,
+              "upstroke": 346.7982634902
+            },
+            {
+              "threshold": -31.36804699897766,
+              "peak": 42.459338903427124,
+              "amplitude": 73.82738590240479,
+              "half_width": 0.6400000000000001,
+              "upstroke": 331.1766311526298
+            },
+            {
+              "threshold": -28.68114411830902,
+              "peak": 41.52204841375351,
+              "amplitude": 70.20319253206253,
+              "half_width": 0.6200000000000001,
+              "upstroke": 324.9280154705047
+            },
+            {
+              "threshold": -30.368270352482796,
+              "peak": 41.896965354681015,
+              "amplitude": 72.26523570716381,
+              "half_width": 0.6400000000000001,
+              "upstroke": 365.54411053657526
+            },
+            {
+              "threshold": -29.89962324500084,
+              "peak": 42.14690998196602,
+              "amplitude": 72.04653322696686,
+              "half_width": 0.6300000000000001,
+              "upstroke": 337.4252468347549
+            }
+          ],
+          "raw_peak_indices": [
+            5443,
+            13352,
+            24600,
+            36225,
+            50022,
+            62585,
+            76435
+          ],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -73.73365759849548,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 10,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0746397078037262,
+              0.04492754116654396
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.46397078037262e-11,
+              4.492754116654396e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 120.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -71.14048302173615,
+          "steady_mv": -46.27099633216858,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 10,
+          "latency_ms": 30.380000000000006,
+          "adapt": 0.05718780407004221,
+          "ap": [
+            {
+              "threshold": -32.08664059638977,
+              "peak": 44.49013993144035,
+              "amplitude": 76.57678052783012,
+              "half_width": 0.5700000000000001,
+              "upstroke": 431.15448206663126
+            },
+            {
+              "threshold": -30.930645763874054,
+              "peak": 44.14646700024605,
+              "amplitude": 75.0771127641201,
+              "half_width": 0.6800000000000002,
+              "upstroke": 381.1655566096305
+            },
+            {
+              "threshold": -29.649678617715836,
+              "peak": 42.39685460925102,
+              "amplitude": 72.04653322696686,
+              "half_width": 0.6800000000000002,
+              "upstroke": 331.1766311526298
+            },
+            {
+              "threshold": -28.150010854005814,
+              "peak": 42.459338903427124,
+              "amplitude": 70.60934975743294,
+              "half_width": 0.6400000000000001,
+              "upstroke": 353.04669290781015
+            },
+            {
+              "threshold": -28.181254863739014,
+              "peak": 41.99069365859032,
+              "amplitude": 70.17194852232933,
+              "half_width": 0.6400000000000001,
+              "upstroke": 324.9280154705047
+            },
+            {
+              "threshold": -29.680922627449036,
+              "peak": 42.11566597223282,
+              "amplitude": 71.79658859968185,
+              "half_width": 0.6600000000000001,
+              "upstroke": 328.0522301793098
+            },
+            {
+              "threshold": -27.93131023645401,
+              "peak": 42.02193766832352,
+              "amplitude": 69.95324790477753,
+              "half_width": 0.6500000000000001,
+              "upstroke": 321.8038007616996
+            },
+            {
+              "threshold": -28.49368564784527,
+              "peak": 41.55329242348671,
+              "amplitude": 70.04697807133198,
+              "half_width": 0.6500000000000001,
+              "upstroke": 346.7982634902
+            },
+            {
+              "threshold": -27.618879452347755,
+              "peak": 40.39729759097099,
+              "amplitude": 68.01617704331875,
+              "half_width": 0.6600000000000001,
+              "upstroke": 290.56053608655924
+            },
+            {
+              "threshold": -29.087303206324577,
+              "peak": 41.0534031689167,
+              "amplitude": 70.14070637524128,
+              "half_width": 0.6600000000000001,
+              "upstroke": 306.18216842412943
+            }
+          ],
+          "raw_peak_indices": [
+            4539,
+            8591,
+            15824,
+            23644,
+            31493,
+            40433,
+            48401,
+            57994,
+            68897,
+            79182
+          ],
+          "onset": 1501,
+          "offset": 81501,
+          "recovery_mv": -73.82738590240479,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 11,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0746397078037262,
+              0.04449013993144035
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.46397078037262e-11,
+              4.449013993144035e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "d32faae9-f188-4f58-bb79-97cf59097a76",
+      "path": "sub-131113/sub-131113_ses-1311131ls-2-1-1_icephys.nwb",
+      "sha256": "89842267cefddb602843f8d17581512f887cbaea913bd306e5aaa01cfb90dec0",
+      "age": "P36.0Y",
+      "rows": [
+        {
+          "amp_pA": -100.00000000000001,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.6250010728836,
+          "steady_mv": -76.53124630451202,
+          "resistance_MOhm": 89.06245231628417,
+          "tau_ms": 7.6800000000000015,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.53125041723251,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 0,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07721874862909317,
+              -0.06696874648332596
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.721874862909317e-11,
+              -6.696874648332595e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -80.00000000000001,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.00000166893005,
+          "steady_mv": -74.65624809265137,
+          "resistance_MOhm": 95.7030802965164,
+          "tau_ms": 8.010000000000002,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.6250010728836,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 1,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0755312517285347,
+              -0.06662499904632568
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.55312517285347e-11,
+              -6.662499904632569e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -60.000000000000014,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.7812471985817,
+          "steady_mv": -73.18750023841858,
+          "resistance_MOhm": 90.1042173306147,
+          "tau_ms": 7.710000000000002,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.6250010728836,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 2,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07390625029802322,
+              -0.0663750022649765
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.390625029802322e-11,
+              -6.637500226497651e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -40.00000000000001,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.43749976158142,
+          "steady_mv": -71.24999910593033,
+          "resistance_MOhm": 95.31248360872267,
+          "tau_ms": 7.740000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.28125363588333,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 3,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07190625369548798,
+              -0.06671874970197678
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.190625369548798e-11,
+              -6.671874970197677e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -20.000000000000004,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.56249815225601,
+          "steady_mv": -69.37500089406967,
+          "resistance_MOhm": 90.62513709068297,
+          "tau_ms": 5.6400000000000015,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.00000166893005,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 4,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07003124803304672,
+              -0.0664687529206276
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.003124803304672e-11,
+              -6.646875292062759e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 19.999999999999993,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.18750298023224,
+          "steady_mv": -65.1874989271164,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.46874749660492,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 6,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06784375011920929,
+              -0.06424999982118607
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.784375011920929e-11,
+              -6.424999982118606e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 40.00000000000001,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.6250010728836,
+          "steady_mv": -63.24999779462814,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.6250010728836,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 7,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06812500208616257,
+              -0.062281250953674316
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.812500208616257e-11,
+              -6.228125095367431e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 60.0,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.56249815225601,
+          "steady_mv": -60.84375083446503,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.6874965429306,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 8,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06825000047683716,
+              -0.059593748301267624
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.825000047683715e-11,
+              -5.959374830126763e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 80.0,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.50000268220901,
+          "steady_mv": -58.281250298023224,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.43749976158142,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 9,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06831250339746475,
+              -0.05665624886751175
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.831250339746475e-11,
+              -5.665624886751175e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 100.00000000000001,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.6250010728836,
+          "steady_mv": -55.43750151991844,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.53125041723251,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 10,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06821875274181366,
+              -0.054875001311302185
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.821875274181365e-11,
+              -5.4875001311302184e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 120.0,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.59375333786011,
+          "steady_mv": -52.687499672174454,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.87499785423279,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 11,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06837499886751175,
+              -0.050999999046325684
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.837499886751175e-11,
+              -5.0999999046325686e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 139.99999999999997,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.7499994635582,
+          "steady_mv": -49.71874877810478,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -67.90625303983688,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 12,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06871874630451202,
+              -0.04828124865889549
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.871874630451201e-11,
+              -4.828124865889549e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 160.00000000000003,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -67.7499994635582,
+          "steady_mv": -46.12499848008156,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.31250339746475,
+          "lif_count": 13,
+          "lif_first_ms": 55.451774444794886,
+          "sweep": 13,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06912499666213989,
+              -0.04481250047683716
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.912499666213989e-11,
+              -4.4812500476837157e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 180.00000000000003,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.06249916553497,
+          "steady_mv": -42.31249913573265,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.65625083446503,
+          "lif_count": 21,
+          "lif_first_ms": 35.8351893845615,
+          "sweep": 14,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06937500089406967,
+              -0.040156248956918716
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.937500089406967e-11,
+              -4.015624895691872e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 200.0,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.18749755620956,
+          "steady_mv": -39.250001311302185,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 1,
+          "latency_ms": 332.2200000000001,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -28.40624935925007,
+              "peak": 64.28124755620956,
+              "amplitude": 92.68749691545963,
+              "half_width": 1.0800000000000003,
+              "upstroke": 297.91668057441706
+            }
+          ],
+          "raw_peak_indices": [
+            11408
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.56250017881393,
+          "lif_count": 26,
+          "lif_first_ms": 27.725887222398363,
+          "sweep": 15,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06946875154972076,
+              0.06428124755620956
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.946875154972077e-11,
+              6.428124755620957e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 220.00000000000003,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.25000047683716,
+          "steady_mv": -40.12500122189522,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 2,
+          "latency_ms": 159.15000000000003,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -28.875000774860382,
+              "peak": 64.65625017881393,
+              "amplitude": 93.53125095367432,
+              "half_width": 1.1100000000000003,
+              "upstroke": 289.583330353101
+            },
+            {
+              "threshold": -27.843749150633812,
+              "peak": 63.718751072883606,
+              "amplitude": 91.56250022351742,
+              "half_width": 1.0800000000000003,
+              "upstroke": 287.50002384185785
+            }
+          ],
+          "raw_peak_indices": [
+            5639,
+            26196
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.81249696016312,
+          "lif_count": 32,
+          "lif_first_ms": 22.90264608606101,
+          "sweep": 16,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06965625286102295,
+              0.06465625017881393
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.965625286102294e-11,
+              6.465625017881394e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 240.00000000000006,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.34375113248825,
+          "steady_mv": -36.4999994635582,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 3,
+          "latency_ms": 102.21000000000002,
+          "adapt": 0.24585444495624137,
+          "ap": [
+            {
+              "threshold": -27.906250208616257,
+              "peak": 63.874997198581696,
+              "amplitude": 91.78124740719795,
+              "half_width": 1.1100000000000003,
+              "upstroke": 289.583330353101
+            },
+            {
+              "threshold": -27.34375,
+              "peak": 63.8437494635582,
+              "amplitude": 91.1874994635582,
+              "half_width": 1.1400000000000001,
+              "upstroke": 277.08336710929865
+            },
+            {
+              "threshold": -26.43750049173832,
+              "peak": 63.03124874830246,
+              "amplitude": 89.46874924004078,
+              "half_width": 1.1400000000000001,
+              "upstroke": 270.83332339922583
+            }
+          ],
+          "raw_peak_indices": [
+            3741,
+            10290,
+            21109
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.59374791383743,
+          "lif_count": 37,
+          "lif_first_ms": 19.616585060235412,
+          "sweep": 17,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06975000351667404,
+              0.0638749971985817
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.975000351667405e-11,
+              6.387499719858169e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 260.00000000000006,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.43750178813934,
+          "steady_mv": -37.156250327825546,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 4,
+          "latency_ms": 79.83000000000001,
+          "adapt": 0.1997437657972405,
+          "ap": [
+            {
+              "threshold": -27.562500908970833,
+              "peak": 63.7812465429306,
+              "amplitude": 91.34374745190144,
+              "half_width": 1.1400000000000001,
+              "upstroke": 295.8333740631739
+            },
+            {
+              "threshold": -26.906250044703484,
+              "peak": 63.874997198581696,
+              "amplitude": 90.78124724328518,
+              "half_width": 1.1700000000000002,
+              "upstroke": 283.3332866430282
+            },
+            {
+              "threshold": -26.656249538064003,
+              "peak": 63.06249648332596,
+              "amplitude": 89.71874602138996,
+              "half_width": 1.1400000000000001,
+              "upstroke": 269.79160805543256
+            },
+            {
+              "threshold": -26.656249538064003,
+              "peak": 62.843747437000275,
+              "amplitude": 89.49999697506428,
+              "half_width": 1.1100000000000003,
+              "upstroke": 263.541688521703
+            }
+          ],
+          "raw_peak_indices": [
+            2995,
+            6763,
+            14252,
+            22850
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.87499988079071,
+          "lif_count": 41,
+          "lif_first_ms": 17.204025304463077,
+          "sweep": 18,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06990624964237213,
+              0.0638749971985817
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.990624964237212e-11,
+              6.387499719858169e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 280.00000000000006,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.53125244379044,
+          "steady_mv": -31.562499701976776,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 5,
+          "latency_ms": 64.14000000000001,
+          "adapt": 0.1377799857405713,
+          "ap": [
+            {
+              "threshold": -27.937499806284904,
+              "peak": 63.40625137090683,
+              "amplitude": 91.34375117719173,
+              "half_width": 1.1100000000000003,
+              "upstroke": 284.3750019868214
+            },
+            {
+              "threshold": -26.093749329447746,
+              "peak": 63.65624815225601,
+              "amplitude": 89.74999748170376,
+              "half_width": 1.3200000000000003,
+              "upstroke": 269.7917322317759
+            },
+            {
+              "threshold": -26.125000789761543,
+              "peak": 63.56249749660492,
+              "amplitude": 89.68749828636646,
+              "half_width": 1.1700000000000002,
+              "upstroke": 262.4999731779098
+            },
+            {
+              "threshold": -26.656249538064003,
+              "peak": 63.343748450279236,
+              "amplitude": 89.99999798834324,
+              "half_width": 1.1700000000000002,
+              "upstroke": 267.7083015441894
+            },
+            {
+              "threshold": -25.624999776482582,
+              "peak": 62.87500262260437,
+              "amplitude": 88.50000239908695,
+              "half_width": 1.1700000000000002,
+              "upstroke": 251.04160110155738
+            }
+          ],
+          "raw_peak_indices": [
+            2472,
+            5011,
+            10371,
+            15891,
+            21889
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.9687505364418,
+          "lif_count": 46,
+          "lif_first_ms": 15.345103054274059,
+          "sweep": 19,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06996875256299973,
+              0.06365624815225601
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.996875256299974e-11,
+              6.3656248152256e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 300.00000000000006,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.25000047683716,
+          "steady_mv": -34.28125008940697,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 6,
+          "latency_ms": 61.26000000000001,
+          "adapt": 0.12654949247458938,
+          "ap": [
+            {
+              "threshold": -26.218749582767487,
+              "peak": 63.749998807907104,
+              "amplitude": 89.96874839067459,
+              "half_width": 1.1100000000000003,
+              "upstroke": 277.08336710929865
+            },
+            {
+              "threshold": -26.218749582767487,
+              "peak": 64.15624916553497,
+              "amplitude": 90.37499874830246,
+              "half_width": 1.4100000000000004,
+              "upstroke": 268.74989271163935
+            },
+            {
+              "threshold": -24.656249210238457,
+              "peak": 63.53124976158142,
+              "amplitude": 88.18749897181988,
+              "half_width": 1.2600000000000002,
+              "upstroke": 258.3333601554234
+            },
+            {
+              "threshold": -24.906249716877937,
+              "peak": 63.15624713897705,
+              "amplitude": 88.06249685585499,
+              "half_width": 1.2000000000000002,
+              "upstroke": 257.2916448116302
+            },
+            {
+              "threshold": -25.624999776482582,
+              "peak": 62.62499839067459,
+              "amplitude": 88.24999816715717,
+              "half_width": 1.1700000000000002,
+              "upstroke": 252.08325435717896
+            },
+            {
+              "threshold": -24.87500011920929,
+              "peak": 62.90625035762787,
+              "amplitude": 87.78125047683716,
+              "half_width": 1.1700000000000002,
+              "upstroke": 253.12490761280054
+            }
+          ],
+          "raw_peak_indices": [
+            2376,
+            4180,
+            8668,
+            13489,
+            18506,
+            23769
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.49999725818634,
+          "lif_count": 50,
+          "lif_first_ms": 13.862943611199519,
+          "sweep": 20,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06984374672174454,
+              0.06415624916553497
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.984374672174453e-11,
+              6.415624916553497e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 320.0,
+          "duration_ms": 800.0100000000001,
+          "baseline_mv": -68.40624660253525,
+          "steady_mv": -35.43749824166298,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 7,
+          "latency_ms": 50.16000000000001,
+          "adapt": 0.10260316455693297,
+          "ap": [
+            {
+              "threshold": -27.124999091029167,
+              "peak": 62.65625357627869,
+              "amplitude": 89.78125266730785,
+              "half_width": 1.1100000000000003,
+              "upstroke": 271.87503874301905
+            },
+            {
+              "threshold": -25.25000087916851,
+              "peak": 63.93750011920929,
+              "amplitude": 89.1875009983778,
+              "half_width": 1.4700000000000002,
+              "upstroke": 262.4999731779098
+            },
+            {
+              "threshold": -23.84375035762787,
+              "peak": 63.28125298023224,
+              "amplitude": 87.12500333786011,
+              "half_width": 1.3200000000000003,
+              "upstroke": 262.50009735425306
+            },
+            {
+              "threshold": -25.624999776482582,
+              "peak": 63.37500363588333,
+              "amplitude": 89.00000341236591,
+              "half_width": 1.2600000000000002,
+              "upstroke": 252.0833164453506
+            },
+            {
+              "threshold": -25.3749992698431,
+              "peak": 62.87500262260437,
+              "amplitude": 88.25000189244747,
+              "half_width": 1.2600000000000002,
+              "upstroke": 246.874988079071
+            },
+            {
+              "threshold": -24.125000461935997,
+              "peak": 63.12499940395355,
+              "amplitude": 87.24999986588955,
+              "half_width": 1.2600000000000002,
+              "upstroke": 245.83339691162104
+            },
+            {
+              "threshold": -23.937499150633812,
+              "peak": 63.15624713897705,
+              "amplitude": 87.09374628961086,
+              "half_width": 1.2000000000000002,
+              "upstroke": 257.2916448116302
+            }
+          ],
+          "raw_peak_indices": [
+            2006,
+            3560,
+            7414,
+            11718,
+            15887,
+            20507,
+            25101
+          ],
+          "onset": 334,
+          "offset": 27001,
+          "recovery_mv": -68.71874630451202,
+          "lif_count": 54,
+          "lif_first_ms": 12.650451174870907,
+          "sweep": 21,
+          "rate_hz": 33333.33333333333,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06971874833106995,
+              0.06393750011920929
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.971874833106995e-11,
+              6.39375001192093e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "ec5685d6-7dc4-4f7c-ba2f-ccbbb674fda4",
+      "path": "sub-140202/sub-140202_ses-1402023ls-1-1-1_icephys.nwb",
+      "sha256": "3db31522450558be3c17887c79372e6e4785cfd78ed34bece3f1a0edfe4ef3b3",
+      "age": "P62.0Y",
+      "rows": [
+        {
+          "amp_pA": -100.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -69.90624964237213,
+          "steady_mv": -78.90625298023224,
+          "resistance_MOhm": 90.00003337860106,
+          "tau_ms": 5.480000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -69.46875154972076,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 0,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07999999821186066,
+              -0.06831250339746475
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.999999821186065e-11,
+              -6.831250339746475e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -80.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -69.71874833106995,
+          "steady_mv": -76.8750011920929,
+          "resistance_MOhm": 89.45316076278685,
+          "tau_ms": 4.730000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -68.90624761581421,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 1,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07834374904632568,
+              -0.06828124821186066
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.834374904632568e-11,
+              -6.828124821186066e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -60.000000000000014,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -69.56250220537186,
+          "steady_mv": -75.09375363588333,
+          "resistance_MOhm": 92.18752384185788,
+          "tau_ms": 6.900000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -69.68750059604645,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 2,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07593750208616257,
+              -0.06724999845027924
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.593750208616256e-11,
+              -6.724999845027923e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -40.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.2812522649765,
+          "steady_mv": -73.68750125169754,
+          "resistance_MOhm": 85.15622466802596,
+          "tau_ms": 3.7400000000000007,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -70.06250321865082,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 3,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07443749904632568,
+              -0.06825000047683716
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.443749904632568e-11,
+              -6.825000047683715e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -20.000000000000004,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.3437477350235,
+          "steady_mv": -72.18749821186066,
+          "resistance_MOhm": 92.1875238418579,
+          "tau_ms": 6.450000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -69.71874833106995,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 4,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0728750005364418,
+              -0.0677187517285347
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.287500053644181e-11,
+              -6.77187517285347e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 19.999999999999993,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.46875357627869,
+          "steady_mv": -68.9375028014183,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -70.65624743700027,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 6,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07118750363588333,
+              -0.06681250035762787
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.118750363588334e-11,
+              -6.681250035762788e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 40.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.46875357627869,
+          "steady_mv": -67.24999845027924,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -70.90625166893005,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 7,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0716874971985817,
+              -0.06543750315904617
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.16874971985817e-11,
+              -6.543750315904617e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 60.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.96874713897705,
+          "steady_mv": -65.25000184774399,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -71.34374976158142,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 8,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07206249982118607,
+              -0.06362500041723251
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.206249982118606e-11,
+              -6.362500041723251e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 80.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -71.06249779462814,
+          "steady_mv": -63.56249749660492,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -71.5624988079071,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 9,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07259374856948853,
+              -0.05965625122189522
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.259374856948853e-11,
+              -5.965625122189522e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 100.00000000000001,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -71.31250202655792,
+          "steady_mv": -61.781249940395355,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -71.84375077486038,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 10,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07318750023841858,
+              -0.05978124961256981
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.318750023841858e-11,
+              -5.978124961256981e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 120.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.93749940395355,
+          "steady_mv": -59.50000137090683,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -72.09374755620956,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 11,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07346875220537186,
+              -0.057343751192092896
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.346875220537186e-11,
+              -5.734375119209289e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 139.99999999999997,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -71.5937465429306,
+          "steady_mv": -57.40625038743019,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -72.46875017881393,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 12,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0741562470793724,
+              -0.054875001311302185
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.41562470793724e-11,
+              -5.4875001311302184e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 160.00000000000003,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -71.87499850988388,
+          "steady_mv": -55.281251668930054,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -71.6250017285347,
+          "lif_count": 13,
+          "lif_first_ms": 55.451774444794886,
+          "sweep": 13,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07443749904632568,
+              -0.05234374850988388
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.443749904632568e-11,
+              -5.2343748509883884e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 180.00000000000003,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -72.09374755620956,
+          "steady_mv": -51.65624991059303,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -73.06250184774399,
+          "lif_count": 21,
+          "lif_first_ms": 35.8351893845615,
+          "sweep": 14,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07524999976158142,
+              -0.0494375005364418
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.524999976158142e-11,
+              -4.9437500536441805e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 200.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -72.28124886751175,
+          "steady_mv": -50.40625110268593,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 1,
+          "latency_ms": 174.21000000000004,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -32.343748956918716,
+              "peak": 50.187498331069946,
+              "amplitude": 82.53124728798866,
+              "half_width": 0.7200000000000002,
+              "upstroke": 384.3750804662704
+            }
+          ],
+          "raw_peak_indices": [
+            18422
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -73.46875220537186,
+          "lif_count": 26,
+          "lif_first_ms": 27.725887222398363,
+          "sweep": 15,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07599999755620956,
+              0.050187498331069946
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.599999755620957e-11,
+              5.018749833106995e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 220.00000000000003,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -72.15625047683716,
+          "steady_mv": -46.00000008940697,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 1,
+          "latency_ms": 187.65000000000003,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -32.90624916553497,
+              "peak": 50.65625160932541,
+              "amplitude": 83.56250077486038,
+              "half_width": 0.7100000000000002,
+              "upstroke": 365.6249493360519
+            }
+          ],
+          "raw_peak_indices": [
+            19766
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -73.68750125169754,
+          "lif_count": 32,
+          "lif_first_ms": 22.90264608606101,
+          "sweep": 16,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07500000298023224,
+              0.05065625160932541
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.500000298023224e-11,
+              5.065625160932541e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 240.00000000000006,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -72.75000214576721,
+          "steady_mv": -43.90624910593033,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 3,
+          "latency_ms": 80.50000000000001,
+          "adapt": 0.17528241768851982,
+          "ap": [
+            {
+              "threshold": -32.43749961256981,
+              "peak": 50.40625110268593,
+              "amplitude": 82.84375071525574,
+              "half_width": 0.7200000000000002,
+              "upstroke": 381.2499344348907
+            },
+            {
+              "threshold": -32.06250071525574,
+              "peak": 48.875000327825546,
+              "amplitude": 80.93750104308128,
+              "half_width": 0.7200000000000002,
+              "upstroke": 353.1251102685928
+            },
+            {
+              "threshold": -32.06250071525574,
+              "peak": 47.81249910593033,
+              "amplitude": 79.87499982118607,
+              "half_width": 0.7100000000000002,
+              "upstroke": 340.62508493661875
+            }
+          ],
+          "raw_peak_indices": [
+            9051,
+            30405,
+            60836
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -73.65625351667404,
+          "lif_count": 37,
+          "lif_first_ms": 19.616585060235412,
+          "sweep": 17,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0767812505364418,
+              0.05040625110268593
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.67812505364418e-11,
+              5.040625110268593e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 260.00000000000006,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -72.78124988079071,
+          "steady_mv": -48.56250062584877,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 5,
+          "latency_ms": 68.53000000000002,
+          "adapt": 0.035462182279341566,
+          "ap": [
+            {
+              "threshold": -32.249998301267624,
+              "peak": 50.09375140070915,
+              "amplitude": 82.34374970197678,
+              "half_width": 0.7200000000000002,
+              "upstroke": 378.1249746680259
+            },
+            {
+              "threshold": -31.874999403953552,
+              "peak": 48.31250011920929,
+              "amplitude": 80.18749952316284,
+              "half_width": 0.7200000000000002,
+              "upstroke": 362.4999895691871
+            },
+            {
+              "threshold": -31.562499701976776,
+              "peak": 47.74999991059303,
+              "amplitude": 79.31249961256981,
+              "half_width": 0.7200000000000002,
+              "upstroke": 343.75023096799845
+            },
+            {
+              "threshold": -31.593751162290573,
+              "peak": 47.12500050663948,
+              "amplitude": 78.71875166893005,
+              "half_width": 0.7200000000000002,
+              "upstroke": 331.2502056360244
+            },
+            {
+              "threshold": -30.937500298023224,
+              "peak": 46.59375175833702,
+              "amplitude": 77.53125205636024,
+              "half_width": 0.7200000000000002,
+              "upstroke": 340.6248986721038
+            }
+          ],
+          "raw_peak_indices": [
+            7854,
+            20959,
+            40395,
+            58058,
+            74350
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -73.87500256299973,
+          "lif_count": 41,
+          "lif_first_ms": 17.204025304463077,
+          "sweep": 18,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0767500028014183,
+              0.05009375140070915
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.67500028014183e-11,
+              5.009375140070915e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 280.00000000000006,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -72.68749922513962,
+          "steady_mv": -42.3593744635582,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 6,
+          "latency_ms": 60.03000000000001,
+          "adapt": 0.03362591011819539,
+          "ap": [
+            {
+              "threshold": -33.03125128149986,
+              "peak": 49.84375089406967,
+              "amplitude": 82.87500217556953,
+              "half_width": 0.7200000000000002,
+              "upstroke": 378.1249746680259
+            },
+            {
+              "threshold": -31.437501311302185,
+              "peak": 48.40625077486038,
+              "amplitude": 79.84375208616257,
+              "half_width": 0.7500000000000001,
+              "upstroke": 334.3751654028892
+            },
+            {
+              "threshold": -30.87499924004078,
+              "peak": 48.00000041723251,
+              "amplitude": 78.87499965727329,
+              "half_width": 0.7400000000000001,
+              "upstroke": 331.2500193715095
+            },
+            {
+              "threshold": -30.281249433755875,
+              "peak": 47.187499701976776,
+              "amplitude": 77.46874913573265,
+              "half_width": 0.7300000000000001,
+              "upstroke": 318.74999403953547
+            },
+            {
+              "threshold": -30.437499284744263,
+              "peak": 46.46874964237213,
+              "amplitude": 76.9062489271164,
+              "half_width": 0.7300000000000001,
+              "upstroke": 315.6250342726707
+            },
+            {
+              "threshold": -30.124999582767487,
+              "peak": 45.84375023841858,
+              "amplitude": 75.96874982118607,
+              "half_width": 0.7300000000000001,
+              "upstroke": 303.12500894069666
+            }
+          ],
+          "raw_peak_indices": [
+            7004,
+            17575,
+            30565,
+            44022,
+            57670,
+            71514
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -70.21874934434891,
+          "lif_count": 46,
+          "lif_first_ms": 15.345103054274059,
+          "sweep": 19,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0767812505364418,
+              0.04984375089406967
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.67812505364418e-11,
+              4.984375089406967e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 300.00000000000006,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.87499648332596,
+          "steady_mv": -44.84374821186066,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 8,
+          "latency_ms": 47.09000000000001,
+          "adapt": 0.04566605824648614,
+          "ap": [
+            {
+              "threshold": -31.687501817941666,
+              "peak": 49.031250178813934,
+              "amplitude": 80.7187519967556,
+              "half_width": 0.7100000000000002,
+              "upstroke": 365.6249493360519
+            },
+            {
+              "threshold": -31.062500551342964,
+              "peak": 48.1875017285347,
+              "amplitude": 79.25000227987766,
+              "half_width": 0.8400000000000002,
+              "upstroke": 328.1250596046447
+            },
+            {
+              "threshold": -30.156249180436134,
+              "peak": 47.187499701976776,
+              "amplitude": 77.34374888241291,
+              "half_width": 0.8000000000000002,
+              "upstroke": 321.87495380640024
+            },
+            {
+              "threshold": -30.59374913573265,
+              "peak": 46.437498182058334,
+              "amplitude": 77.03124731779099,
+              "half_width": 0.7600000000000001,
+              "upstroke": 318.74999403953547
+            },
+            {
+              "threshold": -29.593750834465027,
+              "peak": 45.656248927116394,
+              "amplitude": 75.24999976158142,
+              "half_width": 0.7600000000000001,
+              "upstroke": 309.37511473894114
+            },
+            {
+              "threshold": -29.999999329447746,
+              "peak": 45.15625163912773,
+              "amplitude": 75.15625096857548,
+              "half_width": 0.7500000000000001,
+              "upstroke": 303.12500894069666
+            },
+            {
+              "threshold": -30.34375049173832,
+              "peak": 45.15625163912773,
+              "amplitude": 75.50000213086605,
+              "half_width": 0.7500000000000001,
+              "upstroke": 284.3750640749931
+            },
+            {
+              "threshold": -30.375000089406967,
+              "peak": 44.75000128149986,
+              "amplitude": 75.12500137090683,
+              "half_width": 0.7700000000000001,
+              "upstroke": 293.7499433755874
+            }
+          ],
+          "raw_peak_indices": [
+            5710,
+            11569,
+            20885,
+            32657,
+            43608,
+            55824,
+            67543,
+            77770
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -74.46874678134918,
+          "lif_count": 50,
+          "lif_first_ms": 13.862943611199519,
+          "sweep": 20,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07562500238418579,
+              0.049031250178813934
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.562500238418579e-11,
+              4.903125017881393e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 320.0,
+          "duration_ms": 800.0000000000001,
+          "baseline_mv": -70.53124904632568,
+          "steady_mv": -43.687500059604645,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 9,
+          "latency_ms": 36.64000000000001,
+          "adapt": 0.06385189445351037,
+          "ap": [
+            {
+              "threshold": -31.562499701976776,
+              "peak": 48.99999871850014,
+              "amplitude": 80.56249842047691,
+              "half_width": 0.7100000000000002,
+              "upstroke": 353.12492400407785
+            },
+            {
+              "threshold": -31.437501311302185,
+              "peak": 48.34375157952309,
+              "amplitude": 79.78125289082527,
+              "half_width": 0.9100000000000001,
+              "upstroke": 337.49993890523905
+            },
+            {
+              "threshold": -29.906250536441803,
+              "peak": 47.468751668930054,
+              "amplitude": 77.37500220537186,
+              "half_width": 0.8700000000000002,
+              "upstroke": 315.6250342726707
+            },
+            {
+              "threshold": -29.750000685453415,
+              "peak": 46.406250447034836,
+              "amplitude": 76.15625113248825,
+              "half_width": 0.8600000000000002,
+              "upstroke": 309.3749284744262
+            },
+            {
+              "threshold": -30.21875023841858,
+              "peak": 46.031251549720764,
+              "amplitude": 76.25000178813934,
+              "half_width": 0.8100000000000002,
+              "upstroke": 296.8750894069671
+            },
+            {
+              "threshold": -30.06250038743019,
+              "peak": 45.249998569488525,
+              "amplitude": 75.31249895691872,
+              "half_width": 0.7900000000000001,
+              "upstroke": 306.24996870756144
+            },
+            {
+              "threshold": -29.406249523162842,
+              "peak": 44.874999672174454,
+              "amplitude": 74.2812491953373,
+              "half_width": 0.7700000000000001,
+              "upstroke": 300.0000491738319
+            },
+            {
+              "threshold": -29.43749912083149,
+              "peak": 44.968750327825546,
+              "amplitude": 74.40624944865704,
+              "half_width": 0.7800000000000001,
+              "upstroke": 290.62498360872263
+            },
+            {
+              "threshold": -29.500000178813934,
+              "peak": 44.2812517285347,
+              "amplitude": 73.78125190734863,
+              "half_width": 0.7700000000000001,
+              "upstroke": 284.3750640749931
+            }
+          ],
+          "raw_peak_indices": [
+            4665,
+            9123,
+            17027,
+            25065,
+            34267,
+            43869,
+            53934,
+            64922,
+            75990
+          ],
+          "onset": 1001,
+          "offset": 81001,
+          "recovery_mv": -72.40624725818634,
+          "lif_count": 54,
+          "lif_first_ms": 12.650451174870907,
+          "sweep": 21,
+          "rate_hz": 99999.99999999999,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07768750190734863,
+              0.04899999871850014
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.768750190734863e-11,
+              4.8999998718500135e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "fd0c5bb9-3ed0-473e-8c6c-95f8f28e49ee",
+      "path": "sub-140207/sub-140207_ses-1402071pi-1-1-1_icephys.nwb",
+      "sha256": "5e9a888fb9ddc98bd8f922fa0290bb1f1190bfa01f608c50f8622fd9c9bf4522",
+      "age": "P60.0Y",
+      "rows": [
+        {
+          "amp_pA": -100.00000000000001,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.81250238418579,
+          "steady_mv": -78.24999839067459,
+          "resistance_MOhm": 104.37496006488799,
+          "tau_ms": 6.75,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -67.09375232458115,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 0,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.08059374988079071,
+              -0.06537500023841858
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -8.059374988079071e-11,
+              -6.537500023841859e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -80.00000000000001,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.6874965429306,
+          "steady_mv": -76.03125274181366,
+          "resistance_MOhm": 104.2969524860382,
+          "tau_ms": 7.0,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -67.24999845027924,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 1,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.078125,
+              -0.06575000286102295
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.8125e-11,
+              -6.575000286102294e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -60.000000000000014,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.56249815225601,
+          "steady_mv": -74.06249642372131,
+          "resistance_MOhm": 108.33330452442166,
+          "tau_ms": 7.800000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -67.45312362909317,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 2,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0755937471985817,
+              -0.06609375029802322
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.55937471985817e-11,
+              -6.609375029802323e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -40.00000000000001,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.59375333786011,
+          "steady_mv": -71.84375077486038,
+          "resistance_MOhm": 106.24993592500685,
+          "tau_ms": 6.550000000000001,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -67.37499684095383,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 3,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07309374958276749,
+              -0.06640625
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.309374958276748e-11,
+              -6.640625e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": -20.000000000000004,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.43749976158142,
+          "steady_mv": -69.75000351667404,
+          "resistance_MOhm": 115.62518775463103,
+          "tau_ms": 6.2,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -67.50000268220901,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 4,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07078125327825546,
+              -0.06659375131130219
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.078125327825546e-11,
+              -6.659375131130219e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 19.999999999999993,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.7187517285347,
+          "steady_mv": -65.71874767541885,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -68.06249916553497,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 6,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06878124922513962,
+              -0.06462500244379044
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.878124922513963e-11,
+              -6.462500244379044e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 40.00000000000001,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.7499994635582,
+          "steady_mv": -63.68750333786011,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -68.17187368869781,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 7,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06953124701976776,
+              -0.06215624883770943
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.953124701976776e-11,
+              -6.215624883770942e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 60.0,
+          "duration_ms": 800.0,
+          "baseline_mv": -67.90625303983688,
+          "steady_mv": -61.531249433755875,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -68.37499886751175,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 8,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.06987500190734863,
+              -0.05946874991059303
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -6.987500190734863e-11,
+              -5.946874991059304e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 80.0,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.07812303304672,
+          "steady_mv": -59.53124910593033,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -68.65625083446503,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 9,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07081250101327896,
+              -0.05665624886751175
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.081250101327896e-11,
+              -5.665624886751175e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 100.00000000000001,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.18749755620956,
+          "steady_mv": -57.3124997317791,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -68.81249696016312,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 10,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07124999910593033,
+              -0.05440625175833702
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.124999910593033e-11,
+              -5.440625175833702e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 120.0,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.34375113248825,
+          "steady_mv": -55.18750101327896,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.18749958276749,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 11,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07237499952316284,
+              -0.05134375020861626
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.237499952316284e-11,
+              -5.1343750208616256e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 139.99999999999997,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.28124821186066,
+          "steady_mv": -52.65624821186066,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.18749958276749,
+          "lif_count": 0,
+          "lif_first_ms": null,
+          "sweep": 12,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07237499952316284,
+              -0.04831250011920929
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.237499952316284e-11,
+              -4.8312500119209284e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 160.00000000000003,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.23437660932541,
+          "steady_mv": -49.96874928474426,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 0,
+          "latency_ms": null,
+          "adapt": null,
+          "ap": [],
+          "raw_peak_indices": [],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.0937489271164,
+          "lif_count": 13,
+          "lif_first_ms": 55.451774444794886,
+          "sweep": 13,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0729999989271164,
+              -0.04365624859929085
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.299999892711639e-11,
+              -4.365624859929085e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 180.00000000000003,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.25000047683716,
+          "steady_mv": -47.43750020861626,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 2,
+          "latency_ms": 95.05000000000001,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -28.593750670552254,
+              "peak": 54.84374985098839,
+              "amplitude": 83.43750052154064,
+              "half_width": 0.8,
+              "upstroke": 289.99999165534973
+            },
+            {
+              "threshold": -24.437500163912773,
+              "peak": 47.12500050663948,
+              "amplitude": 71.56250067055225,
+              "half_width": 1.5,
+              "upstroke": 177.49998718500137
+            }
+          ],
+          "raw_peak_indices": [
+            2102,
+            2303
+          ],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.28125023841858,
+          "lif_count": 21,
+          "lif_first_ms": 35.8351893845615,
+          "sweep": 14,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07346875220537186,
+              0.05484374985098839
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.346875220537186e-11,
+              5.484374985098839e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 200.0,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.21875274181366,
+          "steady_mv": -44.468749314546585,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 2,
+          "latency_ms": 66.60000000000001,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -28.687499463558197,
+              "peak": 54.96874824166298,
+              "amplitude": 83.65624770522118,
+              "half_width": 0.8,
+              "upstroke": 291.2500500679016
+            },
+            {
+              "threshold": -24.437500163912773,
+              "peak": 46.12499848008156,
+              "amplitude": 70.56249864399433,
+              "half_width": 1.4500000000000002,
+              "upstroke": 179.37498167157173
+            }
+          ],
+          "raw_peak_indices": [
+            1533,
+            1724
+          ],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.34375315904617,
+          "lif_count": 26,
+          "lif_first_ms": 27.725887222398363,
+          "sweep": 15,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07393749803304672,
+              0.05496874824166298
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.393749803304671e-11,
+              5.496874824166298e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 220.00000000000003,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.31250339746475,
+          "steady_mv": -40.84375128149986,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 2,
+          "latency_ms": 57.300000000000004,
+          "adapt": null,
+          "ap": [
+            {
+              "threshold": -26.96874924004078,
+              "peak": 53.593751043081284,
+              "amplitude": 80.56250028312206,
+              "half_width": 0.8500000000000001,
+              "upstroke": 295.00000178813934
+            },
+            {
+              "threshold": -23.406250402331352,
+              "peak": 46.18750140070915,
+              "amplitude": 69.5937518030405,
+              "half_width": 1.5,
+              "upstroke": 171.8749850988388
+            }
+          ],
+          "raw_peak_indices": [
+            1347,
+            1534
+          ],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.43749636411667,
+          "lif_count": 32,
+          "lif_first_ms": 22.90264608606101,
+          "sweep": 16,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07456249743700027,
+              0.053593751043081284
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.456249743700028e-11,
+              5.359375104308128e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 240.00000000000006,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.31250339746475,
+          "steady_mv": -43.24999824166298,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 4,
+          "latency_ms": 46.400000000000006,
+          "adapt": 0.5065293934030787,
+          "ap": [
+            {
+              "threshold": -27.06249989569187,
+              "peak": 54.18749898672104,
+              "amplitude": 81.24999888241291,
+              "half_width": 0.8,
+              "upstroke": 291.8750047683716
+            },
+            {
+              "threshold": -23.31249974668026,
+              "peak": 45.781251043081284,
+              "amplitude": 69.09375078976154,
+              "half_width": 1.4500000000000002,
+              "upstroke": 162.50001266598701
+            },
+            {
+              "threshold": -25.093749165534973,
+              "peak": 53.843751549720764,
+              "amplitude": 78.93750071525574,
+              "half_width": 0.8500000000000001,
+              "upstroke": 253.74997407197952
+            },
+            {
+              "threshold": -24.687500670552254,
+              "peak": 53.12500149011612,
+              "amplitude": 77.81250216066837,
+              "half_width": 0.8500000000000001,
+              "upstroke": 238.75001817941666
+            }
+          ],
+          "raw_peak_indices": [
+            1129,
+            1313,
+            7803,
+            15243
+          ],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.62499767541885,
+          "lif_count": 37,
+          "lif_first_ms": 19.616585060235412,
+          "sweep": 17,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07512500137090683,
+              0.05418749898672104
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.512500137090682e-11,
+              5.4187498986721037e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 260.00000000000006,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.09374690055847,
+          "steady_mv": -41.53124988079071,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 5,
+          "latency_ms": 39.150000000000006,
+          "adapt": 0.2942964316569631,
+          "ap": [
+            {
+              "threshold": -27.21874974668026,
+              "peak": 54.03124913573265,
+              "amplitude": 81.24999888241291,
+              "half_width": 0.8500000000000001,
+              "upstroke": 274.3750065565109
+            },
+            {
+              "threshold": -22.12500013411045,
+              "peak": 44.2812517285347,
+              "amplitude": 66.40625186264515,
+              "half_width": 1.5,
+              "upstroke": 156.87499195337296
+            },
+            {
+              "threshold": -23.84375035762787,
+              "peak": 53.90625074505806,
+              "amplitude": 77.75000110268593,
+              "half_width": 0.8500000000000001,
+              "upstroke": 234.375
+            },
+            {
+              "threshold": -24.812500923871994,
+              "peak": 53.75000089406967,
+              "amplitude": 78.56250181794167,
+              "half_width": 0.8500000000000001,
+              "upstroke": 236.25001311302185
+            },
+            {
+              "threshold": -23.656250908970833,
+              "peak": 52.0937517285347,
+              "amplitude": 75.75000263750553,
+              "half_width": 0.8500000000000001,
+              "upstroke": 231.25004023313522
+            }
+          ],
+          "raw_peak_indices": [
+            984,
+            1156,
+            6244,
+            10490,
+            15076
+          ],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.37500089406967,
+          "lif_count": 41,
+          "lif_first_ms": 17.204025304463077,
+          "sweep": 18,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.07521875202655792,
+              0.05403124913573265
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.521875202655792e-11,
+              5.403124913573265e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        },
+        {
+          "amp_pA": 280.00000000000006,
+          "duration_ms": 800.0,
+          "baseline_mv": -68.18749755620956,
+          "steady_mv": -39.0312485396862,
+          "resistance_MOhm": null,
+          "tau_ms": null,
+          "count": 6,
+          "latency_ms": 35.800000000000004,
+          "adapt": 0.1924166845028478,
+          "ap": [
+            {
+              "threshold": -25.843750685453415,
+              "peak": 53.28125134110451,
+              "amplitude": 79.12500202655792,
+              "half_width": 0.8,
+              "upstroke": 281.8749472498894
+            },
+            {
+              "threshold": -22.53125049173832,
+              "peak": 44.50000077486038,
+              "amplitude": 67.0312512665987,
+              "half_width": 1.4500000000000002,
+              "upstroke": 148.74998480081558
+            },
+            {
+              "threshold": -24.21874925494194,
+              "peak": 54.218750447034836,
+              "amplitude": 78.43749970197678,
+              "half_width": 0.9,
+              "upstroke": 241.24998599290848
+            },
+            {
+              "threshold": -23.375000804662704,
+              "peak": 53.187500685453415,
+              "amplitude": 76.56250149011612,
+              "half_width": 0.9,
+              "upstroke": 240.00000208616257
+            },
+            {
+              "threshold": -23.093750700354576,
+              "peak": 53.15624922513962,
+              "amplitude": 76.2499999254942,
+              "half_width": 0.9,
+              "upstroke": 238.75001817941666
+            },
+            {
+              "threshold": -24.09375086426735,
+              "peak": 52.0625002682209,
+              "amplitude": 76.15625113248825,
+              "half_width": 0.9,
+              "upstroke": 228.12500596046448
+            }
+          ],
+          "raw_peak_indices": [
+            917,
+            1091,
+            5788,
+            8833,
+            12236,
+            15632
+          ],
+          "onset": 201,
+          "offset": 16201,
+          "recovery_mv": -69.15625184774399,
+          "lif_count": 46,
+          "lif_first_ms": 15.345103054274059,
+          "sweep": 19,
+          "rate_hz": 20000.0,
+          "units": {
+            "conversion": 1e-12,
+            "offset": 0.0,
+            "inferred_raw_volts": true,
+            "rawrange": [
+              -0.0755312517285347,
+              0.054218750447034836
+            ],
+            "current_conversion": 1.0,
+            "current_offset": 0.0,
+            "declared_range": [
+              -7.55312517285347e-11,
+              5.421875044703483e-11
+            ],
+            "description": "Vm (Volt)"
+          }
+        }
+      ]
+    }
+  ],
+  "h5py_version": "3.16.0",
+  "note": "Raw-volts inference explicit; not validated NWB unit metadata; diagnostic only"
+}

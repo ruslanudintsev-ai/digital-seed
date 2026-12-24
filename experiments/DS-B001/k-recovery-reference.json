@@ -1,0 +1,379 @@
+{
+  "source": "Wilbers et al. 2023 Fig 4, 10.34894/L5J0SD v3, verified data_fig4.xlsx",
+  "scope": "descriptive processed measurements; no full stimulus reconstruction; no fitting",
+  "temperature_c": 34,
+  "recovery_voltage_mv": -80,
+  "recovery_selection": "finite rec_tau1; missing components retained as missing; no author exclusions inferred",
+  "activation_selection": "positive finite tau with gof_act > .9; current fitted tau not equivalent to m gate tau",
+  "recovery": [
+    {
+      "species": "Human",
+      "recordings": 12,
+      "recovery_fits": {
+        "rec_tau1": {
+          "n": 12,
+          "mean": 254.54045218323347,
+          "sd": 144.5570048705334
+        },
+        "rec_tau2": {
+          "n": 11,
+          "mean": 2483.908995916155,
+          "sd": 1843.474622294026
+        },
+        "rec_ss": {
+          "n": 12,
+          "mean": 0.8192376338281224,
+          "sd": 0.1551966550952607
+        },
+        "rec_fastfract": {
+          "n": 12,
+          "mean": 0.5493327434758168,
+          "sd": 0.20627268552697903
+        }
+      },
+      "observed_recovery": [
+        {
+          "delay_ms": 50.0,
+          "n": 12,
+          "mean": 0.3500934846100016,
+          "sd": 0.09366551214985189
+        },
+        {
+          "delay_ms": 150.0,
+          "n": 12,
+          "mean": 0.4278045572828402,
+          "sd": 0.1147843446890068
+        },
+        {
+          "delay_ms": 300.0,
+          "n": 12,
+          "mean": 0.5020928511230238,
+          "sd": 0.12505449328084334
+        },
+        {
+          "delay_ms": 525.0,
+          "n": 12,
+          "mean": 0.5740947436163736,
+          "sd": 0.14291206710400584
+        },
+        {
+          "delay_ms": 862.5,
+          "n": 12,
+          "mean": 0.6278588210593712,
+          "sd": 0.15225365435324187
+        },
+        {
+          "delay_ms": 1368.75,
+          "n": 12,
+          "mean": 0.676786361246543,
+          "sd": 0.1541535746123126
+        },
+        {
+          "delay_ms": 2128.125,
+          "n": 12,
+          "mean": 0.7313305060880048,
+          "sd": 0.14059413943073593
+        },
+        {
+          "delay_ms": 3267.1875,
+          "n": 12,
+          "mean": 0.7696780929845259,
+          "sd": 0.1528383242333622
+        },
+        {
+          "delay_ms": 4975.78125,
+          "n": 12,
+          "mean": 0.7778307342790741,
+          "sd": 0.14486092474019993
+        },
+        {
+          "delay_ms": 7538.671875,
+          "n": 12,
+          "mean": 0.8002910486305546,
+          "sd": 0.14366196128400405
+        }
+      ]
+    },
+    {
+      "species": "Mouse",
+      "recordings": 14,
+      "recovery_fits": {
+        "rec_tau1": {
+          "n": 14,
+          "mean": 315.3136236148846,
+          "sd": 220.37460059934284
+        },
+        "rec_tau2": {
+          "n": 10,
+          "mean": 3079.7482218755154,
+          "sd": 2296.96117158702
+        },
+        "rec_ss": {
+          "n": 14,
+          "mean": 0.7628896769224696,
+          "sd": 0.1818656418424905
+        },
+        "rec_fastfract": {
+          "n": 14,
+          "mean": 0.39693442182701955,
+          "sd": 0.11359270195212982
+        }
+      },
+      "observed_recovery": [
+        {
+          "delay_ms": 50.0,
+          "n": 14,
+          "mean": 0.26667696896504284,
+          "sd": 0.07329782813676813
+        },
+        {
+          "delay_ms": 150.0,
+          "n": 14,
+          "mean": 0.3338219620036415,
+          "sd": 0.08776789968400296
+        },
+        {
+          "delay_ms": 300.0,
+          "n": 14,
+          "mean": 0.38368346350407356,
+          "sd": 0.10633575496321838
+        },
+        {
+          "delay_ms": 525.0,
+          "n": 14,
+          "mean": 0.438593175263969,
+          "sd": 0.10674157643413897
+        },
+        {
+          "delay_ms": 862.5,
+          "n": 14,
+          "mean": 0.47952335066037693,
+          "sd": 0.11476329282594976
+        },
+        {
+          "delay_ms": 1368.75,
+          "n": 14,
+          "mean": 0.5168526153802983,
+          "sd": 0.11797626245282745
+        },
+        {
+          "delay_ms": 2128.125,
+          "n": 14,
+          "mean": 0.5611248229485232,
+          "sd": 0.1088638969498503
+        },
+        {
+          "delay_ms": 3267.1875,
+          "n": 14,
+          "mean": 0.5838616768459604,
+          "sd": 0.10313205206266432
+        },
+        {
+          "delay_ms": 4975.78125,
+          "n": 14,
+          "mean": 0.6154586826469817,
+          "sd": 0.1034192029220366
+        },
+        {
+          "delay_ms": 7538.671875,
+          "n": 14,
+          "mean": 0.6410824424764681,
+          "sd": 0.10066155297697109
+        }
+      ]
+    }
+  ],
+  "activation": [
+    {
+      "voltage_mv": -60.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 4,
+        "mean": 0.1849360615339756,
+        "sd": 0.10147634585448068
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 9,
+        "mean": 0.2729756489624349,
+        "sd": 0.11551440486761987
+      },
+      "human_model_gate_tau_ms": 1.7660583478722236,
+      "hh_default_gate_tau_ms": 5.141352833530464
+    },
+    {
+      "voltage_mv": -50.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 3,
+        "mean": 3.6356543919142674,
+        "sd": 5.757004103224763
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 6,
+        "mean": 9.285775914513344,
+        "sd": 14.233679780382735
+      },
+      "human_model_gate_tau_ms": 2.4567890883312624,
+      "hh_default_gate_tau_ms": 4.334570895669815
+    },
+    {
+      "voltage_mv": -40.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 1,
+        "mean": 311.8039891979711,
+        "sd": null
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 3,
+        "mean": 0.9898605323450979,
+        "sd": 1.1710818982007427
+      },
+      "human_model_gate_tau_ms": 3.4647214757203573,
+      "hh_default_gate_tau_ms": 3.514512409392594
+    },
+    {
+      "voltage_mv": -30.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 5,
+        "mean": 26.364909097524674,
+        "sd": 23.549901448771404
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 10,
+        "mean": 23.451507935836524,
+        "sd": 12.246997911581207
+      },
+      "human_model_gate_tau_ms": 4.110007111877806,
+      "hh_default_gate_tau_ms": 2.8323602049620034
+    },
+    {
+      "voltage_mv": -20.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 6,
+        "mean": 9.270361787530259,
+        "sd": 6.608542724481459
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 17,
+        "mean": 12.554166756699239,
+        "sd": 5.560209858795596
+      },
+      "human_model_gate_tau_ms": 3.47269591189777,
+      "hh_default_gate_tau_ms": 2.3141664527020374
+    },
+    {
+      "voltage_mv": -10.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 8,
+        "mean": 4.227393738667269,
+        "sd": 2.572934927953949
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 25,
+        "mean": 7.448700098436282,
+        "sd": 3.0530841983805432
+      },
+      "human_model_gate_tau_ms": 2.4634378225471476,
+      "hh_default_gate_tau_ms": 1.9308405583277901
+    },
+    {
+      "voltage_mv": 0.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 11,
+        "mean": 2.4389847145386727,
+        "sd": 1.1836543228057406
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 27,
+        "mean": 4.4801150112424315,
+        "sd": 2.091533909639751
+      },
+      "human_model_gate_tau_ms": 1.7701289628891141,
+      "hh_default_gate_tau_ms": 1.645480118244483
+    },
+    {
+      "voltage_mv": 10.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 13,
+        "mean": 1.6878690610112814,
+        "sd": 0.7072736374893748
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 28,
+        "mean": 2.4777274954195145,
+        "sd": 1.0448999671849437
+      },
+      "human_model_gate_tau_ms": 1.349337616555509,
+      "hh_default_gate_tau_ms": 1.4287155038424852
+    },
+    {
+      "voltage_mv": 20.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 13,
+        "mean": 1.3563935326126142,
+        "sd": 0.48966500940529134
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 28,
+        "mean": 1.7211375566368092,
+        "sd": 0.7754892919549261
+      },
+      "human_model_gate_tau_ms": 1.083190509170478,
+      "hh_default_gate_tau_ms": 1.2600585958769606
+    },
+    {
+      "voltage_mv": 30.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 13,
+        "mean": 1.0813613969328486,
+        "sd": 0.33156084229913674
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 27,
+        "mean": 1.2756518486714679,
+        "sd": 0.47025310954174304
+      },
+      "human_model_gate_tau_ms": 0.9032628222221513,
+      "hh_default_gate_tau_ms": 1.1257510920392153
+    },
+    {
+      "voltage_mv": 40.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 13,
+        "mean": 0.9639489455367789,
+        "sd": 0.242189714429909
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 27,
+        "mean": 1.0144379070579983,
+        "sd": 0.32097861047370246
+      },
+      "human_model_gate_tau_ms": 0.7742900309337754,
+      "hh_default_gate_tau_ms": 1.0165552031285052
+    },
+    {
+      "voltage_mv": 50.0,
+      "human_measured_current_fit_tau_ms": {
+        "n": 13,
+        "mean": 0.8836121920626819,
+        "sd": 0.21282105260741085
+      },
+      "mouse_measured_current_fit_tau_ms": {
+        "n": 27,
+        "mean": 0.8459011063925599,
+        "sd": 0.2628773991902916
+      },
+      "human_model_gate_tau_ms": 0.6774834830051492,
+      "hh_default_gate_tau_ms": 0.9261668867177287
+    }
+  ],
+  "human_published_gate_rates_minus80": {
+    "activation_tau_ms": 1.0815492887042994,
+    "fast_inactivation_or_recovery_tau_ms": 232.54411428482067,
+    "slow_inactivation_tau_ms": 450.0,
+    "slow_recovery_tau_ms": 2789.7929428108187,
+    "availability_inf": 0.8901659166663358
+  },
+  "hh_default_minus80": {
+    "activation_tau_ms": 5.775834537345948,
+    "inactivation_recovery": "not represented"
+  }
+}

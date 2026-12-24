@@ -1,0 +1,4223 @@
+{
+  "commit": "6404719e4ee2d57258d0404c0e54f1821e5d9911",
+  "protocol_sha256": "12d707a3e49c58d107d4a80ddf2450f10ea938a82ea639bb883792eacec7ed3c",
+  "wall_s": 6.440439400001196,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "numba": "0.68.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rows": [
+    {
+      "name": "20270501-fixed-1.5",
+      "seed": 20270501,
+      "mode": "fixed",
+      "gain": 1.5,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-stdp-1.5",
+      "seed": 20270501,
+      "mode": "stdp",
+      "gain": 1.5,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-hebb-1.5",
+      "seed": 20270501,
+      "mode": "hebb",
+      "gain": 1.5,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-fixed-1.5",
+      "seed": 20270502,
+      "mode": "fixed",
+      "gain": 1.5,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-stdp-1.5",
+      "seed": 20270502,
+      "mode": "stdp",
+      "gain": 1.5,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-hebb-1.5",
+      "seed": 20270502,
+      "mode": "hebb",
+      "gain": 1.5,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-fixed-1.5",
+      "seed": 20270503,
+      "mode": "fixed",
+      "gain": 1.5,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-stdp-1.5",
+      "seed": 20270503,
+      "mode": "stdp",
+      "gain": 1.5,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-hebb-1.5",
+      "seed": 20270503,
+      "mode": "hebb",
+      "gain": 1.5,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-fixed-1.5",
+      "seed": 20270504,
+      "mode": "fixed",
+      "gain": 1.5,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-stdp-1.5",
+      "seed": 20270504,
+      "mode": "stdp",
+      "gain": 1.5,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-hebb-1.5",
+      "seed": 20270504,
+      "mode": "hebb",
+      "gain": 1.5,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-fixed-1.5",
+      "seed": 20270505,
+      "mode": "fixed",
+      "gain": 1.5,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-stdp-1.5",
+      "seed": 20270505,
+      "mode": "stdp",
+      "gain": 1.5,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-hebb-1.5",
+      "seed": 20270505,
+      "mode": "hebb",
+      "gain": 1.5,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-fixed-1.5",
+      "seed": 20270506,
+      "mode": "fixed",
+      "gain": 1.5,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-stdp-1.5",
+      "seed": 20270506,
+      "mode": "stdp",
+      "gain": 1.5,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-hebb-1.5",
+      "seed": 20270506,
+      "mode": "hebb",
+      "gain": 1.5,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-fixed-2.0",
+      "seed": 20270501,
+      "mode": "fixed",
+      "gain": 2.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-stdp-2.0",
+      "seed": 20270501,
+      "mode": "stdp",
+      "gain": 2.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-hebb-2.0",
+      "seed": 20270501,
+      "mode": "hebb",
+      "gain": 2.0,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-fixed-2.0",
+      "seed": 20270502,
+      "mode": "fixed",
+      "gain": 2.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-stdp-2.0",
+      "seed": 20270502,
+      "mode": "stdp",
+      "gain": 2.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-hebb-2.0",
+      "seed": 20270502,
+      "mode": "hebb",
+      "gain": 2.0,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-fixed-2.0",
+      "seed": 20270503,
+      "mode": "fixed",
+      "gain": 2.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-stdp-2.0",
+      "seed": 20270503,
+      "mode": "stdp",
+      "gain": 2.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-hebb-2.0",
+      "seed": 20270503,
+      "mode": "hebb",
+      "gain": 2.0,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-fixed-2.0",
+      "seed": 20270504,
+      "mode": "fixed",
+      "gain": 2.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-stdp-2.0",
+      "seed": 20270504,
+      "mode": "stdp",
+      "gain": 2.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-hebb-2.0",
+      "seed": 20270504,
+      "mode": "hebb",
+      "gain": 2.0,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-fixed-2.0",
+      "seed": 20270505,
+      "mode": "fixed",
+      "gain": 2.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-stdp-2.0",
+      "seed": 20270505,
+      "mode": "stdp",
+      "gain": 2.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-hebb-2.0",
+      "seed": 20270505,
+      "mode": "hebb",
+      "gain": 2.0,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-fixed-2.0",
+      "seed": 20270506,
+      "mode": "fixed",
+      "gain": 2.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-stdp-2.0",
+      "seed": 20270506,
+      "mode": "stdp",
+      "gain": 2.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-hebb-2.0",
+      "seed": 20270506,
+      "mode": "hebb",
+      "gain": 2.0,
+      "peak": 13,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-fixed-3.0",
+      "seed": 20270501,
+      "mode": "fixed",
+      "gain": 3.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-stdp-3.0",
+      "seed": 20270501,
+      "mode": "stdp",
+      "gain": 3.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270501-hebb-3.0",
+      "seed": 20270501,
+      "mode": "hebb",
+      "gain": 3.0,
+      "peak": 24,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-fixed-3.0",
+      "seed": 20270502,
+      "mode": "fixed",
+      "gain": 3.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-stdp-3.0",
+      "seed": 20270502,
+      "mode": "stdp",
+      "gain": 3.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270502-hebb-3.0",
+      "seed": 20270502,
+      "mode": "hebb",
+      "gain": 3.0,
+      "peak": 25,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-fixed-3.0",
+      "seed": 20270503,
+      "mode": "fixed",
+      "gain": 3.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-stdp-3.0",
+      "seed": 20270503,
+      "mode": "stdp",
+      "gain": 3.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270503-hebb-3.0",
+      "seed": 20270503,
+      "mode": "hebb",
+      "gain": 3.0,
+      "peak": 23,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-fixed-3.0",
+      "seed": 20270504,
+      "mode": "fixed",
+      "gain": 3.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-stdp-3.0",
+      "seed": 20270504,
+      "mode": "stdp",
+      "gain": 3.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270504-hebb-3.0",
+      "seed": 20270504,
+      "mode": "hebb",
+      "gain": 3.0,
+      "peak": 23,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-fixed-3.0",
+      "seed": 20270505,
+      "mode": "fixed",
+      "gain": 3.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-stdp-3.0",
+      "seed": 20270505,
+      "mode": "stdp",
+      "gain": 3.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270505-hebb-3.0",
+      "seed": 20270505,
+      "mode": "hebb",
+      "gain": 3.0,
+      "peak": 24,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-fixed-3.0",
+      "seed": 20270506,
+      "mode": "fixed",
+      "gain": 3.0,
+      "peak": 2,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-stdp-3.0",
+      "seed": 20270506,
+      "mode": "stdp",
+      "gain": 3.0,
+      "peak": 3,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "20270506-hebb-3.0",
+      "seed": 20270506,
+      "mode": "hebb",
+      "gain": 3.0,
+      "peak": 25,
+      "stages": [
+        {
+          "stage": 0,
+          "old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 0,
+            "total": 12,
+            "silent": 12
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 1,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 0,
+            "total": 6,
+            "silent": 6
+          }
+        },
+        {
+          "stage": 2,
+          "old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          },
+          "reverse_old": {
+            "correct": 12,
+            "total": 12,
+            "silent": 0
+          },
+          "reverse_new": {
+            "correct": 6,
+            "total": 6,
+            "silent": 0
+          }
+        }
+      ]
+    }
+  ]
+}

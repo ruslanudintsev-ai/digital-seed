@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+lock.json -text diff whitespace=cr-at-eol
+.gitattributes text eol=lf
+*.gz binary

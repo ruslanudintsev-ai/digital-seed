@@ -1,0 +1,24 @@
+{
+  "cyclic": {
+    "delta_D_A": 0.07742,
+    "delta_seed_sd": 0.0132014982314719,
+    "wins": 10,
+    "recency_03": 0.6918399999999999,
+    "context_independent_modal_upper": 0.33333333333333337
+  },
+  "noncyclic": {
+    "delta_D_A": 0.03925999999999998,
+    "delta_seed_sd": 0.016225987386494143,
+    "wins": 10,
+    "recency_03": 0.7156100000000001,
+    "context_independent_modal_upper": 0.6111111111111112
+  },
+  "null": {
+    "delta_D_A": 2.9999999999996697e-05,
+    "delta_seed_sd": 0.0018348781370373878,
+    "wins": 7,
+    "recency_03": 0.33625000000000005,
+    "context_independent_modal_upper": null
+  },
+  "scalar_batched_checks": 24
+}

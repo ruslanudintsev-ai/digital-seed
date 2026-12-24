@@ -1,0 +1,4 @@
+PASS: normalized frozen Git inputs and results SHA-256
+PASS: disjoint seeds, 4 methods x 5 regimes x 12 worlds x 3 conditions
+PASS: all checkpoint continuations, budgets, score bounds, resources
+PASS: summary recomputed exactly

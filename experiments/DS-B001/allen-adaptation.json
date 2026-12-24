@@ -1,0 +1,1435 @@
+{
+  "scope": "one known Allen current-clamp pilot; exploratory AP shape and interval signatures, not ionic currents or causal identification",
+  "source_sha256": "1dbb96d916233e9971910ac60f378b6d4cfb8fc902820acecba50d4a490b46a8",
+  "derivative": "Savitzky-Golay polynomial order 3",
+  "primary_dv_threshold_mv_ms": 20.0,
+  "primary_smooth_ms": 0.22,
+  "postpeak_window_ms": 10,
+  "rows": [
+    {
+      "sweep": 10,
+      "current_pA": 69.9999997202938,
+      "count": 0,
+      "events": [],
+      "early_late": null,
+      "sensitivity": [
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.14,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.22,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.3,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.14,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.22,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.3,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.14,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.22,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.3,
+          "early_late": null
+        }
+      ]
+    },
+    {
+      "sweep": 11,
+      "current_pA": 79.99999968033578,
+      "count": 3,
+      "events": [
+        {
+          "peak_ms": 113.26,
+          "peak_mv": 21.468751019710908,
+          "threshold_mv": -49.50000235112384,
+          "upstroke_mv_ms": 243.32478574145586,
+          "postpeak_min_mv": -64.15625304725836
+        },
+        {
+          "peak_ms": 460.82,
+          "peak_mv": 20.812500988540705,
+          "threshold_mv": -48.75000231550075,
+          "upstroke_mv_ms": 226.1521572062971,
+          "postpeak_min_mv": -65.03125308881863
+        },
+        {
+          "peak_ms": 809.4,
+          "peak_mv": 20.875000991509296,
+          "threshold_mv": -48.06250228284625,
+          "upstroke_mv_ms": 220.29794169902152,
+          "postpeak_min_mv": -64.90625308288145
+        }
+      ],
+      "early_late": null,
+      "sensitivity": [
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.14,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.22,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.3,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.14,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.22,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.3,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.14,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.22,
+          "early_late": null
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.3,
+          "early_late": null
+        }
+      ]
+    },
+    {
+      "sweep": 12,
+      "current_pA": 119.99999952050366,
+      "count": 10,
+      "events": [
+        {
+          "peak_ms": 53.32,
+          "peak_mv": 19.5000009262003,
+          "threshold_mv": -50.68750240752706,
+          "upstroke_mv_ms": 248.58471703247028,
+          "postpeak_min_mv": -62.5625029715593
+        },
+        {
+          "peak_ms": 119.92,
+          "peak_mv": 20.062500952917617,
+          "threshold_mv": -49.125002333312295,
+          "upstroke_mv_ms": 233.2359157983908,
+          "postpeak_min_mv": -63.312503007182386
+        },
+        {
+          "peak_ms": 207.02,
+          "peak_mv": 19.406250921747414,
+          "threshold_mv": -48.62500230956357,
+          "upstroke_mv_ms": 224.16928755112127,
+          "postpeak_min_mv": -63.40625301163527
+        },
+        {
+          "peak_ms": 303.06,
+          "peak_mv": 19.343750918778824,
+          "threshold_mv": -48.15625228729914,
+          "upstroke_mv_ms": 215.5961762270594,
+          "postpeak_min_mv": -63.781253029446816
+        },
+        {
+          "peak_ms": 403.72,
+          "peak_mv": 18.593750883155735,
+          "threshold_mv": -48.09375228433055,
+          "upstroke_mv_ms": 212.7695322505322,
+          "postpeak_min_mv": -63.40625301163527
+        },
+        {
+          "peak_ms": 501.08,
+          "peak_mv": 18.50000087870285,
+          "threshold_mv": -47.62500226206612,
+          "upstroke_mv_ms": 207.736934400774,
+          "postpeak_min_mv": -63.43750301311957
+        },
+        {
+          "peak_ms": 608.48,
+          "peak_mv": 18.312500869797077,
+          "threshold_mv": -47.375002250191756,
+          "upstroke_mv_ms": 204.6553370321838,
+          "postpeak_min_mv": -63.43750301311957
+        },
+        {
+          "peak_ms": 709.22,
+          "peak_mv": 18.1562508623756,
+          "threshold_mv": -47.68750226503471,
+          "upstroke_mv_ms": 205.5932012958442,
+          "postpeak_min_mv": -63.125002998276614
+        },
+        {
+          "peak_ms": 816.48,
+          "peak_mv": 18.21875086534419,
+          "threshold_mv": -47.781252269487595,
+          "upstroke_mv_ms": 201.81989109331158,
+          "postpeak_min_mv": -63.593753020541044
+        },
+        {
+          "peak_ms": 919.5,
+          "peak_mv": 18.125000860891305,
+          "threshold_mv": -47.00000223238021,
+          "upstroke_mv_ms": 203.2087800481691,
+          "postpeak_min_mv": -63.312503007182386
+        }
+      ],
+      "early_late": {
+        "threshold_mv": {
+          "early": -49.479169016800974,
+          "late": -47.48958558896751,
+          "change": 1.989583427833466
+        },
+        "upstroke_mv_ms": {
+          "early": 235.32997346066077,
+          "late": 203.54062414577496,
+          "change": -31.78934931488581
+        },
+        "peak_mv": {
+          "early": 19.656250933621777,
+          "late": 18.166667529537033,
+          "change": -1.489583404084744
+        },
+        "postpeak_min_mv": {
+          "early": -63.09375299679232,
+          "late": -63.34375300866668,
+          "change": -0.2500000118743628
+        },
+        "isi_ms": {
+          "early": 83.24666666666667,
+          "late": 103.67333333333333,
+          "change": 20.426666666666662
+        }
+      },
+      "sensitivity": [
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.57291902125386,
+              "late": -47.90625227542478,
+              "change": 1.6666667458290831
+            },
+            "upstroke_mv_ms": {
+              "early": 237.51034527584454,
+              "late": 204.97686158772987,
+              "change": -32.53348368811467
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.7500023629982,
+              "late": -47.98958561271623,
+              "change": 1.7604167502819692
+            },
+            "upstroke_mv_ms": {
+              "early": 235.32997346066077,
+              "late": 203.54062414577496,
+              "change": -31.78934931488581
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.84375236745109,
+              "late": -48.09375228433055,
+              "change": 1.7500000831205398
+            },
+            "upstroke_mv_ms": {
+              "early": 230.54120022675542,
+              "late": 200.32299750632424,
+              "change": -30.21820272043118
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.2916690078952,
+              "late": -47.48958558896751,
+              "change": 1.802083418927694
+            },
+            "upstroke_mv_ms": {
+              "early": 237.51034527584454,
+              "late": 204.97686158772987,
+              "change": -32.53348368811467
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.479169016800974,
+              "late": -47.48958558896751,
+              "change": 1.989583427833466
+            },
+            "upstroke_mv_ms": {
+              "early": 235.32997346066077,
+              "late": 203.54062414577496,
+              "change": -31.78934931488581
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.57291902125386,
+              "late": -47.63541892922755,
+              "change": 1.937500092026312
+            },
+            "upstroke_mv_ms": {
+              "early": 230.54120022675542,
+              "late": 200.32299750632424,
+              "change": -30.21820272043118
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -48.83333565279221,
+              "late": -47.05208556818737,
+              "change": 1.7812500846048351
+            },
+            "upstroke_mv_ms": {
+              "early": 237.51034527584454,
+              "late": 204.97686158772987,
+              "change": -32.53348368811467
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -48.83333565279221,
+              "late": -47.05208556818737,
+              "change": 1.7812500846048351
+            },
+            "upstroke_mv_ms": {
+              "early": 235.32997346066077,
+              "late": 203.54062414577496,
+              "change": -31.78934931488581
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.093752331828,
+              "late": -47.05208556818737,
+              "change": 2.0416667636406274
+            },
+            "upstroke_mv_ms": {
+              "early": 230.54120022675542,
+              "late": 200.32299750632424,
+              "change": -30.21820272043118
+            },
+            "peak_mv": {
+              "early": 19.656250933621777,
+              "late": 18.166667529537033,
+              "change": -1.489583404084744
+            },
+            "postpeak_min_mv": {
+              "early": -63.09375299679232,
+              "late": -63.34375300866668,
+              "change": -0.2500000118743628
+            },
+            "isi_ms": {
+              "early": 83.24666666666667,
+              "late": 103.67333333333333,
+              "change": 20.426666666666662
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 13,
+      "current_pA": 159.99999936067155,
+      "count": 17,
+      "events": [
+        {
+          "peak_ms": 30.76,
+          "peak_mv": 19.593750930653187,
+          "threshold_mv": -50.84375241494854,
+          "upstroke_mv_ms": 253.35173843216273,
+          "postpeak_min_mv": -62.18750295374775
+        },
+        {
+          "peak_ms": 64.64,
+          "peak_mv": 20.1875009588548,
+          "threshold_mv": -49.062502330343705,
+          "upstroke_mv_ms": 230.53705203383802,
+          "postpeak_min_mv": -62.81250298343366
+        },
+        {
+          "peak_ms": 115.34,
+          "peak_mv": 19.718750936590368,
+          "threshold_mv": -48.03125228136196,
+          "upstroke_mv_ms": 222.12692877113074,
+          "postpeak_min_mv": -62.40625296413782
+        },
+        {
+          "peak_ms": 165.18,
+          "peak_mv": 19.218750912841642,
+          "threshold_mv": -49.50000235112384,
+          "upstroke_mv_ms": 219.18859092760448,
+          "postpeak_min_mv": -61.8750029389048
+        },
+        {
+          "peak_ms": 215.9,
+          "peak_mv": 19.15625090987305,
+          "threshold_mv": -48.37500229768921,
+          "upstroke_mv_ms": 213.68554336630146,
+          "postpeak_min_mv": -61.500002921093255
+        },
+        {
+          "peak_ms": 273.16,
+          "peak_mv": 19.125000908388756,
+          "threshold_mv": -47.96875227839337,
+          "upstroke_mv_ms": 207.41460046938005,
+          "postpeak_min_mv": -61.8750029389048
+        },
+        {
+          "peak_ms": 329.64,
+          "peak_mv": 18.781250892061507,
+          "threshold_mv": -47.50000225612894,
+          "upstroke_mv_ms": 207.4297762665267,
+          "postpeak_min_mv": -62.531252970075
+        },
+        {
+          "peak_ms": 391.1,
+          "peak_mv": 18.50000087870285,
+          "threshold_mv": -47.96875227839337,
+          "upstroke_mv_ms": 203.98456679830372,
+          "postpeak_min_mv": -61.375002915156074
+        },
+        {
+          "peak_ms": 450.58,
+          "peak_mv": 18.250000866828486,
+          "threshold_mv": -47.12500223831739,
+          "upstroke_mv_ms": 200.68625904645992,
+          "postpeak_min_mv": -61.25000290921889
+        },
+        {
+          "peak_ms": 510.88,
+          "peak_mv": 18.593750883155735,
+          "threshold_mv": -47.62500226206612,
+          "upstroke_mv_ms": 202.58748291298696,
+          "postpeak_min_mv": -61.68750292999903
+        },
+        {
+          "peak_ms": 571.34,
+          "peak_mv": 18.187500863859896,
+          "threshold_mv": -47.28125224573887,
+          "upstroke_mv_ms": 195.55471499930587,
+          "postpeak_min_mv": -61.71875293148332
+        },
+        {
+          "peak_ms": 639.76,
+          "peak_mv": 18.468750877218554,
+          "threshold_mv": -47.15625223980169,
+          "upstroke_mv_ms": 196.80095146098532,
+          "postpeak_min_mv": -61.8750029389048
+        },
+        {
+          "peak_ms": 706.02,
+          "peak_mv": 17.875000849016942,
+          "threshold_mv": -46.968752230895916,
+          "upstroke_mv_ms": 194.67330470103087,
+          "postpeak_min_mv": -61.31250291218748
+        },
+        {
+          "peak_ms": 773.54,
+          "peak_mv": 18.062500857922714,
+          "threshold_mv": -46.53125221011578,
+          "upstroke_mv_ms": 193.4619725727886,
+          "postpeak_min_mv": -61.562502924061846
+        },
+        {
+          "peak_ms": 840.86,
+          "peak_mv": 18.187500863859896,
+          "threshold_mv": -47.87500227394048,
+          "upstroke_mv_ms": 198.1069805634224,
+          "postpeak_min_mv": -61.34375291367178
+        },
+        {
+          "peak_ms": 909.58,
+          "peak_mv": 17.81250084604835,
+          "threshold_mv": -45.81250217597699,
+          "upstroke_mv_ms": 192.14714150800646,
+          "postpeak_min_mv": -61.71875293148332
+        },
+        {
+          "peak_ms": 979.32,
+          "peak_mv": 17.906250850501237,
+          "threshold_mv": -47.28125224573887,
+          "upstroke_mv_ms": 192.18933022407404,
+          "postpeak_min_mv": -61.1875029062503
+        }
+      ],
+      "early_late": {
+        "threshold_mv": {
+          "early": -49.31250234221807,
+          "late": -46.98958556521878,
+          "change": 2.3229167769992856
+        },
+        "upstroke_mv_ms": {
+          "early": 235.3385730790438,
+          "late": 194.14781743183428,
+          "change": -41.19075564720953
+        },
+        "peak_mv": {
+          "early": 19.833334275366116,
+          "late": 17.968750853469828,
+          "change": -1.8645834218962882
+        },
+        "postpeak_min_mv": {
+          "early": -62.46875296710641,
+          "late": -61.4166695838018,
+          "change": 1.0520833833046126
+        },
+        "isi_ms": {
+          "early": 44.80666666666667,
+          "late": 68.59333333333335,
+          "change": 23.786666666666676
+        }
+      },
+      "sensitivity": [
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.50000235112384,
+              "late": -47.22916890993171,
+              "change": 2.2708334411921314
+            },
+            "upstroke_mv_ms": {
+              "early": 238.16345377247399,
+              "late": 194.5395264358984,
+              "change": -43.623927336575576
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.56250235409243,
+              "late": -47.312502247223165,
+              "change": 2.2500001068692654
+            },
+            "upstroke_mv_ms": {
+              "early": 235.3385730790438,
+              "late": 194.14781743183428,
+              "change": -41.19075564720953
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.69791902719104,
+              "late": -47.39583558451462,
+              "change": 2.3020834426764196
+            },
+            "upstroke_mv_ms": {
+              "early": 233.38887054653932,
+              "late": 191.48036459172843,
+              "change": -41.90850595481089
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.14583566763516,
+              "late": -46.833335557797305,
+              "change": 2.312500109837856
+            },
+            "upstroke_mv_ms": {
+              "early": 238.16345377247399,
+              "late": 194.5395264358984,
+              "change": -43.623927336575576
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.31250234221807,
+              "late": -46.98958556521878,
+              "change": 2.3229167769992856
+            },
+            "upstroke_mv_ms": {
+              "early": 235.3385730790438,
+              "late": 194.14781743183428,
+              "change": -41.19075564720953
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -49.395835679509524,
+              "late": -46.98958556521878,
+              "change": 2.406250114290742
+            },
+            "upstroke_mv_ms": {
+              "early": 233.38887054653932,
+              "late": 191.48036459172843,
+              "change": -41.90850595481089
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -48.67708564537073,
+              "late": -46.437502205662895,
+              "change": 2.239583439707836
+            },
+            "upstroke_mv_ms": {
+              "early": 238.16345377247399,
+              "late": 194.5395264358984,
+              "change": -43.623927336575576
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -48.94791899156795,
+              "late": -46.437502205662895,
+              "change": 2.5104167859050577
+            },
+            "upstroke_mv_ms": {
+              "early": 235.3385730790438,
+              "late": 194.14781743183428,
+              "change": -41.19075564720953
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -48.94791899156795,
+              "late": -46.437502205662895,
+              "change": 2.5104167859050577
+            },
+            "upstroke_mv_ms": {
+              "early": 233.38887054653932,
+              "late": 191.48036459172843,
+              "change": -41.90850595481089
+            },
+            "peak_mv": {
+              "early": 19.833334275366116,
+              "late": 17.968750853469828,
+              "change": -1.8645834218962882
+            },
+            "postpeak_min_mv": {
+              "early": -62.46875296710641,
+              "late": -61.4166695838018,
+              "change": 1.0520833833046126
+            },
+            "isi_ms": {
+              "early": 44.80666666666667,
+              "late": 68.59333333333335,
+              "change": 23.786666666666676
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 14,
+      "current_pA": 239.99999904100733,
+      "count": 23,
+      "events": [
+        {
+          "peak_ms": 23.76,
+          "peak_mv": 22.312501059786882,
+          "threshold_mv": -49.21875233776518,
+          "upstroke_mv_ms": 259.596275442049,
+          "postpeak_min_mv": -59.343752818676876
+        },
+        {
+          "peak_ms": 42.9,
+          "peak_mv": 23.312501107284334,
+          "threshold_mv": -47.250002244254574,
+          "upstroke_mv_ms": 229.66535424573684,
+          "postpeak_min_mv": -58.03125275633647
+        },
+        {
+          "peak_ms": 76.78,
+          "peak_mv": 22.625001074629836,
+          "threshold_mv": -46.28125219824142,
+          "upstroke_mv_ms": 222.80467987169826,
+          "postpeak_min_mv": -57.8437527474307
+        },
+        {
+          "peak_ms": 115.34,
+          "peak_mv": 22.1875010538497,
+          "threshold_mv": -45.31250215222826,
+          "upstroke_mv_ms": 214.8625781929924,
+          "postpeak_min_mv": -58.37500277266372
+        },
+        {
+          "peak_ms": 153.96,
+          "peak_mv": 21.906251040491043,
+          "threshold_mv": -46.53125221011578,
+          "upstroke_mv_ms": 211.21370952706195,
+          "postpeak_min_mv": -57.937502751883585
+        },
+        {
+          "peak_ms": 194.0,
+          "peak_mv": 21.218751007836545,
+          "threshold_mv": -45.500002161134034,
+          "upstroke_mv_ms": 206.4767362057197,
+          "postpeak_min_mv": -57.468752729619155
+        },
+        {
+          "peak_ms": 233.88,
+          "peak_mv": 21.406251016742317,
+          "threshold_mv": -44.90625213293242,
+          "upstroke_mv_ms": 199.94082389061853,
+          "postpeak_min_mv": -57.62500273704063
+        },
+        {
+          "peak_ms": 275.44,
+          "peak_mv": 21.281251010805136,
+          "threshold_mv": -45.218752147775376,
+          "upstroke_mv_ms": 197.4729357586371,
+          "postpeak_min_mv": -57.90625275039929
+        },
+        {
+          "peak_ms": 317.38,
+          "peak_mv": 20.843750990025,
+          "threshold_mv": -45.562502164102625,
+          "upstroke_mv_ms": 197.20007492594112,
+          "postpeak_min_mv": -57.96875275336788
+        },
+        {
+          "peak_ms": 362.5,
+          "peak_mv": 20.937500994477887,
+          "threshold_mv": -44.81250212847954,
+          "upstroke_mv_ms": 195.87249619155585,
+          "postpeak_min_mv": -57.37500272516627
+        },
+        {
+          "peak_ms": 405.88,
+          "peak_mv": 20.875000991509296,
+          "threshold_mv": -45.00000213738531,
+          "upstroke_mv_ms": 193.27470323599948,
+          "postpeak_min_mv": -57.56250273407204
+        },
+        {
+          "peak_ms": 449.16,
+          "peak_mv": 20.875000991509296,
+          "threshold_mv": -44.53125211512088,
+          "upstroke_mv_ms": 194.37828720450085,
+          "postpeak_min_mv": -57.65625273852493
+        },
+        {
+          "peak_ms": 491.08,
+          "peak_mv": 20.531250975182047,
+          "threshold_mv": -45.093752141838195,
+          "upstroke_mv_ms": 193.84258156522554,
+          "postpeak_min_mv": -57.28125272071338
+        },
+        {
+          "peak_ms": 533.36,
+          "peak_mv": 20.50000097369775,
+          "threshold_mv": -44.93750213441672,
+          "upstroke_mv_ms": 190.48812336393937,
+          "postpeak_min_mv": -57.75000274297781
+        },
+        {
+          "peak_ms": 578.02,
+          "peak_mv": 20.406250969244866,
+          "threshold_mv": -44.562502116605174,
+          "upstroke_mv_ms": 190.9968160842936,
+          "postpeak_min_mv": -57.62500273704063
+        },
+        {
+          "peak_ms": 625.16,
+          "peak_mv": 20.625000979634933,
+          "threshold_mv": -44.343752106215106,
+          "upstroke_mv_ms": 189.4242999839621,
+          "postpeak_min_mv": -57.56250273407204
+        },
+        {
+          "peak_ms": 672.16,
+          "peak_mv": 20.65625098111923,
+          "threshold_mv": -44.12500209582504,
+          "upstroke_mv_ms": 184.71433958154077,
+          "postpeak_min_mv": -57.875002748914994
+        },
+        {
+          "peak_ms": 718.26,
+          "peak_mv": 20.468750972213456,
+          "threshold_mv": -44.50000211363658,
+          "upstroke_mv_ms": 189.90689033322417,
+          "postpeak_min_mv": -57.09375271180761
+        },
+        {
+          "peak_ms": 766.52,
+          "peak_mv": 20.531250975182047,
+          "threshold_mv": -44.281252103246516,
+          "upstroke_mv_ms": 188.96083113910464,
+          "postpeak_min_mv": -57.593752735556336
+        },
+        {
+          "peak_ms": 815.16,
+          "peak_mv": 20.37500096776057,
+          "threshold_mv": -45.25000214925967,
+          "upstroke_mv_ms": 191.88945647245708,
+          "postpeak_min_mv": -56.718752693996066
+        },
+        {
+          "peak_ms": 861.12,
+          "peak_mv": 20.156250957370503,
+          "threshold_mv": -44.3750021076994,
+          "upstroke_mv_ms": 184.92406909810688,
+          "postpeak_min_mv": -56.68750269251177
+        },
+        {
+          "peak_ms": 908.52,
+          "peak_mv": 20.125000955886208,
+          "threshold_mv": -44.12500209582504,
+          "upstroke_mv_ms": 183.0953855419406,
+          "postpeak_min_mv": -57.34375272368197
+        },
+        {
+          "peak_ms": 960.6800000000001,
+          "peak_mv": 20.093750954401912,
+          "threshold_mv": -44.562502116605174,
+          "upstroke_mv_ms": 185.32501365872028,
+          "postpeak_min_mv": -56.90625270290184
+        }
+      ],
+      "early_late": {
+        "threshold_mv": {
+          "early": -47.583335593420394,
+          "late": -44.354168773376536,
+          "change": 3.229166820043858
+        },
+        "upstroke_mv_ms": {
+          "early": 237.355436519828,
+          "late": 184.44815609958926,
+          "change": -52.90728042023875
+        },
+        "peak_mv": {
+          "early": 22.750001080567017,
+          "late": 20.125000955886208,
+          "change": -2.6250001246808097
+        },
+        "postpeak_min_mv": {
+          "early": -58.406252774148015,
+          "late": -56.97916937303186,
+          "change": 1.4270834011161568
+        },
+        "isi_ms": {
+          "early": 30.52666666666667,
+          "late": 48.50666666666667,
+          "change": 17.979999999999997
+        }
+      },
+      "sensitivity": [
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.9479189440705,
+              "late": -44.70833545686522,
+              "change": 3.23958348720528
+            },
+            "upstroke_mv_ms": {
+              "early": 238.9281694172616,
+              "late": 185.41047507636586,
+              "change": -53.51769434089576
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.9479189440705,
+              "late": -44.79166879415667,
+              "change": 3.1562501499138307
+            },
+            "upstroke_mv_ms": {
+              "early": 237.355436519828,
+              "late": 184.44815609958926,
+              "change": -52.90728042023875
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 10.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -48.02083561420053,
+              "late": -44.958335468739584,
+              "change": 3.0625001454609446
+            },
+            "upstroke_mv_ms": {
+              "early": 232.8255914332216,
+              "late": 182.19782456804674,
+              "change": -50.62776686517486
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.583335593420394,
+              "late": -44.354168773376536,
+              "change": 3.229166820043858
+            },
+            "upstroke_mv_ms": {
+              "early": 238.9281694172616,
+              "late": 185.41047507636586,
+              "change": -53.51769434089576
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.583335593420394,
+              "late": -44.354168773376536,
+              "change": 3.229166820043858
+            },
+            "upstroke_mv_ms": {
+              "early": 237.355436519828,
+              "late": 184.44815609958926,
+              "change": -52.90728042023875
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 20.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.729168933680434,
+              "late": -44.44791877782942,
+              "change": 3.281250155851012
+            },
+            "upstroke_mv_ms": {
+              "early": 232.8255914332216,
+              "late": 182.19782456804674,
+              "change": -50.62776686517486
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.14,
+          "early_late": {
+            "threshold_mv": {
+              "early": -46.906252227927325,
+              "late": -43.66666874072204,
+              "change": 3.2395834872052873
+            },
+            "upstroke_mv_ms": {
+              "early": 238.9281694172616,
+              "late": 185.41047507636586,
+              "change": -53.51769434089576
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.22,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.13541890547882,
+              "late": -43.66666874072204,
+              "change": 3.468750164756784
+            },
+            "upstroke_mv_ms": {
+              "early": 237.355436519828,
+              "late": 184.44815609958926,
+              "change": -52.90728042023875
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        },
+        {
+          "dv_threshold_mv_ms": 30.0,
+          "smooth_ms": 0.3,
+          "early_late": {
+            "threshold_mv": {
+              "early": -47.13541890547882,
+              "late": -43.66666874072204,
+              "change": 3.468750164756784
+            },
+            "upstroke_mv_ms": {
+              "early": 232.8255914332216,
+              "late": 182.19782456804674,
+              "change": -50.62776686517486
+            },
+            "peak_mv": {
+              "early": 22.750001080567017,
+              "late": 20.125000955886208,
+              "change": -2.6250001246808097
+            },
+            "postpeak_min_mv": {
+              "early": -58.406252774148015,
+              "late": -56.97916937303186,
+              "change": 1.4270834011161568
+            },
+            "isi_ms": {
+              "early": 30.52666666666667,
+              "late": 48.50666666666667,
+              "change": 17.979999999999997
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

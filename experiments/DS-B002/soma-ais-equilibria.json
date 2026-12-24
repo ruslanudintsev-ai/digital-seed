@@ -1,0 +1,137 @@
+{
+  "protocol": "Analytic steady-state equations from B001, fixed B002 geometry and conductance budgets, 289 initial guesses each. Root search does not prove absence of additional equilibria or dynamical stability. No fitting.",
+  "rows": [
+    {
+      "mode": "uniform",
+      "starts": 289,
+      "converged": 289,
+      "roots": [
+        {
+          "soma_mv": -70.24341280886333,
+          "ais_mv": -70.24341280886333,
+          "current_residual_nA": 5.025927584936332e-17
+        },
+        {
+          "soma_mv": -52.696210640243436,
+          "ais_mv": -52.696210640046125,
+          "current_residual_nA": 3.7527996111349243e-10
+        },
+        {
+          "soma_mv": -6.939849629762453,
+          "ais_mv": -6.939849629762477,
+          "current_residual_nA": 3.3819831876040046e-15
+        }
+      ]
+    },
+    {
+      "mode": "Na25",
+      "starts": 289,
+      "converged": 288,
+      "roots": [
+        {
+          "soma_mv": -70.24330801659588,
+          "ais_mv": -70.22186318509247,
+          "current_residual_nA": 1.6144897918568546e-13
+        },
+        {
+          "soma_mv": -53.37933146383972,
+          "ais_mv": -51.74733037968435,
+          "current_residual_nA": 4.315992008230296e-14
+        },
+        {
+          "soma_mv": -7.948005250818225,
+          "ais_mv": -1.5441377126943865,
+          "current_residual_nA": 8.1601392309949e-15
+        }
+      ]
+    },
+    {
+      "mode": "Na50",
+      "starts": 289,
+      "converged": 285,
+      "roots": [
+        {
+          "soma_mv": -70.24210225898496,
+          "ais_mv": -70.19730450128684,
+          "current_residual_nA": 3.3133218391157016e-16
+        },
+        {
+          "soma_mv": -55.33028406694233,
+          "ais_mv": -52.3343721086385,
+          "current_residual_nA": 8.207279300620485e-11
+        },
+        {
+          "soma_mv": -10.229023073675892,
+          "ais_mv": 0.7147754634137549,
+          "current_residual_nA": 1.3766765505351941e-14
+        }
+      ]
+    },
+    {
+      "mode": "Na75",
+      "starts": 289,
+      "converged": 289,
+      "roots": [
+        {
+          "soma_mv": -70.23972846999189,
+          "ais_mv": -70.17125631965892,
+          "current_residual_nA": 4.36282954208167e-16
+        },
+        {
+          "soma_mv": -57.12019106454664,
+          "ais_mv": -53.65536195578677,
+          "current_residual_nA": 3.5917935292673064e-12
+        },
+        {
+          "soma_mv": -14.329568572776802,
+          "ais_mv": 1.4266596466318526,
+          "current_residual_nA": 1.0844658504538529e-11
+        }
+      ]
+    },
+    {
+      "mode": "Na50K50",
+      "starts": 289,
+      "converged": 285,
+      "roots": [
+        {
+          "soma_mv": -70.24290311288458,
+          "ais_mv": -70.27209102078625,
+          "current_residual_nA": 1.2641797331180982e-16
+        },
+        {
+          "soma_mv": -54.492491103317704,
+          "ais_mv": -52.08709879145461,
+          "current_residual_nA": 6.665715202025524e-11
+        },
+        {
+          "soma_mv": -8.452838840932616,
+          "ais_mv": -5.208260966954351,
+          "current_residual_nA": 6.064593272014918e-14
+        }
+      ]
+    },
+    {
+      "mode": "Na75K75",
+      "starts": 289,
+      "converged": 289,
+      "roots": [
+        {
+          "soma_mv": -70.2426397019328,
+          "ais_mv": -70.28695483622337,
+          "current_residual_nA": 1.960237527853792e-16
+        },
+        {
+          "soma_mv": -55.93111637793511,
+          "ais_mv": -52.960573781998306,
+          "current_residual_nA": 2.8807234375705093e-12
+        },
+        {
+          "soma_mv": -10.759857797148625,
+          "ais_mv": -5.324393092715142,
+          "current_residual_nA": 1.9945156637390937e-13
+        }
+      ]
+    }
+  ]
+}

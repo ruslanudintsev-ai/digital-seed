@@ -1,0 +1,2588 @@
+{
+  "local": {
+    "method": "local",
+    "import_wall_s": 0.022661999973934144,
+    "import_cpu_s": 0.015625,
+    "rss_before_import_bytes": 22138880,
+    "rss_after_import_bytes": 22142976,
+    "peak_rss_bytes": 27881472,
+    "process_wall_s": 0.18417359999148175,
+    "process_cpu_s": 0.140625,
+    "lives": [
+      {
+        "seed": 61000,
+        "curve": [
+          {
+            "block": 1,
+            "examples": 5,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.4,
+            "train_wall_s": 9.93999419733882e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 2,
+            "examples": 10,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7,
+            "train_wall_s": 0.0001697998959571123,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 3,
+            "examples": 15,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8,
+            "train_wall_s": 0.00023689994122833014,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 4,
+            "examples": 20,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.85,
+            "train_wall_s": 0.00030239997431635857,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 5,
+            "examples": 25,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.88,
+            "train_wall_s": 0.0003651999868452549,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 6,
+            "examples": 30,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9,
+            "train_wall_s": 0.0004320000298321247,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 7,
+            "examples": 35,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9142857142857143,
+            "train_wall_s": 0.0004954999894835055,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 8,
+            "examples": 40,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.925,
+            "train_wall_s": 0.0005593999521806836,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 9,
+            "examples": 45,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9333333333333333,
+            "train_wall_s": 0.0006222999072633684,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 10,
+            "examples": 50,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.94,
+            "train_wall_s": 0.0006858998676761985,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 11,
+            "examples": 55,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9454545454545454,
+            "train_wall_s": 0.0007493998273275793,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 12,
+            "examples": 60,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.95,
+            "train_wall_s": 0.0008162997546605766,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 13,
+            "examples": 65,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9538461538461539,
+            "train_wall_s": 0.000879999774042517,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 14,
+            "examples": 70,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 0.0009437997359782457,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 15,
+            "examples": 75,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.96,
+            "train_wall_s": 0.00100689975079149,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 16,
+            "examples": 80,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9625,
+            "train_wall_s": 0.0010725997854024172,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 17,
+            "examples": 85,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9647058823529412,
+            "train_wall_s": 0.0011382998782210052,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 18,
+            "examples": 90,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.0012028998462483287,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 19,
+            "examples": 95,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.968421052631579,
+            "train_wall_s": 0.0012674998142756522,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 20,
+            "examples": 100,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.97,
+            "train_wall_s": 0.0013353998074308038,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 21,
+            "examples": 104,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9423076923076923,
+            "train_wall_s": 0.0013986997655592859,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 22,
+            "examples": 108,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9444444444444444,
+            "train_wall_s": 0.0014645998016931117,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 23,
+            "examples": 112,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9464285714285714,
+            "train_wall_s": 0.001529499830212444,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 24,
+            "examples": 116,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9482758620689655,
+            "train_wall_s": 0.0015935999108478427,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 25,
+            "examples": 120,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.95,
+            "train_wall_s": 0.0016559999203309417,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 26,
+            "examples": 124,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9516129032258065,
+            "train_wall_s": 0.0017220998997800052,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 27,
+            "examples": 128,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.953125,
+            "train_wall_s": 0.0017899998929351568,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 28,
+            "examples": 132,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9545454545454546,
+            "train_wall_s": 0.0018789999885484576,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 29,
+            "examples": 136,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9558823529411765,
+            "train_wall_s": 0.0019447999657131732,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 30,
+            "examples": 140,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 0.0020071999169886112,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 31,
+            "examples": 144,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9583333333333334,
+            "train_wall_s": 0.002069199865218252,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 32,
+            "examples": 148,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9594594594594594,
+            "train_wall_s": 0.002131599874701351,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 33,
+            "examples": 152,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9605263157894737,
+            "train_wall_s": 0.0021937998826615512,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 34,
+            "examples": 156,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9615384615384616,
+            "train_wall_s": 0.002258199907373637,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 35,
+            "examples": 160,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9625,
+            "train_wall_s": 0.0023769999388605356,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 36,
+            "examples": 164,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9634146341463414,
+            "train_wall_s": 0.0024449999327771366,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 37,
+            "examples": 168,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9642857142857143,
+            "train_wall_s": 0.002509299898520112,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 38,
+            "examples": 172,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9651162790697675,
+            "train_wall_s": 0.0025741999270394444,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 39,
+            "examples": 176,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9659090909090909,
+            "train_wall_s": 0.0026377999456599355,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 40,
+            "examples": 180,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.002700599958188832,
+            "train_cpu_s": 0.0
+          }
+        ],
+        "threshold": {
+          "A": {
+            "examples": 5,
+            "train_wall_s": 9.93999419733882e-05,
+            "train_cpu_s": 0.0
+          },
+          "all": {
+            "examples": 104,
+            "train_wall_s": 0.0013986997655592859,
+            "train_cpu_s": 0.0
+          }
+        },
+        "state": {
+          "serialized_bytes": 2090,
+          "components": 3,
+          "updates": 186,
+          "trainable_parameters": null
+        },
+        "train_wall_per_step_s": 1.5003333101049065e-05,
+        "train_cpu_per_step_s": 0.0,
+        "random_expected": 0.3333333333333333,
+        "oracle": 1.0
+      },
+      {
+        "seed": 61001,
+        "curve": [
+          {
+            "block": 1,
+            "examples": 5,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.4,
+            "train_wall_s": 7.340009324252605e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 2,
+            "examples": 10,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7,
+            "train_wall_s": 0.0001433000434190035,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 3,
+            "examples": 15,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8,
+            "train_wall_s": 0.00020890001906082034,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 4,
+            "examples": 20,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.85,
+            "train_wall_s": 0.00027410004986450076,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 5,
+            "examples": 25,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.88,
+            "train_wall_s": 0.00034039997262880206,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 6,
+            "examples": 30,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9,
+            "train_wall_s": 0.0004061998915858567,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 7,
+            "examples": 35,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9142857142857143,
+            "train_wall_s": 0.00047319981968030334,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 8,
+            "examples": 40,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.925,
+            "train_wall_s": 0.0005392997991293669,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 9,
+            "examples": 45,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9333333333333333,
+            "train_wall_s": 0.000605299836024642,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 10,
+            "examples": 50,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.94,
+            "train_wall_s": 0.0006710998131893575,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 11,
+            "examples": 55,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9454545454545454,
+            "train_wall_s": 0.0007353998371399939,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 12,
+            "examples": 60,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.95,
+            "train_wall_s": 0.000798999797552824,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 13,
+            "examples": 65,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9538461538461539,
+            "train_wall_s": 0.0008627998176962137,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 14,
+            "examples": 70,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 0.0009259998332709074,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 15,
+            "examples": 75,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.96,
+            "train_wall_s": 0.0009889997891150415,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 16,
+            "examples": 80,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9625,
+            "train_wall_s": 0.0010532998130656779,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 17,
+            "examples": 85,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9647058823529412,
+            "train_wall_s": 0.001117199775762856,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 18,
+            "examples": 90,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.0012119996827095747,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 19,
+            "examples": 95,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.968421052631579,
+            "train_wall_s": 0.0012799996184185147,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 20,
+            "examples": 100,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.97,
+            "train_wall_s": 0.0013435996952466667,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 21,
+            "examples": 104,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9423076923076923,
+            "train_wall_s": 0.0014067996526136994,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 22,
+            "examples": 108,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9444444444444444,
+            "train_wall_s": 0.0014714996214024723,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 23,
+            "examples": 112,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9464285714285714,
+            "train_wall_s": 0.0015339995734393597,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 24,
+            "examples": 116,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9482758620689655,
+            "train_wall_s": 0.001595599576830864,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 25,
+            "examples": 120,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.95,
+            "train_wall_s": 0.0016577995847910643,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 26,
+            "examples": 124,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9516129032258065,
+            "train_wall_s": 0.0017213996034115553,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 27,
+            "examples": 128,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.953125,
+            "train_wall_s": 0.0017841996159404516,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 28,
+            "examples": 132,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9545454545454546,
+            "train_wall_s": 0.0018451996147632599,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 29,
+            "examples": 136,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9558823529411765,
+            "train_wall_s": 0.0019054996082559228,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 30,
+            "examples": 140,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 0.0019677995587699115,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 31,
+            "examples": 144,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9583333333333334,
+            "train_wall_s": 0.002030899573583156,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 32,
+            "examples": 148,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9594594594594594,
+            "train_wall_s": 0.002092799579259008,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 33,
+            "examples": 152,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9605263157894737,
+            "train_wall_s": 0.0021558995358645916,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 34,
+            "examples": 156,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9615384615384616,
+            "train_wall_s": 0.002217299595940858,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 35,
+            "examples": 160,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9625,
+            "train_wall_s": 0.0022783995955251157,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 36,
+            "examples": 164,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9634146341463414,
+            "train_wall_s": 0.002342699619475752,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 37,
+            "examples": 168,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9642857142857143,
+            "train_wall_s": 0.002404399565421045,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 38,
+            "examples": 172,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9651162790697675,
+            "train_wall_s": 0.0024655995657667518,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 39,
+            "examples": 176,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9659090909090909,
+            "train_wall_s": 0.0025272996863350272,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 40,
+            "examples": 180,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.0025890996330417693,
+            "train_cpu_s": 0.0
+          }
+        ],
+        "threshold": {
+          "A": {
+            "examples": 5,
+            "train_wall_s": 7.340009324252605e-05,
+            "train_cpu_s": 0.0
+          },
+          "all": {
+            "examples": 104,
+            "train_wall_s": 0.0014067996526136994,
+            "train_cpu_s": 0.0
+          }
+        },
+        "state": {
+          "serialized_bytes": 2090,
+          "components": 3,
+          "updates": 186,
+          "trainable_parameters": null
+        },
+        "train_wall_per_step_s": 1.4383886850232051e-05,
+        "train_cpu_per_step_s": 0.0,
+        "random_expected": 0.3333333333333333,
+        "oracle": 1.0
+      }
+    ]
+  },
+  "counts": {
+    "method": "counts",
+    "import_wall_s": 0.02313689998118207,
+    "import_cpu_s": 0.015625,
+    "rss_before_import_bytes": 22147072,
+    "rss_after_import_bytes": 22151168,
+    "peak_rss_bytes": 22200320,
+    "process_wall_s": 0.02493099996354431,
+    "process_cpu_s": 0.03125,
+    "lives": [
+      {
+        "seed": 61000,
+        "curve": [
+          {
+            "block": 1,
+            "examples": 5,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.4,
+            "train_wall_s": 1.750001683831215e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 2,
+            "examples": 10,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7,
+            "train_wall_s": 2.4600012693554163e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 3,
+            "examples": 15,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8,
+            "train_wall_s": 3.100006142631173e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 4,
+            "examples": 20,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.85,
+            "train_wall_s": 3.69000481441617e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 5,
+            "examples": 25,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.88,
+            "train_wall_s": 4.250003257766366e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 6,
+            "examples": 30,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9,
+            "train_wall_s": 4.8200017772614956e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 7,
+            "examples": 35,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9142857142857143,
+            "train_wall_s": 5.400000372901559e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 8,
+            "examples": 40,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.925,
+            "train_wall_s": 5.9399986639618874e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 9,
+            "examples": 45,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9333333333333333,
+            "train_wall_s": 6.479996955022216e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 10,
+            "examples": 50,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.94,
+            "train_wall_s": 7.039995398372412e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 11,
+            "examples": 55,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9454545454545454,
+            "train_wall_s": 7.599999662488699e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 12,
+            "examples": 60,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.95,
+            "train_wall_s": 8.149998029693961e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 13,
+            "examples": 65,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9538461538461539,
+            "train_wall_s": 8.709996473044157e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 14,
+            "examples": 70,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 9.26000066101551e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 15,
+            "examples": 75,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.96,
+            "train_wall_s": 9.819999104365706e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 16,
+            "examples": 80,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9625,
+            "train_wall_s": 0.00010379997547715902,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 17,
+            "examples": 85,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9647058823529412,
+            "train_wall_s": 0.00010919995838776231,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 18,
+            "examples": 90,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.00011469994205981493,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 19,
+            "examples": 95,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.968421052631579,
+            "train_wall_s": 0.00012019992573186755,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 20,
+            "examples": 100,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.97,
+            "train_wall_s": 0.00012729986337944865,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 21,
+            "examples": 104,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9423076923076923,
+            "train_wall_s": 0.00013269978808239102,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 22,
+            "examples": 108,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9444444444444444,
+            "train_wall_s": 0.00013769976794719696,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 23,
+            "examples": 112,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9464285714285714,
+            "train_wall_s": 0.00014229974476620555,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 24,
+            "examples": 116,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9482758620689655,
+            "train_wall_s": 0.00014679977903142571,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 25,
+            "examples": 120,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.95,
+            "train_wall_s": 0.00015159975737333298,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 26,
+            "examples": 124,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9516129032258065,
+            "train_wall_s": 0.0001562997349537909,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 27,
+            "examples": 128,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.953125,
+            "train_wall_s": 0.0001608997699804604,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 28,
+            "examples": 132,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9545454545454546,
+            "train_wall_s": 0.00016539974603801966,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 29,
+            "examples": 136,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9558823529411765,
+            "train_wall_s": 0.00016999972285702825,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 30,
+            "examples": 140,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 0.00017509970348328352,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 31,
+            "examples": 144,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9583333333333334,
+            "train_wall_s": 0.00017989968182519078,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 32,
+            "examples": 148,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9594594594594594,
+            "train_wall_s": 0.00018439965788275003,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 33,
+            "examples": 152,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9605263157894737,
+            "train_wall_s": 0.0001888996921479702,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 34,
+            "examples": 156,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9615384615384616,
+            "train_wall_s": 0.00019329972565174103,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 35,
+            "examples": 160,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9625,
+            "train_wall_s": 0.00019819976296275854,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 36,
+            "examples": 164,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9634146341463414,
+            "train_wall_s": 0.00020289974054321647,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 37,
+            "examples": 168,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9642857142857143,
+            "train_wall_s": 0.00020749971736222506,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 38,
+            "examples": 172,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9651162790697675,
+            "train_wall_s": 0.00021189975086599588,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 39,
+            "examples": 176,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9659090909090909,
+            "train_wall_s": 0.0002162997261621058,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 40,
+            "examples": 180,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.0002206997014582157,
+            "train_cpu_s": 0.0
+          }
+        ],
+        "threshold": {
+          "A": {
+            "examples": 5,
+            "train_wall_s": 1.750001683831215e-05,
+            "train_cpu_s": 0.0
+          },
+          "all": {
+            "examples": 104,
+            "train_wall_s": 0.00013269978808239102,
+            "train_cpu_s": 0.0
+          }
+        },
+        "state": {
+          "serialized_bytes": 160,
+          "count_cells": 27,
+          "trainable_parameters": null
+        },
+        "train_wall_per_step_s": 1.226109452545643e-06,
+        "train_cpu_per_step_s": 0.0,
+        "random_expected": 0.3333333333333333,
+        "oracle": 1.0
+      },
+      {
+        "seed": 61001,
+        "curve": [
+          {
+            "block": 1,
+            "examples": 5,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.4,
+            "train_wall_s": 9.300012607127428e-06,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 2,
+            "examples": 10,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7,
+            "train_wall_s": 1.5300000086426735e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 3,
+            "examples": 15,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8,
+            "train_wall_s": 2.0799983758479357e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 4,
+            "examples": 20,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.85,
+            "train_wall_s": 2.6399968191981316e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 5,
+            "examples": 25,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.88,
+            "train_wall_s": 3.17999511025846e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 6,
+            "examples": 30,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9,
+            "train_wall_s": 3.739993553608656e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 7,
+            "examples": 35,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9142857142857143,
+            "train_wall_s": 4.2899977415800095e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 8,
+            "examples": 40,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.925,
+            "train_wall_s": 4.819995956495404e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 9,
+            "examples": 45,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9333333333333333,
+            "train_wall_s": 5.3499999921768904e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 10,
+            "examples": 50,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.94,
+            "train_wall_s": 5.889998283237219e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 11,
+            "examples": 55,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9454545454545454,
+            "train_wall_s": 6.440002471208572e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 12,
+            "examples": 60,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.95,
+            "train_wall_s": 7.080001523718238e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 13,
+            "examples": 65,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9538461538461539,
+            "train_wall_s": 7.650000043213367e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 14,
+            "examples": 70,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 8.210004307329655e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 15,
+            "examples": 75,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.96,
+            "train_wall_s": 8.77000275067985e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 16,
+            "examples": 80,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9625,
+            "train_wall_s": 9.31000686250627e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 17,
+            "examples": 85,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9647058823529412,
+            "train_wall_s": 9.870011126622558e-05,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 18,
+            "examples": 90,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.0001042000949382782,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 19,
+            "examples": 95,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.968421052631579,
+            "train_wall_s": 0.00010960007784888148,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 20,
+            "examples": 100,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.97,
+            "train_wall_s": 0.00011500006075948477,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 21,
+            "examples": 104,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9423076923076923,
+            "train_wall_s": 0.00011980003910139203,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 22,
+            "examples": 108,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9444444444444444,
+            "train_wall_s": 0.0001246000174432993,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 23,
+            "examples": 112,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9464285714285714,
+            "train_wall_s": 0.00012909999350085855,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 24,
+            "examples": 116,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9482758620689655,
+            "train_wall_s": 0.0001335999695584178,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 25,
+            "examples": 120,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.95,
+            "train_wall_s": 0.00013800000306218863,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 26,
+            "examples": 124,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9516129032258065,
+            "train_wall_s": 0.00014240003656595945,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 27,
+            "examples": 128,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.953125,
+            "train_wall_s": 0.00014670006930828094,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 28,
+            "examples": 132,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9545454545454546,
+            "train_wall_s": 0.00015269999857991934,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 29,
+            "examples": 136,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9558823529411765,
+            "train_wall_s": 0.00015700003132224083,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 30,
+            "examples": 140,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9571428571428572,
+            "train_wall_s": 0.00016140006482601166,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 31,
+            "examples": 144,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9583333333333334,
+            "train_wall_s": 0.00016580009832978249,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 32,
+            "examples": 148,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9594594594594594,
+            "train_wall_s": 0.00017010007286444306,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 33,
+            "examples": 152,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9605263157894737,
+            "train_wall_s": 0.00017440010560676455,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 34,
+            "examples": 156,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9615384615384616,
+            "train_wall_s": 0.00017880013911053538,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 35,
+            "examples": 160,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9625,
+            "train_wall_s": 0.00018340011592954397,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 36,
+            "examples": 164,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9634146341463414,
+            "train_wall_s": 0.00018770009046420455,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 37,
+            "examples": 168,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9642857142857143,
+            "train_wall_s": 0.00019220012472942472,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 38,
+            "examples": 172,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9651162790697675,
+            "train_wall_s": 0.00019660015823319554,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 39,
+            "examples": 176,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9659090909090909,
+            "train_wall_s": 0.00020630017388612032,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 40,
+            "examples": 180,
+            "A": 1.0,
+            "B": 1.0,
+            "all": 1.0,
+            "prequential": 0.9666666666666667,
+            "train_wall_s": 0.00021100015146657825,
+            "train_cpu_s": 0.0
+          }
+        ],
+        "threshold": {
+          "A": {
+            "examples": 5,
+            "train_wall_s": 9.300012607127428e-06,
+            "train_cpu_s": 0.0
+          },
+          "all": {
+            "examples": 104,
+            "train_wall_s": 0.00011980003910139203,
+            "train_cpu_s": 0.0
+          }
+        },
+        "state": {
+          "serialized_bytes": 160,
+          "count_cells": 27,
+          "trainable_parameters": null
+        },
+        "train_wall_per_step_s": 1.1722230637032126e-06,
+        "train_cpu_per_step_s": 0.0,
+        "random_expected": 0.3333333333333333,
+        "oracle": 1.0
+      }
+    ]
+  },
+  "transformer": {
+    "method": "transformer",
+    "import_wall_s": 2.167766400030814,
+    "import_cpu_s": 1.8125,
+    "rss_before_import_bytes": 21958656,
+    "rss_after_import_bytes": 500695040,
+    "peak_rss_bytes": 597397504,
+    "process_wall_s": 6.683549600013066,
+    "process_cpu_s": 4.03125,
+    "lives": [
+      {
+        "seed": 61000,
+        "curve": [
+          {
+            "block": 1,
+            "examples": 5,
+            "A": 0.6,
+            "B": null,
+            "all": null,
+            "prequential": 0.4,
+            "train_wall_s": 1.4174759999732487,
+            "train_cpu_s": 0.109375
+          },
+          {
+            "block": 2,
+            "examples": 10,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.5,
+            "train_wall_s": 1.4287156999926083,
+            "train_cpu_s": 0.125
+          },
+          {
+            "block": 3,
+            "examples": 15,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.6,
+            "train_wall_s": 1.4391866000369191,
+            "train_cpu_s": 0.140625
+          },
+          {
+            "block": 4,
+            "examples": 20,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.65,
+            "train_wall_s": 1.4498114999150857,
+            "train_cpu_s": 0.140625
+          },
+          {
+            "block": 5,
+            "examples": 25,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.68,
+            "train_wall_s": 1.4606365999788977,
+            "train_cpu_s": 0.15625
+          },
+          {
+            "block": 6,
+            "examples": 30,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.7,
+            "train_wall_s": 1.4719210999901406,
+            "train_cpu_s": 0.171875
+          },
+          {
+            "block": 7,
+            "examples": 35,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7428571428571429,
+            "train_wall_s": 1.483297600003425,
+            "train_cpu_s": 0.1875
+          },
+          {
+            "block": 8,
+            "examples": 40,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.775,
+            "train_wall_s": 1.4942454000702128,
+            "train_cpu_s": 0.1875
+          },
+          {
+            "block": 9,
+            "examples": 45,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8,
+            "train_wall_s": 1.5049375000526197,
+            "train_cpu_s": 0.203125
+          },
+          {
+            "block": 10,
+            "examples": 50,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.82,
+            "train_wall_s": 1.5157157000503503,
+            "train_cpu_s": 0.21875
+          },
+          {
+            "block": 11,
+            "examples": 55,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8363636363636363,
+            "train_wall_s": 1.5270446001086384,
+            "train_cpu_s": 0.21875
+          },
+          {
+            "block": 12,
+            "examples": 60,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.85,
+            "train_wall_s": 1.5378408000105992,
+            "train_cpu_s": 0.234375
+          },
+          {
+            "block": 13,
+            "examples": 65,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8615384615384616,
+            "train_wall_s": 1.5485811000107788,
+            "train_cpu_s": 0.25
+          },
+          {
+            "block": 14,
+            "examples": 70,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8714285714285714,
+            "train_wall_s": 1.5593289999524131,
+            "train_cpu_s": 0.265625
+          },
+          {
+            "block": 15,
+            "examples": 75,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.88,
+            "train_wall_s": 1.5698231999995187,
+            "train_cpu_s": 0.265625
+          },
+          {
+            "block": 16,
+            "examples": 80,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8875,
+            "train_wall_s": 1.581775300030131,
+            "train_cpu_s": 0.28125
+          },
+          {
+            "block": 17,
+            "examples": 85,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8941176470588236,
+            "train_wall_s": 1.5922398000839166,
+            "train_cpu_s": 0.296875
+          },
+          {
+            "block": 18,
+            "examples": 90,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9,
+            "train_wall_s": 1.6028673000982963,
+            "train_cpu_s": 0.296875
+          },
+          {
+            "block": 19,
+            "examples": 95,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9052631578947369,
+            "train_wall_s": 1.6133881001733243,
+            "train_cpu_s": 0.3125
+          },
+          {
+            "block": 20,
+            "examples": 100,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.91,
+            "train_wall_s": 1.623825800139457,
+            "train_cpu_s": 0.328125
+          },
+          {
+            "block": 21,
+            "examples": 104,
+            "A": 1.0,
+            "B": 0.5,
+            "all": 0.7777777777777778,
+            "prequential": 0.8942307692307693,
+            "train_wall_s": 1.6321270001353696,
+            "train_cpu_s": 0.328125
+          },
+          {
+            "block": 22,
+            "examples": 108,
+            "A": 0.8,
+            "B": 0.5,
+            "all": 0.6666666666666666,
+            "prequential": 0.8796296296296297,
+            "train_wall_s": 1.64057470014086,
+            "train_cpu_s": 0.34375
+          },
+          {
+            "block": 23,
+            "examples": 112,
+            "A": 0.8,
+            "B": 0.5,
+            "all": 0.6666666666666666,
+            "prequential": 0.8660714285714286,
+            "train_wall_s": 1.6490235001547262,
+            "train_cpu_s": 0.359375
+          },
+          {
+            "block": 24,
+            "examples": 116,
+            "A": 0.6,
+            "B": 0.75,
+            "all": 0.6666666666666666,
+            "prequential": 0.8620689655172413,
+            "train_wall_s": 1.6575634001055732,
+            "train_cpu_s": 0.359375
+          },
+          {
+            "block": 25,
+            "examples": 120,
+            "A": 0.4,
+            "B": 0.5,
+            "all": 0.4444444444444444,
+            "prequential": 0.85,
+            "train_wall_s": 1.6664139001513831,
+            "train_cpu_s": 0.375
+          },
+          {
+            "block": 26,
+            "examples": 124,
+            "A": 0.6,
+            "B": 0.75,
+            "all": 0.6666666666666666,
+            "prequential": 0.8387096774193549,
+            "train_wall_s": 1.6748090001638047,
+            "train_cpu_s": 0.375
+          },
+          {
+            "block": 27,
+            "examples": 128,
+            "A": 0.4,
+            "B": 0.75,
+            "all": 0.5555555555555556,
+            "prequential": 0.8359375,
+            "train_wall_s": 1.683246100146789,
+            "train_cpu_s": 0.390625
+          },
+          {
+            "block": 28,
+            "examples": 132,
+            "A": 0.4,
+            "B": 0.5,
+            "all": 0.4444444444444444,
+            "prequential": 0.8333333333333334,
+            "train_wall_s": 1.6919714000541717,
+            "train_cpu_s": 0.40625
+          },
+          {
+            "block": 29,
+            "examples": 136,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8235294117647058,
+            "train_wall_s": 1.7006521999719553,
+            "train_cpu_s": 0.40625
+          },
+          {
+            "block": 30,
+            "examples": 140,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8285714285714286,
+            "train_wall_s": 1.7091889000148512,
+            "train_cpu_s": 0.421875
+          },
+          {
+            "block": 31,
+            "examples": 144,
+            "A": 0.6,
+            "B": 1.0,
+            "all": 0.7777777777777778,
+            "prequential": 0.8333333333333334,
+            "train_wall_s": 1.717694199993275,
+            "train_cpu_s": 0.4375
+          },
+          {
+            "block": 32,
+            "examples": 148,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8378378378378378,
+            "train_wall_s": 1.7261204000678845,
+            "train_cpu_s": 0.4375
+          },
+          {
+            "block": 33,
+            "examples": 152,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8421052631578947,
+            "train_wall_s": 1.7349067000905052,
+            "train_cpu_s": 0.453125
+          },
+          {
+            "block": 34,
+            "examples": 156,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8461538461538461,
+            "train_wall_s": 1.743478100048378,
+            "train_cpu_s": 0.453125
+          },
+          {
+            "block": 35,
+            "examples": 160,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.85,
+            "train_wall_s": 1.7518932999810204,
+            "train_cpu_s": 0.453125
+          },
+          {
+            "block": 36,
+            "examples": 164,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8536585365853658,
+            "train_wall_s": 1.7603935000370257,
+            "train_cpu_s": 0.46875
+          },
+          {
+            "block": 37,
+            "examples": 168,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8571428571428571,
+            "train_wall_s": 1.7688334000413306,
+            "train_cpu_s": 0.46875
+          },
+          {
+            "block": 38,
+            "examples": 172,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8604651162790697,
+            "train_wall_s": 1.77737500006333,
+            "train_cpu_s": 0.484375
+          },
+          {
+            "block": 39,
+            "examples": 176,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8636363636363636,
+            "train_wall_s": 1.7859203000552952,
+            "train_cpu_s": 0.484375
+          },
+          {
+            "block": 40,
+            "examples": 180,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8666666666666667,
+            "train_wall_s": 1.7944459000136703,
+            "train_cpu_s": 0.484375
+          }
+        ],
+        "threshold": {
+          "A": {
+            "examples": 35,
+            "train_wall_s": 1.483297600003425,
+            "train_cpu_s": 0.1875
+          },
+          "all": null
+        },
+        "state": {
+          "serialized_bytes": 46051,
+          "model_tensor_bytes": 9420,
+          "trainable_parameters": 2355
+        },
+        "train_wall_per_step_s": 0.009969143888964836,
+        "train_cpu_per_step_s": 0.002690972222222222,
+        "random_expected": 0.3333333333333333,
+        "oracle": 1.0
+      },
+      {
+        "seed": 61001,
+        "curve": [
+          {
+            "block": 1,
+            "examples": 5,
+            "A": 0.6,
+            "B": null,
+            "all": null,
+            "prequential": 0.2,
+            "train_wall_s": 0.011583899904508144,
+            "train_cpu_s": 0.0
+          },
+          {
+            "block": 2,
+            "examples": 10,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.4,
+            "train_wall_s": 0.022004099912010133,
+            "train_cpu_s": 0.015625
+          },
+          {
+            "block": 3,
+            "examples": 15,
+            "A": 0.8,
+            "B": null,
+            "all": null,
+            "prequential": 0.5333333333333333,
+            "train_wall_s": 0.034356099902652204,
+            "train_cpu_s": 0.015625
+          },
+          {
+            "block": 4,
+            "examples": 20,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.6,
+            "train_wall_s": 0.045365599915385246,
+            "train_cpu_s": 0.015625
+          },
+          {
+            "block": 5,
+            "examples": 25,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.68,
+            "train_wall_s": 0.05573509988607839,
+            "train_cpu_s": 0.015625
+          },
+          {
+            "block": 6,
+            "examples": 30,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7333333333333333,
+            "train_wall_s": 0.06614819983951747,
+            "train_cpu_s": 0.03125
+          },
+          {
+            "block": 7,
+            "examples": 35,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.7714285714285715,
+            "train_wall_s": 0.07694819988682866,
+            "train_cpu_s": 0.046875
+          },
+          {
+            "block": 8,
+            "examples": 40,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8,
+            "train_wall_s": 0.08762619982007891,
+            "train_cpu_s": 0.046875
+          },
+          {
+            "block": 9,
+            "examples": 45,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8222222222222222,
+            "train_wall_s": 0.09813499980373308,
+            "train_cpu_s": 0.0625
+          },
+          {
+            "block": 10,
+            "examples": 50,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.84,
+            "train_wall_s": 0.10851789981825277,
+            "train_cpu_s": 0.078125
+          },
+          {
+            "block": 11,
+            "examples": 55,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8545454545454545,
+            "train_wall_s": 0.11947079986566678,
+            "train_cpu_s": 0.078125
+          },
+          {
+            "block": 12,
+            "examples": 60,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8666666666666667,
+            "train_wall_s": 0.12996859988197684,
+            "train_cpu_s": 0.09375
+          },
+          {
+            "block": 13,
+            "examples": 65,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8769230769230769,
+            "train_wall_s": 0.14099389989860356,
+            "train_cpu_s": 0.109375
+          },
+          {
+            "block": 14,
+            "examples": 70,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8857142857142857,
+            "train_wall_s": 0.1519414998474531,
+            "train_cpu_s": 0.125
+          },
+          {
+            "block": 15,
+            "examples": 75,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.8933333333333333,
+            "train_wall_s": 0.16260309977224097,
+            "train_cpu_s": 0.125
+          },
+          {
+            "block": 16,
+            "examples": 80,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9,
+            "train_wall_s": 0.17339399980846792,
+            "train_cpu_s": 0.140625
+          },
+          {
+            "block": 17,
+            "examples": 85,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9058823529411765,
+            "train_wall_s": 0.1840127998148091,
+            "train_cpu_s": 0.15625
+          },
+          {
+            "block": 18,
+            "examples": 90,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9111111111111111,
+            "train_wall_s": 0.19455349980853498,
+            "train_cpu_s": 0.15625
+          },
+          {
+            "block": 19,
+            "examples": 95,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.9157894736842105,
+            "train_wall_s": 0.20550139987608418,
+            "train_cpu_s": 0.171875
+          },
+          {
+            "block": 20,
+            "examples": 100,
+            "A": 1.0,
+            "B": null,
+            "all": null,
+            "prequential": 0.92,
+            "train_wall_s": 0.21594239986734465,
+            "train_cpu_s": 0.1875
+          },
+          {
+            "block": 21,
+            "examples": 104,
+            "A": 1.0,
+            "B": 0.75,
+            "all": 0.8888888888888888,
+            "prequential": 0.9134615384615384,
+            "train_wall_s": 0.22446379979373887,
+            "train_cpu_s": 0.1875
+          },
+          {
+            "block": 22,
+            "examples": 108,
+            "A": 1.0,
+            "B": 0.75,
+            "all": 0.8888888888888888,
+            "prequential": 0.9074074074074074,
+            "train_wall_s": 0.2337315998156555,
+            "train_cpu_s": 0.203125
+          },
+          {
+            "block": 23,
+            "examples": 112,
+            "A": 0.6,
+            "B": 1.0,
+            "all": 0.7777777777777778,
+            "prequential": 0.8928571428571429,
+            "train_wall_s": 0.24232349987141788,
+            "train_cpu_s": 0.21875
+          },
+          {
+            "block": 24,
+            "examples": 116,
+            "A": 0.4,
+            "B": 0.75,
+            "all": 0.5555555555555556,
+            "prequential": 0.896551724137931,
+            "train_wall_s": 0.2510746998596005,
+            "train_cpu_s": 0.21875
+          },
+          {
+            "block": 25,
+            "examples": 120,
+            "A": 0.4,
+            "B": 0.75,
+            "all": 0.5555555555555556,
+            "prequential": 0.8916666666666667,
+            "train_wall_s": 0.25954819982871413,
+            "train_cpu_s": 0.234375
+          },
+          {
+            "block": 26,
+            "examples": 124,
+            "A": 0.4,
+            "B": 1.0,
+            "all": 0.6666666666666666,
+            "prequential": 0.8951612903225806,
+            "train_wall_s": 0.2682677998673171,
+            "train_cpu_s": 0.25
+          },
+          {
+            "block": 27,
+            "examples": 128,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.8984375,
+            "train_wall_s": 0.2768644998432137,
+            "train_cpu_s": 0.25
+          },
+          {
+            "block": 28,
+            "examples": 132,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9015151515151515,
+            "train_wall_s": 0.28592369984835386,
+            "train_cpu_s": 0.265625
+          },
+          {
+            "block": 29,
+            "examples": 136,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9044117647058824,
+            "train_wall_s": 0.294451899768319,
+            "train_cpu_s": 0.28125
+          },
+          {
+            "block": 30,
+            "examples": 140,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9071428571428571,
+            "train_wall_s": 0.3031695997924544,
+            "train_cpu_s": 0.28125
+          },
+          {
+            "block": 31,
+            "examples": 144,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9097222222222222,
+            "train_wall_s": 0.31205829983809963,
+            "train_cpu_s": 0.296875
+          },
+          {
+            "block": 32,
+            "examples": 148,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9121621621621622,
+            "train_wall_s": 0.32086839980911463,
+            "train_cpu_s": 0.296875
+          },
+          {
+            "block": 33,
+            "examples": 152,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9144736842105263,
+            "train_wall_s": 0.32978369982447475,
+            "train_cpu_s": 0.3125
+          },
+          {
+            "block": 34,
+            "examples": 156,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9166666666666666,
+            "train_wall_s": 0.33847239980241284,
+            "train_cpu_s": 0.328125
+          },
+          {
+            "block": 35,
+            "examples": 160,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.91875,
+            "train_wall_s": 0.34707269980572164,
+            "train_cpu_s": 0.328125
+          },
+          {
+            "block": 36,
+            "examples": 164,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9207317073170732,
+            "train_wall_s": 0.3557749997708015,
+            "train_cpu_s": 0.34375
+          },
+          {
+            "block": 37,
+            "examples": 168,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9226190476190477,
+            "train_wall_s": 0.36458289984147996,
+            "train_cpu_s": 0.359375
+          },
+          {
+            "block": 38,
+            "examples": 172,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9244186046511628,
+            "train_wall_s": 0.37319589988328516,
+            "train_cpu_s": 0.359375
+          },
+          {
+            "block": 39,
+            "examples": 176,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9261363636363636,
+            "train_wall_s": 0.38244949997169897,
+            "train_cpu_s": 0.375
+          },
+          {
+            "block": 40,
+            "examples": 180,
+            "A": 0.2,
+            "B": 1.0,
+            "all": 0.5555555555555556,
+            "prequential": 0.9277777777777778,
+            "train_wall_s": 0.39401949994498864,
+            "train_cpu_s": 0.390625
+          }
+        ],
+        "threshold": {
+          "A": {
+            "examples": 20,
+            "train_wall_s": 0.045365599915385246,
+            "train_cpu_s": 0.015625
+          },
+          "all": null
+        },
+        "state": {
+          "serialized_bytes": 46051,
+          "model_tensor_bytes": 9420,
+          "trainable_parameters": 2355
+        },
+        "train_wall_per_step_s": 0.0021889972219166034,
+        "train_cpu_per_step_s": 0.002170138888888889,
+        "random_expected": 0.3333333333333333,
+        "oracle": 1.0
+      }
+    ]
+  }
+}

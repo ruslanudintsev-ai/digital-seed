@@ -1,0 +1,119 @@
+{
+  "source_diffusion": "https://doi.org/10.1523/JNEUROSCI.3816-06.2007",
+  "source_human_bk": "https://doi.org/10.1111/apha.13800",
+  "comparisons": {
+    "180": {
+      "distances_nm": {
+        "13": {
+          "control_peak_uM": 53.72416533370752,
+          "buffered_at_control_peak_uM": 24.52734938357118,
+          "ratio": 0.45603595754845094,
+          "linear_steady_ratio": 0.4203503845086819
+        },
+        "15": {
+          "control_peak_uM": 46.07137009467746,
+          "buffered_at_control_peak_uM": 18.664277649045882,
+          "ratio": 0.4044703060937051,
+          "linear_steady_ratio": 0.36787944117144233
+        },
+        "50": {
+          "control_peak_uM": 11.176084634462704,
+          "buffered_at_control_peak_uM": 0.5988296178006104,
+          "ratio": 0.049328190089497216,
+          "linear_steady_ratio": 0.035673993347252395
+        },
+        "200": {
+          "control_peak_uM": 0.933853896239035,
+          "buffered_at_control_peak_uM": 0.05046724357966081,
+          "ratio": 0.0005286434575318547,
+          "linear_steady_ratio": 1.6195967923126097e-06
+        }
+      },
+      "max_mass_error_uM_um3": 6.844025068897253e-08
+    },
+    "360": {
+      "distances_nm": {
+        "13": {
+          "control_peak_uM": 53.665469702072784,
+          "buffered_at_control_peak_uM": 24.500728974631077,
+          "ratio": 0.456038697609056,
+          "linear_steady_ratio": 0.4203503845086819
+        },
+        "15": {
+          "control_peak_uM": 46.00531081280227,
+          "buffered_at_control_peak_uM": 18.629486123249066,
+          "ratio": 0.4042946461385519,
+          "linear_steady_ratio": 0.36787944117144233
+        },
+        "50": {
+          "control_peak_uM": 11.16683248474331,
+          "buffered_at_control_peak_uM": 0.5987245154412009,
+          "ratio": 0.04935978986768649,
+          "linear_steady_ratio": 0.035673993347252395
+        },
+        "200": {
+          "control_peak_uM": 0.9312052763667045,
+          "buffered_at_control_peak_uM": 0.0504660266712415,
+          "ratio": 0.0005288514308073232,
+          "linear_steady_ratio": 1.6195967923126097e-06
+        }
+      },
+      "max_mass_error_uM_um3": 7.742447294400989e-08
+    },
+    "720": {
+      "distances_nm": {
+        "13": {
+          "control_peak_uM": 53.65585659677886,
+          "buffered_at_control_peak_uM": 24.498798486243565,
+          "ratio": 0.45608446610874,
+          "linear_steady_ratio": 0.4203503845086819
+        },
+        "15": {
+          "control_peak_uM": 45.985842507063595,
+          "buffered_at_control_peak_uM": 18.618003425205572,
+          "ratio": 0.40421601981830096,
+          "linear_steady_ratio": 0.36787944117144233
+        },
+        "50": {
+          "control_peak_uM": 11.164571825048604,
+          "buffered_at_control_peak_uM": 0.5987082323694273,
+          "ratio": 0.049368364432430825,
+          "linear_steady_ratio": 0.035673993347252395
+        },
+        "200": {
+          "control_peak_uM": 0.930796618543563,
+          "buffered_at_control_peak_uM": 0.05046580811824357,
+          "ratio": 0.00052884866771378,
+          "linear_steady_ratio": 1.6195967923126097e-06
+        }
+      },
+      "max_mass_error_uM_um3": 7.348705061138716e-08
+    }
+  },
+  "max_ratio_refinement": 7.862632025096294e-05,
+  "unbuffered_step_t90_ms": {
+    "13": 0.02432375428958143,
+    "200": 5.757101607001523
+  },
+  "human_WT_equilibrium_normalized_G": {
+    "0": {
+      "-70": 1.0161256872774897e-06,
+      "-40": 6.322693523341203e-06,
+      "0": 7.235737312609655e-05,
+      "40": 0.0008274924377573289
+    },
+    "1": {
+      "-70": 8.870276529964774e-08,
+      "-40": 1.115363464224516e-06,
+      "0": 3.2611867562955005e-05,
+      "40": 0.0009526838991795198
+    },
+    "10": {
+      "-70": 0.00028313137464935445,
+      "-40": 0.0030651812226802806,
+      "0": 0.0688219059309865,
+      "40": 0.6398519859594503
+    }
+  },
+  "scope": "Rat/mouse granule-cell diffusion simulation reference; separate human recombinant steady-state conductance reference. Not a human coupled channel validation or a whole-cell model."
+}

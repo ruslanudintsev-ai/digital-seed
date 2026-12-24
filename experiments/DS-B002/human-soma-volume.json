@@ -1,0 +1,55 @@
+{
+  "scope": "Planert workbook Stats sheet cached published aggregate values, whole soma volumes, not free cytosol. Deitcher two archived hoc soma frusta, not cohort summary; no end caps.",
+  "workbook_sha256": "d9bcc4b235a47c11d64ba6be7dc9110433a3b15ec39ba71dbf3870e41a526688",
+  "stats": [
+    {
+      "etype": "slow",
+      "n": 19,
+      "min_um3": 1061.0,
+      "max_um3": 5860.0,
+      "mean_um3": 2868.0,
+      "sd_um3": 1421.0
+    },
+    {
+      "etype": "fast",
+      "n": 13,
+      "min_um3": 1334.0,
+      "max_um3": 4247.0,
+      "mean_um3": 2485.0,
+      "sd_um3": 849.8
+    },
+    {
+      "etype": "doub",
+      "n": 16,
+      "min_um3": 1529.0,
+      "max_um3": 5175.0,
+      "mean_um3": 3162.0,
+      "sd_um3": 982.9
+    },
+    {
+      "etype": "LowRin",
+      "n": 22,
+      "min_um3": 2095.0,
+      "max_um3": 6574.0,
+      "mean_um3": 4041.0,
+      "sd_um3": 1252.0
+    }
+  ],
+  "weighted_mean_um3": 3232.7285714285713,
+  "morph": [
+    {
+      "file": "0471.hoc",
+      "sha256": "bfbc269fbb0e3222667dbe7d02db9beae09876307c1984fe02bd45eeaf38e1b5",
+      "points": 21,
+      "surface_um2": 950.3607502096003,
+      "volume_um3": 2675.989171486725
+    },
+    {
+      "file": "1148.hoc",
+      "sha256": "fa0ce7feaf7090a6d2768082f99b766ac9776dc9a07fa64180881ef498dc3179",
+      "points": 21,
+      "surface_um2": 1170.7598769731935,
+      "volume_um3": 3619.613604063661
+    }
+  ]
+}

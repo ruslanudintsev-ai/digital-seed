@@ -1,0 +1,76 @@
+{
+  "scope": "first five APs, ideal command not native NEURON; archived human command and human normalized current reference, exact biological waveform variant uncertain",
+  "source": "Dataverse v3 H_wide.csv, 318542-apclamp_k.py, 318543-amps_k.csv, K_data_fig2.xlsx; both source file checksums verified",
+  "crop_ms": [
+    199,
+    307
+  ],
+  "temperature_human_c": 34,
+  "voltage_shift_mv": 0,
+  "ek_mv": -101,
+  "measured": [
+    {
+      "n": 14,
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    {
+      "n": 14,
+      "mean": 0.8673712153025145,
+      "sd": 0.06362989042790776
+    },
+    {
+      "n": 14,
+      "mean": 0.7963687835469971,
+      "sd": 0.07795357809306412
+    },
+    {
+      "n": 14,
+      "mean": 0.7366440565810526,
+      "sd": 0.06633346379475401
+    },
+    {
+      "n": 14,
+      "mean": 0.7214215956764292,
+      "sd": 0.0711690860968063
+    }
+  ],
+  "models": {
+    "HH": {
+      "ratios_dt_008": [
+        1.0,
+        1.4345452282310052,
+        1.3810559652154448,
+        1.318518140201642,
+        1.2794417709373989
+      ],
+      "ratios_dt_004": [
+        1.0,
+        1.43488592590473,
+        1.3814053408975158,
+        1.3188189689265017,
+        1.2797298896240512
+      ],
+      "mae_pp": 45.86068948491611,
+      "max_refinement_pp": 0.03493756820709404
+    },
+    "human": {
+      "ratios_dt_008": [
+        1.0,
+        1.0578028203493974,
+        1.007935857830771,
+        0.9702473763050625,
+        0.9388710060672122
+      ],
+      "ratios_dt_004": [
+        1.0,
+        1.0580051362619585,
+        1.0081102337513765,
+        0.9704126910473312,
+        0.9390456858088531
+      ],
+      "mae_pp": 17.075361915250518,
+      "max_refinement_pp": 0.02023159125610352
+    }
+  }
+}

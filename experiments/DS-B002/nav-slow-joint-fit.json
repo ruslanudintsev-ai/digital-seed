@@ -1,0 +1,2405 @@
+{
+  "protocol": "Bounded one-/two-population slow availability with monotone logistic equilibrium, log-linear tau(-120..0mV), exact piecewise clamp state transitions; use measured aggregate model fast-current ratios as approximation. Each protocol equal mean-square weight. 18 deterministic random restarts; all-point calibration and held-out every third point (index mod 3=1). Voltage normalized to first (training) point. No cell output targets; held-out points from same cohort, not independent biological validation. Two components do not establish molecular subtypes.",
+  "rows": [
+    {
+      "condition": "control",
+      "populations": 1,
+      "split": "all",
+      "params": [
+        0.09506319653934506,
+        -50.5407421643808,
+        7.825148912399803,
+        7.246806877823487,
+        5.447947763301589
+      ],
+      "cost": 0.0024753649427722495,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.04318717064547952,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9485066666666666,
+              "predicted": 0.9883121301308112,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.9242666666666667,
+              "predicted": 0.9818487679248943,
+              "train": true
+            },
+            {
+              "x": 22.0,
+              "observed": 0.9220183333333334,
+              "predicted": 0.9758233898727581,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.9048933333333333,
+              "predicted": 0.969840786835709,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.9059266666666667,
+              "predicted": 0.9639006551237459,
+              "train": true
+            },
+            {
+              "x": 52.0,
+              "observed": 0.8933466666666667,
+              "predicted": 0.9580026932270672,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.86545,
+              "predicted": 0.9302700977011027,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.7756516666666666,
+              "predicted": 0.8244036216439697,
+              "train": true
+            },
+            {
+              "x": 500.0,
+              "observed": 0.7013166666666667,
+              "predicted": 0.7325965339279452,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.6288833333333333,
+              "predicted": 0.6529817052417687,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.5780533333333333,
+              "predicted": 0.5839399666960982,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.54569,
+              "predicted": 0.5529376214362126,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.35213333333333335,
+              "predicted": 0.3390070105770452,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.2649566666666667,
+              "predicted": 0.23408618460652914,
+              "train": true
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.21419833333333332,
+              "predicted": 0.18262847278995223,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.18903333333333333,
+              "predicted": 0.15739138491054513,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.17338,
+              "predicted": 0.14501402528555424,
+              "train": true
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.04249437057980798,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.168355,
+              "predicted": 0.15739138491054513,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.25468833333333335,
+              "predicted": 0.2284922834609345,
+              "train": true
+            },
+            {
+              "x": 50.0,
+              "observed": 0.33513,
+              "predicted": 0.2921418816210322,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.4030883333333333,
+              "predicted": 0.35054012220824776,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.45055333333333336,
+              "predicted": 0.40412051237905666,
+              "train": true
+            },
+            {
+              "x": 110.0,
+              "observed": 0.5098716666666666,
+              "predicted": 0.45328052446489364,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.61503,
+              "predicted": 0.6288990756077308,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.7948933333333333,
+              "predicted": 0.8431252206530723,
+              "train": true
+            },
+            {
+              "x": 600.0,
+              "observed": 0.865415,
+              "predicted": 0.9336846265326615,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.8991366666666667,
+              "predicted": 0.9719666298405603,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.9293883333333334,
+              "predicted": 0.9881495074006733,
+              "train": true
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.9597233333333334,
+              "predicted": 0.9986231420614411,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.9786716666666666,
+              "predicted": 0.9999814136294143,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9889383333333334,
+              "predicted": 0.9999997491003475,
+              "train": true
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.99063,
+              "predicted": 0.9999999966130704,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 0.9979716666666667,
+              "predicted": 0.9999999999542744,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.03577466486507848,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 0.9962172727272728,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.9929409090909092,
+              "predicted": 0.998630968561202,
+              "train": true
+            },
+            {
+              "x": -90.0,
+              "observed": 0.9889663636363636,
+              "predicted": 0.9940638153559411,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.9754481818181818,
+              "predicted": 0.9788499262555513,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.9229181818181817,
+              "predicted": 0.9301412854629284,
+              "train": true
+            },
+            {
+              "x": -60.0,
+              "observed": 0.7815645454545455,
+              "predicted": 0.7959299949789949,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.5572636363636364,
+              "predicted": 0.5471946292159513,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.33119,
+              "predicted": 0.3091655968262795,
+              "train": true
+            },
+            {
+              "x": -30.0,
+              "observed": 0.1674909090909091,
+              "predicted": 0.18985560962023934,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.08201818181818182,
+              "predicted": 0.14886658892060733,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.04639181818181818,
+              "predicted": 0.136834968604337,
+              "train": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "control",
+      "populations": 1,
+      "split": "heldout",
+      "params": [
+        0.10690132267864251,
+        -51.11271584596704,
+        7.179956545251719,
+        7.20156905551465,
+        5.443797389267798
+      ],
+      "cost": 0.0021970824878493438,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.04174959476687221,
+          "test_rmse": 0.0405171186934981,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9485066666666666,
+              "predicted": 0.9882716981815256,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.9242666666666667,
+              "predicted": 0.9816083736566344,
+              "train": false
+            },
+            {
+              "x": 22.0,
+              "observed": 0.9220183333333334,
+              "predicted": 0.9753864884739949,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.9048933333333333,
+              "predicted": 0.9692108097702845,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.9059266666666667,
+              "predicted": 0.9630809943716292,
+              "train": false
+            },
+            {
+              "x": 52.0,
+              "observed": 0.8933466666666667,
+              "predicted": 0.956996701676962,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.86545,
+              "predicted": 0.9284151808900558,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.7756516666666666,
+              "predicted": 0.819744959688759,
+              "train": false
+            },
+            {
+              "x": 500.0,
+              "observed": 0.7013166666666667,
+              "predicted": 0.7261258295769285,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.6288833333333333,
+              "predicted": 0.6454731776727727,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.5780533333333333,
+              "predicted": 0.5759911150707945,
+              "train": false
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.54569,
+              "predicted": 0.5449468292910269,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.35213333333333335,
+              "predicted": 0.33416249485855676,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.2649566666666667,
+              "predicted": 0.23413748965859768,
+              "train": false
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.21419833333333332,
+              "predicted": 0.1866719050258972,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.18903333333333333,
+              "predicted": 0.16414771999816197,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.17338,
+              "predicted": 0.15345915658765,
+              "train": false
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.04131139493598272,
+          "test_rmse": 0.0405382356814809,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.168355,
+              "predicted": 0.16414771999816197,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.25468833333333335,
+              "predicted": 0.23503328122315256,
+              "train": false
+            },
+            {
+              "x": 50.0,
+              "observed": 0.33513,
+              "predicted": 0.2983945456921949,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.4030883333333333,
+              "predicted": 0.356507418363501,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.45055333333333336,
+              "predicted": 0.40980689345302634,
+              "train": false
+            },
+            {
+              "x": 110.0,
+              "observed": 0.5098716666666666,
+              "predicted": 0.4586916571287896,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.61503,
+              "predicted": 0.633163647262918,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.7948933333333333,
+              "predicted": 0.8454822956770681,
+              "train": false
+            },
+            {
+              "x": 600.0,
+              "observed": 0.865415,
+              "predicted": 0.9349145176831976,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.8991366666666667,
+              "predicted": 0.9725848890457377,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.9293883333333334,
+              "predicted": 0.9884522894832941,
+              "train": false
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.9597233333333334,
+              "predicted": 0.9986702788113576,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.9786716666666666,
+              "predicted": 0.9999823684703811,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9889383333333334,
+              "predicted": 0.9999997662135146,
+              "train": false
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.99063,
+              "predicted": 0.999999996900087,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 0.9979716666666667,
+              "predicted": 0.9999999999588914,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.030732799432266242,
+          "test_rmse": 0.05425317580297067,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 0.9962172727272728,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.9929409090909092,
+              "predicted": 0.9990447800778828,
+              "train": false
+            },
+            {
+              "x": -90.0,
+              "observed": 0.9889663636363636,
+              "predicted": 0.9956404558762956,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.9754481818181818,
+              "predicted": 0.9832439936822411,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.9229181818181817,
+              "predicted": 0.9390102486940834,
+              "train": false
+            },
+            {
+              "x": -60.0,
+              "observed": 0.7815645454545455,
+              "predicted": 0.8027221822378262,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.5572636363636364,
+              "predicted": 0.5348312637345682,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.33119,
+              "predicted": 0.2919246486325735,
+              "train": false
+            },
+            {
+              "x": -30.0,
+              "observed": 0.1674909090909091,
+              "predicted": 0.18572432103574657,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.08201818181818182,
+              "predicted": 0.1541887662966785,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.04639181818181818,
+              "predicted": 0.1460695421900468,
+              "train": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "control",
+      "populations": 2,
+      "split": "all",
+      "params": [
+        0.02291289371683267,
+        -52.45111480122853,
+        7.825765517433721,
+        7.776265295344612,
+        5.071475683449078,
+        0.008756801977249045,
+        -33.177903945455164,
+        4.124781595355195,
+        4.2909022454020604,
+        7.2128472535687616,
+        0.8320275259356915
+      ],
+      "cost": 0.0005013366542004048,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.025560294748214384,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9485066666666666,
+              "predicted": 0.9844813052549358,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.9242666666666667,
+              "predicted": 0.960580990422101,
+              "train": true
+            },
+            {
+              "x": 22.0,
+              "observed": 0.9220183333333334,
+              "predicted": 0.9396915287379161,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.9048933333333333,
+              "predicted": 0.9210862372060444,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.9059266666666667,
+              "predicted": 0.9044744506123379,
+              "train": true
+            },
+            {
+              "x": 52.0,
+              "observed": 0.8933466666666667,
+              "predicted": 0.8896026919034558,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.86545,
+              "predicted": 0.8362541603503902,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.7756516666666666,
+              "predicted": 0.7391579070943086,
+              "train": true
+            },
+            {
+              "x": 500.0,
+              "observed": 0.7013166666666667,
+              "predicted": 0.6831115076336872,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.6288833333333333,
+              "predicted": 0.6337254848404033,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.5780533333333333,
+              "predicted": 0.5884535616635538,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.54569,
+              "predicted": 0.5672073916275846,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.35213333333333335,
+              "predicted": 0.39730544707467114,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.2649566666666667,
+              "predicted": 0.2856247209857698,
+              "train": true
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.21419833333333332,
+              "predicted": 0.21221415360489662,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.18903333333333333,
+              "predicted": 0.16395952998343208,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.17338,
+              "predicted": 0.13224054477564479,
+              "train": true
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.015428969343820768,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.168355,
+              "predicted": 0.16395952998343208,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.25468833333333335,
+              "predicted": 0.24705985175742506,
+              "train": true
+            },
+            {
+              "x": 50.0,
+              "observed": 0.33513,
+              "predicted": 0.31902354563287555,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.4030883333333333,
+              "predicted": 0.3827476799577836,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.45055333333333336,
+              "predicted": 0.4392004755711447,
+              "train": true
+            },
+            {
+              "x": 110.0,
+              "observed": 0.5098716666666666,
+              "predicted": 0.4892357602253483,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.61503,
+              "predicted": 0.6532098800544843,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.7948933333333333,
+              "predicted": 0.8181039590861361,
+              "train": true
+            },
+            {
+              "x": 600.0,
+              "observed": 0.865415,
+              "predicted": 0.8765044066862501,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.8991366666666667,
+              "predicted": 0.9029757187275572,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.9293883333333334,
+              "predicted": 0.9189959744381847,
+              "train": true
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.9597233333333334,
+              "predicted": 0.9448363812459275,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.9786716666666666,
+              "predicted": 0.9736308738797451,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9889383333333334,
+              "predicted": 0.9873818768976822,
+              "train": true
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.99063,
+              "predicted": 0.9939619656230099,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 0.9979716666666667,
+              "predicted": 0.9971106749048751,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.01054948082953152,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 0.9962172727272728,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.9929409090909092,
+              "predicted": 0.9984914584472352,
+              "train": true
+            },
+            {
+              "x": -90.0,
+              "observed": 0.9889663636363636,
+              "predicted": 0.9934346020683766,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.9754481818181818,
+              "predicted": 0.9765930959217141,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.9229181818181817,
+              "predicted": 0.9234553012820905,
+              "train": true
+            },
+            {
+              "x": -60.0,
+              "observed": 0.7815645454545455,
+              "predicted": 0.7843799989626291,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.5572636363636364,
+              "predicted": 0.551737626607596,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.33119,
+              "predicted": 0.33603004048427865,
+              "train": true
+            },
+            {
+              "x": -30.0,
+              "observed": 0.1674909090909091,
+              "predicted": 0.16305321560891745,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.08201818181818182,
+              "predicted": 0.08969597739151877,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.04639181818181818,
+              "predicted": 0.07828215648260275,
+              "train": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "control",
+      "populations": 2,
+      "split": "heldout",
+      "params": [
+        0.03377591703546291,
+        -52.891287569942754,
+        7.731548818043245,
+        7.718500705683083,
+        5.074291421585571,
+        0.0597231257172438,
+        -31.017771819877233,
+        1.0000000000000164,
+        4.382061863900175,
+        7.187795577005122,
+        0.8197662749159171
+      ],
+      "cost": 0.0003958847823601922,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.02235453236992654,
+          "test_rmse": 0.027604959993032422,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9485066666666666,
+              "predicted": 0.9847682922176055,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.9242666666666667,
+              "predicted": 0.9620491422550674,
+              "train": false
+            },
+            {
+              "x": 22.0,
+              "observed": 0.9220183333333334,
+              "predicted": 0.9419783885599979,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.9048933333333333,
+              "predicted": 0.9238992275580268,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.9059266666666667,
+              "predicted": 0.9075792751411194,
+              "train": false
+            },
+            {
+              "x": 52.0,
+              "observed": 0.8933466666666667,
+              "predicted": 0.8928134449576691,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.86545,
+              "predicted": 0.8384568302692363,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.7756516666666666,
+              "predicted": 0.7348784673504887,
+              "train": false
+            },
+            {
+              "x": 500.0,
+              "observed": 0.7013166666666667,
+              "predicted": 0.6765561048703228,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.6288833333333333,
+              "predicted": 0.6261869337530988,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.5780533333333333,
+              "predicted": 0.5803481637742709,
+              "train": false
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.54569,
+              "predicted": 0.5589222543434368,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.35213333333333335,
+              "predicted": 0.3897756878731082,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.2649566666666667,
+              "predicted": 0.2813315319957453,
+              "train": false
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.21419833333333332,
+              "predicted": 0.21180497689471617,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.18903333333333333,
+              "predicted": 0.16722957469613067,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.17338,
+              "predicted": 0.13865104842975098,
+              "train": false
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.01579020006126824,
+          "test_rmse": 0.012123532772498271,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.168355,
+              "predicted": 0.16722957469613067,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.25468833333333335,
+              "predicted": 0.24952533118760492,
+              "train": false
+            },
+            {
+              "x": 50.0,
+              "observed": 0.33513,
+              "predicted": 0.32078186302672546,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.4030883333333333,
+              "predicted": 0.3839133316096534,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.45055333333333336,
+              "predicted": 0.4398717066810652,
+              "train": false
+            },
+            {
+              "x": 110.0,
+              "observed": 0.5098716666666666,
+              "predicted": 0.48949677916883894,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.61503,
+              "predicted": 0.652378668500558,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.7948933333333333,
+              "predicted": 0.8169424245089145,
+              "train": false
+            },
+            {
+              "x": 600.0,
+              "observed": 0.865415,
+              "predicted": 0.8757623981999226,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.8991366666666667,
+              "predicted": 0.9026750662283188,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.9293883333333334,
+              "predicted": 0.9190423126182566,
+              "train": false
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.9597233333333334,
+              "predicted": 0.9453873503881257,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.9786716666666666,
+              "predicted": 0.9743785616949796,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9889383333333334,
+              "predicted": 0.9879667732332537,
+              "train": false
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.99063,
+              "predicted": 0.9943485145782953,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 0.9979716666666667,
+              "predicted": 0.9973457420302373,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.006535597085761601,
+          "test_rmse": 0.030494782064756937,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 0.9962172727272728,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.9929409090909092,
+              "predicted": 0.9985372865659639,
+              "train": false
+            },
+            {
+              "x": -90.0,
+              "observed": 0.9889663636363636,
+              "predicted": 0.9935757405452115,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.9754481818181818,
+              "predicted": 0.9768340958655082,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.9229181818181817,
+              "predicted": 0.92338761238845,
+              "train": false
+            },
+            {
+              "x": -60.0,
+              "observed": 0.7815645454545455,
+              "predicted": 0.7832057607345532,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.5572636363636364,
+              "predicted": 0.5547338030662435,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.33119,
+              "predicted": 0.3706135451452099,
+              "train": false
+            },
+            {
+              "x": -30.0,
+              "observed": 0.1674909090909091,
+              "predicted": 0.1674895726913135,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.08201818181818182,
+              "predicted": 0.0979061779197607,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.04639181818181818,
+              "predicted": 0.09258674447235446,
+              "train": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "populations": 1,
+      "split": "all",
+      "params": [
+        0.025102823954867088,
+        -77.04456868439969,
+        6.467848310355924,
+        4.8139537338894005,
+        6.947031280159241
+      ],
+      "cost": 0.0009743660201050803,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.032308506989107616,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9493366666666667,
+              "predicted": 0.9741488180705059,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.8529133333333334,
+              "predicted": 0.900511631409631,
+              "train": true
+            },
+            {
+              "x": 22.0,
+              "observed": 0.79524,
+              "predicted": 0.8329734511071829,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.74086,
+              "predicted": 0.7706999505271096,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.6858466666666667,
+              "predicted": 0.713280741741547,
+              "train": true
+            },
+            {
+              "x": 52.0,
+              "observed": 0.6459133333333333,
+              "predicted": 0.6603374270595552,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.47979666666666665,
+              "predicted": 0.4582858928671139,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.1863,
+              "predicted": 0.11777853742296049,
+              "train": true
+            },
+            {
+              "x": 500.0,
+              "observed": 0.10263833333333333,
+              "predicted": 0.05060395343385574,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.072235,
+              "predicted": 0.037351890998307685,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.05721333333333333,
+              "predicted": 0.03473755164007448,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.05420333333333333,
+              "predicted": 0.03438042257339575,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.04707666666666667,
+              "predicted": 0.03409513379093297,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.04711333333333333,
+              "predicted": 0.034095048544319564,
+              "train": true
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.050561666666666664,
+              "predicted": 0.03409504851884718,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.053325,
+              "predicted": 0.0340950485188396,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.05919,
+              "predicted": 0.0340950485188396,
+              "train": true
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.01670272957371524,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.04219833333333334,
+              "predicted": 0.0340950485188396,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.06163166666666667,
+              "predicted": 0.052858941541148265,
+              "train": true
+            },
+            {
+              "x": 50.0,
+              "observed": 0.07674666666666667,
+              "predicted": 0.0708982520494301,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.09501333333333334,
+              "predicted": 0.08859391901641356,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.11052333333333333,
+              "predicted": 0.10595255439366917,
+              "train": true
+            },
+            {
+              "x": 110.0,
+              "observed": 0.124955,
+              "predicted": 0.12298057729373281,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.14790666666666666,
+              "predicted": 0.1956813980598349,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.3371883333333333,
+              "predicted": 0.3363874955688059,
+              "train": true
+            },
+            {
+              "x": 600.0,
+              "observed": 0.47055,
+              "predicted": 0.45247871306822934,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.5659266666666667,
+              "predicted": 0.5482611348615649,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.6394783333333334,
+              "predicted": 0.6272875463525287,
+              "train": true
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.7611316666666667,
+              "predicted": 0.769542936436318,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.889165,
+              "predicted": 0.9118905961019362,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9458433333333334,
+              "predicted": 0.9663136076836831,
+              "train": true
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.9761633333333333,
+              "predicted": 0.9871208636412767,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 1.0,
+              "predicted": 0.9950759893849983,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.025018218184600677,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 1.0,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.968393076923077,
+              "predicted": 0.9785291997097293,
+              "train": true
+            },
+            {
+              "x": -90.0,
+              "observed": 0.8691546153846154,
+              "predicted": 0.8897211347734826,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.63428,
+              "predicted": 0.6280864366931511,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.2942376923076923,
+              "predicted": 0.27806368291101385,
+              "train": true
+            },
+            {
+              "x": -60.0,
+              "observed": 0.07269692307692308,
+              "predicted": 0.09896676528380606,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.016056923076923076,
+              "predicted": 0.048821821190133445,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.005373076923076923,
+              "predicted": 0.03740770004395399,
+              "train": true
+            },
+            {
+              "x": -30.0,
+              "observed": 0.0034615384615384616,
+              "predicted": 0.03493181279611639,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.0006592307692307693,
+              "predicted": 0.03439816773489189,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.0005069230769230768,
+              "predicted": 0.03428247444814314,
+              "train": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "populations": 1,
+      "split": "heldout",
+      "params": [
+        0.02470669944655926,
+        -77.41548306504907,
+        6.080843657184334,
+        4.798659525690552,
+        6.952969480321458
+      ],
+      "cost": 0.0008510160817245091,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.028300358967768616,
+          "test_rmse": 0.039271867168611835,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9493366666666667,
+              "predicted": 0.9739062369006539,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.8529133333333334,
+              "predicted": 0.8991692528337178,
+              "train": false
+            },
+            {
+              "x": 22.0,
+              "observed": 0.79524,
+              "predicted": 0.8307026061063693,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.74086,
+              "predicted": 0.7676519256195121,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.6858466666666667,
+              "predicted": 0.7095887882938868,
+              "train": false
+            },
+            {
+              "x": 52.0,
+              "observed": 0.6459133333333333,
+              "predicted": 0.6561186609286929,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.47979666666666665,
+              "predicted": 0.4527573531821384,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.1863,
+              "predicted": 0.11427923883068673,
+              "train": false
+            },
+            {
+              "x": 500.0,
+              "observed": 0.10263833333333333,
+              "predicted": 0.04915464955654265,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.072235,
+              "predicted": 0.03662440920037543,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.05721333333333333,
+              "predicted": 0.0342135391260568,
+              "train": false
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.05420333333333333,
+              "predicted": 0.03389110842052458,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.04707666666666667,
+              "predicted": 0.03363923241432188,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.04711333333333333,
+              "predicted": 0.03363916600044686,
+              "train": false
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.050561666666666664,
+              "predicted": 0.033639165982935,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.053325,
+              "predicted": 0.03363916598293049,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.05919,
+              "predicted": 0.03363916598293049,
+              "train": false
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.01853973666614386,
+          "test_rmse": 0.01203131600049104,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.04219833333333334,
+              "predicted": 0.03363916598293049,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.06163166666666667,
+              "predicted": 0.05229893976598904,
+              "train": false
+            },
+            {
+              "x": 50.0,
+              "observed": 0.07674666666666667,
+              "predicted": 0.07024306718565466,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.09501333333333334,
+              "predicted": 0.08784736879128523,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.11052333333333333,
+              "predicted": 0.10511834516563448,
+              "train": false
+            },
+            {
+              "x": 110.0,
+              "observed": 0.124955,
+              "predicted": 0.122062307600958,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.14790666666666666,
+              "predicted": 0.1944266336369412,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.3371883333333333,
+              "predicted": 0.3345950952604981,
+              "train": false
+            },
+            {
+              "x": 600.0,
+              "observed": 0.47055,
+              "predicted": 0.4503744714769538,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.5659266666666667,
+              "predicted": 0.5460084236642321,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.6394783333333334,
+              "predicted": 0.6250022229904605,
+              "train": false
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.7611316666666667,
+              "predicted": 0.7674689570760402,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.889165,
+              "predicted": 0.9105901364844551,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9458433333333334,
+              "predicted": 0.9656212624630812,
+              "train": false
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.9761633333333333,
+              "predicted": 0.9867811274040583,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 1.0,
+              "predicted": 0.9949172481240721,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.02360932040729884,
+          "test_rmse": 0.030767418241352405,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 1.0,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.968393076923077,
+              "predicted": 0.9812105596108558,
+              "train": false
+            },
+            {
+              "x": -90.0,
+              "observed": 0.8691546153846154,
+              "predicted": 0.8950429075819156,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.63428,
+              "predicted": 0.6196970955227982,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.2942376923076923,
+              "predicted": 0.2543999971801559,
+              "train": false
+            },
+            {
+              "x": -60.0,
+              "observed": 0.07269692307692308,
+              "predicted": 0.08594257488984623,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.016056923076923076,
+              "predicted": 0.044324662534548774,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.005373076923076923,
+              "predicted": 0.03583857887976256,
+              "train": false
+            },
+            {
+              "x": -30.0,
+              "observed": 0.0034615384615384616,
+              "predicted": 0.034172177913542434,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.0006592307692307693,
+              "predicted": 0.03384476275582254,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.0005069230769230768,
+              "predicted": 0.03377942637851361,
+              "train": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "populations": 2,
+      "split": "all",
+      "params": [
+        0.018851971942316196,
+        -86.76500677982062,
+        5.213420193586137,
+        3.8632611864925837,
+        7.374207309880959,
+        0.01645628783986129,
+        -71.49898343442999,
+        4.400869566919693,
+        5.505461330400302,
+        6.669646680605476,
+        0.37654610444287756
+      ],
+      "cost": 0.0004102420825693571,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.017930666428240823,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9493366666666667,
+              "predicted": 0.9697518658653066,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.8529133333333334,
+              "predicted": 0.8798038507279893,
+              "train": true
+            },
+            {
+              "x": 22.0,
+              "observed": 0.79524,
+              "predicted": 0.8036656943230068,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.74086,
+              "predicted": 0.738548619166343,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.6858466666666667,
+              "predicted": 0.6825005473213461,
+              "train": true
+            },
+            {
+              "x": 52.0,
+              "observed": 0.6459133333333333,
+              "predicted": 0.6339337513494454,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.47979666666666665,
+              "predicted": 0.47065216459354087,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.1863,
+              "predicted": 0.20481503619869182,
+              "train": true
+            },
+            {
+              "x": 500.0,
+              "observed": 0.10263833333333333,
+              "predicted": 0.1056518714891066,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.072235,
+              "predicted": 0.06194745511024679,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.05721333333333333,
+              "predicted": 0.04256576262880212,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.05420333333333333,
+              "predicted": 0.03740549818912085,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.04707666666666667,
+              "predicted": 0.027292126440730858,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.04711333333333333,
+              "predicted": 0.02711846621393442,
+              "train": true
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.050561666666666664,
+              "predicted": 0.0271154842336472,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.053325,
+              "predicted": 0.027115433029024277,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.05919,
+              "predicted": 0.027115432149771787,
+              "train": true
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.015553147676746037,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.04219833333333334,
+              "predicted": 0.027115433029024277,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.06163166666666667,
+              "predicted": 0.04716601865352996,
+              "train": true
+            },
+            {
+              "x": 50.0,
+              "observed": 0.07674666666666667,
+              "predicted": 0.06648151951519456,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.09501333333333334,
+              "predicted": 0.0853698096828087,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.11052333333333333,
+              "predicted": 0.10384094470120828,
+              "train": true
+            },
+            {
+              "x": 110.0,
+              "observed": 0.124955,
+              "predicted": 0.12190467764760372,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.14790666666666666,
+              "predicted": 0.19839973360111457,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.3371883333333333,
+              "predicted": 0.3434779776548682,
+              "train": true
+            },
+            {
+              "x": 600.0,
+              "observed": 0.47055,
+              "predicted": 0.46011721789353693,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.5659266666666667,
+              "predicted": 0.5542107752306059,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.6394783333333334,
+              "predicted": 0.6303877762388567,
+              "train": true
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.7611316666666667,
+              "predicted": 0.7644853409591282,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.889165,
+              "predicted": 0.8973529215099618,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9458433333333334,
+              "predicted": 0.9516835041393492,
+              "train": true
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.9761633333333333,
+              "predicted": 0.9760242611491166,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 1.0,
+              "predicted": 0.9877093870517544,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.016033557431936345,
+          "test_rmse": null,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 1.0,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.968393076923077,
+              "predicted": 0.9761603191786128,
+              "train": true
+            },
+            {
+              "x": -90.0,
+              "observed": 0.8691546153846154,
+              "predicted": 0.86574111710082,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.63428,
+              "predicted": 0.636487834560419,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.2942376923076923,
+              "predicted": 0.29332839458568666,
+              "train": true
+            },
+            {
+              "x": -60.0,
+              "observed": 0.07269692307692308,
+              "predicted": 0.07075881586663076,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.016056923076923076,
+              "predicted": 0.03212027089319683,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.005373076923076923,
+              "predicted": 0.027762095167203262,
+              "train": true
+            },
+            {
+              "x": -30.0,
+              "observed": 0.0034615384615384616,
+              "predicted": 0.027285149098875677,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.0006592307692307693,
+              "predicted": 0.027228541085084768,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.0005069230769230768,
+              "predicted": 0.02722008480577024,
+              "train": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "condition": "mouse_PRRT2",
+      "populations": 2,
+      "split": "heldout",
+      "params": [
+        5e-324,
+        -92.13371555590994,
+        1.5688249236592713,
+        8.387649389888692,
+        6.199519102363748,
+        3.671047581294286e-43,
+        -75.47349337990937,
+        5.866941681360775,
+        4.707592575004288,
+        6.995884387839331,
+        0.0789447159536316
+      ],
+      "cost": 0.0003646238940742064,
+      "curves": {
+        "entry": {
+          "train_rmse": 0.01893359715691749,
+          "test_rmse": 0.029770406740664265,
+          "points": [
+            {
+              "x": 2.0,
+              "observed": 0.9493366666666667,
+              "predicted": 0.9733398736041011,
+              "train": true
+            },
+            {
+              "x": 12.0,
+              "observed": 0.8529133333333334,
+              "predicted": 0.8962575405347193,
+              "train": false
+            },
+            {
+              "x": 22.0,
+              "observed": 0.79524,
+              "predicted": 0.8261689760074579,
+              "train": true
+            },
+            {
+              "x": 32.0,
+              "observed": 0.74086,
+              "predicted": 0.7621152227256901,
+              "train": true
+            },
+            {
+              "x": 42.0,
+              "observed": 0.6858466666666667,
+              "predicted": 0.7035754443983234,
+              "train": false
+            },
+            {
+              "x": 52.0,
+              "observed": 0.6459133333333333,
+              "predicted": 0.6500737584814477,
+              "train": true
+            },
+            {
+              "x": 100.0,
+              "observed": 0.47979666666666665,
+              "predicted": 0.45074874590000885,
+              "train": true
+            },
+            {
+              "x": 300.0,
+              "observed": 0.1863,
+              "predicted": 0.14156221678215503,
+              "train": false
+            },
+            {
+              "x": 500.0,
+              "observed": 0.10263833333333333,
+              "predicted": 0.08808914036957849,
+              "train": true
+            },
+            {
+              "x": 700.0,
+              "observed": 0.072235,
+              "predicted": 0.07677921181306437,
+              "train": true
+            },
+            {
+              "x": 900.0,
+              "observed": 0.05721333333333333,
+              "predicted": 0.07251404968869053,
+              "train": false
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.05420333333333333,
+              "predicted": 0.07095109366657706,
+              "train": true
+            },
+            {
+              "x": 2000.0,
+              "observed": 0.04707666666666667,
+              "predicted": 0.058429445685643996,
+              "train": true
+            },
+            {
+              "x": 3000.0,
+              "observed": 0.04711333333333333,
+              "predicted": 0.0485436643233524,
+              "train": false
+            },
+            {
+              "x": 4000.0,
+              "observed": 0.050561666666666664,
+              "predicted": 0.04067070209846893,
+              "train": true
+            },
+            {
+              "x": 5000.0,
+              "observed": 0.053325,
+              "predicted": 0.03440072569068054,
+              "train": true
+            },
+            {
+              "x": 6000.0,
+              "observed": 0.05919,
+              "predicted": 0.029407356862135678,
+              "train": false
+            }
+          ]
+        },
+        "recovery": {
+          "train_rmse": 0.01828270085219264,
+          "test_rmse": 0.010859026808389419,
+          "points": [
+            {
+              "x": 10.0,
+              "observed": 0.04219833333333334,
+              "predicted": 0.03440072569068054,
+              "train": true
+            },
+            {
+              "x": 30.0,
+              "observed": 0.06163166666666667,
+              "predicted": 0.053432291379842116,
+              "train": false
+            },
+            {
+              "x": 50.0,
+              "observed": 0.07674666666666667,
+              "predicted": 0.07170235466795224,
+              "train": true
+            },
+            {
+              "x": 70.0,
+              "observed": 0.09501333333333334,
+              "predicted": 0.0895973068107932,
+              "train": true
+            },
+            {
+              "x": 90.0,
+              "observed": 0.11052333333333333,
+              "predicted": 0.10712575387382778,
+              "train": false
+            },
+            {
+              "x": 110.0,
+              "observed": 0.124955,
+              "predicted": 0.12429600915431614,
+              "train": true
+            },
+            {
+              "x": 200.0,
+              "observed": 0.14790666666666666,
+              "predicted": 0.1973417523525179,
+              "train": true
+            },
+            {
+              "x": 400.0,
+              "observed": 0.3371883333333333,
+              "predicted": 0.33760898109625276,
+              "train": false
+            },
+            {
+              "x": 600.0,
+              "observed": 0.47055,
+              "predicted": 0.4524178382492931,
+              "train": true
+            },
+            {
+              "x": 800.0,
+              "observed": 0.5659266666666667,
+              "predicted": 0.546691385311195,
+              "train": true
+            },
+            {
+              "x": 1000.0,
+              "observed": 0.6394783333333334,
+              "predicted": 0.6243076298688203,
+              "train": false
+            },
+            {
+              "x": 1500.0,
+              "observed": 0.7611316666666667,
+              "predicted": 0.764219326313233,
+              "train": true
+            },
+            {
+              "x": 2500.0,
+              "observed": 0.889165,
+              "predicted": 0.9063133849106143,
+              "train": true
+            },
+            {
+              "x": 3500.0,
+              "observed": 0.9458433333333334,
+              "predicted": 0.9625912235497194,
+              "train": false
+            },
+            {
+              "x": 4500.0,
+              "observed": 0.9761633333333333,
+              "predicted": 0.9850386256440882,
+              "train": true
+            },
+            {
+              "x": 5500.0,
+              "observed": 1.0,
+              "predicted": 0.9940131245077788,
+              "train": true
+            }
+          ]
+        },
+        "voltage": {
+          "train_rmse": 0.00604231217310173,
+          "test_rmse": 0.01852145166007753,
+          "points": [
+            {
+              "x": -110.0,
+              "observed": 1.0,
+              "predicted": 1.0,
+              "train": true
+            },
+            {
+              "x": -100.0,
+              "observed": 0.968393076923077,
+              "predicted": 0.9880022856164536,
+              "train": false
+            },
+            {
+              "x": -90.0,
+              "observed": 0.8691546153846154,
+              "predicted": 0.8691528222305004,
+              "train": true
+            },
+            {
+              "x": -80.0,
+              "observed": 0.63428,
+              "predicted": 0.6344925852411925,
+              "train": true
+            },
+            {
+              "x": -70.0,
+              "observed": 0.2942376923076923,
+              "predicted": 0.26728744598420695,
+              "train": false
+            },
+            {
+              "x": -60.0,
+              "observed": 0.07269692307692308,
+              "predicted": 0.07072641328764379,
+              "train": true
+            },
+            {
+              "x": -50.0,
+              "observed": 0.016056923076923076,
+              "predicted": 0.021838048853911107,
+              "train": true
+            },
+            {
+              "x": -40.0,
+              "observed": 0.005373076923076923,
+              "predicted": 0.012728838641298774,
+              "train": false
+            },
+            {
+              "x": -30.0,
+              "observed": 0.0034615384615384616,
+              "predicted": 0.011790490317391747,
+              "train": true
+            },
+            {
+              "x": -20.0,
+              "observed": 0.0006592307692307693,
+              "predicted": 0.012859468307254202,
+              "train": true
+            },
+            {
+              "x": -10.0,
+              "observed": 0.0005069230769230768,
+              "predicted": 0.014902499253449011,
+              "train": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

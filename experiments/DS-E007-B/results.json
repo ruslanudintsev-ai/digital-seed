@@ -1,0 +1,2527 @@
+{
+  "commit": "d54659c142b1eaa2092cf3acd82ccf0e3f097d56",
+  "protocol_sha256": "8ffc0cf3d3f213d69bbe8631ee110812402b37fe23a1b44473c04358292906f6",
+  "wall_s": 56.27796129998751,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "rows": [
+    {
+      "name": "20270130-fixed-1.0",
+      "seed": 20270130,
+      "mode": "fixed",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2650669642857143
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25985863095238093
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.15829613095238096
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.13913690476190477
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2650669642857143
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25985863095238093
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.15829613095238096
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": 33,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.13913690476190477
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270130-static-1.0",
+      "seed": 20270130,
+      "mode": "static",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.46763392857142855
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4689360119047619
+            },
+            "missing": {
+              "correct": 46,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2464657738095238
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.22972470238095238
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.46056547619047616
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.46298363095238093
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2585565476190476
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2464657738095238
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270130-rewire-1.0",
+      "seed": 20270130,
+      "mode": "rewire",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 44,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 8,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5578497023809523
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5245535714285714
+            },
+            "missing": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.16927083333333334
+            },
+            "both": {
+              "correct": 42,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 6,
+              "active": 0.16090029761904762
+            }
+          },
+          "births": 289,
+          "deaths": 289,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 19,
+              "total": 48,
+              "old": 18,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5288318452380952
+            },
+            "noise": {
+              "correct": 25,
+              "total": 48,
+              "old": 14,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5219494047619048
+            },
+            "missing": {
+              "correct": 20,
+              "total": 48,
+              "old": 9,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 16,
+              "active": 0.18656994047619047
+            },
+            "both": {
+              "correct": 21,
+              "total": 48,
+              "old": 10,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.18043154761904762
+            }
+          },
+          "births": 468,
+          "deaths": 468,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270131-fixed-1.0",
+      "seed": 20270131,
+      "mode": "fixed",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.27232142857142855
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2501860119047619
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14694940476190477
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.1441592261904762
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.27232142857142855
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2501860119047619
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14694940476190477
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": 33,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.1441592261904762
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270131-static-1.0",
+      "seed": 20270131,
+      "mode": "static",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.48790922619047616
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.45665922619047616
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.23177083333333334
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.20424107142857142
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4655877976190476
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.42373511904761907
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.23604910714285715
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2183779761904762
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270131-rewire-1.0",
+      "seed": 20270131,
+      "mode": "rewire",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 40,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 7,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5360863095238095
+            },
+            "noise": {
+              "correct": 44,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 9,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4838169642857143
+            },
+            "missing": {
+              "correct": 38,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 6,
+              "active": 0.16610863095238096
+            },
+            "both": {
+              "correct": 35,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 9,
+              "active": 0.12741815476190477
+            }
+          },
+          "births": 269,
+          "deaths": 269,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 33,
+              "total": 48,
+              "old": 21,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5863095238095238
+            },
+            "noise": {
+              "correct": 34,
+              "total": 48,
+              "old": 18,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5284598214285714
+            },
+            "missing": {
+              "correct": 24,
+              "total": 48,
+              "old": 12,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.20052083333333334
+            },
+            "both": {
+              "correct": 25,
+              "total": 48,
+              "old": 6,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 17,
+              "active": 0.17950148809523808
+            }
+          },
+          "births": 404,
+          "deaths": 404,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270201-fixed-1.0",
+      "seed": 20270201,
+      "mode": "fixed",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.30970982142857145
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2849702380952381
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.17485119047619047
+            },
+            "both": {
+              "correct": 46,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 2,
+              "active": 0.16108630952380953
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.30970982142857145
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2849702380952381
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.17485119047619047
+            },
+            "both": {
+              "correct": 46,
+              "total": 48,
+              "old": 35,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 2,
+              "active": 0.16108630952380953
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270201-static-1.0",
+      "seed": 20270201,
+      "mode": "static",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5133928571428571
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4920014880952381
+            },
+            "missing": {
+              "correct": 43,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 7,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.23139880952380953
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 9,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.22247023809523808
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.49776785714285715
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.47823660714285715
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2501860119047619
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.23883928571428573
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270201-rewire-1.0",
+      "seed": 20270201,
+      "mode": "rewire",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 39,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 6,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5784970238095238
+            },
+            "noise": {
+              "correct": 41,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 8,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.53515625
+            },
+            "missing": {
+              "correct": 39,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 9,
+              "active": 0.18768601190476192
+            },
+            "both": {
+              "correct": 38,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 9,
+              "active": 0.15345982142857142
+            }
+          },
+          "births": 279,
+          "deaths": 279,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 19,
+              "total": 48,
+              "old": 13,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5256696428571429
+            },
+            "noise": {
+              "correct": 23,
+              "total": 48,
+              "old": 14,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.45814732142857145
+            },
+            "missing": {
+              "correct": 18,
+              "total": 48,
+              "old": 6,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.20498511904761904
+            },
+            "both": {
+              "correct": 17,
+              "total": 48,
+              "old": 5,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 19,
+              "active": 0.18284970238095238
+            }
+          },
+          "births": 458,
+          "deaths": 458,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270202-fixed-1.0",
+      "seed": 20270202,
+      "mode": "fixed",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.29334077380952384
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.27827380952380953
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.15531994047619047
+            },
+            "both": {
+              "correct": 46,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 2,
+              "active": 0.15531994047619047
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.29334077380952384
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.27827380952380953
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.15531994047619047
+            },
+            "both": {
+              "correct": 46,
+              "total": 48,
+              "old": 34,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 2,
+              "active": 0.15531994047619047
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270202-static-1.0",
+      "seed": 20270202,
+      "mode": "static",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.49255952380952384
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.48344494047619047
+            },
+            "missing": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 9,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.23995535714285715
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2464657738095238
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5215773809523809
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5029761904761905
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25595238095238093
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25427827380952384
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270202-rewire-1.0",
+      "seed": 20270202,
+      "mode": "rewire",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.6223958333333334
+            },
+            "noise": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5822172619047619
+            },
+            "missing": {
+              "correct": 41,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.20219494047619047
+            },
+            "both": {
+              "correct": 42,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 2,
+              "active": 0.18768601190476192
+            }
+          },
+          "births": 314,
+          "deaths": 314,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 24,
+              "total": 48,
+              "old": 16,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.6196056547619048
+            },
+            "noise": {
+              "correct": 26,
+              "total": 48,
+              "old": 15,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.5939360119047619
+            },
+            "missing": {
+              "correct": 19,
+              "total": 48,
+              "old": 6,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.2109375
+            },
+            "both": {
+              "correct": 18,
+              "total": 48,
+              "old": 6,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 17,
+              "active": 0.19661458333333334
+            }
+          },
+          "births": 505,
+          "deaths": 505,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270203-fixed-1.0",
+      "seed": 20270203,
+      "mode": "fixed",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.30078125
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.27046130952380953
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14992559523809523
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.15252976190476192
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.30078125
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.27046130952380953
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14992559523809523
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.15252976190476192
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270203-static-1.0",
+      "seed": 20270203,
+      "mode": "static",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5206473214285714
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4914434523809524
+            },
+            "missing": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.22637648809523808
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.22991071428571427
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5165550595238095
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4851190476190476
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25186011904761907
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2464657738095238
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270203-rewire-1.0",
+      "seed": 20270203,
+      "mode": "rewire",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5695684523809523
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5234375
+            },
+            "missing": {
+              "correct": 40,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 8,
+              "active": 0.15011160714285715
+            },
+            "both": {
+              "correct": 38,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 10,
+              "active": 0.15866815476190477
+            }
+          },
+          "births": 274,
+          "deaths": 274,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 34,
+              "total": 48,
+              "old": 12,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.6277901785714286
+            },
+            "noise": {
+              "correct": 33,
+              "total": 48,
+              "old": 12,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.5716145833333334
+            },
+            "missing": {
+              "correct": 27,
+              "total": 48,
+              "old": 8,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.20944940476190477
+            },
+            "both": {
+              "correct": 27,
+              "total": 48,
+              "old": 11,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.1995907738095238
+            }
+          },
+          "births": 428,
+          "deaths": 428,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270204-fixed-1.0",
+      "seed": 20270204,
+      "mode": "fixed",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2819940476190476
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2615327380952381
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.13932291666666666
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.12220982142857142
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2819940476190476
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2615327380952381
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.13932291666666666
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": 35,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.12220982142857142
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270204-static-1.0",
+      "seed": 20270204,
+      "mode": "static",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5007440476190477
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.47935267857142855
+            },
+            "missing": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2308407738095238
+            },
+            "both": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 11,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.20628720238095238
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5189732142857143
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5078125
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.24906994047619047
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.22805059523809523
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270204-rewire-1.0",
+      "seed": 20270204,
+      "mode": "rewire",
+      "dt": 1.0,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5801711309523809
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5275297619047619
+            },
+            "missing": {
+              "correct": 37,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 4,
+              "active": 0.16555059523809523
+            },
+            "both": {
+              "correct": 31,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 9,
+              "new_total": 12,
+              "silent": 12,
+              "active": 0.14322916666666666
+            }
+          },
+          "births": 266,
+          "deaths": 266,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 22,
+              "total": 48,
+              "old": 14,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5013020833333334
+            },
+            "noise": {
+              "correct": 25,
+              "total": 48,
+              "old": 15,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5009300595238095
+            },
+            "missing": {
+              "correct": 25,
+              "total": 48,
+              "old": 13,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 17,
+              "active": 0.19196428571428573
+            },
+            "both": {
+              "correct": 21,
+              "total": 48,
+              "old": 9,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 20,
+              "active": 0.15773809523809523
+            }
+          },
+          "births": 447,
+          "deaths": 447,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270130-fixed-0.5",
+      "seed": 20270130,
+      "mode": "fixed",
+      "dt": 0.5,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.26078869047619047
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2619047619047619
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14955357142857142
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.13895089285714285
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.26078869047619047
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2619047619047619
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14955357142857142
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": 33,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.13895089285714285
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270130-static-0.5",
+      "seed": 20270130,
+      "mode": "static",
+      "dt": 0.5,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.46633184523809523
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.46837797619047616
+            },
+            "missing": {
+              "correct": 46,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.24516369047619047
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.23139880952380953
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.45665922619047616
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4689360119047619
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25558035714285715
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.24683779761904762
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270130-rewire-0.5",
+      "seed": 20270130,
+      "mode": "rewire",
+      "dt": 0.5,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 44,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 8,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5580357142857143
+            },
+            "noise": {
+              "correct": 47,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5373883928571429
+            },
+            "missing": {
+              "correct": 46,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.16238839285714285
+            },
+            "both": {
+              "correct": 41,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 7,
+              "active": 0.16927083333333334
+            }
+          },
+          "births": 291,
+          "deaths": 291,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 21,
+              "total": 48,
+              "old": 21,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5319940476190477
+            },
+            "noise": {
+              "correct": 24,
+              "total": 48,
+              "old": 21,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.52734375
+            },
+            "missing": {
+              "correct": 18,
+              "total": 48,
+              "old": 6,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.18861607142857142
+            },
+            "both": {
+              "correct": 20,
+              "total": 48,
+              "old": 10,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.18377976190476192
+            }
+          },
+          "births": 465,
+          "deaths": 465,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270131-fixed-0.5",
+      "seed": 20270131,
+      "mode": "fixed",
+      "dt": 0.5,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2661830357142857
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25241815476190477
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14155505952380953
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.14211309523809523
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2661830357142857
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.25241815476190477
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.14155505952380953
+            },
+            "both": {
+              "correct": 45,
+              "total": 48,
+              "old": 33,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 3,
+              "active": 0.14211309523809523
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270131-static-0.5",
+      "seed": 20270131,
+      "mode": "static",
+      "dt": 0.5,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5005580357142857
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.4661458333333333
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.23418898809523808
+            },
+            "both": {
+              "correct": 46,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 1,
+              "active": 0.20517113095238096
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.46316964285714285
+            },
+            "noise": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.43005952380952384
+            },
+            "missing": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2340029761904762
+            },
+            "both": {
+              "correct": 48,
+              "total": 48,
+              "old": 36,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.2183779761904762
+            }
+          },
+          "births": 0,
+          "deaths": 0,
+          "edges": 896
+        }
+      ]
+    },
+    {
+      "name": "20270131-rewire-0.5",
+      "seed": 20270131,
+      "mode": "rewire",
+      "dt": 0.5,
+      "stages": [
+        {
+          "metrics": {
+            "clean": {
+              "correct": 41,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 6,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5362723214285714
+            },
+            "noise": {
+              "correct": 43,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 8,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.47767857142857145
+            },
+            "missing": {
+              "correct": 37,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 7,
+              "active": 0.14564732142857142
+            },
+            "both": {
+              "correct": 32,
+              "total": 48,
+              "old": null,
+              "old_total": 36,
+              "new": 10,
+              "new_total": 12,
+              "silent": 11,
+              "active": 0.11793154761904762
+            }
+          },
+          "births": 287,
+          "deaths": 287,
+          "edges": 896
+        },
+        {
+          "metrics": {
+            "clean": {
+              "correct": 30,
+              "total": 48,
+              "old": 12,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.6305803571428571
+            },
+            "noise": {
+              "correct": 35,
+              "total": 48,
+              "old": 13,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 0,
+              "active": 0.5796130952380952
+            },
+            "missing": {
+              "correct": 29,
+              "total": 48,
+              "old": 9,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 18,
+              "active": 0.1953125
+            },
+            "both": {
+              "correct": 21,
+              "total": 48,
+              "old": 6,
+              "old_total": 36,
+              "new": 12,
+              "new_total": 12,
+              "silent": 17,
+              "active": 0.17261904761904762
+            }
+          },
+          "births": 413,
+          "deaths": 413,
+          "edges": 896
+        }
+      ]
+    }
+  ],
+  "manifest_entries": 25,
+  "raw_mib": 16.22,
+  "summary": [
+    {
+      "dt": 1.0,
+      "mode": "fixed",
+      "n": 6,
+      "clean": 1.0,
+      "both": 0.9583333333333334,
+      "old": 1.0,
+      "new": 1.0,
+      "births": 0,
+      "deaths": 0
+    },
+    {
+      "dt": 1.0,
+      "mode": "static",
+      "n": 6,
+      "clean": 1.0,
+      "both": 1.0,
+      "old": 1.0,
+      "new": 1.0,
+      "births": 0,
+      "deaths": 0
+    },
+    {
+      "dt": 1.0,
+      "mode": "rewire",
+      "n": 6,
+      "clean": 0.5243055555555556,
+      "both": 0.4479166666666667,
+      "old": 0.4351851851851852,
+      "new": 1.0,
+      "births": 2710,
+      "deaths": 2710
+    },
+    {
+      "dt": 0.5,
+      "mode": "fixed",
+      "n": 2,
+      "clean": 1.0,
+      "both": 0.9375,
+      "old": 1.0,
+      "new": 1.0,
+      "births": 0,
+      "deaths": 0
+    },
+    {
+      "dt": 0.5,
+      "mode": "static",
+      "n": 2,
+      "clean": 1.0,
+      "both": 1.0,
+      "old": 1.0,
+      "new": 1.0,
+      "births": 0,
+      "deaths": 0
+    },
+    {
+      "dt": 0.5,
+      "mode": "rewire",
+      "n": 2,
+      "clean": 0.53125,
+      "both": 0.4270833333333333,
+      "old": 0.4583333333333333,
+      "new": 1.0,
+      "births": 878,
+      "deaths": 878
+    }
+  ]
+}

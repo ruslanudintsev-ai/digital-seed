@@ -1,0 +1,1093 @@
+{
+  "worlds": [
+    {
+      "seed": 230100,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.625,
+          "goals": [
+            0.6666666666666666,
+            0.7777777777777778,
+            0.6666666666666666
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2222222222222222,
+          "goals": [
+            0.2222222222222222,
+            0.2222222222222222,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230101,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.375,
+          "goals": [
+            0.3333333333333333,
+            0.3888888888888889,
+            0.3333333333333333
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2222222222222222,
+          "goals": [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230102,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.375,
+          "goals": [
+            0.3888888888888889,
+            0.3333333333333333,
+            0.3888888888888889
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2222222222222222,
+          "goals": [
+            0.2222222222222222,
+            0.2222222222222222,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230103,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.25,
+          "goals": [
+            0.4444444444444444,
+            0.3888888888888889,
+            0.4444444444444444
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.3333333333333333,
+          "goals": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230104,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.375,
+          "goals": [
+            0.3333333333333333,
+            0.3888888888888889,
+            0.3333333333333333
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2222222222222222,
+          "goals": [
+            0.2222222222222222,
+            0.2222222222222222,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230105,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.25,
+          "goals": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.3333333333333333
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2777777777777778,
+          "goals": [
+            0.2222222222222222,
+            0.3333333333333333,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230106,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.625,
+          "goals": [
+            0.6666666666666666,
+            0.6666666666666666,
+            0.6666666666666666
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.3333333333333333,
+          "goals": [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230107,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.25,
+          "goals": [
+            0.2222222222222222,
+            0.3333333333333333,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.3333333333333333,
+          "goals": [
+            0.4444444444444444,
+            0.2222222222222222,
+            0.4444444444444444
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230108,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.75,
+          "goals": [
+            0.7777777777777778,
+            0.7222222222222222,
+            0.7777777777777778
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2222222222222222,
+          "goals": [
+            0.2222222222222222,
+            0.2222222222222222,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230109,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.75,
+          "goals": [
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.25,
+          "goals": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.3333333333333333
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230110,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.5,
+          "goals": [
+            0.6666666666666666,
+            0.5555555555555556,
+            0.6666666666666666
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.2222222222222222,
+          "goals": [
+            0.2222222222222222,
+            0.2222222222222222,
+            0.2222222222222222
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    },
+    {
+      "seed": 230111,
+      "models": {
+        "factor": {
+          "prediction": 1.0,
+          "goals": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "table": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "no_action": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 193,
+          "updates": 80
+        },
+        "shuffled": {
+          "prediction": 0.625,
+          "goals": [
+            0.6111111111111112,
+            0.6111111111111112,
+            0.6111111111111112
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "fresh": {
+          "prediction": 0.25,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 26,
+          "updates": 0
+        },
+        "unrelated": {
+          "prediction": 0.0,
+          "goals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "state_bytes": 295,
+          "updates": 80
+        },
+        "habit": {
+          "prediction": null,
+          "goals": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "state_bytes": 205,
+          "updates": 80
+        }
+      },
+      "checkpoint_bytes": 295,
+      "oracle": 1.0,
+      "chance": 0.25
+    }
+  ],
+  "summary": {
+    "models": {
+      "factor": {
+        "prediction": 1.0,
+        "goals": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "state_bytes": 295
+      },
+      "table": {
+        "prediction": 0.25,
+        "goals": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "state_bytes": 295
+      },
+      "no_action": {
+        "prediction": 0.25,
+        "goals": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "state_bytes": 193
+      },
+      "shuffled": {
+        "prediction": 0.4791666666666667,
+        "goals": [
+          0.5185185185185185,
+          0.5138888888888888,
+          0.5185185185185185
+        ],
+        "state_bytes": 295
+      },
+      "fresh": {
+        "prediction": 0.25,
+        "goals": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "state_bytes": 26
+      },
+      "unrelated": {
+        "prediction": 0.23842592592592593,
+        "goals": [
+          0.2222222222222222,
+          0.2037037037037037,
+          0.2222222222222222
+        ],
+        "state_bytes": 295
+      },
+      "habit": {
+        "prediction": null,
+        "goals": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "state_bytes": 205
+      }
+    },
+    "paired_differences": {
+      "table_prediction": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      },
+      "table_goal": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      },
+      "no_action_prediction": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      },
+      "no_action_goal": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      },
+      "shuffled_prediction": {
+        "mean": 0.5208333333333334,
+        "ci95": [
+          0.4166666666666667,
+          0.625
+        ]
+      },
+      "shuffled_goal": {
+        "mean": 0.48611111111111116,
+        "ci95": [
+          0.38425925925925924,
+          0.5833333333333334
+        ]
+      },
+      "fresh_prediction": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      },
+      "fresh_goal": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      },
+      "unrelated_prediction": {
+        "mean": 0.7615740740740741,
+        "ci95": [
+          0.7175925925925927,
+          0.8194444444444444
+        ]
+      },
+      "unrelated_goal": {
+        "mean": 0.7962962962962963,
+        "ci95": [
+          0.75,
+          0.8518518518518519
+        ]
+      },
+      "habit_goal": {
+        "mean": 0.75,
+        "ci95": [
+          0.75,
+          0.75
+        ]
+      }
+    },
+    "criterion_pass": true
+  },
+  "resources": {
+    "cpu_seconds": 2.96875,
+    "wall_seconds": 3.075940399954561,
+    "peak_traced_python_bytes": 99769,
+    "energy": "NOT_MEASURED"
+  }
+}

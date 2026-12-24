@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "k",
+    "voltage_mv": -29.96179901690464,
+    "native_trap0": 0.12165394087620397,
+    "continuous_limit": 0.12165394084096241
+  },
+  {
+    "kind": "k",
+    "voltage_mv": -29.961798016904638,
+    "native_trap0": "nan",
+    "continuous_limit": 0.12165395007058749
+  },
+  {
+    "kind": "k",
+    "voltage_mv": -29.961797016904637,
+    "native_trap0": 0.12165395930168944,
+    "continuous_limit": 0.12165395930021303
+  },
+  {
+    "kind": "k",
+    "voltage_mv": 29.961798016904638,
+    "native_trap0": 36.552203705786106,
+    "continuous_limit": 1.106269131304765
+  },
+  {
+    "kind": "na",
+    "voltage_mv": -58.59235706617833,
+    "native_trap0": 1.9717754979231825,
+    "continuous_limit": 1.9717754982095257
+  },
+  {
+    "kind": "na",
+    "voltage_mv": -58.59235606617833,
+    "native_trap0": "nan",
+    "continuous_limit": 1.971775605201987
+  },
+  {
+    "kind": "na",
+    "voltage_mv": -58.592355066178335,
+    "native_trap0": 1.9717757117429688,
+    "continuous_limit": 1.9717757121944521
+  },
+  {
+    "kind": "na",
+    "voltage_mv": 58.59235606617833,
+    "native_trap0": 67.80690978481904,
+    "continuous_limit": 25.075837269481166
+  }
+]

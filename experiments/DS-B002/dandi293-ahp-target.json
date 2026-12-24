@@ -1,0 +1,85 @@
+{
+  "source": "DANDI 000293/0.220708.1652, 121 size-complete local assets; same phase/sweep criteria as sustained matched study, superficial via layer text, strongest sustained positive square per record; no identifier or per-record rows exported.",
+  "method": "Mean voltage relative to pre-step 30ms median in fixed windows after stimulus offset. Negative = afterhyperpolarization relative to baseline; does not isolate channel or AHP mechanism. Reject nonquiet post-stimulus current. Incomplete post windows censored. Early/late rate simple count per 100ms, not instantaneous ISI.",
+  "records": 30,
+  "superficial_records_seen": 34,
+  "summary": {
+    "post_5_20_mv": {
+      "n": 30,
+      "median": 9.618189125872675,
+      "q05": 3.901905790288402,
+      "q95": 14.709841690063485,
+      "fraction_below_zero": 0.0
+    },
+    "post_20_50_mv": {
+      "n": 30,
+      "median": 3.1200154622395857,
+      "q05": -1.152402242024739,
+      "q95": 5.506591090520232,
+      "fraction_below_zero": 0.26666666666666666
+    },
+    "post_50_100_mv": {
+      "n": 30,
+      "median": -0.6972503662109375,
+      "q05": -3.5328353881835906,
+      "q95": 1.1393012909008706,
+      "fraction_below_zero": 0.7
+    },
+    "post_100_200_mv": {
+      "n": 30,
+      "median": -2.0546951293945312,
+      "q05": -4.6426849365234375,
+      "q95": 0.5430533199607961,
+      "fraction_below_zero": 0.8333333333333334
+    },
+    "post_200_500_mv": {
+      "n": 30,
+      "median": -1.5604171752929688,
+      "q05": -3.6821362813313794,
+      "q95": 0.5012115478515632,
+      "fraction_below_zero": 0.8333333333333334
+    },
+    "post_500_1000_mv": {
+      "n": 30,
+      "median": -0.8998477172851551,
+      "q05": -2.547564697265625,
+      "q95": 0.21046625976562697,
+      "fraction_below_zero": 0.8333333333333334
+    },
+    "early_hz": {
+      "n": 30,
+      "median": 40.0,
+      "q05": 20.0,
+      "q95": 70.0,
+      "fraction_below_zero": 0.0
+    },
+    "late_hz": {
+      "n": 30,
+      "median": 20.0,
+      "q05": 10.0,
+      "q95": 30.0,
+      "fraction_below_zero": 0.0
+    },
+    "spikes": {
+      "n": 30,
+      "median": 19.5,
+      "q05": 7.0,
+      "q95": 38.19999999999999,
+      "fraction_below_zero": 0.0
+    },
+    "duration_ms": {
+      "n": 30,
+      "median": 980.0,
+      "q05": 600.0,
+      "q95": 1200.0,
+      "fraction_below_zero": 0.0
+    },
+    "sample_rate_hz": {
+      "n": 30,
+      "median": 10000.0,
+      "q05": 10000.0,
+      "q95": 16666.0,
+      "fraction_below_zero": 0.0
+    }
+  }
+}

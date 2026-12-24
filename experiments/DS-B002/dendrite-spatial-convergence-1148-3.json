@@ -1,0 +1,118 @@
+{
+  "scope": {
+    "file": "1148.hoc",
+    "factor": 3,
+    "segments": 2543,
+    "site_x": 0.19230769230769232,
+    "distance_um": 199.87524493864925,
+    "diameter_um": 1.0199999809265132,
+    "local_segments": 7,
+    "local_area_um2": 128.2661657967743,
+    "local_length_um": 40.027832744581154,
+    "dt": 0.00625
+  },
+  "rows": [
+    {
+      "amp_nA": 0.2,
+      "local_na_off": false,
+      "dt": 0.00625,
+      "rest_mv": -70.05232431696327,
+      "dend_peak_mv": 2.314864343223958,
+      "soma_peak_mv": -67.56927394351442,
+      "ais_peak_mv": -67.53975264884178,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 1.2711325325653888e-09,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.04913246527357286
+    },
+    {
+      "amp_nA": 0.2,
+      "local_na_off": true,
+      "dt": 0.00625,
+      "rest_mv": -70.05374360877471,
+      "dend_peak_mv": -4.486430593184943,
+      "soma_peak_mv": -67.7911124160444,
+      "ais_peak_mv": -67.76324663955035,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        0,
+        0
+      ],
+      "dend_onset_ms": 1.2711325325653888e-09,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 0.25,
+      "local_na_off": false,
+      "dt": 0.00625,
+      "rest_mv": -70.05232431696327,
+      "dend_peak_mv": 12.184448222259933,
+      "soma_peak_mv": -67.23236733358418,
+      "ais_peak_mv": -67.20023134838277,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 1.2711325325653888e-09,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.056287399160945904
+    },
+    {
+      "amp_nA": 0.25,
+      "local_na_off": true,
+      "dt": 0.00625,
+      "rest_mv": -70.05374360877471,
+      "dend_peak_mv": 8.90967401203895,
+      "soma_peak_mv": -67.35721291875332,
+      "ais_peak_mv": -67.32603921732964,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 1.2711325325653888e-09,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    },
+    {
+      "amp_nA": 0.3,
+      "local_na_off": false,
+      "dt": 0.00625,
+      "rest_mv": -70.05232431696327,
+      "dend_peak_mv": 19.732105817180912,
+      "soma_peak_mv": -66.97570287182644,
+      "ais_peak_mv": -66.94175430298631,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 1.2711325325653888e-09,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": -0.06359409706511435
+    },
+    {
+      "amp_nA": 0.3,
+      "local_na_off": true,
+      "dt": 0.00625,
+      "rest_mv": -70.05374360877471,
+      "dend_peak_mv": 17.351044525779006,
+      "soma_peak_mv": -67.06076656418779,
+      "ais_peak_mv": -67.02737598908064,
+      "positive_peaks_soma_dend_ais": [
+        0,
+        1,
+        0
+      ],
+      "dend_onset_ms": 1.2711325325653888e-09,
+      "soma_onset_ms": null,
+      "peak_inward_na_mA_cm2": 0.0
+    }
+  ]
+}

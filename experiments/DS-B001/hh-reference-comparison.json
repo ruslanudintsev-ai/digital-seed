@@ -1,0 +1,38 @@
+{
+  "scope": "descriptive only, mismatched protocols/temperature, no fit",
+  "source": "10.34894/L5J0SD v3.0",
+  "rows": [
+    {
+      "endpoint": "Na_activation",
+      "model_mv": -26.5570569435329,
+      "human_mv": -32.12510866519749,
+      "human_n": 19,
+      "human_sd_mv": 4.862050986930735,
+      "difference_mv": 5.568051721664588
+    },
+    {
+      "endpoint": "Na_inactivation",
+      "model_mv": -62.30750178365649,
+      "human_mv": -65.39573269204972,
+      "human_n": 19,
+      "human_sd_mv": 8.047300365426883,
+      "difference_mv": 3.0882309083932284
+    },
+    {
+      "endpoint": "K_activation",
+      "model_mv": -18.881978007931956,
+      "human_mv": -3.0315277397338796,
+      "human_n": 13,
+      "human_sd_mv": 5.949005891672602,
+      "difference_mv": -15.850450268198076
+    },
+    {
+      "endpoint": "K_inactivation",
+      "model_mv": null,
+      "human_mv": -52.68614540483007,
+      "human_n": 11,
+      "human_sd_mv": 5.974757250237043,
+      "difference_mv": null
+    }
+  ]
+}

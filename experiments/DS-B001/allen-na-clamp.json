@@ -1,0 +1,587 @@
+{
+  "scope": "one Allen current-clamp waveform used as imposed voltage; predicted Na normalized current, not measured current; no fit",
+  "sha256": "1dbb96d916233e9971910ac60f378b6d4cfb8fc902820acecba50d4a490b46a8",
+  "sweep": 14,
+  "dt_ms": 0.02,
+  "temperature_human_rates_c": 34,
+  "common_reversal_mv": 53,
+  "peak_count": 23,
+  "models": {
+    "hh": {
+      "events": [
+        {
+          "peak_ms": 1043.76,
+          "normalized_current_proxy": 10.35429881817507,
+          "h_2ms_before_voltage_peak": 0.4536324827120672,
+          "relative_peak": 1.0
+        },
+        {
+          "peak_ms": 1062.9,
+          "normalized_current_proxy": 4.308499845239825,
+          "h_2ms_before_voltage_peak": 0.2032507359416852,
+          "relative_peak": 0.4161073502801604
+        },
+        {
+          "peak_ms": 1096.78,
+          "normalized_current_proxy": 4.143361732905137,
+          "h_2ms_before_voltage_peak": 0.18733910095424416,
+          "relative_peak": 0.4001586013368888
+        },
+        {
+          "peak_ms": 1135.34,
+          "normalized_current_proxy": 3.940917292765905,
+          "h_2ms_before_voltage_peak": 0.17831423925927464,
+          "relative_peak": 0.3806068727559174
+        },
+        {
+          "peak_ms": 1173.96,
+          "normalized_current_proxy": 4.075910679839251,
+          "h_2ms_before_voltage_peak": 0.18020096367423258,
+          "relative_peak": 0.393644297060921
+        },
+        {
+          "peak_ms": 1214.0,
+          "normalized_current_proxy": 3.943965001812485,
+          "h_2ms_before_voltage_peak": 0.17868756552065507,
+          "relative_peak": 0.3809012151445329
+        },
+        {
+          "peak_ms": 1253.88,
+          "normalized_current_proxy": 3.370181193010711,
+          "h_2ms_before_voltage_peak": 0.15309805144886254,
+          "relative_peak": 0.32548618232795995
+        },
+        {
+          "peak_ms": 1295.44,
+          "normalized_current_proxy": 3.3456474244175785,
+          "h_2ms_before_voltage_peak": 0.15184436115248667,
+          "relative_peak": 0.3231167540331083
+        },
+        {
+          "peak_ms": 1337.38,
+          "normalized_current_proxy": 3.5980162788387235,
+          "h_2ms_before_voltage_peak": 0.1633236338528975,
+          "relative_peak": 0.3474900948891939
+        },
+        {
+          "peak_ms": 1382.5,
+          "normalized_current_proxy": 3.4510099027968986,
+          "h_2ms_before_voltage_peak": 0.15803283807124835,
+          "relative_peak": 0.3332924772017671
+        },
+        {
+          "peak_ms": 1425.88,
+          "normalized_current_proxy": 3.398988034898667,
+          "h_2ms_before_voltage_peak": 0.1550940133626692,
+          "relative_peak": 0.3282682965390537
+        },
+        {
+          "peak_ms": 1469.16,
+          "normalized_current_proxy": 3.2557195031666843,
+          "h_2ms_before_voltage_peak": 0.14873911775091306,
+          "relative_peak": 0.31443167329224325
+        },
+        {
+          "peak_ms": 1511.08,
+          "normalized_current_proxy": 3.4780762993429404,
+          "h_2ms_before_voltage_peak": 0.16056113255363244,
+          "relative_peak": 0.33590650225757596
+        },
+        {
+          "peak_ms": 1553.3600000000001,
+          "normalized_current_proxy": 3.3648068226208387,
+          "h_2ms_before_voltage_peak": 0.15417414723274428,
+          "relative_peak": 0.32496713507191216
+        },
+        {
+          "peak_ms": 1598.02,
+          "normalized_current_proxy": 3.1863197486250012,
+          "h_2ms_before_voltage_peak": 0.1471225162629538,
+          "relative_peak": 0.3077291668492319
+        },
+        {
+          "peak_ms": 1645.16,
+          "normalized_current_proxy": 3.132159530745757,
+          "h_2ms_before_voltage_peak": 0.14461600061905502,
+          "relative_peak": 0.30249846809982206
+        },
+        {
+          "peak_ms": 1692.16,
+          "normalized_current_proxy": 2.885103126764009,
+          "h_2ms_before_voltage_peak": 0.13098812479179064,
+          "relative_peak": 0.2786381943796851
+        },
+        {
+          "peak_ms": 1738.26,
+          "normalized_current_proxy": 3.1261810932796283,
+          "h_2ms_before_voltage_peak": 0.1454930007722469,
+          "relative_peak": 0.3019210811061577
+        },
+        {
+          "peak_ms": 1786.52,
+          "normalized_current_proxy": 3.223651244197431,
+          "h_2ms_before_voltage_peak": 0.14917368080764742,
+          "relative_peak": 0.3113345771457651
+        },
+        {
+          "peak_ms": 1835.16,
+          "normalized_current_proxy": 3.483730559755934,
+          "h_2ms_before_voltage_peak": 0.15926893439709341,
+          "relative_peak": 0.3364525808006318
+        },
+        {
+          "peak_ms": 1881.1200000000001,
+          "normalized_current_proxy": 3.0819266740787556,
+          "h_2ms_before_voltage_peak": 0.14173775118636128,
+          "relative_peak": 0.2976470670007127
+        },
+        {
+          "peak_ms": 1928.52,
+          "normalized_current_proxy": 2.98935190403393,
+          "h_2ms_before_voltage_peak": 0.13778753453789855,
+          "relative_peak": 0.288706358250611
+        },
+        {
+          "peak_ms": 1980.68,
+          "normalized_current_proxy": 3.1618718880039105,
+          "h_2ms_before_voltage_peak": 0.1444754354234895,
+          "relative_peak": 0.3053680353954847
+        }
+      ],
+      "last3_relative_mean": 0.2972404868822694,
+      "max_relative_resolution_delta": 0.00031613105716649104
+    },
+    "human_m": {
+      "events": [
+        {
+          "peak_ms": 1043.76,
+          "normalized_current_proxy": 14.166362323084906,
+          "h_2ms_before_voltage_peak": 0.4536324827120672,
+          "relative_peak": 1.0
+        },
+        {
+          "peak_ms": 1062.9,
+          "normalized_current_proxy": 7.031666770214158,
+          "h_2ms_before_voltage_peak": 0.2032507359416852,
+          "relative_peak": 0.49636361190308187
+        },
+        {
+          "peak_ms": 1096.78,
+          "normalized_current_proxy": 6.494954604878446,
+          "h_2ms_before_voltage_peak": 0.18733910095424416,
+          "relative_peak": 0.45847723337518637
+        },
+        {
+          "peak_ms": 1135.34,
+          "normalized_current_proxy": 6.129413048197516,
+          "h_2ms_before_voltage_peak": 0.17831423925927464,
+          "relative_peak": 0.43267374562411715
+        },
+        {
+          "peak_ms": 1173.96,
+          "normalized_current_proxy": 6.355902104216897,
+          "h_2ms_before_voltage_peak": 0.18020096367423258,
+          "relative_peak": 0.4486615518692182
+        },
+        {
+          "peak_ms": 1214.0,
+          "normalized_current_proxy": 6.215385214272372,
+          "h_2ms_before_voltage_peak": 0.17868756552065507,
+          "relative_peak": 0.4387424994872567
+        },
+        {
+          "peak_ms": 1253.88,
+          "normalized_current_proxy": 5.41229324239442,
+          "h_2ms_before_voltage_peak": 0.15309805144886254,
+          "relative_peak": 0.38205243653656773
+        },
+        {
+          "peak_ms": 1295.44,
+          "normalized_current_proxy": 5.428999366162092,
+          "h_2ms_before_voltage_peak": 0.15184436115248667,
+          "relative_peak": 0.38323171766651937
+        },
+        {
+          "peak_ms": 1337.38,
+          "normalized_current_proxy": 5.795913797095603,
+          "h_2ms_before_voltage_peak": 0.1633236338528975,
+          "relative_peak": 0.40913211627030227
+        },
+        {
+          "peak_ms": 1382.5,
+          "normalized_current_proxy": 5.526364330912327,
+          "h_2ms_before_voltage_peak": 0.15803283807124835,
+          "relative_peak": 0.39010468636022366
+        },
+        {
+          "peak_ms": 1425.88,
+          "normalized_current_proxy": 5.490824556168535,
+          "h_2ms_before_voltage_peak": 0.1550940133626692,
+          "relative_peak": 0.3875959424827727
+        },
+        {
+          "peak_ms": 1469.16,
+          "normalized_current_proxy": 5.284332779328424,
+          "h_2ms_before_voltage_peak": 0.14873911775091306,
+          "relative_peak": 0.3730197392111946
+        },
+        {
+          "peak_ms": 1511.08,
+          "normalized_current_proxy": 5.644290650796637,
+          "h_2ms_before_voltage_peak": 0.16056113255363244,
+          "relative_peak": 0.3984290760090852
+        },
+        {
+          "peak_ms": 1553.3600000000001,
+          "normalized_current_proxy": 5.485371980566515,
+          "h_2ms_before_voltage_peak": 0.15417414723274428,
+          "relative_peak": 0.387211046524469
+        },
+        {
+          "peak_ms": 1598.02,
+          "normalized_current_proxy": 5.236678373301824,
+          "h_2ms_before_voltage_peak": 0.1471225162629538,
+          "relative_peak": 0.36965582651859424
+        },
+        {
+          "peak_ms": 1645.16,
+          "normalized_current_proxy": 5.097287818391448,
+          "h_2ms_before_voltage_peak": 0.14461600061905502,
+          "relative_peak": 0.35981628184711345
+        },
+        {
+          "peak_ms": 1692.16,
+          "normalized_current_proxy": 4.762941326946583,
+          "h_2ms_before_voltage_peak": 0.13098812479179064,
+          "relative_peak": 0.33621484600779233
+        },
+        {
+          "peak_ms": 1738.26,
+          "normalized_current_proxy": 5.143261577819624,
+          "h_2ms_before_voltage_peak": 0.1454930007722469,
+          "relative_peak": 0.3630615581135026
+        },
+        {
+          "peak_ms": 1786.52,
+          "normalized_current_proxy": 5.282897937603387,
+          "h_2ms_before_voltage_peak": 0.14917368080764742,
+          "relative_peak": 0.37291845408998187
+        },
+        {
+          "peak_ms": 1835.16,
+          "normalized_current_proxy": 5.667282198618541,
+          "h_2ms_before_voltage_peak": 0.15926893439709341,
+          "relative_peak": 0.4000520436628518
+        },
+        {
+          "peak_ms": 1881.1200000000001,
+          "normalized_current_proxy": 5.093406680985404,
+          "h_2ms_before_voltage_peak": 0.14173775118636128,
+          "relative_peak": 0.3595423133210001
+        },
+        {
+          "peak_ms": 1928.52,
+          "normalized_current_proxy": 4.952558577434024,
+          "h_2ms_before_voltage_peak": 0.13778753453789855,
+          "relative_peak": 0.34959988065274483
+        },
+        {
+          "peak_ms": 1980.68,
+          "normalized_current_proxy": 5.1615814682899614,
+          "h_2ms_before_voltage_peak": 0.1444754354234895,
+          "relative_peak": 0.36435475463442485
+        }
+      ],
+      "last3_relative_mean": 0.35783231620272327,
+      "max_relative_resolution_delta": 0.0026956511927436755
+    },
+    "human_h": {
+      "events": [
+        {
+          "peak_ms": 1043.76,
+          "normalized_current_proxy": 1.8477226339943433,
+          "h_2ms_before_voltage_peak": 0.41141928943723793,
+          "relative_peak": 1.0
+        },
+        {
+          "peak_ms": 1062.9,
+          "normalized_current_proxy": 1.4126660787241865,
+          "h_2ms_before_voltage_peak": 0.23754286272455016,
+          "relative_peak": 0.7645444466252673
+        },
+        {
+          "peak_ms": 1096.78,
+          "normalized_current_proxy": 1.4142749661377634,
+          "h_2ms_before_voltage_peak": 0.22649293235516765,
+          "relative_peak": 0.765415187386882
+        },
+        {
+          "peak_ms": 1135.34,
+          "normalized_current_proxy": 1.43063901403168,
+          "h_2ms_before_voltage_peak": 0.21799269749386474,
+          "relative_peak": 0.774271520904073
+        },
+        {
+          "peak_ms": 1173.96,
+          "normalized_current_proxy": 1.43423521727975,
+          "h_2ms_before_voltage_peak": 0.22054711505321375,
+          "relative_peak": 0.7762178104509493
+        },
+        {
+          "peak_ms": 1214.0,
+          "normalized_current_proxy": 1.4696263898257154,
+          "h_2ms_before_voltage_peak": 0.2197992921152265,
+          "relative_peak": 0.79537175265788
+        },
+        {
+          "peak_ms": 1253.88,
+          "normalized_current_proxy": 1.4263022239907992,
+          "h_2ms_before_voltage_peak": 0.19816497856492077,
+          "relative_peak": 0.7719244207705938
+        },
+        {
+          "peak_ms": 1295.44,
+          "normalized_current_proxy": 1.4334293135509624,
+          "h_2ms_before_voltage_peak": 0.19746436257099131,
+          "relative_peak": 0.7757816498963506
+        },
+        {
+          "peak_ms": 1337.38,
+          "normalized_current_proxy": 1.458755779854206,
+          "h_2ms_before_voltage_peak": 0.20706456561572587,
+          "relative_peak": 0.7894885049390329
+        },
+        {
+          "peak_ms": 1382.5,
+          "normalized_current_proxy": 1.4602297601366752,
+          "h_2ms_before_voltage_peak": 0.20203101682138236,
+          "relative_peak": 0.7902862330478686
+        },
+        {
+          "peak_ms": 1425.88,
+          "normalized_current_proxy": 1.4628504295131484,
+          "h_2ms_before_voltage_peak": 0.20026797947780645,
+          "relative_peak": 0.7917045570583332
+        },
+        {
+          "peak_ms": 1469.16,
+          "normalized_current_proxy": 1.4456254585775312,
+          "h_2ms_before_voltage_peak": 0.1937954966551956,
+          "relative_peak": 0.7823822861618726
+        },
+        {
+          "peak_ms": 1511.08,
+          "normalized_current_proxy": 1.476918260141033,
+          "h_2ms_before_voltage_peak": 0.20481248052160828,
+          "relative_peak": 0.799318162244017
+        },
+        {
+          "peak_ms": 1553.3600000000001,
+          "normalized_current_proxy": 1.4698578648275693,
+          "h_2ms_before_voltage_peak": 0.1992636091636304,
+          "relative_peak": 0.7954970284961445
+        },
+        {
+          "peak_ms": 1598.02,
+          "normalized_current_proxy": 1.4631772129381344,
+          "h_2ms_before_voltage_peak": 0.19367519922724327,
+          "relative_peak": 0.7918814144605071
+        },
+        {
+          "peak_ms": 1645.16,
+          "normalized_current_proxy": 1.4565362922073537,
+          "h_2ms_before_voltage_peak": 0.1902325609606512,
+          "relative_peak": 0.7882873031969434
+        },
+        {
+          "peak_ms": 1692.16,
+          "normalized_current_proxy": 1.4400495024696252,
+          "h_2ms_before_voltage_peak": 0.17970427815507123,
+          "relative_peak": 0.779364540962826
+        },
+        {
+          "peak_ms": 1738.26,
+          "normalized_current_proxy": 1.461662048006326,
+          "h_2ms_before_voltage_peak": 0.1902493630510172,
+          "relative_peak": 0.7910613969405977
+        },
+        {
+          "peak_ms": 1786.52,
+          "normalized_current_proxy": 1.4687293572326319,
+          "h_2ms_before_voltage_peak": 0.19455422072191847,
+          "relative_peak": 0.7948862725449128
+        },
+        {
+          "peak_ms": 1835.16,
+          "normalized_current_proxy": 1.4877093901566654,
+          "h_2ms_before_voltage_peak": 0.20501633535753436,
+          "relative_peak": 0.805158394872604
+        },
+        {
+          "peak_ms": 1881.1200000000001,
+          "normalized_current_proxy": 1.479933900625457,
+          "h_2ms_before_voltage_peak": 0.18939994869757856,
+          "relative_peak": 0.8009502472923583
+        },
+        {
+          "peak_ms": 1928.52,
+          "normalized_current_proxy": 1.4677170185727615,
+          "h_2ms_before_voltage_peak": 0.18607444495009126,
+          "relative_peak": 0.7943383880078912
+        },
+        {
+          "peak_ms": 1980.68,
+          "normalized_current_proxy": 1.4743841353439775,
+          "h_2ms_before_voltage_peak": 0.1914133159160214,
+          "relative_peak": 0.7979466767459056
+        }
+      ],
+      "last3_relative_mean": 0.797745104015385,
+      "max_relative_resolution_delta": 0.002412541353388309
+    },
+    "human": {
+      "events": [
+        {
+          "peak_ms": 1043.76,
+          "normalized_current_proxy": 10.63667381950318,
+          "h_2ms_before_voltage_peak": 0.41141928943723793,
+          "relative_peak": 1.0
+        },
+        {
+          "peak_ms": 1062.9,
+          "normalized_current_proxy": 7.038525108424985,
+          "h_2ms_before_voltage_peak": 0.23754286272455016,
+          "relative_peak": 0.661722379370071
+        },
+        {
+          "peak_ms": 1096.78,
+          "normalized_current_proxy": 6.702454850599863,
+          "h_2ms_before_voltage_peak": 0.22649293235516765,
+          "relative_peak": 0.6301269517459851
+        },
+        {
+          "peak_ms": 1135.34,
+          "normalized_current_proxy": 6.425370292029251,
+          "h_2ms_before_voltage_peak": 0.21799269749386474,
+          "relative_peak": 0.6040770264335669
+        },
+        {
+          "peak_ms": 1173.96,
+          "normalized_current_proxy": 6.639983317714652,
+          "h_2ms_before_voltage_peak": 0.22054711505321375,
+          "relative_peak": 0.6242537310432251
+        },
+        {
+          "peak_ms": 1214.0,
+          "normalized_current_proxy": 6.537134750470627,
+          "h_2ms_before_voltage_peak": 0.2197992921152265,
+          "relative_peak": 0.6145844896065418
+        },
+        {
+          "peak_ms": 1253.88,
+          "normalized_current_proxy": 5.994916171662606,
+          "h_2ms_before_voltage_peak": 0.19816497856492077,
+          "relative_peak": 0.5636081611029995
+        },
+        {
+          "peak_ms": 1295.44,
+          "normalized_current_proxy": 6.051974755351219,
+          "h_2ms_before_voltage_peak": 0.19746436257099131,
+          "relative_peak": 0.56897248689289
+        },
+        {
+          "peak_ms": 1337.38,
+          "normalized_current_proxy": 6.291869099681072,
+          "h_2ms_before_voltage_peak": 0.20706456561572587,
+          "relative_peak": 0.5915259983007503
+        },
+        {
+          "peak_ms": 1382.5,
+          "normalized_current_proxy": 6.033540679454373,
+          "h_2ms_before_voltage_peak": 0.20203101682138236,
+          "relative_peak": 0.5672394191867951
+        },
+        {
+          "peak_ms": 1425.88,
+          "normalized_current_proxy": 6.076272594318352,
+          "h_2ms_before_voltage_peak": 0.20026797947780645,
+          "relative_peak": 0.5712568324862071
+        },
+        {
+          "peak_ms": 1469.16,
+          "normalized_current_proxy": 5.883509161008093,
+          "h_2ms_before_voltage_peak": 0.1937954966551956,
+          "relative_peak": 0.5531343031521955
+        },
+        {
+          "peak_ms": 1511.08,
+          "normalized_current_proxy": 6.136169731191539,
+          "h_2ms_before_voltage_peak": 0.20481248052160828,
+          "relative_peak": 0.5768880230152764
+        },
+        {
+          "peak_ms": 1553.3600000000001,
+          "normalized_current_proxy": 6.068369838580593,
+          "h_2ms_before_voltage_peak": 0.1992636091636304,
+          "relative_peak": 0.5705138600239634
+        },
+        {
+          "peak_ms": 1598.02,
+          "normalized_current_proxy": 5.908770738916583,
+          "h_2ms_before_voltage_peak": 0.19367519922724327,
+          "relative_peak": 0.5555092540378916
+        },
+        {
+          "peak_ms": 1645.16,
+          "normalized_current_proxy": 5.766733154671239,
+          "h_2ms_before_voltage_peak": 0.1902325609606512,
+          "relative_peak": 0.5421556825496969
+        },
+        {
+          "peak_ms": 1692.16,
+          "normalized_current_proxy": 5.595121430283383,
+          "h_2ms_before_voltage_peak": 0.17970427815507123,
+          "relative_peak": 0.5260217174305267
+        },
+        {
+          "peak_ms": 1738.26,
+          "normalized_current_proxy": 5.778172340037943,
+          "h_2ms_before_voltage_peak": 0.1902493630510172,
+          "relative_peak": 0.5432311301530379
+        },
+        {
+          "peak_ms": 1786.52,
+          "normalized_current_proxy": 5.909320619851826,
+          "h_2ms_before_voltage_peak": 0.19455422072191847,
+          "relative_peak": 0.5555609507378727
+        },
+        {
+          "peak_ms": 1835.16,
+          "normalized_current_proxy": 6.1987426619899155,
+          "h_2ms_before_voltage_peak": 0.20501633535753436,
+          "relative_peak": 0.5827707765771695
+        },
+        {
+          "peak_ms": 1881.1200000000001,
+          "normalized_current_proxy": 5.792537734159729,
+          "h_2ms_before_voltage_peak": 0.18939994869757856,
+          "relative_peak": 0.5445816833772466
+        },
+        {
+          "peak_ms": 1928.52,
+          "normalized_current_proxy": 5.717173340904814,
+          "h_2ms_before_voltage_peak": 0.18607444495009126,
+          "relative_peak": 0.5374963487572522
+        },
+        {
+          "peak_ms": 1980.68,
+          "normalized_current_proxy": 5.8372121329342805,
+          "h_2ms_before_voltage_peak": 0.1914133159160214,
+          "relative_peak": 0.5487817180434068
+        }
+      ],
+      "last3_relative_mean": 0.5436199167259685,
+      "max_relative_resolution_delta": 0.003981348673499863
+    }
+  }
+}

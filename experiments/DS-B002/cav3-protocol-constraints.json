@@ -1,0 +1,547 @@
+{
+  "status": "protocol-specific published fit replay; no channel density, kinetics extension or whole-cell change",
+  "sources": [
+    "https://doi.org/10.1113/jphysiol.2001.013269",
+    "https://doi.org/10.1113/jphysiol.2005.103614"
+  ],
+  "limitations": "Chemin activation from Boltzmann+Ohmic peak I-V, Uebachs from Boltzmann+constant-field permeability; 2 vs 5 mM external Ca, different protocols/construct expression. Do not interpret differences as errors or merge values into a single gate. Onset/recovery curves are author fitted summaries, not independent raw measurements. GHK unit check uses assumed free concentrations only.",
+  "rows": [
+    {
+      "isoform": "CaV3.1",
+      "chemin_parameters": [
+        -49.3,
+        4.6,
+        -74.2,
+        5.5
+      ],
+      "uebachs_parameters": [
+        -28.8,
+        6.64,
+        -55.3,
+        4.9
+      ],
+      "voltage_curves": [
+        {
+          "mv": -110,
+          "chemin_activation": 1.8586613519991499e-06,
+          "chemin_available": 0.9985123828002374,
+          "uebachs_activation": 4.887055663041981e-06,
+          "uebachs_available": 0.9999858143475059
+        },
+        {
+          "mv": -95,
+          "chemin_activation": 4.845713006940297e-05,
+          "chemin_available": 0.9777261915052075,
+          "uebachs_activation": 4.6786011224649786e-05,
+          "uebachs_available": 0.9996971714307916
+        },
+        {
+          "mv": -80,
+          "chemin_activation": 0.001261850870334419,
+          "chemin_available": 0.7416467954863151,
+          "uebachs_activation": 0.0004477429705109913,
+          "uebachs_available": 0.9935731063593851
+        },
+        {
+          "mv": -73.33,
+          "chemin_activation": 0.0053573555077114435,
+          "chemin_available": 0.4605367968305518,
+          "uebachs_activation": 0.0012216563167013056,
+          "uebachs_available": 0.9753877749417943
+        },
+        {
+          "mv": -70,
+          "chemin_activation": 0.01098694263059317,
+          "chemin_available": 0.3178572934800377,
+          "uebachs_activation": 0.002015602916719262,
+          "uebachs_available": 0.9525741268224334
+        },
+        {
+          "mv": -60,
+          "chemin_activation": 0.088985372082394,
+          "chemin_available": 0.07031777765305669,
+          "uebachs_activation": 0.009024066538278764,
+          "uebachs_available": 0.7229583331871563
+        },
+        {
+          "mv": -56.82,
+          "chemin_activation": 0.1631762446969898,
+          "chemin_available": 0.04069905357146647,
+          "uebachs_activation": 0.014487444084564148,
+          "uebachs_available": 0.5769350743618159
+        },
+        {
+          "mv": -55,
+          "chemin_activation": 0.22458738241140133,
+          "chemin_available": 0.02957200438183303,
+          "uebachs_activation": 0.01896927651944359,
+          "uebachs_available": 0.4846986569306183
+        },
+        {
+          "mv": -39.61,
+          "chemin_activation": 0.8915354431979802,
+          "chemin_available": 0.0018530068501771925,
+          "uebachs_activation": 0.16410287271637275,
+          "uebachs_available": 0.03908899545530162
+        },
+        {
+          "mv": -25,
+          "chemin_activation": 0.9949465040289848,
+          "chemin_available": 0.00013031123347184798,
+          "uebachs_activation": 0.6392912181300282,
+          "uebachs_available": 0.0020585896206788356
+        },
+        {
+          "mv": 0,
+          "chemin_activation": 0.9999778442490885,
+          "chemin_available": 1.383477260056875e-06,
+          "uebachs_activation": 0.9870975212676415,
+          "uebachs_available": 1.2550791375265984e-05
+        },
+        {
+          "mv": 40,
+          "chemin_activation": 0.9999999962930022,
+          "chemin_available": 9.60433506044518e-10,
+          "uebachs_activation": 0.9999683723054482,
+          "uebachs_available": 3.576147993041081e-09
+        }
+      ],
+      "onset": [
+        {
+          "conditioning_s": 0,
+          "relative_peak": 1.0
+        },
+        {
+          "conditioning_s": 0.01,
+          "relative_peak": 0.9845367689909192
+        },
+        {
+          "conditioning_s": 0.1,
+          "relative_peak": 0.8627041684866332
+        },
+        {
+          "conditioning_s": 0.3,
+          "relative_peak": 0.6771262662618491
+        },
+        {
+          "conditioning_s": 1,
+          "relative_peak": 0.438311659253255
+        },
+        {
+          "conditioning_s": 3,
+          "relative_peak": 0.3125668641987127
+        },
+        {
+          "conditioning_s": 10,
+          "relative_peak": 0.19966787972641462
+        },
+        {
+          "conditioning_s": 32,
+          "relative_peak": 0.1800490182022976
+        }
+      ],
+      "recovery": [
+        {
+          "conditioning_s": 0.3,
+          "fast_s": 0.10628395710688394,
+          "slow_s": 0.34562842647623854
+        },
+        {
+          "conditioning_s": 1,
+          "fast_s": 0.12192026344494895,
+          "slow_s": 0.48887579229735295
+        },
+        {
+          "conditioning_s": 3,
+          "fast_s": 0.13818716766336564,
+          "slow_s": 0.6708253318423452
+        },
+        {
+          "conditioning_s": 10,
+          "fast_s": 0.1585170174769269,
+          "slow_s": 0.9488521211669126
+        },
+        {
+          "conditioning_s": 30,
+          "fast_s": 0.17966675147049363,
+          "slow_s": 1.3019954129042968
+        },
+        {
+          "conditioning_s": 100,
+          "fast_s": 0.20609900372407172,
+          "slow_s": 1.841613681896812
+        },
+        {
+          "conditioning_s": 300,
+          "fast_s": 0.23359724444600374,
+          "slow_s": 2.527024509596527
+        }
+      ],
+      "conditioning_mv": -55,
+      "300_vs_0.3_tau_ratio": [
+        2.197859872784825,
+        7.311390834834174
+      ]
+    },
+    {
+      "isoform": "CaV3.2",
+      "chemin_parameters": [
+        -48.4,
+        5.2,
+        -75.6,
+        6.2
+      ],
+      "uebachs_parameters": [
+        -32.1,
+        6.89,
+        -60.7,
+        4.51
+      ],
+      "voltage_curves": [
+        {
+          "mv": -110,
+          "chemin_activation": 7.166013808094011e-06,
+          "chemin_available": 0.9961213699524146,
+          "uebachs_activation": 1.229579499019312e-05,
+          "uebachs_available": 0.9999821102341352
+        },
+        {
+          "mv": -95,
+          "chemin_activation": 0.0001282323503981841,
+          "chemin_available": 0.9580745381848285,
+          "uebachs_activation": 0.00010844351024494821,
+          "uebachs_available": 0.9995024523262146
+        },
+        {
+          "mv": -80,
+          "chemin_activation": 0.002289972031178043,
+          "chemin_available": 0.6703298773606652,
+          "uebachs_activation": 0.0009557055811694474,
+          "uebachs_available": 0.9863379773437214
+        },
+        {
+          "mv": -73.33,
+          "chemin_activation": 0.008209411300103053,
+          "chemin_available": 0.40947671394488533,
+          "uebachs_activation": 0.002512315829232279,
+          "uebachs_available": 0.9426997830846382
+        },
+        {
+          "mv": -70,
+          "chemin_activation": 0.015461100972823447,
+          "chemin_available": 0.288388044519631,
+          "uebachs_activation": 0.0040671971402809004,
+          "uebachs_available": 0.8871629825558558
+        },
+        {
+          "mv": -60,
+          "chemin_activation": 0.09702122923919283,
+          "chemin_available": 0.07473518168916472,
+          "uebachs_activation": 0.017135029323650366,
+          "uebachs_available": 0.4612750494976735
+        },
+        {
+          "mv": -56.82,
+          "chemin_activation": 0.1653109838372191,
+          "chemin_available": 0.046131392164131556,
+          "uebachs_activation": 0.026914456997149856,
+          "uebachs_available": 0.2972744938325575
+        },
+        {
+          "mv": -55,
+          "chemin_activation": 0.21938896014720588,
+          "chemin_available": 0.034804612119557515,
+          "uebachs_activation": 0.034768456033189676,
+          "uebachs_available": 0.22031045798917254
+        },
+        {
+          "mv": -39.61,
+          "chemin_activation": 0.8442747338444659,
+          "chemin_available": 0.0030038901293277195,
+          "uebachs_activation": 0.25162101144372256,
+          "uebachs_available": 0.00922769968385375
+        },
+        {
+          "mv": -25,
+          "chemin_activation": 0.9890130573694068,
+          "chemin_available": 0.0002854122945286587,
+          "uebachs_activation": 0.7370087407146906,
+          "uebachs_available": 0.0003648195610452063
+        },
+        {
+          "mv": 0,
+          "chemin_activation": 0.9999092845639411,
+          "chemin_available": 5.062989443035636e-06,
+          "uebachs_activation": 0.9906123285001348,
+          "uebachs_available": 1.4283630742177263e-06
+        },
+        {
+          "mv": 40,
+          "chemin_activation": 0.9999999586006244,
+          "chemin_available": 7.989311122760448e-09,
+          "uebachs_activation": 0.9999714675850968,
+          "uebachs_available": 2.009108888086699e-10
+        }
+      ],
+      "onset": [
+        {
+          "conditioning_s": 0,
+          "relative_peak": 1.0
+        },
+        {
+          "conditioning_s": 0.01,
+          "relative_peak": 0.9945562514700954
+        },
+        {
+          "conditioning_s": 0.1,
+          "relative_peak": 0.9485654724066586
+        },
+        {
+          "conditioning_s": 0.3,
+          "relative_peak": 0.8631094034024843
+        },
+        {
+          "conditioning_s": 1,
+          "relative_peak": 0.6799622308688199
+        },
+        {
+          "conditioning_s": 3,
+          "relative_peak": 0.48284177337766765
+        },
+        {
+          "conditioning_s": 10,
+          "relative_peak": 0.24577041645721687
+        },
+        {
+          "conditioning_s": 32,
+          "relative_peak": 0.1427036519965455
+        }
+      ],
+      "recovery": [
+        {
+          "conditioning_s": 0.3,
+          "fast_s": 0.5517709430802064,
+          "slow_s": 1.902196173476798
+        },
+        {
+          "conditioning_s": 1,
+          "fast_s": 0.6398422469964068,
+          "slow_s": 2.42592187286394
+        },
+        {
+          "conditioning_s": 3,
+          "fast_s": 0.7324176917809774,
+          "slow_s": 3.0286933479730993
+        },
+        {
+          "conditioning_s": 10,
+          "fast_s": 0.8493230524843733,
+          "slow_s": 3.8625739771182848
+        },
+        {
+          "conditioning_s": 30,
+          "fast_s": 0.972207184813278,
+          "slow_s": 4.822311980204596
+        },
+        {
+          "conditioning_s": 100,
+          "fast_s": 1.127386712689862,
+          "slow_s": 6.150023995248481
+        },
+        {
+          "conditioning_s": 300,
+          "fast_s": 1.290502428886178,
+          "slow_s": 7.678127219445167
+        }
+      ],
+      "conditioning_mv": -55,
+      "300_vs_0.3_tau_ratio": [
+        2.338837238659355,
+        4.03645392967605
+      ]
+    },
+    {
+      "isoform": "CaV3.3",
+      "chemin_parameters": [
+        -41.5,
+        6.2,
+        -69.8,
+        6.1
+      ],
+      "uebachs_parameters": [
+        -29.4,
+        5.83,
+        -58.0,
+        8.91
+      ],
+      "voltage_curves": [
+        {
+          "mv": -110,
+          "chemin_activation": 1.5912541128118395e-05,
+          "chemin_available": 0.9986280700479456,
+          "uebachs_activation": 9.905119837840082e-07,
+          "uebachs_available": 0.9970884072453291
+        },
+        {
+          "mv": -95,
+          "chemin_activation": 0.0001788056529442936,
+          "chemin_available": 0.9841895522435585,
+          "uebachs_activation": 1.2979270349821664e-05,
+          "uebachs_available": 0.9845204898388659
+        },
+        {
+          "mv": -80,
+          "chemin_activation": 0.002005854172101309,
+          "chemin_available": 0.8418597516492106,
+          "uebachs_activation": 0.00017005045889297303,
+          "uebachs_available": 0.9219496011548838
+        },
+        {
+          "mv": -73.33,
+          "chemin_activation": 0.005859169729887154,
+          "chemin_available": 0.6407655800636922,
+          "uebachs_activation": 0.0005336892688074391,
+          "uebachs_available": 0.8481982139367957
+        },
+        {
+          "mv": -70,
+          "chemin_activation": 0.009983635269648829,
+          "chemin_available": 0.5081959871145503,
+          "uebachs_activation": 0.0009444344289705161,
+          "uebachs_available": 0.7936061955378442
+        },
+        {
+          "mv": -60,
+          "chemin_activation": 0.04815987094494925,
+          "chemin_available": 0.16706712526050013,
+          "uebachs_activation": 0.005226810319651629,
+          "uebachs_available": 0.5558822820599867
+        },
+        {
+          "mv": -56.82,
+          "chemin_activation": 0.07791867702256462,
+          "chemin_available": 0.10641747854044557,
+          "uebachs_activation": 0.008984235556680457,
+          "uebachs_available": 0.4669394406214666
+        },
+        {
+          "mv": -55,
+          "chemin_activation": 0.10179664447524941,
+          "chemin_available": 0.08119430885401069,
+          "uebachs_activation": 0.01223576745046946,
+          "uebachs_available": 0.41661122672927453
+        },
+        {
+          "mv": -39.61,
+          "chemin_activation": 0.5756249513834202,
+          "chemin_available": 0.007039314153875191,
+          "uebachs_activation": 0.14788501262063902,
+          "uebachs_available": 0.1126480769972032
+        },
+        {
+          "mv": -25,
+          "chemin_activation": 0.9347034628891504,
+          "chemin_available": 0.0006458725424935362,
+          "uebachs_activation": 0.6802056358966477,
+          "uebachs_available": 0.02403997157796015
+        },
+        {
+          "mv": 0,
+          "chemin_activation": 0.9987626539796481,
+          "chemin_available": 1.0728211696596765e-05,
+          "uebachs_activation": 0.993586281209244,
+          "uebachs_available": 0.0014869505008572026
+        },
+        {
+          "mv": 40,
+          "chemin_activation": 0.9999980450838301,
+          "chemin_available": 1.522997951276035e-08,
+          "uebachs_activation": 0.9999932363770704,
+          "uebachs_available": 1.6720176638486274e-05
+        }
+      ],
+      "onset": [
+        {
+          "conditioning_s": 0,
+          "relative_peak": 1.0
+        },
+        {
+          "conditioning_s": 0.01,
+          "relative_peak": 0.9935109924786658
+        },
+        {
+          "conditioning_s": 0.1,
+          "relative_peak": 0.9384037227481118
+        },
+        {
+          "conditioning_s": 0.3,
+          "relative_peak": 0.8347280595902277
+        },
+        {
+          "conditioning_s": 1,
+          "relative_peak": 0.6107350943966242
+        },
+        {
+          "conditioning_s": 3,
+          "relative_peak": 0.41402936583024974
+        },
+        {
+          "conditioning_s": 10,
+          "relative_peak": 0.29817718123791487
+        },
+        {
+          "conditioning_s": 32,
+          "relative_peak": 0.2702121568371188
+        }
+      ],
+      "recovery": [
+        {
+          "conditioning_s": 0.3,
+          "fast_s": 0.18758156307318785,
+          "slow_s": 0.4433380113994472
+        },
+        {
+          "conditioning_s": 1,
+          "fast_s": 0.2238996042598471,
+          "slow_s": 0.6485816428137497
+        },
+        {
+          "conditioning_s": 3,
+          "fast_s": 0.2631419874022213,
+          "slow_s": 0.91777234888879
+        },
+        {
+          "conditioning_s": 10,
+          "fast_s": 0.31408943330171246,
+          "slow_s": 1.3426556768555657
+        },
+        {
+          "conditioning_s": 30,
+          "fast_s": 0.36913918617350616,
+          "slow_s": 1.8999184882117628
+        },
+        {
+          "conditioning_s": 100,
+          "fast_s": 0.4406089614937413,
+          "slow_s": 2.7794870338477304
+        },
+        {
+          "conditioning_s": 300,
+          "fast_s": 0.5178335092550425,
+          "slow_s": 3.9330998217797366
+        }
+      ],
+      "conditioning_mv": -65,
+      "300_vs_0.3_tau_ratio": [
+        2.760577856220346,
+        8.871560120379609
+      ]
+    }
+  ],
+  "ghk_checks": {
+    "illustrative_ECa_mv": 131.06344313258927,
+    "zero_limit": -385922.03141357604,
+    "zero_neighbor_error": 0.0014582083676941693,
+    "reversal_residual": -1.5540776105869588e-13
+  }
+}

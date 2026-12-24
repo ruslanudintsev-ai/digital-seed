@@ -1,0 +1,369 @@
+{
+  "scope": "Fixed cell geometry, active channel density and reversal potentials. Literature passive estimates derived for morphologically detailed cells, applied here only for sensitivity; Rm \u00b1 SD not biological limits, bounds combinations not actual individual cells. Eyal 2016 Cm=0.5 independent source, combined with Hunt central Rm only as cross-source sensitivity. No optimization or parameter selection.",
+  "rows": [
+    {
+      "Rm_ohm_cm2": 10000,
+      "Cm_uF_cm2": 1.0,
+      "provenance": "baseline",
+      "roots_mv": [
+        -70.24319560367957,
+        -52.70962558994423,
+        -6.934335125769847
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 11,
+          "final_mv": -70.22966258306526,
+          "final_na_h": 0.8067624328676277,
+          "v_at_149ms": -70.24245384393957,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -6.972289974939969,
+          "final_na_h": 0.013251654458165615,
+          "v_at_149ms": -70.24245384393957,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 11,
+          "final_mv": -70.22974622440128,
+          "final_na_h": 0.8067635836029824,
+          "v_at_149ms": -70.24245386737296,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -6.972291840314579,
+          "final_na_h": 0.0132516571794609,
+          "v_at_149ms": -70.24245386737296,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "Rm_ohm_cm2": 27000,
+      "Cm_uF_cm2": 0.73,
+      "provenance": "Hunt bounds",
+      "roots_mv": [
+        -70.65172764730258,
+        -57.80642731560938,
+        -4.992010411837239
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 21,
+          "final_mv": -5.065774928489426,
+          "final_na_h": 0.011165895390087006,
+          "v_at_149ms": -70.64639305611794,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -5.037547351960357,
+          "final_na_h": 0.011136406851682188,
+          "v_at_149ms": -70.64639305611794,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 22,
+          "final_mv": -5.067594527383321,
+          "final_na_h": 0.011167797300798124,
+          "v_at_149ms": -70.64639396459742,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -5.037548932897511,
+          "final_na_h": 0.011136409123797472,
+          "v_at_149ms": -70.64639396459742,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "Rm_ohm_cm2": 27000,
+      "Cm_uF_cm2": 0.85,
+      "provenance": "Hunt bounds",
+      "roots_mv": [
+        -70.65172764730258,
+        -57.80642731560938,
+        -4.992010411837239
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 13,
+          "final_mv": -5.053132996585024,
+          "final_na_h": 0.011152688728380114,
+          "v_at_149ms": -70.64577966455752,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -5.0375850610398025,
+          "final_na_h": 0.011136446245062393,
+          "v_at_149ms": -70.64577966455752,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 14,
+          "final_mv": -5.054181843651894,
+          "final_na_h": 0.01115378527526913,
+          "v_at_149ms": -70.64578148612674,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -5.037586858003754,
+          "final_na_h": 0.011136448743366821,
+          "v_at_149ms": -70.64578148612674,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "Rm_ohm_cm2": 32000,
+      "Cm_uF_cm2": 0.79,
+      "provenance": "Hunt central",
+      "roots_mv": [
+        -70.77056435512122,
+        -58.56991846415593,
+        -4.796846207502945
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 15,
+          "final_mv": -4.865081434673332,
+          "final_na_h": 0.010967104297495155,
+          "v_at_149ms": -70.76178818217114,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -4.8458436505335305,
+          "final_na_h": 0.01094888511132678,
+          "v_at_149ms": -70.76178818217114,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 16,
+          "final_mv": -4.8660169245443265,
+          "final_na_h": 0.010967991106251957,
+          "v_at_149ms": -70.76179138386699,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -4.845845396898239,
+          "final_na_h": 0.010948887368848671,
+          "v_at_149ms": -70.76179138386699,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "Rm_ohm_cm2": 37000,
+      "Cm_uF_cm2": 0.73,
+      "provenance": "Hunt bounds",
+      "roots_mv": [
+        -70.88874005972659,
+        -59.15985782513953,
+        -4.653367417781823
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 19,
+          "final_mv": -4.726214289790693,
+          "final_na_h": 0.010835698572341278,
+          "v_at_149ms": -70.87669439907872,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -4.702855716738713,
+          "final_na_h": 0.010813576874157902,
+          "v_at_149ms": -70.87669439907872,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 19,
+          "final_mv": -4.72761104168166,
+          "final_na_h": 0.010837022277050306,
+          "v_at_149ms": -70.87669911768022,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -4.702857391036751,
+          "final_na_h": 0.01081357906945551,
+          "v_at_149ms": -70.87669911768022,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "Rm_ohm_cm2": 37000,
+      "Cm_uF_cm2": 0.85,
+      "provenance": "Hunt bounds",
+      "roots_mv": [
+        -70.88874005972659,
+        -59.15985782513953,
+        -4.653367417781823
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 11,
+          "final_mv": -4.7161419074635935,
+          "final_na_h": 0.010826159540277153,
+          "v_at_149ms": -70.87295507932197,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -4.702896526047002,
+          "final_na_h": 0.010813615522316392,
+          "v_at_149ms": -70.87295507932197,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 12,
+          "final_mv": -4.716729683793927,
+          "final_na_h": 0.010826716972868232,
+          "v_at_149ms": -70.87296273290316,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 2,
+          "final_mv": -4.702898488036416,
+          "final_na_h": 0.010813617990572838,
+          "v_at_149ms": -70.87296273290316,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "Rm_ohm_cm2": 32000,
+      "Cm_uF_cm2": 0.5,
+      "provenance": "cross-source sensitivity only",
+      "roots_mv": [
+        -70.77056435512122,
+        -58.56991846415593,
+        -4.796846207502945
+      ],
+      "trials": [
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 39,
+          "final_mv": -70.71299408441072,
+          "final_na_h": 0.8133997705281559,
+          "v_at_149ms": -70.76374257414072,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.025,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 3,
+          "final_mv": -4.845758262596597,
+          "final_na_h": 0.010948804245046857,
+          "v_at_149ms": -70.76374257414072,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 100,
+          "initial_mv": -70,
+          "stimulus_peaks": 39,
+          "final_mv": -70.7135665959457,
+          "final_na_h": 0.8134076479047003,
+          "v_at_149ms": -70.76374301502891,
+          "finite": true
+        },
+        {
+          "dt_ms": 0.0125,
+          "stimulus_pA": 700,
+          "initial_mv": -70,
+          "stimulus_peaks": 3,
+          "final_mv": -4.845770471193744,
+          "final_na_h": 0.010948816409940408,
+          "v_at_149ms": -70.76374301502891,
+          "finite": true
+        }
+      ]
+    }
+  ]
+}
