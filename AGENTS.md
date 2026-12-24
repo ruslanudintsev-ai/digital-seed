@@ -13,3 +13,5 @@ Treat alternative brain-inspired resource-efficient architecture as the research
 Read [the research laboratory roles](research/agents/README.md) and the assigned role card. Use the provided task template; delegate only when useful, avoid duplicate work. An independent POPPER review is required for substantive scientific claims.
 
 Keep checks proportional to actual risk and the next experiment. Do not block progress on nonessential infrastructure polish: record it as backlog, verify changed areas after fixes, and return to learning, retention, transfer and efficiency. See ARGON's course-correction rule.
+
+For substantial core integration or a change of the learning paradigm, request a separate GUARDIAN course-alignment review. It is distinct from scientific POPPER review and does not apply to ordinary reversible experiments or UI work.
