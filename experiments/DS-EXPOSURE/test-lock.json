@@ -1,0 +1,6 @@
+{
+  "manifest_sha256": "b577ac1ee3e966e3d6b418f9180792df6ea702e26c8de29d04d6bce0a45fe557",
+  "gate_sha256": "32ca52c1bd8d60a26da84cc94938da41cd9340abb4dd889161d7e0136941d8fe",
+  "runner_sha256": "c909a9ac3657ca0ddcd14224f39a877edcfc8a5839fc06d4516b0c4e71e6c1d8",
+  "shards": "two alternating fixed test seeds per method; independent worlds, unchanged run_world"
+}
