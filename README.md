@@ -6,6 +6,7 @@
 
 - [Canonical project course (Russian)](docs/RESEARCH-ROADMAP-2026-12-24.ru.md) — mission, lifelong local instance, energy efficiency, milestones and course checks.
 
+- [Research laboratory roles and task template (Russian)](research/agents/README.md).
 - [Biology-first methodology](docs/BIOLOGY-FIRST.md) — human biological reference and first validation milestone DS-B001.
 - [Research decisions and 11-stage programme (Russian)](docs/RESEARCH-DECISIONS-2026-12-22.ru.md) — consolidated scientific discussion, findings, limits and hypotheses.
 - [Fundamental principles](docs/PRINCIPLES.md) and [learning, development and evolution](docs/DEVELOPMENT-AND-EVOLUTION.md).
