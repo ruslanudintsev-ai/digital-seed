@@ -2,6 +2,17 @@
 
 A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific evidence. This register must include every locked run, positive or negative.
 
+## Latest benchmarks and audits
+
+| Run | Result and limits |
+|---|---|
+| [BENCH001](DS-BENCH001/REPORT.md) | At 180 equal observations, LocalMixture took 2.757 ms and Transformer 562.4 ms, with different final quality. Counters took 0.225 ms. Exact associations only. |
+| [BENCH002](DS-BENCH002/REPORT.md) | Scaling on two seeds per size. Dictionary and mixture reached 100% on exact keys. Transformer did not reach the 95% threshold. Equal-step timing is not equal-quality speedup. [Continuation](DS-BENCH002/CONTINUATION.md). |
+| [BENCH003](DS-BENCH003/REPORT.md) | Held-out visual renders across three seeds. Robust thresholds were unreached in the reported comparisons. |
+| [BENCH004](DS-BENCH004/REPORT.md) | Eight synthetic worlds. Mixture reached 100% held-out accuracy; neural baselines also reached the 78.1% goal-success ceiling. Results are task-specific. [POPPER audit](DS-BENCH004/POPPER.md). |
+| [E016-A](DS-E016-A/REPORT.md), [B](DS-E016-B/REPORT.md), [C](DS-E016-C/REPORT.md) | Indexed experience and temporal robustness. Related-outcome transfer remains unestablished under the shared-sensor control. [A audit results](DS-E016-A/audit-results.json), [C audit](DS-E016-C/audit.txt). |
+| [E024](DS-E024/REPORT.md) | Latest structure experiment. See [POPPER audit](DS-E024/POPPER.md) for protocol and evidence limitations. |
+
 | ID | Hypothesis | Protocol | Status | Results |
 |---|---|---|---|---|
 | DS-E001 | Single-neuron HH, Izhikevich and LIF comparison | [Detailed protocol, draft](DS-E001-PROTOCOL.md) | Completed; single-neuron validation | [Report (Russian)](DS-E001/REPORT.ru.md) |
