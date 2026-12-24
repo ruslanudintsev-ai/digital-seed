@@ -124,5 +124,30 @@ First robust N: unreached.
 
 N=256 stage 2 train wall/CPU 0.218/0.208 s, inference wall/CPU 0.628/0.630 s, peak RSS 666.4 MiB, state 2507159 B, parameters 10723, steps 56.
 
+## Render variation at N=256, three known classes
+
+| Method | Ordinary known / false accept | Held-out known / false accept |
+|---|---:|---:|
+| extra:0 | 5.9% / 16.7% | 4.2% / 25.0% |
+| extra:1 | 1.7% / 4.2% | 0.7% / 5.2% |
+| linear:0 | 10.4% / 6.2% | 7.6% / 3.1% |
+| linear:1 | 10.4% / 6.2% | 7.6% / 3.1% |
+| raw:0 | 28.8% / 18.8% | 28.5% / 13.5% |
+| raw:1 | 28.8% / 18.8% | 28.5% / 13.5% |
+| replay:0 | 0.0% / 0.0% | 0.0% / 0.0% |
+| replay:1 | 11.1% / 27.1% | 10.1% / 19.8% |
+| temporal:0 | 18.4% / 50.0% | 0.3% / 0.0% |
+| temporal:1 | 0.7% / 0.0% | 0.0% / 0.0% |
+| transformer:0 | 6.6% / 21.9% | 6.9% / 25.0% |
+| transformer:1 | 0.7% / 0.0% | 0.3% / 1.0% |
+
+## Interpretation
+
+No method reached the preregistered robust criterion on all three seeds at any N. Sample efficiency at matched robust accuracy is therefore censored for every method. The timings above compare equal exposure, and cannot establish a speed advantage at equal quality.
+
+History 0 supplies no unlabeled frames. History 1 supplies identical paired frames; the Transformer uses contrastive updates, temporal uses the E017 update, and raw/linear ignore them. Extra and replay match the number of supervised steps. The one-class stage measures rejection only. Stage 2 includes retention of the first class.
+
+Limitations include three synthetic test worlds, fixed class blocks, a fixed small model and a nearest-embedding rejection rule for neural classifiers. The reported inference time includes re-embedding stored examples and evaluation of both render conditions. History updates are included in initialization wall time in results.json, but initialization CPU was not captured. State sizes omit Python object overhead. Peak RSS is cumulative per worker and includes imports, data generation and evaluation.
+
 Energy NOT_RUN. Thresholds and results are descriptive for this synthetic world.
 Independent POPPER review NOT_RUN. No claim of general architectural superiority.

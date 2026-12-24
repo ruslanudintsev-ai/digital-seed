@@ -29,6 +29,32 @@ for method, rows in data.items():
               f"peak RSS {max(r['rss_peak'] for r in last)/2**20:.1f} MiB, "
               f"state {sum(r['state']['bytes'] for r in last)/len(last):.0f} B, "
               f"parameters {last[0]['state']['parameters']}, steps {last[0]['state']['steps']}.", ""]
-lines += ["Energy NOT_RUN. Thresholds and results are descriptive for this synthetic world.",
+lines += ["## Render variation at N=256, three known classes", "",
+          "| Method | Ordinary known / false accept | Held-out known / false accept |",
+          "|---|---:|---:|"]
+for method, rows in data.items():
+    rs = [r for r in rows if r["n"] == 256 and r["stage"] == 2]
+    def pair(h):
+        return " / ".join(f"{sum(r['metrics'][h][k] for r in rs)/len(rs):.1%}"
+                          for k in ("known", "false_accept"))
+    lines.append(f"| {method} | {pair('0')} | {pair('1')} |")
+lines += ["", "## Interpretation", "",
+          "No method reached the preregistered robust criterion on all three seeds at any N. "
+          "Sample efficiency at matched robust accuracy is therefore censored for every method. "
+          "The timings above compare equal exposure, and cannot establish a speed advantage at equal quality.",
+          "",
+          "History 0 supplies no unlabeled frames. History 1 supplies identical paired frames; "
+          "the Transformer uses contrastive updates, temporal uses the E017 update, and raw/linear "
+          "ignore them. Extra and replay match the number of supervised steps. "
+          "The one-class stage measures rejection only. Stage 2 includes retention of the first class.",
+          "",
+          "Limitations include three synthetic test worlds, fixed class blocks, a fixed small model "
+          "and a nearest-embedding rejection rule for neural classifiers. The reported inference time "
+          "includes re-embedding stored examples and evaluation of both render conditions. "
+          "History updates are included in initialization wall time in results.json, "
+          "but initialization CPU was not captured. State sizes omit Python object overhead. "
+          "Peak RSS is cumulative per worker and includes imports, data generation and evaluation.",
+          "",
+          "Energy NOT_RUN. Thresholds and results are descriptive for this synthetic world.",
           "Independent POPPER review NOT_RUN. No claim of general architectural superiority."]
 (root / "REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
