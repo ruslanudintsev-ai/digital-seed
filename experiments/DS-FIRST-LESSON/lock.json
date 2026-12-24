@@ -1,0 +1,24 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "seeds": [
+    93200,
+    93201,
+    93202,
+    93203,
+    93204,
+    93205
+  ],
+  "sha256": {
+    "digital_seed/__init__.py": "d7c0381827b34d4e7e893c1265d8607de39fea933f30cb665443841e083e5744",
+    "digital_seed/experience_memory.py": "c194d9de02a5d021e619002e6b7ed99b01f2603687a80faf59287799fefe6781",
+    "digital_seed/lifelong.py": "7af7a8bb71ef8126faa5d78a3eb5ad6a5d9af364545f3cc9aceb77bdba177153",
+    "digital_seed/neuron.py": "4c8ae15dd05ada36495645c185c6590cfe38c8ad6e8a0eb2e2c6298ab4522739",
+    "digital_seed/plasticity.py": "eaa604c6a1d8ff86cd45cdde5f8b5f055ebe5d75d4ad2638edbd56af67a55f0f",
+    "digital_seed/synapse.py": "0e562e51111e86222c71ebf0d3bc0ec287a41221ec6582c03c15627b94d3ac74",
+    "experiments/DS-FIRST-LESSON/PROTOCOL.md": "a8f443e162c70862af63af354b8c61aec87adcfa4466e08054f8980492ab7cb9",
+    "experiments/DS-FIRST-LESSON/adapter.py": "d75023fca7e2dc155d066b7243462a7c94893b4374eeca1302f9432db4fb6b50",
+    "experiments/DS-FIRST-LESSON/run.py": "b31b9ca3cebcc312fb2cbf01ec0f168a40c270a4926f1abb53f07185041e5c7e",
+    "experiments/DS-FIRST-LESSON/test_adapter.py": "c64a9239520c78cb382c1d10e230c062e4e8f8e0ee193970daeb7cb8668ac018"
+  },
+  "version": 1
+}
