@@ -4,6 +4,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Latest benchmarks and audits
 
+- [LIFE005](DS-LIFE005/REPORT.md) · [independent audit](DS-LIFE005/POPPER.md): unchanged learners, widened world, goal success 100% but reserved-path accuracy drops with coverage. No unseen-transition inference; STOP redundant equivalent controls.
+
 | Run | Result and limits |
 |---|---|
 | [BENCH001](DS-BENCH001/REPORT.md) | At 180 equal observations, LocalMixture took 2.757 ms and Transformer 562.4 ms, with different final quality. Counters took 0.225 ms. Exact associations only. |
