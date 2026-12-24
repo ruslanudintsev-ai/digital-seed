@@ -569,3 +569,22 @@ The same radial distance does not uniquely determine transfer in individual bran
 | 1148 | 300 | 19.627/19.732 | 16.400/17.351 | 0/0 |
 
 All 12 matched comparisons preserve positive peak counts in soma, dendrite and AIS. Maximum intact dendritic peak difference .107mV; local block differences reach 3.329mV, partly confounded by actual ablated area. These results support numerical robustness of the qualitative local sodium-sensitive response, not biological accuracy or a proof of a propagating dendritic action potential. At 250pA in 0471 local Na removal prevents somatic recruitment; in 1148 the dendritic response remains local at all three sampled currents. Gooch et al. 2022 Fig.6 (doi:10.1016/j.celrep.2022.111500) measured regenerative sodium-sensitive spikes under local TTX, and repeated recruitment at 10ms intervals; our model has not reproduced the spike waveform or repetitive recruitment quantitatively. Passive transfer comparison was saved separately in 7829dec; together, the geometry and active results motivate testing biophysically constrained active subthreshold transfer and recording site selection before further active-density tuning. No changes to accepted core. Script resumes completed rows by exact grid metadata and condition. Artifacts dendrite-spatial-convergence.py and four JSON files.
+
+## Active single sEPSP transfer against human data
+
+48 integrations, 24 paired soma/dendritic stimulation conditions across two full morphologies and two fixed thick apical sites per cell (112/157 and 122/158um). Frozen Na/K distributions from prior pilot, no CaV-BK, Cm .5 or 1, protocol as in passive sEPSP comparison. 50 and 200pA; dt .025ms, plus .0125ms at 200pA. All responses have zero positive peaks, baseline drift over 10ms <=5.23e-7mV and residual voltage after 100ms <=.000665mV. Maximum change in DS/SD/impact ratios across time steps .000269. Peak response to 200pA versus four times the 50pA response differs by at most 2.52%, so this range is nearly linear; not a test of suprathreshold coincidence.
+
+| Cell | Cm uF/cm2 | Distance um | DS passive/active | SD active | Somatic rise/halfwidth ms |
+|---|---:|---:|---:|---:|---:|
+| 0471 | .5 | 112 | .486/.494 | .806 | 2.375/11.613 |
+| 0471 | .5 | 157 | .303/.308 | .734 | 2.375/11.613 |
+| 0471 | 1 | 112 | .410/.414 | .778 | 2.563/15.725 |
+| 0471 | 1 | 157 | .245/.247 | .700 | 2.563/15.725 |
+| 1148 | .5 | 122 | .260/.262 | .616 | 2.113/11.525 |
+| 1148 | .5 | 158 | .184/.185 | .542 | 2.113/11.525 |
+| 1148 | 1 | 122 | .212/.213 | .567 | 2.075/14.675 |
+| 1148 | 1 | 158 | .148/.149 | .492 | 2.075/14.675 |
+
+Passive comparator uses same coarse spatial grid; active values use dt .0125ms (passive dt .025). Gooch Fig.2 human 80-192um sample means DS .56, SD .81, somatic impact .80; somatic rise 3.47ms, half-width 21.82ms. The best individual near match for transfer occurs in morphology 0471 at Cm .5, but somatic response width is only about 53% of human group mean. Cm 1 improves duration yet worsens transfer; active Na/K alone does not resolve this discrepancy. These two reconstructions are not donor-matched to Gooch data and the measured waveform is approximated by a normalized double exponential. Do not select Cm simply from accuracy in one metric.
+
+Next: diagnose passive membrane time constant / input resistance and HCN contribution before adopting parameters; then test pair integration using independently confirmed subthreshold singles. Gooch Fig.S8 reports paired dendritic sEPSP recruitment within +/-5ms, soma across -10..+15ms; this is an independent temporal benchmark, not an optimization target. Same-versus-distinct branch pairing should use equal total input, matched single-waveform controls, and local Na blockade with actual area recorded. No change to accepted core.
