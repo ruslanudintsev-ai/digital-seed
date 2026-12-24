@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-24T13:36:05.173408+00:00",
+  "sha256": {
+    "PROTOCOL.md": "4dc34a03363cdb9f017adc176fcd9501829d7aeaf060c16fa0c31e61703d9f7a",
+    "run.py": "a4260fb0f35ab8c40423052bf5b5d11f5302849a035d0b8c30806f25eeec8708",
+    "test_experiment.py": "237ff28e02e442895f2b260c95f8edd35d99d07e312c2d6568fd93952d5db319"
+  },
+  "cajal_sha256": "525faeb4b35564ac80312836a60c29d89dd9890b4c7c77e39fb7e03813b781e1"
+}
