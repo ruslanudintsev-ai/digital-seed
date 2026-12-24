@@ -1,0 +1,19 @@
+{
+  "cpu_by_method": {
+    "model": 7.578125,
+    "nearest": 1.71875,
+    "oracle": 1.140625,
+    "q": 3.96875,
+    "random": 0.75
+  },
+  "energy": "NOT_MEASURED",
+  "lives": 16,
+  "max_state_bytes": {
+    "model": 16090,
+    "nearest": 12322,
+    "oracle": 0,
+    "q": 15027,
+    "random": 9748
+  },
+  "peak_rss_bytes": 142139392
+}

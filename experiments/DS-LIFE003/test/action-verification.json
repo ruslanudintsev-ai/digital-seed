@@ -1,0 +1,41 @@
+{
+  "note": "Offline replay of recorded observations; no new environment interactions.",
+  "status": "PASS",
+  "totals": {
+    "model": {
+      "episodes": 475136,
+      "lookups": 2690194,
+      "replay_cpu": 3.40625,
+      "steps": 950272,
+      "updates": 458752
+    },
+    "nearest": {
+      "episodes": 114688,
+      "lookups": 435930,
+      "replay_cpu": 0.71875,
+      "steps": 229376,
+      "updates": 114688
+    },
+    "oracle": {
+      "episodes": 32768,
+      "lookups": 0,
+      "replay_cpu": 0.0,
+      "steps": 65536,
+      "updates": 0
+    },
+    "q": {
+      "episodes": 475136,
+      "lookups": 927129,
+      "replay_cpu": 0.90625,
+      "steps": 950272,
+      "updates": 458752
+    },
+    "random": {
+      "episodes": 114688,
+      "lookups": 0,
+      "replay_cpu": 0.109375,
+      "steps": 229376,
+      "updates": 0
+    }
+  }
+}
