@@ -1,0 +1,18 @@
+{
+  "experiment": "DS-LIFE006",
+  "version": 1,
+  "python": "3.12.10",
+  "dependencies": "stdlib",
+  "dev_seeds": [
+    910001,
+    910002,
+    910003,
+    910004
+  ],
+  "sha256": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "PROTOCOL.md": "8fdd9eb30d99f4874c95d7b94ccd6f5332cbcb97a64657959a7427276d275cd5",
+    "gate.py": "be071ad3c201559e99787940060e49054758f70209aa331253a1ed1209affe66",
+    "test_gate.py": "9c44157bbf201a6499abe6b7014ecdb58a03a45cd5bde37e4d59ddf553c34e10"
+  }
+}
