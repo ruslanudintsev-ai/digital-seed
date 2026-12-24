@@ -1,0 +1,541 @@
+{
+  "scope": {
+    "file": "0471.hoc",
+    "sha256": "bfbc269fbb0e3222667dbe7d02db9beae09876307c1984fe02bd45eeaf38e1b5",
+    "distance_um": 112.33436806426919,
+    "diameter_um": 1.860000014305115,
+    "protocol": "Hunt doi:10.1093/cercor/bhac246 (Rm32+/-5 kOhm cm2, Cm .73-.85, assumed Ra250). Sensitivity combinations not actual donor parameter tuples; compare passive and frozen Na/K with no HCN, no fitting. -20pA 1s for input resistance/tau; .2nA peak EPSP, .5/5ms time constants, dt .025. No biological adoption."
+  },
+  "rows": [
+    {
+      "label": "baseline",
+      "active": false,
+      "rm": 10000,
+      "cm": 1.0,
+      "ra": 200,
+      "tau_nominal_ms": 10.0,
+      "step": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "Rin_Mohm": 57.26825365987692,
+        "tau63_ms": 7.874999999675026,
+        "sag_fraction": 1.9386360743928128e-16
+      },
+      "soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 4.066323219458084,
+        "width_ms": 15.700000000007378,
+        "rise_ms": 2.5249999999977035,
+        "positive_peaks": 0,
+        "residual_mv": 3.831245052765553e-06
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 3.158475672078538,
+        "width_ms": 17.100000000015996,
+        "rise_ms": 3.5499999999967713,
+        "positive_peaks": 0,
+        "residual_mv": 3.8312438732646115e-06
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 3.158475672078538,
+        "width_ms": 17.100000000015996,
+        "rise_ms": 3.5499999999967713,
+        "positive_peaks": 0,
+        "residual_mv": 3.831243901686321e-06
+      },
+      "dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 7.698860540253513,
+        "width_ms": 10.87499999999011,
+        "rise_ms": 1.324999999998795,
+        "positive_peaks": 0,
+        "residual_mv": 3.831245038554698e-06
+      },
+      "DS": 0.4102523556004735,
+      "SD": 0.7767399445682691
+    },
+    {
+      "label": "Rm_only",
+      "active": false,
+      "rm": 32000,
+      "cm": 1.0,
+      "ra": 200,
+      "tau_nominal_ms": 32.0,
+      "step": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "Rin_Mohm": 158.51894515273273,
+        "tau63_ms": 29.19999999973379,
+        "sag_fraction": 0.0
+      },
+      "soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 4.901483593329431,
+        "width_ms": 32.575000000069906,
+        "rise_ms": 3.624999999996703,
+        "positive_peaks": 0,
+        "residual_mv": 0.06499673157036057
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 4.276273173093045,
+        "width_ms": 35.72500000008614,
+        "rise_ms": 5.274999999995202,
+        "positive_peaks": 0,
+        "residual_mv": 0.06499672963546743
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 4.276273173093031,
+        "width_ms": 35.72500000008614,
+        "rise_ms": 5.274999999995202,
+        "positive_peaks": 0,
+        "residual_mv": 0.06499672963545322
+      },
+      "dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 8.043014496906721,
+        "width_ms": 18.475000000015314,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.06499672963639114
+      },
+      "DS": 0.5316754277563035,
+      "SD": 0.8724446571468173
+    },
+    {
+      "label": "Hunt_joint",
+      "active": false,
+      "rm": 32000,
+      "cm": 0.79,
+      "ra": 250,
+      "tau_nominal_ms": 25.28,
+      "step": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "Rin_Mohm": 161.61064363308242,
+        "tau63_ms": 22.59999999970978,
+        "sag_fraction": 0.0
+      },
+      "soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 6.001810989966195,
+        "width_ms": 27.725000000052034,
+        "rise_ms": 3.424999999996885,
+        "positive_peaks": 0,
+        "residual_mv": 0.02501982484994869
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.1518464099030865,
+        "width_ms": 30.35000000006613,
+        "rise_ms": 4.924999999995521,
+        "positive_peaks": 0,
+        "residual_mv": 0.025019824164729698
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.151846409903101,
+        "width_ms": 30.35000000006613,
+        "rise_ms": 4.924999999995521,
+        "positive_peaks": 0,
+        "residual_mv": 0.025019824164729698
+      },
+      "dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 10.040148591704927,
+        "width_ms": 16.450000000007947,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.025019824166832905
+      },
+      "DS": 0.5131245183123591,
+      "SD": 0.8583819814579172
+    },
+    {
+      "label": "Hunt_low",
+      "active": false,
+      "rm": 27000,
+      "cm": 0.73,
+      "ra": 250,
+      "tau_nominal_ms": 19.71,
+      "step": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "Rin_Mohm": 138.70839955824368,
+        "tau63_ms": 17.32499999969059,
+        "sag_fraction": -1.60080143403136e-16
+      },
+      "soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 6.156654331414899,
+        "width_ms": 23.80000000003764,
+        "rise_ms": 3.2749999999970214,
+        "positive_peaks": 0,
+        "residual_mv": 0.00548184562445897
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.2361892778698405,
+        "width_ms": 25.875000000049283,
+        "rise_ms": 4.574999999995839,
+        "positive_peaks": 0,
+        "residual_mv": 0.005481845563366505
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.2361892778698405,
+        "width_ms": 25.875000000049283,
+        "rise_ms": 4.574999999995839,
+        "positive_peaks": 0,
+        "residual_mv": 0.005481845563380716
+      },
+      "dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 10.25015154221132,
+        "width_ms": 15.22500000000349,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.005481845565029175
+      },
+      "DS": 0.5108401818555172,
+      "SD": 0.8504926533152429
+    },
+    {
+      "label": "Hunt_high",
+      "active": false,
+      "rm": 37000,
+      "cm": 0.85,
+      "ra": 250,
+      "tau_nominal_ms": 31.45,
+      "step": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "Rin_Mohm": 184.4586743967767,
+        "tau63_ms": 28.499999999731244,
+        "sag_fraction": 0.0
+      },
+      "soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.823106168589163,
+        "width_ms": 31.850000000067155,
+        "rise_ms": 3.4999999999968168,
+        "positive_peaks": 0,
+        "residual_mv": 0.07070079272448027
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.028946992218167,
+        "width_ms": 35.20000000008412,
+        "rise_ms": 5.199999999995271,
+        "positive_peaks": 0,
+        "residual_mv": 0.0707007880055528
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 5.028946992218167,
+        "width_ms": 35.20000000008412,
+        "rise_ms": 5.199999999995271,
+        "positive_peaks": 0,
+        "residual_mv": 0.0707007880055528
+      },
+      "dendrite": {
+        "rest_mv": -70.0,
+        "rest_drift_mv": 0.0,
+        "peak_mv": 9.836074043196575,
+        "width_ms": 17.450000000011585,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.07070078801972102
+      },
+      "DS": 0.5112758373038675,
+      "SD": 0.8636193204487962
+    },
+    {
+      "label": "baseline",
+      "active": true,
+      "rm": 10000,
+      "cm": 1.0,
+      "ra": 200,
+      "tau_nominal_ms": 10.0,
+      "step": {
+        "rest_mv": -70.1136649531521,
+        "rest_drift_mv": 3.711223541813524e-07,
+        "Rin_Mohm": 57.178633394782786,
+        "tau63_ms": 7.799999999675094,
+        "sag_fraction": 0.00013423661587036768
+      },
+      "soma": {
+        "rest_mv": -70.1136649531521,
+        "rest_drift_mv": 3.711223541813524e-07,
+        "peak_mv": 4.109496430346212,
+        "width_ms": 15.700000000007492,
+        "rise_ms": 2.549999999997681,
+        "positive_peaks": 0,
+        "residual_mv": 8.150652274707681e-05
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.12119318125679,
+        "rest_drift_mv": 3.1552461621231487e-07,
+        "peak_mv": 3.194363260335308,
+        "width_ms": 17.100000000015996,
+        "rise_ms": 3.5749999999967486,
+        "positive_peaks": 0,
+        "residual_mv": 8.677830608405657e-05
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.1136649531521,
+        "rest_drift_mv": 3.711223541813524e-07,
+        "peak_mv": 3.1920963611650137,
+        "width_ms": 17.100000000015996,
+        "rise_ms": 3.5749999999967486,
+        "positive_peaks": 0,
+        "residual_mv": 8.886545015229785e-05
+      },
+      "dendrite": {
+        "rest_mv": -70.12119318125679,
+        "rest_drift_mv": 3.1552461621231487e-07,
+        "peak_mv": 7.7121954810432385,
+        "width_ms": 10.924999999990064,
+        "rise_ms": 1.324999999998795,
+        "positive_peaks": 0,
+        "residual_mv": 9.976154346702515e-05
+      },
+      "DS": 0.4139024184502666,
+      "SD": 0.777312576973377
+    },
+    {
+      "label": "Rm_only",
+      "active": true,
+      "rm": 32000,
+      "cm": 1.0,
+      "ra": 200,
+      "tau_nominal_ms": 32.0,
+      "step": {
+        "rest_mv": -70.37940433351912,
+        "rest_drift_mv": 2.96483652562074e-06,
+        "Rin_Mohm": 155.00245480272693,
+        "tau63_ms": 28.14999999972997,
+        "sag_fraction": 0.00011483613737231042
+      },
+      "soma": {
+        "rest_mv": -70.37940433351912,
+        "rest_drift_mv": 2.96483652562074e-06,
+        "peak_mv": 4.984150436466038,
+        "width_ms": 33.07500000007184,
+        "rise_ms": 3.7499999999965894,
+        "positive_peaks": 0,
+        "residual_mv": 0.06346007286678912
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.38739438632918,
+        "rest_drift_mv": 2.7268991118489794e-06,
+        "peak_mv": 4.356627552736924,
+        "width_ms": 36.05000000008744,
+        "rise_ms": 5.399999999995089,
+        "positive_peaks": 0,
+        "residual_mv": 0.06333764038444656
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.37940433351912,
+        "rest_drift_mv": 2.96483652562074e-06,
+        "peak_mv": 4.351463987619354,
+        "width_ms": 35.975000000087164,
+        "rise_ms": 5.399999999995089,
+        "positive_peaks": 0,
+        "residual_mv": 0.06309116488267819
+      },
+      "dendrite": {
+        "rest_mv": -70.38739438632918,
+        "rest_drift_mv": 2.7268991118489794e-06,
+        "peak_mv": 8.059674678048118,
+        "width_ms": 18.95000000001704,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.06297770891434595
+      },
+      "DS": 0.5399056613874627,
+      "SD": 0.8740963195777749
+    },
+    {
+      "label": "Hunt_joint",
+      "active": true,
+      "rm": 32000,
+      "cm": 0.79,
+      "ra": 250,
+      "tau_nominal_ms": 25.28,
+      "step": {
+        "rest_mv": -70.37693274014462,
+        "rest_drift_mv": 3.182527137823854e-06,
+        "Rin_Mohm": 158.1919933770265,
+        "tau63_ms": 21.77499999970678,
+        "sag_fraction": 0.00011941065314035752
+      },
+      "soma": {
+        "rest_mv": -70.37693274014462,
+        "rest_drift_mv": 3.182527137823854e-06,
+        "peak_mv": 6.1614448492277205,
+        "width_ms": 28.450000000054786,
+        "rise_ms": 3.5749999999967486,
+        "positive_peaks": 0,
+        "residual_mv": 0.024692699642486104
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.38674686546113,
+        "rest_drift_mv": 2.8989360316700186e-06,
+        "peak_mv": 5.309952518449762,
+        "width_ms": 30.850000000068178,
+        "rise_ms": 5.124999999995339,
+        "positive_peaks": 0,
+        "residual_mv": 0.024649336361008523
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.37693274014462,
+        "rest_drift_mv": 3.182527137823854e-06,
+        "peak_mv": 5.299204624105201,
+        "width_ms": 30.775000000067905,
+        "rise_ms": 5.099999999995362,
+        "positive_peaks": 0,
+        "residual_mv": 0.024486251868736986
+      },
+      "dendrite": {
+        "rest_mv": -70.38674686546113,
+        "rest_drift_mv": 2.8989360316700186e-06,
+        "peak_mv": 10.077969965179605,
+        "width_ms": 17.10000000001031,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.024457595633535334
+      },
+      "DS": 0.5258206407058647,
+      "SD": 0.8618031400727891
+    },
+    {
+      "label": "Hunt_low",
+      "active": true,
+      "rm": 27000,
+      "cm": 0.73,
+      "ra": 250,
+      "tau_nominal_ms": 19.71,
+      "step": {
+        "rest_mv": -70.31718494882281,
+        "rest_drift_mv": 2.4236543509914554e-06,
+        "Rin_Mohm": 136.48510722590038,
+        "tau63_ms": 16.77499999968859,
+        "sag_fraction": 0.00013556748670259734
+      },
+      "soma": {
+        "rest_mv": -70.31718494882281,
+        "rest_drift_mv": 2.4236543509914554e-06,
+        "peak_mv": 6.329793995239093,
+        "width_ms": 24.350000000039756,
+        "rise_ms": 3.424999999996885,
+        "positive_peaks": 0,
+        "residual_mv": 0.00566385998550345
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.32699057398031,
+        "rest_drift_mv": 2.191228276160473e-06,
+        "peak_mv": 5.404704790441301,
+        "width_ms": 26.200000000050807,
+        "rise_ms": 4.774999999995657,
+        "positive_peaks": 0,
+        "residual_mv": 0.005669418050842978
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.31718494882281,
+        "rest_drift_mv": 2.4236543509914554e-06,
+        "peak_mv": 5.3930176525585125,
+        "width_ms": 26.15000000005051,
+        "rise_ms": 4.74999999999568,
+        "positive_peaks": 0,
+        "residual_mv": 0.005639997505696215
+      },
+      "dendrite": {
+        "rest_mv": -70.32699057398031,
+        "rest_drift_mv": 2.191228276160473e-06,
+        "peak_mv": 10.29477342758755,
+        "width_ms": 15.7500000000054,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.005659489860306621
+      },
+      "DS": 0.5238597712220169,
+      "SD": 0.8538516094688718
+    },
+    {
+      "label": "Hunt_high",
+      "active": true,
+      "rm": 37000,
+      "cm": 0.85,
+      "ra": 250,
+      "tau_nominal_ms": 31.45,
+      "step": {
+        "rest_mv": -70.43635203089023,
+        "rest_drift_mv": 3.884937740394889e-06,
+        "Rin_Mohm": 179.5449329903751,
+        "tau63_ms": 27.274999999726788,
+        "sag_fraction": 0.00010292193727774168
+      },
+      "soma": {
+        "rest_mv": -70.43635203089023,
+        "rest_drift_mv": 3.884937740394889e-06,
+        "peak_mv": 5.966667713632816,
+        "width_ms": 32.75000000007054,
+        "rise_ms": 3.6749999999966576,
+        "positive_peaks": 0,
+        "residual_mv": 0.06971264780067088
+      },
+      "at_dendrite_from_soma": {
+        "rest_mv": -70.4461384677923,
+        "rest_drift_mv": 3.550425404341695e-06,
+        "peak_mv": 5.172975049020437,
+        "width_ms": 35.82500000008662,
+        "rise_ms": 5.399999999995089,
+        "positive_peaks": 0,
+        "residual_mv": 0.0695477499001953
+      },
+      "at_soma_from_dendrite": {
+        "rest_mv": -70.43635203089023,
+        "rest_drift_mv": 3.884937740394889e-06,
+        "peak_mv": 5.16347546505861,
+        "width_ms": 35.725000000086254,
+        "rise_ms": 5.3749999999951115,
+        "positive_peaks": 0,
+        "residual_mv": 0.06909083697199492
+      },
+      "dendrite": {
+        "rest_mv": -70.4461384677923,
+        "rest_drift_mv": 3.550425404341695e-06,
+        "peak_mv": 9.868090373819882,
+        "width_ms": 18.15000000001413,
+        "rise_ms": 1.424999999998704,
+        "positive_peaks": 0,
+        "residual_mv": 0.06894180629321056
+      },
+      "DS": 0.5232497139220927,
+      "SD": 0.8669789063669614
+    }
+  ]
+}

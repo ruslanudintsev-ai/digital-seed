@@ -588,3 +588,22 @@ All 12 matched comparisons preserve positive peak counts in soma, dendrite and A
 Passive comparator uses same coarse spatial grid; active values use dt .0125ms (passive dt .025). Gooch Fig.2 human 80-192um sample means DS .56, SD .81, somatic impact .80; somatic rise 3.47ms, half-width 21.82ms. The best individual near match for transfer occurs in morphology 0471 at Cm .5, but somatic response width is only about 53% of human group mean. Cm 1 improves duration yet worsens transfer; active Na/K alone does not resolve this discrepancy. These two reconstructions are not donor-matched to Gooch data and the measured waveform is approximated by a normalized double exponential. Do not select Cm simply from accuracy in one metric.
 
 Next: diagnose passive membrane time constant / input resistance and HCN contribution before adopting parameters; then test pair integration using independently confirmed subthreshold singles. Gooch Fig.S8 reports paired dendritic sEPSP recruitment within +/-5ms, soma across -10..+15ms; this is an independent temporal benchmark, not an optimization target. Same-versus-distinct branch pairing should use equal total input, matched single-waveform controls, and local Na blockade with actual area recorded. No change to accepted core.
+
+## Membrane timecourse and resistance/capacitance sensitivity
+
+60 integrations completed, 20 configurations of two reconstructions with passive or frozen Na/K channels, each with a -20pA 1s somatic step and paired 200pA sEPSP injections. Hunt et al. (https://doi.org/10.1093/cercor/bhac246) inferred Rm 32 +/- 5 kOhm cm2 with assumed Ra250 and Cm .73-.85uF/cm2 from human reconstructed cells; tau0 21-31ms. Literature bound combinations here are sensitivity tests, not measured parameter tuples from these two cells. Planert processed population n901 provides Rin median71.92MOhm (5-95% 30.77-184.45) and tau median19.30ms (12.50-29.41), not matched cell or identically defined tau. Effective tau63 below is a 63.2% step crossing, not Rall tau0. No fitting.
+
+| Cell | Active condition | Rin MOhm | tau63 ms | Somatic sEPSP halfwidth ms | DS | SD |
+|---|---|---:|---:|---:|---:|---:|
+| 0471 | baseline Rm10k Cm1 Ra200 | 57.18 | 7.80 | 15.70 | .414 | .777 |
+| 0471 | Rm32k only | 155.00 | 28.15 | 33.08 | .540 | .874 |
+| 0471 | Hunt joint | 158.19 | 21.78 | 28.45 | .526 | .862 |
+| 0471 | Hunt low | 136.49 | 16.78 | 24.35 | .524 | .854 |
+| 0471 | Hunt high | 179.55 | 27.28 | 32.75 | .523 | .867 |
+| 1148 | baseline Rm10k Cm1 Ra200 | 30.02 | 7.13 | 14.65 | .213 | .567 |
+| 1148 | Rm32k only | 75.11 | 26.95 | 29.30 | .284 | .698 |
+| 1148 | Hunt joint | 77.94 | 21.00 | 25.45 | .273 | .678 |
+| 1148 | Hunt low | 67.91 | 16.15 | 22.23 | .271 | .669 |
+| 1148 | Hunt high | 87.82 | 26.37 | 28.73 | .271 | .683 |
+
+Pure passive Rm-only halfwidth 32.58/29.18ms vs active 33.08/29.30, indicating leak resistance strongly determines duration under this protocol. All positive peak counts in soma/dendrite zero; max pre-stimulus baseline drift <3.9e-6mV. Sag effectively zero in all conditions under this small step. The human Gooch cohort has halfwidth21.82ms, DS .56 and SD .81, so improving response duration by changing Rm is not sufficient for matching transfer and input resistance simultaneously. Increased Rm overshoots duration in the central Hunt configuration. Gooch Fig.S5/S6 also found HCN block decreases somatic sag from16.8% to .7% and increases somatically measured dendritic sEPSP halfwidth from22.85 to32.27ms; therefore HCN is an independent, experimentally anchored candidate for shortening an overly prolonged response when leak resistance is higher, not a justification to add a free decay factor to the initially too-short waveform. Their sag protocol differs from our small -20pA step. Next use original human HCN/sag data and existing cell models as external controls, then pre-defined paired stimulus experiments. No candidate adopted, no core change; dt .025 only for this diagnostic, refine selected conditions before claims of precise numerical convergence. Artifacts membrane-timecourse.py and two JSON files.
