@@ -242,14 +242,45 @@ def windows_sid():
     return sid
 
 
+def windows_set_new_owner(path):
+    """Set the owner of an object just created by this process.
+
+    Elevated Windows tokens can default to the Administrators group.
+    Existing objects must only be verified, never repaired here.
+    """
+    if os.name == "nt":
+        subprocess.run(["icacls", str(path), "/setowner", f"*{windows_sid()}"],
+                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def windows_protect_new_directory(directory, sid):
+    """Replace the new directory's DACL, including any explicit default ACEs."""
+    from ctypes import wintypes as w
+    adv = ctypes.WinDLL("advapi32", use_last_error=True)
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    ptr = ctypes.c_void_p
+    adv.ConvertStringSecurityDescriptorToSecurityDescriptorW.argtypes = [
+        w.LPCWSTR, w.DWORD, ctypes.POINTER(ptr), ctypes.POINTER(w.DWORD)]
+    adv.SetFileSecurityW.argtypes = [w.LPCWSTR, w.DWORD, ptr]
+    kernel.LocalFree.argtypes = [ptr]
+    sd = ptr()
+    sddl = f"D:P(A;OICI;FA;;;{sid})(A;OICI;FA;;;SY)"
+    if not adv.ConvertStringSecurityDescriptorToSecurityDescriptorW(sddl, 1, ctypes.byref(sd), None):
+        raise ctypes.WinError(ctypes.get_last_error())
+    try:
+        if not adv.SetFileSecurityW(str(directory), 0x80000004, sd):
+            raise ctypes.WinError(ctypes.get_last_error())
+    finally:
+        kernel.LocalFree(sd)
+
+
 def windows_acl(directory, create=False, protected=True):
     """Require a protected DACL granting access only to the user and SYSTEM."""
     from ctypes import wintypes as w
     sid = windows_sid()
     if create:
-        subprocess.run(["icacls", str(directory), "/inheritance:r", "/grant:r",
-                        f"*{sid}:(OI)(CI)F", "*S-1-5-18:(OI)(CI)F"],
-                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+        windows_set_new_owner(directory)
+        windows_protect_new_directory(directory, sid)
     adv = ctypes.WinDLL("advapi32", use_last_error=True)
     kernel = ctypes.WinDLL("kernel32", use_last_error=True)
     ptr = ctypes.c_void_p
@@ -334,6 +365,13 @@ def safe_file(path):
 @contextmanager
 def writer_lock(directory):
     path = directory / ".writer-lock"
+    try:
+        fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_RDWR, 0o600)
+    except FileExistsError:
+        pass
+    else:
+        os.close(fd)
+        windows_set_new_owner(path)
     safe_file(path)
     with path.open("a+b") as lock:
         if os.name != "nt":
@@ -365,6 +403,8 @@ def atomic_write(path, data):
             out.write(data)
             out.flush()
             os.fsync(out.fileno())
+        windows_set_new_owner(name)
+        safe_file(Path(name))
         os.replace(name, path)
         name = None
         if os.name != "nt":
@@ -502,6 +542,7 @@ def save(instance, path):
         else:
             with (directory / ".gitignore").open("xb") as ignore:
                 ignore.write(b"*\n")
+            windows_set_new_owner(directory / ".gitignore")
         atomic_write(target, envelope(state, "state"))
         instance.revision += 1
         write_anchor(directory, ap, instance, checksum, previous)

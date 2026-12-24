@@ -262,6 +262,21 @@ class LifelongTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Reparse"):
             local_path(link / "child")
 
+    @unittest.skipUnless(os.name == "nt", "Windows ownership control")
+    def test_new_windows_objects_get_user_owner_existing_objects_are_only_checked(self):
+        from digital_seed import lifelong
+        with patch.object(lifelong, "windows_set_new_owner", wraps=lifelong.windows_set_new_owner) as owner:
+            save(Instance(42), self.path)
+            self.assertGreaterEqual(owner.call_count, 5)
+            owner.reset_mock()
+            load(self.path)
+            owner.assert_not_called()
+        with patch.object(lifelong, "windows_sid", return_value="S-1-5-18"), \
+             patch.object(lifelong, "windows_set_new_owner") as owner:
+            with self.assertRaisesRegex(ValueError, "owned by current user"):
+                secure_directory(self.path, create=True)
+            owner.assert_not_called()
+
     def test_git_staged_and_ci_checks_on_synthetic_repo(self):
         repo = self.root / "repo"
         env = dict(os.environ, GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull)

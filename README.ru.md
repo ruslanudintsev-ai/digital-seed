@@ -13,7 +13,7 @@
 - [Биологическая методология и первый этап DS-B001](docs/BIOLOGY-FIRST.md).
 - [Журнал научных решений и 11 этапов исследования](docs/RESEARCH-DECISIONS-2026-12-22.ru.md) — всё обсуждённое: результаты, ограничения, идеи и отложенные гипотезы.
 - [Основные принципы](docs/PRINCIPLES.md), [обучение, развитие и эволюция](docs/DEVELOPMENT-AND-EVOLUTION.md).
-- [Реестр экспериментов](experiments/README.md), включая отрицательные результаты.
+- [Последние бенчмарки и аудиты](experiments/README.md#latest-benchmarks-and-audits) · [Реестр экспериментов](experiments/README.md), включая отрицательные результаты.
 - [Научная база](docs/BRAIN-FOUNDATIONS.md), [ранний проект архитектуры](docs/ARCHITECTURE.md), [воспроизводимость](docs/REPRODUCIBILITY.md).
 - [Интерактивная лаборатория](docs/LABORATORY.md), запуск: `python -m digital_seed.laboratory`. Ручные эксперименты отделены от научных.
 - [Локальный стенд первых наблюдений](docs/LEARNING-UI.ru.md) с пустым демонстрационным адаптером.
