@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "cpu": {
+    "temporal": 66.25,
+    "second_ridge": 1.9375,
+    "temporal_ridge": 4.84375
+  },
+  "peak_sampled_rss": {
+    "temporal": 53899264,
+    "second_ridge": 49209344,
+    "temporal_ridge": 51175424
+  },
+  "energy": "NOT_MEASURED"
+}

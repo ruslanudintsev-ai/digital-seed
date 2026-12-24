@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    "experiments/DS-LIFE-EXPOSURE-FEASIBILITY/run.py": "910f220c0a839e39d227de864b97803f095ff640e371828cd147e5b45b35115a",
+    "experiments/DS-LIFE-EXPOSURE-FEASIBILITY/analyze.py": "db58b4178b957d54429357e75730a5f9784105765fedf79d9a9a3d3f62079445",
+    "experiments/DS-LIFE-EXPOSURE-FEASIBILITY/PROTOCOL.md": "1749c1d078264ef04fdc584ef8ecf38e50d95586774591cfa63cc8385546f969",
+    "experiments/DS-CONTINUOUS-LIFE/run.py": "67725155e36b7b1aa592eb7734ebc994d1e825e1d31c5bf65b9d3a42dd75ec21",
+    "experiments/DS-E016-B/run.py": "f69b9d20fc0d83f7a78e7812149d9a5d6a99e5c4f5c7dd821602ac5fb1ac0545",
+    "experiments/DS-E016-C/run.py": "e08f064c84a308eeefadccd48bd55b62e6c6b3067b51818ad16b923eb5b7c886",
+    "digital_seed/lifelong.py": "aa6a2e07422361597578bcb6515fa1cd9d725ef9da77f30be49637308cb4afc4"
+  },
+  "seeds": [
+    122700,
+    122701,
+    122702,
+    122703
+  ],
+  "levels": [
+    32,
+    64,
+    128
+  ],
+  "methods": [
+    "temporal",
+    "second_ridge",
+    "temporal_ridge"
+  ],
+  "points": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "psutil": "7.2.2",
+  "numpy_config_sha256": "326daaa7f5db06c95dbb1762e4bb899a6df6b041d133cadeb2b5f3b0bbddee66",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_limit": 300,
+  "rss_limit": 536870912,
+  "blas_threads": 1,
+  "gate": "All four worlds, all three initial phases at final checkpoint >=95%, and maximum drop from each initial endpoint at subsequent checkpoints <=5 pp.",
+  "sustained": "First of two consecutive checkpoints >=95% within a phase; report confirmation and right censoring.",
+  "accounting": "One pair = two frames and one label. Separate continuous life per level. 4/8/16 causes then return A+B. Prefixes within each phase; 128 rounds maximum. Probes never train.",
+  "state": "Pickle protocol 5 bytes of complete learner state at life end; process peak RSS includes generator and evaluator. CPU budget per method across all seeds and levels, including worker startup and generation.",
+  "command": "python experiments/DS-LIFE-EXPOSURE-FEASIBILITY/run.py --run",
+  "energy": "NOT_MEASURED"
+}
