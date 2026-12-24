@@ -7,3 +7,5 @@ For every task, state the capability it advances, the falsifiable test/control (
 Keep the eventual lifelong instance and its learned state local, outside Git; work on isolated test copies. Never silently reset it, use a pretrained model or hardcode answers. Benchmark acquisition, retention, transfer and resources together. Keep the public repository limited to code, methods, public datasets and non-private results.
 
 Record decisions, results, limitations and next step in the existing roadmap/reports. If the proposed work conflicts with the canonical course, flag it before proceeding. One task, one branch, one reviewable change; avoid duplicate work.
+
+Treat alternative brain-inspired resource-efficient architecture as the research objective, not an assumed achievement. Keep Transformer/GPT baselines separate from the learner. Before creating a private lifelong instance, implement and test the local-state safeguards in the canonical course; never use private state in CI or public artifacts. Report measured energy only when actual telemetry is available.
