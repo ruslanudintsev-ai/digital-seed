@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
-GITHUB = "https://github.com/ruslanudintsev-ai/digital-seed/blob/main/"
+GITHUB = "https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/"
 STATES = {"работает": "running", "ожидает": "waiting", "завершено": "done"}
 
 
@@ -214,7 +214,7 @@ footer{color:var(--muted);font-size:13px;padding:2px 4px 20px}
 document.querySelectorAll('time[data-updated]').forEach(function(t){
   var age=Date.now()-Date.parse(t.dataset.updated), label=t.parentElement.querySelector('.age');
   if(!label || !Number.isFinite(age)) return;
-  if(age>86400000){label.textContent='· данные устарели';label.classList.add('stale')}
+  if(age>3600000){label.textContent='· данные устарели';label.classList.add('stale')}
   else if(age<0){label.textContent='· проверьте время снимка'}
 });
 </script>
