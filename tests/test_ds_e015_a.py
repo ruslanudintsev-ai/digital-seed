@@ -20,6 +20,10 @@ class RecallTests(unittest.TestCase):
         self.assertEqual(model.recall(q, mask), {3, 4, 5})
         q[8] = 1
         self.assertEqual(model.recall(q, mask), restored.recall(q, mask))
+        second = [int(20 <= i < 20 + mod.K) for i in range(mod.D)]
+        model.learn(second)
+        restored.learn(second)
+        self.assertEqual(model.weights, restored.weights)
 
     def test_empty_and_exact(self):
         p = [int(i < mod.K) for i in range(mod.D)]
