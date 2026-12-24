@@ -113,7 +113,7 @@ def build(root=ROOT):
     status_iso = datetime.strptime(" ".join(status_date.groups()), "%d.%m.%Y %H:%M").isoformat() + "+05:00"
 
     reports = []
-    for path in sorted((root / "experiments").glob("DS-E014-*/REPORT.md")):
+    for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md")]):
         source = path.read_text(encoding="utf-8-sig")
         summary = paragraphs(source)[0]
         if len(summary) > 400:
@@ -206,7 +206,7 @@ footer{color:var(--muted);font-size:13px;padding:2px 4px 20px}
 <section><h2>Ресурсы</h2><p>Последние доступные замеры из отчёта.</p><p>@@RESOURCES@@</p><p><strong>Энергия</strong> · не измерена в показанной сводке</p></section>
 </div>
 </div>
-<section id="reports"><h2>Результаты E014</h2><p>Выдержки из отчётов. Полные условия, PASS/FAIL и ограничения доступны по ссылкам.</p><ul class="rows">@@REPORTS@@</ul></section>
+<section id="reports"><h2>Результаты экспериментов</h2><p>Выдержки из отчётов. Полные условия, PASS/FAIL и ограничения доступны по ссылкам.</p><ul class="rows">@@REPORTS@@</ul></section>
 <section><details><summary>Очередь исследований</summary><ol>@@PRIORITIES@@</ol><a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/EXPERIMENT-BACKLOG.ru.md">Исходный backlog</a></details></section>
 <footer>Статическая сводка по записанным данным. <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/STATUS.md">STATUS</a> · <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/agents/README.md">Описание ролей</a></footer>
 </main>
