@@ -11,3 +11,5 @@ Record decisions, results, limitations and next step in the existing roadmap/rep
 Treat alternative brain-inspired resource-efficient architecture as the research objective, not an assumed achievement. Keep Transformer/GPT baselines separate from the learner. Before creating a private lifelong instance, implement and test the local-state safeguards in the canonical course; never use private state in CI or public artifacts. Report measured energy only when actual telemetry is available.
 
 Read [the research laboratory roles](research/agents/README.md) and the assigned role card. Use the provided task template; delegate only when useful, avoid duplicate work. An independent POPPER review is required for substantive scientific claims.
+
+Keep checks proportional to actual risk and the next experiment. Do not block progress on nonessential infrastructure polish: record it as backlog, verify changed areas after fixes, and return to learning, retention, transfer and efficiency. See ARGON's course-correction rule.
