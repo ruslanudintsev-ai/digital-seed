@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Digital Seed · Первые наблюдения</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b2a;color:#e8eff8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:32px 22px}header{margin-bottom:24px}
+.eyebrow{color:#7cdbc6;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:8px 0}h2{font-size:21px;margin:0 0 12px}
+p{margin:6px 0;color:#b7c7db}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+section{background:#19283b;border:1px solid #30435b;border-radius:16px;padding:22px;min-width:0}
+.stage{background:#f5f7fa;border-radius:12px;display:grid;place-items:center;min-height:235px;margin:12px 0}
+canvas{image-rendering:pixelated;width:180px;height:180px} .small{width:90px;height:90px}
+label{display:block;color:#c3d2e4;font-size:14px;margin:10px 0 4px}
+select,input,button{font:inherit;border-radius:8px;border:1px solid #496079;padding:9px 12px}
+select,input{background:#101b2a;color:#edf4ff;width:100%}button{cursor:pointer;background:#263c54;color:#edf4ff}
+button.primary{background:#7cdbc6;border-color:#7cdbc6;color:#10282a;font-weight:700}
+button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #7cdbc6;outline-offset:2px}
+.wide{width:100%;margin-top:12px}.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+.badge{display:inline-block;background:#293c52;color:#bfe9df;border-radius:20px;padding:4px 12px;font-size:13px}
+.observed{display:flex;align-items:center;gap:15px;background:#f5f7fa;border-radius:10px;padding:12px;color:#25364b;margin:12px 0}
+.observed p{color:#40556e}.muted{font-size:13px;color:#a8bad0}details{margin-top:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;max-height:250px;overflow:auto;background:#101b2a;padding:12px;border-radius:8px}
+footer{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#notice{min-height:24px;color:#a9e5d8}#notice.error{color:#ffadad}
+@media(max-width:700px){.grid{grid-template-columns:1fr}main{padding:20px 14px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="eyebrow">Digital Seed · локальная лаборатория</div>
+<h1>Первые наблюдения</h1>
+<p>Покажите фигуру и проверьте, что возвращает адаптер.</p>
+<span class="badge">Пустой демонстрационный адаптер</span>
+<p class="muted">Центральное ядро не подключено. Демо записывает события и не обучается.</p>
+</header>
+<div class="grid">
+<section>
+<h2>1. Подготовить фигуру</h2>
+<p>Цвет и форма меняются независимо.</p>
+<div class="stage"><canvas id="preview" width="9" height="9" aria-label="Предпросмотр фигуры"></canvas></div>
+<div class="row">
+<div><label for="color">Цвет</label><select id="color"><option value="red">Красный</option><option value="blue">Синий</option><option value="green">Зелёный</option></select></div>
+<div><label for="shape">Форма</label><select id="shape"><option value="circle">Круг</option><option value="square">Квадрат</option><option value="triangle">Треугольник</option></select></div>
+</div>
+<button class="primary wide" id="present">Показать наблюдение</button>
+</section>
+<section>
+<h2>2. Ответ и обратная связь</h2>
+<p>Последнее показанное наблюдение</p>
+<div class="observed"><canvas id="observed" class="small" width="9" height="9" aria-label="Показанная фигура" hidden></canvas><span id="description">Наблюдений пока нет</span></div>
+<button id="ask" class="wide" disabled>Запросить ответ</button>
+<p>Ответ адаптера</p><div id="response" class="badge" aria-live="polite">Ещё не запрошен</div>
+<label for="label">Наблюдаемая метка · необязательно</label>
+<input id="label" maxlength="80" placeholder="Введите синтетическую метку" autocomplete="off">
+<button id="feedback" class="wide" disabled>Передать метку</button>
+<details><summary>Сырые пиксели показанного наблюдения</summary><pre id="raw">Нет данных</pre></details>
+</section>
+</div>
+<section style="margin-top:18px">
+<h2>Журнал демо <span class="badge" id="count">0 событий</span></h2>
+<p class="muted">Сохранение выполняется по кнопке. Загрузка заменяет несохранённые изменения.</p>
+<footer><div class="row"><button id="save">Сохранить</button><button id="reload">Загрузить</button></div><div id="notice" role="status"></div></footer>
+<details><summary>Последние события</summary><pre id="events">Нет событий</pre></details>
+</section>
+</main>
+<script>
+const el = id => document.getElementById(id);
+let state = null, previewVersion = 0, busy = false;
+function paint(id, pixels) {
+  const canvas = el(id), ctx = canvas.getContext('2d');
+  ctx.clearRect(0,0,9,9);
+  if (!pixels) return;
+  pixels.rgb.forEach((row,y) => row.forEach((rgb,x) => {
+    ctx.fillStyle = 'rgb('+rgb.join(',')+')'; ctx.fillRect(x,y,1,1);
+  }));
+}
+async function request(path, options) {
+  const r = await fetch(path, options), data = await r.json();
+  if (!r.ok) throw new Error(data.error || 'Ошибка запроса');
+  return data;
+}
+function notice(message, error=false) {
+  el('notice').textContent = message; el('notice').className = error ? 'error' : '';
+}
+async function preview() {
+  const version = ++previewVersion;
+  try {
+    const p = await request('/api/stimulus?'+new URLSearchParams({color:el('color').value,shape:el('shape').value}));
+    if (version === previewVersion) paint('preview',p);
+  } catch(e) { if (version === previewVersion) notice(e.message,true); }
+}
+function controls() {
+  el('present').disabled = busy || !state;
+  el('ask').disabled = busy || !state?.current;
+  el('feedback').disabled = busy || !state?.current || !el('label').value.trim();
+  el('save').disabled = busy || !state;
+  el('reload').disabled = busy || !state;
+}
+function render(s) {
+  state = s;
+  el('count').textContent = s.count+' событий';
+  el('observed').hidden = !s.current;
+  paint('observed',s.stimulus);
+  el('description').textContent = s.current ? 'Наблюдение передано' : 'Наблюдений пока нет';
+  let asked = false;
+  for (let i=s.events.length-1;i>=0;i--) {
+    if (s.events[i].kind === 'observe') break;
+    if (s.events[i].kind === 'respond') { asked = true; break; }
+  }
+  el('response').textContent = !asked ? 'Ещё не запрошен' : s.response === null ? 'Неизвестно / недоступно' : JSON.stringify(s.response);
+  el('raw').textContent = s.stimulus ? '{ "width": 9, "height": 9, "rgb": [\n'+s.stimulus.rgb.map(r=>JSON.stringify(r)).join(',\n')+'\n] }' : 'Нет данных';
+  el('events').textContent = s.events.length ? JSON.stringify(s.events.slice(-10).map(e => e.kind === 'observe' ? {kind:e.kind} : e),null,2) : 'Нет событий';
+  controls();
+}
+async function action(kind,data=null) {
+  if (busy) return;
+  busy = true; controls();
+  try {
+    render(await request('/api/action',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,data})}));
+    if (kind === 'feedback') el('label').value = '';
+    notice(kind === 'save' ? 'Сохранено на диске' : kind === 'reload' ? 'Загружено с диска' : 'Событие записано в демо');
+  } catch(e) { notice(e.message,true); }
+  finally { busy = false; controls(); }
+}
+el('color').onchange = el('shape').onchange = preview;
+el('present').onclick = () => action('observe',{color:el('color').value,shape:el('shape').value});
+el('ask').onclick = () => action('respond');
+el('label').oninput = controls;
+el('feedback').onclick = () => action('feedback',el('label').value);
+el('save').onclick = () => action('save');
+el('reload').onclick = () => action('reload');
+controls(); preview();
+request('/api/state').then(render).catch(e=>notice(e.message,true));
+</script>
+</body>
+</html>
