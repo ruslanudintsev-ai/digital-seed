@@ -218,20 +218,14 @@ def main():
     if not args.run:
         parser.error("choose --self-test or --run")
     protocol = (ROOT / "PROTOCOL.md").read_text(encoding="utf-8")
-    digest = hashlib.sha256(Path(__file__).read_bytes().replace(b"
-", b"
-")).hexdigest()
+    digest = hashlib.sha256(Path(__file__).read_bytes().replace(bytes([13, 10]), bytes([10]))).hexdigest()
     if digest not in protocol:
         raise SystemExit("Code hash missing from protocol")
     committed = subprocess.check_output(["git", "show", "HEAD:experiments/DS-E023/experiment.py"])
     if hashlib.sha256(committed).hexdigest() != digest:
         raise SystemExit("Commit protocol and code before running")
     committed_protocol = subprocess.check_output(["git", "show", "HEAD:experiments/DS-E023/PROTOCOL.md"])
-    if committed_protocol.replace(b"
-", b"
-") != (ROOT / "PROTOCOL.md").read_bytes().replace(b"
-", b"
-"):
+    if committed_protocol.replace(bytes([13, 10]), bytes([10])) != (ROOT / "PROTOCOL.md").read_bytes().replace(bytes([13, 10]), bytes([10])):
         raise SystemExit("Protocol must be committed before running")
     tracemalloc.start()
     cpu, wall = time.process_time(), time.perf_counter()
