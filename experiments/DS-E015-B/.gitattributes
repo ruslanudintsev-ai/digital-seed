@@ -1,0 +1,2 @@
+# Preserve the exact bytes recorded in end.json across checkouts.
+results.json -text whitespace=cr-at-eol
