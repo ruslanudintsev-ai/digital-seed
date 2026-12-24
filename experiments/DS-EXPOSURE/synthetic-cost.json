@@ -1,0 +1,1 @@
+{"peak_rss":38825984,"probe_64":{"cpu_seconds":0.15625,"repetitions":100,"wall_seconds":0.1617600999888964},"restart":{"checkpoint_bytes":344479,"continued":40,"pass_exact":true},"restore":{"cpu_seconds":0.03125,"repetitions":100,"wall_seconds":0.018310300016310066},"seed":70002,"serialize":{"cpu_seconds":0.203125,"repetitions":100,"wall_seconds":0.20298870000988245}}
