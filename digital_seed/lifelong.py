@@ -23,6 +23,7 @@ from .plasticity import PairRule
 SCHEMA = 2
 CONTROL = "control-pair-rule-v1"
 MAX_BYTES = 64 * 1024 * 1024
+READ_BLOCK_BYTES = 64 * 1024
 
 
 def encode(value):
@@ -380,7 +381,13 @@ def atomic_write(path, data):
 def read_json(path):
     safe_file(path)
     with path.open("rb") as src:
-        data = src.read(MAX_BYTES + 1)
+        data = bytearray()
+        while True:
+            block = src.read(min(READ_BLOCK_BYTES, MAX_BYTES + 1 - len(data)))
+            if not block:
+                break
+            data.extend(block)
+            require(len(data) <= MAX_BYTES, "State exceeds size limit")
     require(len(data) <= MAX_BYTES, "State exceeds size limit")
     def unique(pairs):
         result = {}
@@ -463,6 +470,8 @@ def save(instance, path):
     require(directory.name.casefold() != ".digital-seed-anchors", "Reserved state directory")
     require(directory.parent.is_dir(), "State parent must already exist")
     secure_directory(directory, create=True)
+    if instance.committed_digest is None and instance.revision == 0:
+        require(not any(directory.iterdir()), "Destination must be empty for a new instance")
     with writer_lock(directory):
         ap = anchor_location(directory, create=True)
         target = directory / "checkpoint.json"
@@ -481,8 +490,7 @@ def save(instance, path):
             previous = current.committed_digest
         else:
             require(instance.committed_digest is None and instance.revision == 0
-                    and all(p.name in {".writer-lock", ".gitignore"} or p.name.startswith(".pending-")
-                            for p in directory.iterdir()),
+                    and all(p.name == ".writer-lock" for p in directory.iterdir()),
                     "Missing local anchor or destination already exists")
             previous = None
         state = instance.state(instance.revision + 1)
@@ -492,7 +500,8 @@ def save(instance, path):
         if previous is not None:
             atomic_write(directory / "checkpoint.previous.json", envelope(current.state(), "state"))
         else:
-            atomic_write(directory / ".gitignore", b"*\n")
+            with (directory / ".gitignore").open("xb") as ignore:
+                ignore.write(b"*\n")
         atomic_write(target, envelope(state, "state"))
         instance.revision += 1
         write_anchor(directory, ap, instance, checksum, previous)

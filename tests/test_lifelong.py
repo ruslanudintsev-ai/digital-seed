@@ -1,5 +1,6 @@
 """Synthetic engineering controls for local state. No private instance is used."""
 import copy
+import io
 import json
 import os
 from pathlib import Path
@@ -12,7 +13,7 @@ from unittest.mock import patch
 
 from digital_seed.lifelong import (
     Instance, anchor_location, control_events, digest, encode, load, local_path,
-    recover, save, secure_directory,
+    measured, read_json, recover, save, secure_directory,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -194,6 +195,46 @@ class LifelongTests(unittest.TestCase):
             obj.step("A", ["pre", "invalid"])
         self.assertEqual(encode(obj.state()), before)
 
+    def test_birth_refuses_existing_files_without_changes(self):
+        secure_directory(self.path, create=True)
+        (self.path / ".gitignore").write_bytes(b"foreign rules\n")
+        (self.path / "notes.txt").write_bytes(b"keep me")
+        before = {p.name: p.read_bytes() for p in self.path.iterdir()}
+        self.cli(self.path, "birth", ok=False)
+        self.assertEqual({p.name: p.read_bytes() for p in self.path.iterdir()}, before)
+        self.assertFalse((self.root / ".digital-seed-anchors").exists())
+
+    def test_bounded_checkpoint_read_and_memory(self):
+        save(Instance(42), self.path)
+        checkpoint = self.path / "checkpoint.json"
+        self.assertLess(checkpoint.stat().st_size, 16 * 1024)
+        data, metrics = measured(lambda: read_json(checkpoint))
+        self.assertIn("state", data)
+        self.assertLess(metrics["peak_python_bytes"], 2 * 1024 * 1024, metrics)
+
+        class Reader(io.BytesIO):
+            def read(self, size=-1):
+                self.assert_size(size)
+                return super().read(size)
+
+            def assert_size(self, size):
+                if not 0 < size <= 16:
+                    raise AssertionError(f"Unbounded read: {size}")
+
+        class Source:
+            def __init__(self, data):
+                self.data = data
+
+            def open(self, mode):
+                return Reader(self.data)
+
+        with patch("digital_seed.lifelong.safe_file"), \
+             patch("digital_seed.lifelong.MAX_BYTES", 32), \
+             patch("digital_seed.lifelong.READ_BLOCK_BYTES", 16):
+            self.assertEqual(read_json(Source(b"{}" + b" " * 30)), {})
+            with self.assertRaisesRegex(ValueError, "size limit"):
+                read_json(Source(b"{}" + b" " * 31))
+
     def test_path_and_acl_boundaries(self):
         (self.root / ".git").mkdir()
         with self.assertRaisesRegex(ValueError, "Git"):
@@ -237,6 +278,34 @@ class LifelongTests(unittest.TestCase):
         git("add", "-f", "checkpoint.json", "experience.jsonl")
         self.assertEqual(check("--staged").returncode, 1)
         self.assertEqual(check("--tracked").returncode, 1)
+
+    def test_private_dump_and_journal_patterns(self):
+        repo = self.root / "patterns"
+        env = dict(os.environ, GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull)
+        subprocess.run(["git", "init", "--template=", str(repo)], env=env, check=True, capture_output=True)
+
+        def git(*args):
+            return subprocess.run(["git", *args], cwd=repo, env=env, capture_output=True)
+
+        def check(mode):
+            return subprocess.run([sys.executable, str(CHECK), mode], cwd=repo, env=env, capture_output=True)
+
+        shutil.copyfile(ROOT / ".gitignore", repo / ".gitignore")
+        (repo / "notes.txt").write_text("synthetic", encoding="utf-8")
+        self.assertEqual(git("add", ".gitignore", "notes.txt").returncode, 0)
+        names = ("session.dump", "memory.dmp", "experience.log", "ARCHIVE.DUMP",
+                 "memory-001.log", "session.log", "checkpoint.log", "other.dmp")
+        for name in names:
+            (repo / name).write_text("synthetic", encoding="utf-8")
+            self.assertEqual(git("check-ignore", "--no-index", name).returncode, 0, name)
+        self.assertEqual(check("--staged").returncode, 0)
+        self.assertEqual(check("--tracked").returncode, 0)
+        self.assertEqual(git("add", "-f", "--", *names).returncode, 0)
+        for mode in ("--staged", "--tracked"):
+            result = check(mode)
+            self.assertEqual(result.returncode, 1)
+            for name in names:
+                self.assertIn(name.encode(), result.stderr)
 
 
 if __name__ == "__main__":

@@ -14,7 +14,9 @@ def forbidden(name):
     return (".digital-seed-anchors" in parts
             or base in {"checkpoint.json", "checkpoint.previous.json", "experience.jsonl", ".writer-lock"}
             or base.startswith(".pending-")
-            or base.endswith((".ckpt", ".safetensors")))
+            or base.endswith((".ckpt", ".safetensors", ".dump", ".dmp"))
+            or (base.startswith(("session", "memory", "experience", "checkpoint"))
+                and base.endswith(".log")))
 
 
 def main(argv=None):

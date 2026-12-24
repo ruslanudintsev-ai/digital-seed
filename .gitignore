@@ -12,3 +12,10 @@ experience.jsonl
 .pending-*
 *.ckpt
 *.safetensors
+# Private dumps and experience/session journals, including case variants
+*.[dD][uU][mM][pP]
+*.[dD][mM][pP]
+[sS][eE][sS][sS][iI][oO][nN]*.[lL][oO][gG]
+[mM][eE][mM][oO][rR][yY]*.[lL][oO][gG]
+[eE][xX][pP][eE][rR][iI][eE][nN][cC][eE]*.[lL][oO][gG]
+[cC][hH][eE][cC][kK][pP][oO][iI][nN][tT]*.[lL][oO][gG]
