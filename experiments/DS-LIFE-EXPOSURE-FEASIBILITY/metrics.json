@@ -1,0 +1,3131 @@
+{
+  "lives": [
+    {
+      "seed": 122700,
+      "method": "temporal",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.328125
+        },
+        {
+          "0": 0.8125,
+          "1": 0.8828125
+        },
+        {
+          "0": 0.953125,
+          "1": 0.953125,
+          "2": 0.9453125
+        },
+        {
+          "0": 0.96875,
+          "1": 0.9453125,
+          "2": 0.984375
+        }
+      ],
+      "max_drop_pp": [
+        0.0,
+        1.5625,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.018448100017849356
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.125,
+            "wall": 0.12969700002577156
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.65625,
+            "wall": 0.6536123999976553
+          }
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 896,
+            "cpu": 0.75,
+            "wall": 0.752211700018961
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 908,
+            "cpu": 0.859375,
+            "wall": 0.8572872999939136
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 1.546875,
+      "rss": 48226304,
+      "state_bytes": 399662
+    },
+    {
+      "seed": 122700,
+      "method": "temporal",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.484375
+        },
+        {
+          "0": 0.890625,
+          "1": 1.0
+        },
+        {
+          "0": 0.96875,
+          "1": 0.9765625,
+          "2": 0.99609375
+        },
+        {
+          "0": 1.0,
+          "1": 0.984375,
+          "2": 1.0
+        }
+      ],
+      "max_drop_pp": [
+        3.125,
+        3.90625,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.03125,
+            "wall": 0.034006500034593046
+          }
+        },
+        {
+          "first": {
+            "point": 32,
+            "pairs": 512,
+            "cpu": 0.1875,
+            "wall": 0.19058250001398847
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.28125,
+            "wall": 0.27927769999951124
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 1.125,
+            "wall": 1.127215199987404
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 1.53125,
+            "wall": 1.5257020000135526
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 1792,
+            "cpu": 1.71875,
+            "wall": 1.716655099997297
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 1804,
+            "cpu": 1.921875,
+            "wall": 1.9113974000210874
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 3.6875,
+      "rss": 52097024,
+      "state_bytes": 778589
+    },
+    {
+      "seed": 122700,
+      "method": "temporal",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.671875
+        },
+        {
+          "0": 1.0,
+          "1": 1.0
+        },
+        {
+          "0": 0.984375,
+          "1": 0.9921875,
+          "2": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 0.9921875,
+          "2": 1.0
+        }
+      ],
+      "max_drop_pp": [
+        1.5625,
+        2.34375,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.078125,
+            "wall": 0.08036530000390485
+          }
+        },
+        {
+          "first": {
+            "point": 8,
+            "pairs": 576,
+            "cpu": 0.21875,
+            "wall": 0.2286339999991469
+          },
+          "confirmation": {
+            "point": 16,
+            "pairs": 640,
+            "cpu": 0.265625,
+            "wall": 0.27164960000663996
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 8,
+            "pairs": 1664,
+            "cpu": 1.578125,
+            "wall": 1.6048275000066496
+          },
+          "confirmation": {
+            "point": 16,
+            "pairs": 1792,
+            "cpu": 1.8125,
+            "wall": 1.853396100050304
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 3584,
+            "cpu": 4.71875,
+            "wall": 4.78362660005223
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 3596,
+            "cpu": 5.21875,
+            "wall": 5.290737800009083
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 11.0625,
+      "rss": 58884096,
+      "state_bytes": 1536463
+    },
+    {
+      "seed": 122701,
+      "method": "temporal",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.515625
+        },
+        {
+          "0": 0.890625,
+          "1": 0.8359375
+        },
+        {
+          "0": 0.984375,
+          "1": 0.953125,
+          "2": 0.96875
+        },
+        {
+          "0": 0.984375,
+          "1": 0.953125,
+          "2": 0.95703125
+        }
+      ],
+      "max_drop_pp": [
+        0.0,
+        1.5625,
+        1.953125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.017806900024879724
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.125,
+            "wall": 0.13425050000660121
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.671875,
+            "wall": 0.6758877000538632
+          }
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 896,
+            "cpu": 0.765625,
+            "wall": 0.7720867000170983
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 908,
+            "cpu": 0.859375,
+            "wall": 0.8757186000002548
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 1.53125,
+      "rss": 48168960,
+      "state_bytes": 399662
+    },
+    {
+      "seed": 122701,
+      "method": "temporal",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.640625
+        },
+        {
+          "0": 0.984375,
+          "1": 0.953125
+        },
+        {
+          "0": 1.0,
+          "1": 0.9765625,
+          "2": 0.98828125
+        },
+        {
+          "0": 1.0,
+          "1": 0.984375,
+          "2": 0.9921875
+        }
+      ],
+      "max_drop_pp": [
+        3.125,
+        0.0,
+        0.78125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.03125,
+            "wall": 0.03376250003930181
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.28125,
+            "wall": 0.27680650004185736
+          }
+        },
+        {
+          "first": {
+            "point": 16,
+            "pairs": 1024,
+            "cpu": 0.890625,
+            "wall": 0.9038860000437126
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 1.125,
+            "wall": 1.1305145000224002
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 1792,
+            "cpu": 1.703125,
+            "wall": 1.7098238000180572
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 1804,
+            "cpu": 1.890625,
+            "wall": 1.9025496000540443
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 3.734375,
+      "rss": 51482624,
+      "state_bytes": 778589
+    },
+    {
+      "seed": 122701,
+      "method": "temporal",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.953125
+        },
+        {
+          "0": 1.0,
+          "1": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        }
+      ],
+      "max_drop_pp": [
+        6.25,
+        0.0,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.078125,
+            "wall": 0.07814529997995123
+          }
+        },
+        {
+          "first": {
+            "point": 16,
+            "pairs": 640,
+            "cpu": 0.265625,
+            "wall": 0.26911049999762326
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 768,
+            "cpu": 0.328125,
+            "wall": 0.333298499986995
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 2,
+            "pairs": 1568,
+            "cpu": 1.203125,
+            "wall": 1.2021890999749303
+          },
+          "confirmation": {
+            "point": 4,
+            "pairs": 1600,
+            "cpu": 1.390625,
+            "wall": 1.3869776999927126
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 3584,
+            "cpu": 4.59375,
+            "wall": 4.618064199981745
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 3596,
+            "cpu": 5.0,
+            "wall": 5.026216699974611
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 10.0625,
+      "rss": 58966016,
+      "state_bytes": 1536463
+    },
+    {
+      "seed": 122702,
+      "method": "temporal",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.359375
+        },
+        {
+          "0": 0.53125,
+          "1": 0.84375
+        },
+        {
+          "0": 0.9375,
+          "1": 0.890625,
+          "2": 0.94921875
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 0.97265625
+        }
+      ],
+      "max_drop_pp": [
+        0.0,
+        0.0,
+        3.90625
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.01718369999434799
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.125,
+            "wall": 0.12581649998901412
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.65625,
+            "wall": 0.6525881999987178
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 1.515625,
+            "wall": 1.5249370000092313
+          }
+        }
+      ],
+      "cpu": 1.515625,
+      "rss": 48181248,
+      "state_bytes": 399662
+    },
+    {
+      "seed": 122702,
+      "method": "temporal",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.625
+        },
+        {
+          "0": 0.96875,
+          "1": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        }
+      ],
+      "max_drop_pp": [
+        14.0625,
+        3.125,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.03125,
+            "wall": 0.03377600002568215
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.28125,
+            "wall": 0.2758882000343874
+          }
+        },
+        {
+          "first": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 1.109375,
+            "wall": 1.1153558000223711
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 1.5,
+            "wall": 1.508020100009162
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 1792,
+            "cpu": 1.6875,
+            "wall": 1.6978765000239946
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 1804,
+            "cpu": 1.875,
+            "wall": 1.8914924000273459
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 3.578125,
+      "rss": 51838976,
+      "state_bytes": 778589
+    },
+    {
+      "seed": 122702,
+      "method": "temporal",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.8125
+        },
+        {
+          "0": 1.0,
+          "1": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        },
+        {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        }
+      ],
+      "max_drop_pp": [
+        6.25,
+        0.78125,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.078125,
+            "wall": 0.07996130001265556
+          }
+        },
+        {
+          "first": {
+            "point": 32,
+            "pairs": 768,
+            "cpu": 0.328125,
+            "wall": 0.3333629000117071
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 1024,
+            "cpu": 0.453125,
+            "wall": 0.44611979997716844
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 8,
+            "pairs": 1664,
+            "cpu": 1.59375,
+            "wall": 1.5876625999808311
+          },
+          "confirmation": {
+            "point": 16,
+            "pairs": 1792,
+            "cpu": 1.828125,
+            "wall": 1.8330961999599822
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 3584,
+            "cpu": 4.984375,
+            "wall": 4.978435199998785
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 3596,
+            "cpu": 5.515625,
+            "wall": 5.512693399970885
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 11.53125,
+      "rss": 59371520,
+      "state_bytes": 1536463
+    },
+    {
+      "seed": 122703,
+      "method": "temporal",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.546875
+        },
+        {
+          "0": 0.78125,
+          "1": 0.875
+        },
+        {
+          "0": 0.90625,
+          "1": 1.0,
+          "2": 0.9453125
+        },
+        {
+          "0": 0.953125,
+          "1": 0.9921875,
+          "2": 0.953125
+        }
+      ],
+      "max_drop_pp": [
+        7.8125,
+        1.5625,
+        0.390625
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.02125369996065274
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.140625,
+            "wall": 0.145339899987448
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.75,
+            "wall": 0.7578611999633722
+          }
+        },
+        {
+          "first": {
+            "point": 16,
+            "pairs": 1088,
+            "cpu": 1.546875,
+            "wall": 1.5592281999997795
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 1.765625,
+            "wall": 1.7835805999930017
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 1.765625,
+      "rss": 48082944,
+      "state_bytes": 399662
+    },
+    {
+      "seed": 122703,
+      "method": "temporal",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.5625
+        },
+        {
+          "0": 0.875,
+          "1": 0.953125
+        },
+        {
+          "0": 0.953125,
+          "1": 0.9765625,
+          "2": 0.98046875
+        },
+        {
+          "0": 0.984375,
+          "1": 0.9921875,
+          "2": 0.99609375
+        }
+      ],
+      "max_drop_pp": [
+        1.5625,
+        0.0,
+        0.78125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.03125,
+            "wall": 0.03769389999797568
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.3125,
+            "wall": 0.3113664000411518
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 1.6875,
+            "wall": 1.6934632000047714
+          }
+        },
+        {
+          "first": {
+            "point": 0,
+            "pairs": 1792,
+            "cpu": 1.890625,
+            "wall": 1.903365800040774
+          },
+          "confirmation": {
+            "point": 1,
+            "pairs": 1804,
+            "cpu": 2.109375,
+            "wall": 2.121000300045125
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 4.046875,
+      "rss": 52076544,
+      "state_bytes": 778589
+    },
+    {
+      "seed": 122703,
+      "method": "temporal",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.828125
+        },
+        {
+          "0": 0.953125,
+          "1": 0.9921875
+        },
+        {
+          "0": 0.953125,
+          "1": 1.0,
+          "2": 0.9921875
+        },
+        {
+          "0": 1.0,
+          "1": 0.9921875,
+          "2": 0.99609375
+        }
+      ],
+      "max_drop_pp": [
+        0.0,
+        1.5625,
+        0.0
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.078125,
+            "wall": 0.07951850001700222
+          }
+        },
+        {
+          "first": {
+            "point": 64,
+            "pairs": 1024,
+            "cpu": 0.453125,
+            "wall": 0.4471744999755174
+          },
+          "confirmation": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.734375,
+            "wall": 0.7289234999916516
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 16,
+            "pairs": 1792,
+            "cpu": 1.90625,
+            "wall": 1.9009967999882065
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 2048,
+            "cpu": 2.265625,
+            "wall": 2.2674504999886267
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 2,
+            "pairs": 3608,
+            "cpu": 5.671875,
+            "wall": 5.659415200003423
+          },
+          "confirmation": {
+            "point": 4,
+            "pairs": 3632,
+            "cpu": 6.09375,
+            "wall": 6.081673400010914
+          },
+          "censored": null
+        }
+      ],
+      "cpu": 10.578125,
+      "rss": 59326464,
+      "state_bytes": 1536463
+    },
+    {
+      "seed": 122700,
+      "method": "second_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.75,
+          "1": 1.0
+        },
+        {
+          "0": 0.484375,
+          "1": 0.6015625,
+          "2": 0.33203125
+        },
+        {
+          "0": 0.578125,
+          "1": 0.8359375,
+          "2": 0.21875
+        }
+      ],
+      "max_drop_pp": [
+        56.25,
+        40.625,
+        11.328125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0008857999928295612
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0013902999926358461
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 16,
+            "pairs": 256,
+            "cpu": 0.015625,
+            "wall": 0.0028051999979652464
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.015625,
+            "wall": 0.0037871000240556896
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.015625,
+            "wall": 0.008383600041270256
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.015625,
+            "wall": 0.012135000026319176
+          }
+        }
+      ],
+      "cpu": 0.015625,
+      "rss": 47136768,
+      "state_bytes": 372781
+    },
+    {
+      "seed": 122700,
+      "method": "second_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.75,
+          "1": 1.0
+        },
+        {
+          "0": 0.484375,
+          "1": 0.640625,
+          "2": 0.33984375
+        },
+        {
+          "0": 0.609375,
+          "1": 0.8203125,
+          "2": 0.18359375
+        }
+      ],
+      "max_drop_pp": [
+        53.125,
+        35.9375,
+        15.625
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0007606000290252268
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0012315000058151782
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 32,
+            "pairs": 512,
+            "cpu": 0.0,
+            "wall": 0.004419200005941093
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.0,
+            "wall": 0.006197000038810074
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.015625,
+            "wall": 0.014670100004877895
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.015625,
+            "wall": 0.021512600011192262
+          }
+        }
+      ],
+      "cpu": 0.015625,
+      "rss": 49410048,
+      "state_bytes": 735079
+    },
+    {
+      "seed": 122700,
+      "method": "second_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.75,
+          "1": 1.0
+        },
+        {
+          "0": 0.40625,
+          "1": 0.6640625,
+          "2": 0.3203125
+        },
+        {
+          "0": 0.609375,
+          "1": 0.828125,
+          "2": 0.1875
+        }
+      ],
+      "max_drop_pp": [
+        59.375,
+        35.15625,
+        13.28125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0008081999840214849
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0012685999972745776
+          },
+          "censored": null
+        },
+        {
+          "first": {
+            "point": 64,
+            "pairs": 1024,
+            "cpu": 0.0,
+            "wall": 0.008097400015685707
+          },
+          "confirmation": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.0,
+            "wall": 0.012115699995774776
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.03125,
+            "wall": 0.02789089997531846
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.03125,
+            "wall": 0.04035550000844523
+          }
+        }
+      ],
+      "cpu": 0.046875,
+      "rss": 51347456,
+      "state_bytes": 1459670
+    },
+    {
+      "seed": 122701,
+      "method": "second_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.640625,
+          "1": 0.703125
+        },
+        {
+          "0": 0.703125,
+          "1": 0.4375,
+          "2": 0.71484375
+        },
+        {
+          "0": 0.703125,
+          "1": 0.5625,
+          "2": 0.609375
+        }
+      ],
+      "max_drop_pp": [
+        35.9375,
+        26.5625,
+        10.546875
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0008677999721840024
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0013467000098899007
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.0,
+            "wall": 0.003741599968634546
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.0,
+            "wall": 0.008175699971616268
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.015625,
+            "wall": 0.011798799969255924
+          }
+        }
+      ],
+      "cpu": 0.015625,
+      "rss": 47345664,
+      "state_bytes": 372781
+    },
+    {
+      "seed": 122701,
+      "method": "second_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.671875,
+          "1": 0.796875
+        },
+        {
+          "0": 0.734375,
+          "1": 0.4765625,
+          "2": 0.71484375
+        },
+        {
+          "0": 0.734375,
+          "1": 0.5703125,
+          "2": 0.57421875
+        }
+      ],
+      "max_drop_pp": [
+        32.8125,
+        32.03125,
+        14.0625
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0007322999881580472
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0011872999602928758
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.0,
+            "wall": 0.005875099974218756
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.015625,
+            "wall": 0.013979299983475357
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.015625,
+            "wall": 0.020140399981755763
+          }
+        }
+      ],
+      "cpu": 0.03125,
+      "rss": 48623616,
+      "state_bytes": 735079
+    },
+    {
+      "seed": 122701,
+      "method": "second_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.625,
+          "1": 0.78125
+        },
+        {
+          "0": 0.75,
+          "1": 0.4296875,
+          "2": 0.74609375
+        },
+        {
+          "0": 0.75,
+          "1": 0.546875,
+          "2": 0.5625
+        }
+      ],
+      "max_drop_pp": [
+        39.0625,
+        35.9375,
+        18.359375
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0007616999791935086
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0012203999795019627
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.015625,
+            "wall": 0.010997599980328232
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.03125,
+            "wall": 0.025288400007411838
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.03125,
+            "wall": 0.036446699989028275
+          }
+        }
+      ],
+      "cpu": 0.046875,
+      "rss": 51486720,
+      "state_bytes": 1459670
+    },
+    {
+      "seed": 122702,
+      "method": "second_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.625,
+          "1": 0.6796875
+        },
+        {
+          "0": 0.5,
+          "1": 0.5859375,
+          "2": 0.49609375
+        },
+        {
+          "0": 0.5,
+          "1": 0.71875,
+          "2": 0.48046875
+        }
+      ],
+      "max_drop_pp": [
+        50.0,
+        10.15625,
+        1.5625
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0008612999808974564
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0013258999679237604
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.0,
+            "wall": 0.00358249997952953
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.0,
+            "wall": 0.007932999986223876
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.0,
+            "wall": 0.011405700002796948
+          }
+        }
+      ],
+      "cpu": 0.0,
+      "rss": 47271936,
+      "state_bytes": 372781
+    },
+    {
+      "seed": 122702,
+      "method": "second_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.59375,
+          "1": 0.7890625
+        },
+        {
+          "0": 0.5,
+          "1": 0.671875,
+          "2": 0.54296875
+        },
+        {
+          "0": 0.5,
+          "1": 0.796875,
+          "2": 0.46484375
+        }
+      ],
+      "max_drop_pp": [
+        50.0,
+        11.71875,
+        7.8125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0006760999676771462
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0011478000087663531
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.0,
+            "wall": 0.006091099989134818
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.015625,
+            "wall": 0.013841699983458966
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.015625,
+            "wall": 0.019625899964012206
+          }
+        }
+      ],
+      "cpu": 0.015625,
+      "rss": 48357376,
+      "state_bytes": 735079
+    },
+    {
+      "seed": 122702,
+      "method": "second_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.5625,
+          "1": 0.7578125
+        },
+        {
+          "0": 0.5,
+          "1": 0.625,
+          "2": 0.53515625
+        },
+        {
+          "0": 0.5,
+          "1": 0.7265625,
+          "2": 0.47265625
+        }
+      ],
+      "max_drop_pp": [
+        50.0,
+        13.28125,
+        6.25
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 16,
+            "pairs": 64,
+            "cpu": 0.0,
+            "wall": 0.0007607999723404646
+          },
+          "confirmation": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.001221399987116456
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.0,
+            "wall": 0.010600199981126934
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.015625,
+            "wall": 0.02580489998217672
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.03125,
+            "wall": 0.037417199986521155
+          }
+        }
+      ],
+      "cpu": 0.046875,
+      "rss": 51322880,
+      "state_bytes": 1459670
+    },
+    {
+      "seed": 122703,
+      "method": "second_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.96875
+        },
+        {
+          "0": 0.625,
+          "1": 0.734375
+        },
+        {
+          "0": 0.4375,
+          "1": 0.6640625,
+          "2": 0.5390625
+        },
+        {
+          "0": 0.625,
+          "1": 0.6875,
+          "2": 0.43359375
+        }
+      ],
+      "max_drop_pp": [
+        53.125,
+        12.5,
+        10.546875
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0012057000421918929
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.0,
+            "wall": 0.0032382000354118645
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.015625,
+            "wall": 0.007291399990208447
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.015625,
+            "wall": 0.010788500017952174
+          }
+        }
+      ],
+      "cpu": 0.015625,
+      "rss": 46866432,
+      "state_bytes": 372781
+    },
+    {
+      "seed": 122703,
+      "method": "second_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.734375,
+          "1": 0.75
+        },
+        {
+          "0": 0.4375,
+          "1": 0.6875,
+          "2": 0.47265625
+        },
+        {
+          "0": 0.734375,
+          "1": 0.6796875,
+          "2": 0.390625
+        }
+      ],
+      "max_drop_pp": [
+        56.25,
+        9.375,
+        8.203125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.0012243000091984868
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.015625,
+            "wall": 0.002065500011667609
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.015625,
+            "wall": 0.005936599976848811
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.015625,
+            "wall": 0.013741199974901974
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.03125,
+            "wall": 0.019718200026545674
+          }
+        }
+      ],
+      "cpu": 0.03125,
+      "rss": 48259072,
+      "state_bytes": 735079
+    },
+    {
+      "seed": 122703,
+      "method": "second_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 1.0
+        },
+        {
+          "0": 0.796875,
+          "1": 0.75
+        },
+        {
+          "0": 0.46875,
+          "1": 0.671875,
+          "2": 0.48828125
+        },
+        {
+          "0": 0.75,
+          "1": 0.65625,
+          "2": 0.37890625
+        }
+      ],
+      "max_drop_pp": [
+        53.125,
+        9.375,
+        10.9375
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.0011904999846592546
+          },
+          "confirmation": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.0,
+            "wall": 0.0020382999791763723
+          },
+          "censored": null
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.015625,
+            "wall": 0.01161440002033487
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.03125,
+            "wall": 0.025703899969812483
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.046875,
+            "wall": 0.03734209999674931
+          }
+        }
+      ],
+      "cpu": 0.046875,
+      "rss": 52367360,
+      "state_bytes": 1459670
+    },
+    {
+      "seed": 122700,
+      "method": "temporal_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.5
+        },
+        {
+          "0": 0.53125,
+          "1": 0.765625
+        },
+        {
+          "0": 0.375,
+          "1": 0.625,
+          "2": 0.3125
+        },
+        {
+          "0": 0.609375,
+          "1": 0.7734375,
+          "2": 0.20703125
+        }
+      ],
+      "max_drop_pp": [
+        12.5,
+        14.0625,
+        10.546875
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.008312199963256717
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.03125,
+            "wall": 0.020098599954508245
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.046875,
+            "wall": 0.04657139995833859
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.078125,
+            "wall": 0.06961859995499253
+          }
+        }
+      ],
+      "cpu": 0.078125,
+      "rss": 47214592,
+      "state_bytes": 383918
+    },
+    {
+      "seed": 122700,
+      "method": "temporal_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.515625
+        },
+        {
+          "0": 0.640625,
+          "1": 0.7890625
+        },
+        {
+          "0": 0.375,
+          "1": 0.6875,
+          "2": 0.28125
+        },
+        {
+          "0": 0.59375,
+          "1": 0.84375,
+          "2": 0.2265625
+        }
+      ],
+      "max_drop_pp": [
+        14.0625,
+        10.15625,
+        5.46875
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.015625,
+            "wall": 0.011467900010757148
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.046875,
+            "wall": 0.03743109997594729
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.109375,
+            "wall": 0.09990229998948053
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.15625,
+            "wall": 0.15731049998430535
+          }
+        }
+      ],
+      "cpu": 0.171875,
+      "rss": 49414144,
+      "state_bytes": 746216
+    },
+    {
+      "seed": 122700,
+      "method": "temporal_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.796875
+        },
+        {
+          "0": 0.640625,
+          "1": 0.9609375
+        },
+        {
+          "0": 0.390625,
+          "1": 0.7265625,
+          "2": 0.28515625
+        },
+        {
+          "0": 0.640625,
+          "1": 0.8125,
+          "2": 0.2265625
+        }
+      ],
+      "max_drop_pp": [
+        40.625,
+        23.4375,
+        5.859375
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.03125,
+            "wall": 0.023582399997394532
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.09375,
+            "wall": 0.08342760003870353
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.25,
+            "wall": 0.25032490002922714
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.4375,
+            "wall": 0.44038750004256144
+          }
+        }
+      ],
+      "cpu": 0.453125,
+      "rss": 53014528,
+      "state_bytes": 1470807
+    },
+    {
+      "seed": 122701,
+      "method": "temporal_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.5625
+        },
+        {
+          "0": 0.59375,
+          "1": 0.71875
+        },
+        {
+          "0": 0.71875,
+          "1": 0.359375,
+          "2": 0.6875
+        },
+        {
+          "0": 0.75,
+          "1": 0.484375,
+          "2": 0.51953125
+        }
+      ],
+      "max_drop_pp": [
+        4.6875,
+        35.9375,
+        16.796875
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.005943400028627366
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.015625,
+            "wall": 0.017477400018833578
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.046875,
+            "wall": 0.04444270004751161
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.0625,
+            "wall": 0.06768730003386736
+          }
+        }
+      ],
+      "cpu": 0.0625,
+      "rss": 47136768,
+      "state_bytes": 383918
+    },
+    {
+      "seed": 122701,
+      "method": "temporal_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.78125
+        },
+        {
+          "0": 0.484375,
+          "1": 0.6953125
+        },
+        {
+          "0": 0.6875,
+          "1": 0.25,
+          "2": 0.640625
+        },
+        {
+          "0": 0.75,
+          "1": 0.4765625,
+          "2": 0.5234375
+        }
+      ],
+      "max_drop_pp": [
+        31.25,
+        44.53125,
+        11.71875
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.015625,
+            "wall": 0.011053900001570582
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.03125,
+            "wall": 0.03577210003277287
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.09375,
+            "wall": 0.09968169999774545
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.15625,
+            "wall": 0.15794260002439842
+          }
+        }
+      ],
+      "cpu": 0.15625,
+      "rss": 49143808,
+      "state_bytes": 746216
+    },
+    {
+      "seed": 122701,
+      "method": "temporal_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.875
+        },
+        {
+          "0": 0.65625,
+          "1": 0.859375
+        },
+        {
+          "0": 0.75,
+          "1": 0.328125,
+          "2": 0.73828125
+        },
+        {
+          "0": 0.75,
+          "1": 0.5078125,
+          "2": 0.53125
+        }
+      ],
+      "max_drop_pp": [
+        23.4375,
+        53.125,
+        20.703125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.015625,
+            "wall": 0.022850399953313172
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.078125,
+            "wall": 0.0807793999556452
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.25,
+            "wall": 0.2540273999911733
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.453125,
+            "wall": 0.4650330999866128
+          }
+        }
+      ],
+      "cpu": 0.46875,
+      "rss": 53035008,
+      "state_bytes": 1470807
+    },
+    {
+      "seed": 122702,
+      "method": "temporal_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.515625
+        },
+        {
+          "0": 0.328125,
+          "1": 0.6015625
+        },
+        {
+          "0": 0.484375,
+          "1": 0.71875,
+          "2": 0.50390625
+        },
+        {
+          "0": 0.5,
+          "1": 0.734375,
+          "2": 0.50390625
+        }
+      ],
+      "max_drop_pp": [
+        18.75,
+        0.78125,
+        2.34375
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.0,
+            "wall": 0.006806400022469461
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.015625,
+            "wall": 0.019866199989337474
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.046875,
+            "wall": 0.05071700003463775
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.078125,
+            "wall": 0.07787310000276193
+          }
+        }
+      ],
+      "cpu": 0.078125,
+      "rss": 47001600,
+      "state_bytes": 383918
+    },
+    {
+      "seed": 122702,
+      "method": "temporal_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.640625
+        },
+        {
+          "0": 0.4375,
+          "1": 0.6875
+        },
+        {
+          "0": 0.4375,
+          "1": 0.6640625,
+          "2": 0.46875
+        },
+        {
+          "0": 0.5,
+          "1": 0.7421875,
+          "2": 0.453125
+        }
+      ],
+      "max_drop_pp": [
+        25.0,
+        2.34375,
+        1.953125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.015625,
+            "wall": 0.015009100025054067
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.046875,
+            "wall": 0.04393980000168085
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.109375,
+            "wall": 0.11383340001339093
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.1875,
+            "wall": 0.19422300002770498
+          }
+        }
+      ],
+      "cpu": 0.203125,
+      "rss": 49094656,
+      "state_bytes": 746216
+    },
+    {
+      "seed": 122702,
+      "method": "temporal_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.734375
+        },
+        {
+          "0": 0.578125,
+          "1": 0.7890625
+        },
+        {
+          "0": 0.46875,
+          "1": 0.6953125,
+          "2": 0.484375
+        },
+        {
+          "0": 0.5,
+          "1": 0.75,
+          "2": 0.453125
+        }
+      ],
+      "max_drop_pp": [
+        26.5625,
+        10.9375,
+        3.125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.03125,
+            "wall": 0.028337800002191216
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.109375,
+            "wall": 0.10299959999974817
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.40625,
+            "wall": 0.40477319998899475
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.65625,
+            "wall": 0.6558429999859072
+          }
+        }
+      ],
+      "cpu": 0.671875,
+      "rss": 52064256,
+      "state_bytes": 1470807
+    },
+    {
+      "seed": 122703,
+      "method": "temporal_ridge",
+      "level": 32,
+      "endpoints": [
+        {
+          "0": 0.5625
+        },
+        {
+          "0": 0.609375,
+          "1": 0.6640625
+        },
+        {
+          "0": 0.359375,
+          "1": 0.625,
+          "2": 0.49609375
+        },
+        {
+          "0": 0.6875,
+          "1": 0.6796875,
+          "2": 0.4765625
+        }
+      ],
+      "max_drop_pp": [
+        20.3125,
+        7.8125,
+        1.953125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 128,
+            "cpu": 0.015625,
+            "wall": 0.0065740999998524785
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 384,
+            "cpu": 0.015625,
+            "wall": 0.019353799987584352
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 896,
+            "cpu": 0.046875,
+            "wall": 0.04874900000868365
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 32,
+            "pairs": 1280,
+            "cpu": 0.078125,
+            "wall": 0.07426389999454841
+          }
+        }
+      ],
+      "cpu": 0.078125,
+      "rss": 47206400,
+      "state_bytes": 383918
+    },
+    {
+      "seed": 122703,
+      "method": "temporal_ridge",
+      "level": 64,
+      "endpoints": [
+        {
+          "0": 0.71875
+        },
+        {
+          "0": 0.71875,
+          "1": 0.6875
+        },
+        {
+          "0": 0.484375,
+          "1": 0.671875,
+          "2": 0.4921875
+        },
+        {
+          "0": 0.6875,
+          "1": 0.6640625,
+          "2": 0.4609375
+        }
+      ],
+      "max_drop_pp": [
+        23.4375,
+        7.8125,
+        3.125
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 256,
+            "cpu": 0.0,
+            "wall": 0.012464200030080974
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 768,
+            "cpu": 0.03125,
+            "wall": 0.04633300000568852
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 1792,
+            "cpu": 0.109375,
+            "wall": 0.1228724000393413
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 64,
+            "pairs": 2560,
+            "cpu": 0.1875,
+            "wall": 0.19947839999804273
+          }
+        }
+      ],
+      "cpu": 0.203125,
+      "rss": 48959488,
+      "state_bytes": 746216
+    },
+    {
+      "seed": 122703,
+      "method": "temporal_ridge",
+      "level": 128,
+      "endpoints": [
+        {
+          "0": 0.90625
+        },
+        {
+          "0": 0.71875,
+          "1": 0.7421875
+        },
+        {
+          "0": 0.46875,
+          "1": 0.7265625,
+          "2": 0.49609375
+        },
+        {
+          "0": 0.6875,
+          "1": 0.6875,
+          "2": 0.4609375
+        }
+      ],
+      "max_drop_pp": [
+        43.75,
+        10.15625,
+        3.515625
+      ],
+      "gate": false,
+      "sustained": [
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 512,
+            "cpu": 0.03125,
+            "wall": 0.02766010002233088
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 1536,
+            "cpu": 0.09375,
+            "wall": 0.09846780000953004
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 3584,
+            "cpu": 0.3125,
+            "wall": 0.3059305000351742
+          }
+        },
+        {
+          "first": null,
+          "confirmation": null,
+          "censored": {
+            "point": 128,
+            "pairs": 5120,
+            "cpu": 0.546875,
+            "wall": 0.5385681000188924
+          }
+        }
+      ],
+      "cpu": 0.546875,
+      "rss": 53157888,
+      "state_bytes": 1470807
+    }
+  ],
+  "paired": [
+    {
+      "seed": 122700,
+      "level": 32,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        67.1875,
+        11.71875,
+        -61.328125
+      ]
+    },
+    {
+      "seed": 122700,
+      "level": 32,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        17.1875,
+        -11.71875,
+        -63.28125
+      ]
+    },
+    {
+      "seed": 122700,
+      "level": 64,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        51.5625,
+        0.0,
+        -65.625
+      ]
+    },
+    {
+      "seed": 122700,
+      "level": 64,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        3.125,
+        -21.09375,
+        -71.484375
+      ]
+    },
+    {
+      "seed": 122700,
+      "level": 128,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        32.8125,
+        0.0,
+        -67.96875
+      ]
+    },
+    {
+      "seed": 122700,
+      "level": 128,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        12.5,
+        -3.90625,
+        -71.484375
+      ]
+    },
+    {
+      "seed": 122701,
+      "level": 32,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        48.4375,
+        -13.28125,
+        -25.390625
+      ]
+    },
+    {
+      "seed": 122701,
+      "level": 32,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        4.6875,
+        -11.71875,
+        -28.125
+      ]
+    },
+    {
+      "seed": 122701,
+      "level": 64,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        35.9375,
+        -15.625,
+        -27.34375
+      ]
+    },
+    {
+      "seed": 122701,
+      "level": 64,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        14.0625,
+        -25.78125,
+        -34.765625
+      ]
+    },
+    {
+      "seed": 122701,
+      "level": 128,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        4.6875,
+        -21.875,
+        -25.390625
+      ]
+    },
+    {
+      "seed": 122701,
+      "level": 128,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        -7.8125,
+        -14.0625,
+        -26.171875
+      ]
+    },
+    {
+      "seed": 122702,
+      "level": 32,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        64.0625,
+        -16.40625,
+        -45.3125
+      ]
+    },
+    {
+      "seed": 122702,
+      "level": 32,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        15.625,
+        -24.21875,
+        -44.53125
+      ]
+    },
+    {
+      "seed": 122702,
+      "level": 64,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        37.5,
+        -21.09375,
+        -45.703125
+      ]
+    },
+    {
+      "seed": 122702,
+      "level": 64,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        1.5625,
+        -31.25,
+        -53.125
+      ]
+    },
+    {
+      "seed": 122702,
+      "level": 128,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        18.75,
+        -24.21875,
+        -46.484375
+      ]
+    },
+    {
+      "seed": 122702,
+      "level": 128,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        -7.8125,
+        -21.09375,
+        -51.5625
+      ]
+    },
+    {
+      "seed": 122703,
+      "level": 32,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        42.1875,
+        -14.0625,
+        -40.625
+      ]
+    },
+    {
+      "seed": 122703,
+      "level": 32,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        1.5625,
+        -21.09375,
+        -44.921875
+      ]
+    },
+    {
+      "seed": 122703,
+      "level": 64,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        43.75,
+        -20.3125,
+        -50.78125
+      ]
+    },
+    {
+      "seed": 122703,
+      "level": 64,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        15.625,
+        -26.5625,
+        -48.828125
+      ]
+    },
+    {
+      "seed": 122703,
+      "level": 128,
+      "contrast": "second_ridge minus temporal",
+      "pp": [
+        17.1875,
+        -24.21875,
+        -50.390625
+      ]
+    },
+    {
+      "seed": 122703,
+      "level": 128,
+      "contrast": "temporal_ridge minus temporal",
+      "pp": [
+        7.8125,
+        -25.0,
+        -49.609375
+      ]
+    }
+  ]
+}
