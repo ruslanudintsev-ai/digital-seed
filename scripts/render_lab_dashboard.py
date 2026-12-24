@@ -113,7 +113,7 @@ def build(root=ROOT):
     status_iso = datetime.strptime(" ".join(status_date.groups()), "%d.%m.%Y %H:%M").isoformat() + "+05:00"
 
     reports = []
-    for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md")]):
+    for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md"), *(root / "experiments").glob("DS-E016-*/REPORT.md")]):
         source = path.read_text(encoding="utf-8-sig")
         summary = paragraphs(source)[0]
         if len(summary) > 400:
