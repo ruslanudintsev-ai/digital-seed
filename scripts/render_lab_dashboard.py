@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
-GITHUB = "https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/"
+GITHUB = "https://github.com/ruslanudintsev-ai/digital-seed/blob/main/"
 STATES = {"работает": "running", "ожидает": "waiting", "завершено": "done"}
 
 
@@ -192,13 +192,13 @@ footer{color:var(--muted);font-size:13px;padding:2px 4px 20px}
 <h1>Панель владельца</h1>
 <p>Владелец · @@OWNER@@</p>
 <p class="stamp">Рабочий снимок · обновлено <time data-updated="@@TIME@@">@@SNAPSHOT@@</time> · Екатеринбург <span class="age"></span></p>
-<nav aria-label="Разделы"><a href="#work">Работа</a><a href="#stages">Этапы</a><a href="#reports">Отчёты</a><a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/STATUS.md">STATUS</a></nav>
+<nav aria-label="Разделы"><a href="#work">Работа</a><a href="#stages">Этапы</a><a href="#reports">Отчёты</a><a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/main/research/STATUS.md">STATUS</a></nav>
 </header>
 <div class="grid">
 <div>
 <section id="work"><h2>Текущая работа</h2><p>Назначения по снимку. Одна задача может объединять несколько ролей.</p><ul class="rows">@@TASKS@@</ul></section>
 <section id="stages"><h2>Ключевые этапы</h2>
-<p class="stamp">STATUS · обновлено <time data-updated="@@STATUS_TIME@@">@@STATUS_LABEL@@</time> · <span class="age"></span> <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/STATUS.md">Источник</a></p>
+<p class="stamp">STATUS · обновлено <time data-updated="@@STATUS_TIME@@">@@STATUS_LABEL@@</time> · <span class="age"></span> <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/main/research/STATUS.md">Источник</a></p>
 <ul class="rows">@@STAGES@@</ul></section>
 </div>
 <div>
@@ -207,8 +207,8 @@ footer{color:var(--muted);font-size:13px;padding:2px 4px 20px}
 </div>
 </div>
 <section id="reports"><h2>Результаты экспериментов</h2><p>Выдержки из отчётов. Полные условия, PASS/FAIL и ограничения доступны по ссылкам.</p><ul class="rows">@@REPORTS@@</ul></section>
-<section><details><summary>Очередь исследований</summary><ol>@@PRIORITIES@@</ol><a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/EXPERIMENT-BACKLOG.ru.md">Исходный backlog</a></details></section>
-<footer>Статическая сводка по записанным данным. <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/STATUS.md">STATUS</a> · <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/feat/issue-1-first-letters/research/agents/README.md">Описание ролей</a></footer>
+<section><details><summary>Очередь исследований</summary><ol>@@PRIORITIES@@</ol><a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/main/research/EXPERIMENT-BACKLOG.ru.md">Исходный backlog</a></details></section>
+<footer>Статическая сводка по записанным данным. <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/main/research/STATUS.md">STATUS</a> · <a href="https://github.com/ruslanudintsev-ai/digital-seed/blob/main/research/agents/README.md">Описание ролей</a></footer>
 </main>
 <script>
 document.querySelectorAll('time[data-updated]').forEach(function(t){
