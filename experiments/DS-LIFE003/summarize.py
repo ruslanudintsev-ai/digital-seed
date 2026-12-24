@@ -1,6 +1,7 @@
 """Preregistered paired-life analysis. All intervals use lives as the unit."""
 import argparse
 import json
+import os
 from pathlib import Path
 import random
 import statistics
@@ -26,6 +27,23 @@ def interval(xs):
 
 def difference(a, b):
     return interval([x-y for x, y in zip(a, b, strict=True)])
+
+
+def savings_interval(a, b):
+    """Bootstrap the ratio of pooled CPU times, retaining zero-time lives."""
+    rng = random.Random(BOOT_SEED)
+    n = len(a)
+    if not n or sum(b) <= 0:
+        return None
+    samples = []
+    for _ in range(BOOTSTRAPS):
+        indices = [rng.randrange(n) for _ in range(n)]
+        denominator = sum(b[i] for i in indices)
+        if denominator <= 0:
+            return None
+        samples.append(1 - sum(a[i] for i in indices) / denominator)
+    samples.sort()
+    return dict(mean=1-sum(a)/sum(b), low=samples[49], high=samples[1949], n=n)
 
 
 def analyze(rows):
@@ -72,7 +90,8 @@ def analyze(rows):
                 rr["independent_harm"] = difference(values(regime, "fresh_I", "train128"),
                                                       values(regime, "warm_I", "train128"))
                 p = rr["primary"]
-                rr["pass"] = (all(p[f"warm_minus_{c}_reward"]["mean"] >= .03 and
+                if regime == "active":
+                    rr["pass"] = (all(p[f"warm_minus_{c}_reward"]["mean"] >= .03 and
                                   p[f"warm_minus_{c}_reward"]["low"] > 0
                                   for c in ("fresh", "unrelated"))
                               and all(v["mean"] <= .05 for v in rr["retention"].values())
@@ -95,12 +114,18 @@ def analyze(rows):
     paired = [s for s in q if q[s] is not None and m[s] is not None]
     for candidate, baseline in (("q", "model"), ("model", "q")):
         a, b = quality[candidate], quality[baseline]
-        # Per-life fractional savings, conditional on both reaching quality.
-        savings = [1-a[s]["cpu"]/b[s]["cpu"] for s in paired]
-        ci = interval(savings) if len(savings) >= 2 else None
+        # Windows process_time can advance in 15.625 ms ticks. Each cumulative
+        # measurement contains two elapsed intervals (history and C branch).
+        aa = [a[s]["cpu"] for s in paired]
+        bb = [b[s]["cpu"] for s in paired]
+        ci = savings_interval(aa, bb) if len(paired) >= 2 else None
+        uncertainty = len(paired) * 2 * (1/64 if os.name == "nt" else 1e-9)
+        resolved = bool(sum(bb) > uncertainty and
+                        sum(aa) + uncertainty < sum(bb) - uncertainty)
         gates = all(result["methods"][x]["active"]["pass"] for x in ("q", "model"))
         result["efficiency"][candidate] = dict(paired=len(paired), total=len(q),
-            cpu_savings=ci, established=bool(len(paired) == len(q) and ci and
+            cpu_savings=ci, clock_resolved=resolved, uncertainty_seconds=uncertainty,
+            established=bool(resolved and len(paired) == len(q) and ci and
                 ci["mean"] >= .2 and ci["low"] > 0 and gates))
     return result
 
