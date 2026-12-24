@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "experiments/DS-LIFE002/experiment.py": "602d8dc4e244bdb5e161509f6aba565089b5d3a48f263ab46238bbbff6d8781d",
+    "experiments/DS-LIFE002/PROTOCOL.md": "bbe581f4025335a51f5f2d399128de9cf16c68132e5983f1fead830ec22191e6",
+    "experiments/DS-LIFE001/experiment.py": "6119bf119ca1bdb6984f7a4c78d0cf05cf8e51c9066e2fdeca23c879678723fc",
+    "digital_seed/local_mixture.py": "db8bbbd093c09019bb71d23f068dd639e811e5956ce4297156fcd00b0afc639e",
+    "digital_seed/lifelong.py": "7af7a8bb71ef8126faa5d78a3eb5ad6a5d9af364545f3cc9aceb77bdba177153"
+  }
+}
