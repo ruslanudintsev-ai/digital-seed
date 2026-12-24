@@ -1,0 +1,4 @@
+{"stage":"stage1","cpu":29.31875,"wall":29.396968099987134,"peak_rss":75898880,"status":"COMPLETE"}
+{"stage":"stage2","cpu":40.2875,"wall":40.443136500020046,"peak_rss":65286144,"status":"COMPLETE"}
+{"stage":"stage3","cpu":18.25625,"wall":18.2294768000138,"peak_rss":79044608,"status":"COMPLETE"}
+{"stage":"validation","cpu":31.725,"wall":31.714984600024763,"peak_rss":73732096,"status":"COMPLETE"}
