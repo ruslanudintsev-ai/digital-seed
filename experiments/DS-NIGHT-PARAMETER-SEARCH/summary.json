@@ -1,0 +1,1541 @@
+{
+  "dev": [
+    {
+      "lives": 8,
+      "worst": 0.3671875,
+      "max_drop": 0.234375,
+      "gates": 0,
+      "mean_endpoints": [
+        0.802734375,
+        0.8642578125,
+        0.80615234375
+      ],
+      "mean_return": [
+        0.830078125,
+        0.80859375
+      ],
+      "sustained": [
+        0,
+        4,
+        4,
+        4
+      ],
+      "paired_endpoint_pp": [
+        -2.1484375,
+        -5.37109375,
+        -11.328125
+      ],
+      "paired_worst_pp": -6.982421875,
+      "cpu": 2.953125,
+      "eval_cpu": 1.09375,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 3034639,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        12,
+        0.1,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.484375,
+      "max_drop": 0.546875,
+      "gates": 0,
+      "mean_endpoints": [
+        0.66796875,
+        0.87109375,
+        0.86767578125
+      ],
+      "mean_return": [
+        0.849609375,
+        0.89453125
+      ],
+      "sustained": [
+        0,
+        4,
+        0,
+        1
+      ],
+      "paired_endpoint_pp": [
+        -15.625,
+        -4.6875,
+        -5.17578125
+      ],
+      "paired_worst_pp": -15.234375,
+      "cpu": 2.703125,
+      "eval_cpu": 1.0625,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2442511,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        3,
+        0.1,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5390625,
+      "max_drop": 0.59375,
+      "gates": 1,
+      "mean_endpoints": [
+        0.859375,
+        0.923828125,
+        0.92236328125
+      ],
+      "mean_return": [
+        0.92578125,
+        0.9052734375
+      ],
+      "sustained": [
+        0,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        3.515625,
+        0.5859375,
+        0.29296875
+      ],
+      "paired_worst_pp": 2.978515625,
+      "cpu": 2.84375,
+      "eval_cpu": 1.234375,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.01,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.53125,
+      "max_drop": 0.21875,
+      "gates": 0,
+      "mean_endpoints": [
+        0.82421875,
+        0.91796875,
+        0.91943359375
+      ],
+      "mean_return": [
+        0.9140625,
+        0.9111328125
+      ],
+      "sustained": [
+        0,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.84375,
+      "eval_cpu": 1.125,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4375,
+      "max_drop": 0.265625,
+      "gates": 0,
+      "mean_endpoints": [
+        0.689453125,
+        0.90234375,
+        0.89794921875
+      ],
+      "mean_return": [
+        0.91796875,
+        0.8876953125
+      ],
+      "sustained": [
+        0,
+        3,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.265625,
+      "eval_cpu": 0.359375,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 2560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        16,
+        0,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5,
+      "max_drop": 0.40625,
+      "gates": 6,
+      "mean_endpoints": [
+        0.966796875,
+        0.9111328125,
+        0.912109375
+      ],
+      "mean_return": [
+        0.91796875,
+        0.890625
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 3.78125,
+      "eval_cpu": 0.40625,
+      "passive_cpu": 2.484375,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 12560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        16,
+        10000,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5,
+      "max_drop": 0.359375,
+      "gates": 1,
+      "mean_endpoints": [
+        0.830078125,
+        0.8984375,
+        0.888671875
+      ],
+      "mean_return": [
+        0.90234375,
+        0.88671875
+      ],
+      "sustained": [
+        1,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.328125,
+      "eval_cpu": 0.515625,
+      "passive_cpu": 0.046875,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 2688,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        16,
+        128,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4921875,
+      "max_drop": 0.34375,
+      "gates": 6,
+      "mean_endpoints": [
+        0.94921875,
+        0.9228515625,
+        0.8955078125
+      ],
+      "mean_return": [
+        0.904296875,
+        0.8916015625
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.765625,
+      "eval_cpu": 0.46875,
+      "passive_cpu": 0.515625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 4560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        16,
+        2000,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5703125,
+      "max_drop": 0.265625,
+      "gates": 5,
+      "mean_endpoints": [
+        0.939453125,
+        0.927734375,
+        0.91650390625
+      ],
+      "mean_return": [
+        0.921875,
+        0.9111328125
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.96875,
+      "eval_cpu": 1.078125,
+      "passive_cpu": 0.125,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        16,
+        512,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4921875,
+      "max_drop": 0.453125,
+      "gates": 3,
+      "mean_endpoints": [
+        0.921875,
+        0.888671875,
+        0.87109375
+      ],
+      "mean_return": [
+        0.884765625,
+        0.8701171875
+      ],
+      "sustained": [
+        4,
+        5,
+        6,
+        5
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 0.71875,
+      "eval_cpu": 0.140625,
+      "passive_cpu": 0.125,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 1792,
+      "labels_per_life": 1280,
+      "config": [
+        6,
+        0.1,
+        16,
+        512,
+        32,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5390625,
+      "max_drop": 0.3125,
+      "gates": 6,
+      "mean_endpoints": [
+        0.921875,
+        0.908203125,
+        0.89892578125
+      ],
+      "mean_return": [
+        0.892578125,
+        0.890625
+      ],
+      "sustained": [
+        5,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.453125,
+      "eval_cpu": 0.578125,
+      "passive_cpu": 0.125,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 3072,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        16,
+        512,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.53125,
+      "max_drop": 0.21875,
+      "gates": 0,
+      "mean_endpoints": [
+        0.82421875,
+        0.91796875,
+        0.91943359375
+      ],
+      "mean_return": [
+        0.9140625,
+        0.9111328125
+      ],
+      "sustained": [
+        0,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 5.15625,
+      "eval_cpu": 1.09375,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        4,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4375,
+      "max_drop": 0.265625,
+      "gates": 0,
+      "mean_endpoints": [
+        0.689453125,
+        0.90234375,
+        0.89794921875
+      ],
+      "mean_return": [
+        0.91796875,
+        0.8876953125
+      ],
+      "sustained": [
+        0,
+        3,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.265625,
+      "eval_cpu": 0.546875,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 2560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        4,
+        0,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5,
+      "max_drop": 0.40625,
+      "gates": 6,
+      "mean_endpoints": [
+        0.966796875,
+        0.9111328125,
+        0.912109375
+      ],
+      "mean_return": [
+        0.91796875,
+        0.890625
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 7.875,
+      "eval_cpu": 0.609375,
+      "passive_cpu": 5.609375,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 12560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        4,
+        10000,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5,
+      "max_drop": 0.359375,
+      "gates": 1,
+      "mean_endpoints": [
+        0.830078125,
+        0.8984375,
+        0.888671875
+      ],
+      "mean_return": [
+        0.90234375,
+        0.88671875
+      ],
+      "sustained": [
+        1,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.328125,
+      "eval_cpu": 0.421875,
+      "passive_cpu": 0.09375,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 2688,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        4,
+        128,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4921875,
+      "max_drop": 0.34375,
+      "gates": 6,
+      "mean_endpoints": [
+        0.94921875,
+        0.9228515625,
+        0.8955078125
+      ],
+      "mean_return": [
+        0.904296875,
+        0.8916015625
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 3.359375,
+      "eval_cpu": 0.53125,
+      "passive_cpu": 1.140625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 4560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        4,
+        2000,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5703125,
+      "max_drop": 0.265625,
+      "gates": 5,
+      "mean_endpoints": [
+        0.939453125,
+        0.927734375,
+        0.91650390625
+      ],
+      "mean_return": [
+        0.921875,
+        0.9111328125
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 5.3125,
+      "eval_cpu": 1.078125,
+      "passive_cpu": 0.265625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        4,
+        512,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4921875,
+      "max_drop": 0.453125,
+      "gates": 3,
+      "mean_endpoints": [
+        0.921875,
+        0.888671875,
+        0.87109375
+      ],
+      "mean_return": [
+        0.884765625,
+        0.8701171875
+      ],
+      "sustained": [
+        4,
+        5,
+        6,
+        5
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.359375,
+      "eval_cpu": 0.234375,
+      "passive_cpu": 0.3125,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 1792,
+      "labels_per_life": 1280,
+      "config": [
+        6,
+        0.1,
+        4,
+        512,
+        32,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5390625,
+      "max_drop": 0.3125,
+      "gates": 6,
+      "mean_endpoints": [
+        0.921875,
+        0.908203125,
+        0.89892578125
+      ],
+      "mean_return": [
+        0.892578125,
+        0.890625
+      ],
+      "sustained": [
+        5,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.546875,
+      "eval_cpu": 0.390625,
+      "passive_cpu": 0.296875,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 3072,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        4,
+        512,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.53125,
+      "max_drop": 0.21875,
+      "gates": 0,
+      "mean_endpoints": [
+        0.82421875,
+        0.91796875,
+        0.91943359375
+      ],
+      "mean_return": [
+        0.9140625,
+        0.9111328125
+      ],
+      "sustained": [
+        0,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.21875,
+      "eval_cpu": 0.984375,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        64,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4375,
+      "max_drop": 0.265625,
+      "gates": 0,
+      "mean_endpoints": [
+        0.689453125,
+        0.90234375,
+        0.89794921875
+      ],
+      "mean_return": [
+        0.91796875,
+        0.8876953125
+      ],
+      "sustained": [
+        0,
+        3,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.0625,
+      "eval_cpu": 0.5,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 2560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        64,
+        0,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5,
+      "max_drop": 0.40625,
+      "gates": 6,
+      "mean_endpoints": [
+        0.966796875,
+        0.912109375,
+        0.90771484375
+      ],
+      "mean_return": [
+        0.908203125,
+        0.8896484375
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.09765625,
+        -0.439453125
+      ],
+      "paired_worst_pp": -0.1953125,
+      "cpu": 2.734375,
+      "eval_cpu": 0.359375,
+      "passive_cpu": 1.703125,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 12560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        64,
+        10000,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5,
+      "max_drop": 0.359375,
+      "gates": 1,
+      "mean_endpoints": [
+        0.830078125,
+        0.8984375,
+        0.888671875
+      ],
+      "mean_return": [
+        0.90234375,
+        0.88671875
+      ],
+      "sustained": [
+        2,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.078125,
+      "eval_cpu": 0.40625,
+      "passive_cpu": 0.0625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 2688,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        64,
+        128,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.484375,
+      "max_drop": 0.328125,
+      "gates": 6,
+      "mean_endpoints": [
+        0.951171875,
+        0.9169921875,
+        0.900390625
+      ],
+      "mean_return": [
+        0.90625,
+        0.8896484375
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.1953125,
+        -0.5859375,
+        0.48828125
+      ],
+      "paired_worst_pp": 0.341796875,
+      "cpu": 1.375,
+      "eval_cpu": 0.5625,
+      "passive_cpu": 0.359375,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 4560,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        64,
+        2000,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5703125,
+      "max_drop": 0.265625,
+      "gates": 5,
+      "mean_endpoints": [
+        0.939453125,
+        0.927734375,
+        0.91650390625
+      ],
+      "mean_return": [
+        0.921875,
+        0.9111328125
+      ],
+      "sustained": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 2.359375,
+      "eval_cpu": 1.171875,
+      "passive_cpu": 0.078125,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        64,
+        512,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4921875,
+      "max_drop": 0.453125,
+      "gates": 3,
+      "mean_endpoints": [
+        0.921875,
+        0.888671875,
+        0.87109375
+      ],
+      "mean_return": [
+        0.884765625,
+        0.8701171875
+      ],
+      "sustained": [
+        4,
+        5,
+        6,
+        5
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 0.59375,
+      "eval_cpu": 0.21875,
+      "passive_cpu": 0.09375,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 1792,
+      "labels_per_life": 1280,
+      "config": [
+        6,
+        0.1,
+        64,
+        512,
+        32,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.5390625,
+      "max_drop": 0.3125,
+      "gates": 6,
+      "mean_endpoints": [
+        0.921875,
+        0.908203125,
+        0.89892578125
+      ],
+      "mean_return": [
+        0.892578125,
+        0.890625
+      ],
+      "sustained": [
+        5,
+        6,
+        6,
+        6
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 1.109375,
+      "eval_cpu": 0.484375,
+      "passive_cpu": 0.0625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 3072,
+      "labels_per_life": 2560,
+      "config": [
+        6,
+        0.1,
+        64,
+        512,
+        64,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.3984375,
+      "max_drop": 0.1875,
+      "gates": 0,
+      "mean_endpoints": [
+        0.69140625,
+        0.796875,
+        0.74267578125
+      ],
+      "mean_return": [
+        0.7890625,
+        0.8076171875
+      ],
+      "sustained": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "paired_endpoint_pp": [
+        -13.28125,
+        -12.109375,
+        -17.67578125
+      ],
+      "paired_worst_pp": -14.306640625,
+      "cpu": 2.765625,
+      "eval_cpu": 1.078125,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        1.0,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 8,
+      "worst": 0.4453125,
+      "max_drop": 0.296875,
+      "gates": 2,
+      "mean_endpoints": [
+        0.853515625,
+        0.890625,
+        0.86083984375
+      ],
+      "mean_return": [
+        0.89453125,
+        0.85546875
+      ],
+      "sustained": [
+        0,
+        5,
+        5,
+        4
+      ],
+      "paired_endpoint_pp": [
+        2.9296875,
+        -2.734375,
+        -5.859375
+      ],
+      "paired_worst_pp": 0.927734375,
+      "cpu": 2.859375,
+      "eval_cpu": 1.140625,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2837263,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        9,
+        0.1,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    }
+  ],
+  "validation": [
+    {
+      "lives": 16,
+      "worst": 0.55859375,
+      "max_drop": 0.34375,
+      "gates": 5,
+      "mean_endpoints": [
+        0.8388671875,
+        0.92529296875,
+        0.903564453125
+      ],
+      "mean_return": [
+        0.9580078125,
+        0.94140625
+      ],
+      "sustained": [
+        0,
+        11,
+        12,
+        12
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 5.703125,
+      "eval_cpu": 2.203125,
+      "passive_cpu": 0.015625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5120,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        16,
+        0,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 16,
+      "worst": 0.171875,
+      "max_drop": 0.28125,
+      "gates": 0,
+      "mean_endpoints": [
+        0.4677734375,
+        0.373046875,
+        0.306396484375
+      ],
+      "mean_return": [
+        0.380859375,
+        0.31884765625
+      ],
+      "sustained": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paired_endpoint_pp": [
+        -48.14453125,
+        -56.298828125,
+        -59.9853515625
+      ],
+      "paired_worst_pp": -58.837890625,
+      "cpu": 2.671875,
+      "eval_cpu": 2.46875,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 4325832,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        16,
+        512,
+        128,
+        "raw_nn"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 16,
+      "worst": 0.3359375,
+      "max_drop": 0.6875,
+      "gates": 0,
+      "mean_endpoints": [
+        0.9892578125,
+        0.80517578125,
+        0.607177734375
+      ],
+      "mean_return": [
+        0.7626953125,
+        0.73388671875
+      ],
+      "sustained": [
+        12,
+        6,
+        0,
+        1
+      ],
+      "paired_endpoint_pp": [
+        4.00390625,
+        -13.0859375,
+        -29.9072265625
+      ],
+      "paired_worst_pp": -32.5439453125,
+      "cpu": 0.53125,
+      "eval_cpu": 0.03125,
+      "passive_cpu": 0.0,
+      "max_state_bytes": 2173395,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        16,
+        512,
+        128,
+        "raw_ridge"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 16,
+      "worst": 0.52734375,
+      "max_drop": 0.515625,
+      "gates": 8,
+      "mean_endpoints": [
+        0.94921875,
+        0.93603515625,
+        0.90625
+      ],
+      "mean_return": [
+        0.9453125,
+        0.943359375
+      ],
+      "sustained": [
+        12,
+        11,
+        12,
+        12
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 5.9375,
+      "eval_cpu": 2.3125,
+      "passive_cpu": 0.265625,
+      "max_state_bytes": 2639887,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        16,
+        512,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 16,
+      "worst": 0.52734375,
+      "max_drop": 0.484375,
+      "gates": 8,
+      "mean_endpoints": [
+        0.94921875,
+        0.93603515625,
+        0.90625
+      ],
+      "mean_return": [
+        0.9453125,
+        0.943359375
+      ],
+      "sustained": [
+        12,
+        11,
+        12,
+        12
+      ],
+      "paired_endpoint_pp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_worst_pp": 0.0,
+      "cpu": 4.6875,
+      "eval_cpu": 2.28125,
+      "passive_cpu": 0.203125,
+      "max_state_bytes": 2639896,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        64,
+        512,
+        128,
+        "temporal"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    },
+    {
+      "lives": 16,
+      "worst": 0.296875,
+      "max_drop": 0.8125,
+      "gates": 0,
+      "mean_endpoints": [
+        0.93359375,
+        0.7412109375,
+        0.545166015625
+      ],
+      "mean_return": [
+        0.5986328125,
+        0.66015625
+      ],
+      "sustained": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "paired_endpoint_pp": [
+        -1.5625,
+        -19.482421875,
+        -36.1083984375
+      ],
+      "paired_worst_pp": -41.89453125,
+      "cpu": 2.765625,
+      "eval_cpu": 0.015625,
+      "passive_cpu": 0.171875,
+      "max_state_bytes": 2181830,
+      "pairs_per_life": 5632,
+      "labels_per_life": 5120,
+      "config": [
+        6,
+        0.1,
+        64,
+        512,
+        128,
+        "temporal_ridge"
+      ],
+      "complete": true,
+      "matched_baseline": true
+    }
+  ],
+  "sessions": [
+    {
+      "stage": "stage1",
+      "cpu": 29.31875,
+      "wall": 29.396968099987134,
+      "peak_rss": 75898880,
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "stage2",
+      "cpu": 40.2875,
+      "wall": 40.443136500020046,
+      "peak_rss": 65286144,
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "stage3",
+      "cpu": 18.25625,
+      "wall": 18.2294768000138,
+      "peak_rss": 79044608,
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "validation",
+      "cpu": 31.725,
+      "wall": 31.714984600024763,
+      "peak_rss": 73732096,
+      "status": "COMPLETE"
+    }
+  ]
+}
