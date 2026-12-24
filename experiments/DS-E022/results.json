@@ -1,0 +1,6717 @@
+{
+  "lives": [
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 42.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 56.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 76.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 90.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 88.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 89.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 91.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 94.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 100.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.882556207804241
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9794253030115669
+            },
+            "state_bytes": 7079
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8828843128763395
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9794832670614946
+            },
+            "state_bytes": 7113
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8772687788269977
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9726696562187842
+            },
+            "state_bytes": 7094
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11406175969270503
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.018660882300918474
+            },
+            "state_bytes": 7094
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10760344614563344
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010734350938307524
+            },
+            "state_bytes": 7079
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 5.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 14,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 5.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 14,
+              "reward": 6.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 13,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 24,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 8.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 18,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.882556207804241
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9794253030115669
+            },
+            "state_bytes": 7080
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.882898537037911
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9795009266034982
+            },
+            "state_bytes": 7110
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8765919338535543
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.971821057047645
+            },
+            "state_bytes": 7096
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11475894830082825
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.019529825106737543
+            },
+            "state_bytes": 7096
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10760344614563344
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010734350938307524
+            },
+            "state_bytes": 7080
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 5.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 6.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 8.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 94.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 85.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8569131067958978
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9491674628991229
+            },
+            "state_bytes": 7095
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6977
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 37.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 50.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 66.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 74.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 28,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 15,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 91.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9553398711287391
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9553398711287391
+            },
+            "state_bytes": 7011
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6900
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 59.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 70.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9794253030115669
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9794253030115669
+            },
+            "state_bytes": 7003
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9787454891077088
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9787454891077088
+            },
+            "state_bytes": 6980
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9698312176211378
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9698312176211378
+            },
+            "state_bytes": 6981
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.02033565175495615
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.02033565175495615
+            },
+            "state_bytes": 6981
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.010734350938307524
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010734350938307524
+            },
+            "state_bytes": 7003
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 20.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 31.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 27.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 22.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            }
+          ]
+        }
+      },
+      "seed": 160000
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 39.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 63.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 73.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 86.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 88.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 90.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8826341436189651
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.979601474157262
+            },
+            "state_bytes": 7080
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8826617144956032
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9792770955191279
+            },
+            "state_bytes": 7075
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.877074774016565
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9724520418254714
+            },
+            "state_bytes": 7117
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11405663154531451
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.018679363736408175
+            },
+            "state_bytes": 7117
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10689549931259074
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.009928168774293911
+            },
+            "state_bytes": 7080
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 14.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 15.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 6.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 18,
+              "reward": 11.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 14,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 24,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 15,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 24,
+              "reward": 90.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8826341436189651
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.979601474157262
+            },
+            "state_bytes": 7081
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8825428080400726
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9791268756106006
+            },
+            "state_bytes": 7075
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8771044520411224
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.972489269136366
+            },
+            "state_bytes": 7116
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11402591527917222
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.018641098183928468
+            },
+            "state_bytes": 7116
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10689549931259074
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.009928168774293911
+            },
+            "state_bytes": 7081
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 16.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 14.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 13.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 93.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8604874713034288
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9530594834655501
+            },
+            "state_bytes": 7122
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6977
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 61.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 64.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 75.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 77.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9539935419813383
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9539935419813383
+            },
+            "state_bytes": 7006
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6900
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 30.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 58.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 72.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 94.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 93.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 91.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.979601474157262
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.979601474157262
+            },
+            "state_bytes": 7004
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9771863810349304
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9771863810349304
+            },
+            "state_bytes": 7001
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9658069673771936
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9658069673771936
+            },
+            "state_bytes": 7014
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.02412045747014421
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.02412045747014421
+            },
+            "state_bytes": 7014
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.009928168774293911
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.009928168774293911
+            },
+            "state_bytes": 7004
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 4.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 100.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 100.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 30.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 32.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 22.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 30.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            }
+          ]
+        }
+      },
+      "seed": 160001
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 30.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 55.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 75.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 84.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 86.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 94.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8835542543539454
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9807028990038447
+            },
+            "state_bytes": 7074
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8854478445653561
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9825695068081802
+            },
+            "state_bytes": 7111
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8804515817564792
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9765368151981653
+            },
+            "state_bytes": 7103
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11176971422299072
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.01568448078130469
+            },
+            "state_bytes": 7103
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10636509715475115
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.009216452504851893
+            },
+            "state_bytes": 7074
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 13,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 25,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 13,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 9,
+              "reward": 5.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 15,
+              "reward": 5.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 10.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 81.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 13,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8835542543539454
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9807028990038447
+            },
+            "state_bytes": 7075
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8853893511531721
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9824924522888852
+            },
+            "state_bytes": 7108
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.880315265975889
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9763608095260468
+            },
+            "state_bytes": 7103
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11195091757462763
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.015905374024469995
+            },
+            "state_bytes": 7103
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10636509715475115
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.009216452504851893
+            },
+            "state_bytes": 7075
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 5.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 12.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 13,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 15,
+              "reward": 89.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.858983135484904
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9514019924568953
+            },
+            "state_bytes": 7104
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6978
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 35.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 56.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 72.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 78.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 73.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 12,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 75.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9559817456304556
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9559817456304556
+            },
+            "state_bytes": 6994
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6901
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 32.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 50.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 74.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 93.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9807028990038447
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9807028990038447
+            },
+            "state_bytes": 6998
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9776439175401546
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9776439175401546
+            },
+            "state_bytes": 6993
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9640936641736962
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9640936641736962
+            },
+            "state_bytes": 6996
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.025252040701546463
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.025252040701546463
+            },
+            "state_bytes": 6996
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.009216452504851893
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.009216452504851893
+            },
+            "state_bytes": 6998
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 4.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 100.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 94.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 34.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 31.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 20.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 35.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            }
+          ]
+        }
+      },
+      "seed": 160002
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 37.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 54.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 69.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 83.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 87.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 89.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 88.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8838544057915487
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9811003020492179
+            },
+            "state_bytes": 7069
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8842606756070714
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9813466795503302
+            },
+            "state_bytes": 7121
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.879758611354185
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9759434441224712
+            },
+            "state_bytes": 7110
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11027994920789444
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.014095116439608125
+            },
+            "state_bytes": 7110
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10588723573019632
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.008641339472527255
+            },
+            "state_bytes": 7069
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 18,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 12,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 6.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 18,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 11.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 21,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 26,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8838544057915487
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9811003020492179
+            },
+            "state_bytes": 7070
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8843018694841083
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9814001905754942
+            },
+            "state_bytes": 7122
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8798238406325307
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9760273034734788
+            },
+            "state_bytes": 7109
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11019613790494602
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.013992675063997954
+            },
+            "state_bytes": 7109
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10588723573019632
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.008641339472527255
+            },
+            "state_bytes": 7070
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 15,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 12,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 8.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 83.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 84.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8560851059698655
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.948285513130865
+            },
+            "state_bytes": 7101
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6981
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 25.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 42.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 66.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 75.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 81.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 30,
+              "reward": 73.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 28,
+              "reward": 83.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9564317895940843
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9564317895940843
+            },
+            "state_bytes": 7018
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6904
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 38.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 56.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 74.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 94.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9811003020492179
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9811003020492179
+            },
+            "state_bytes": 6993
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.980418929661576
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.980418929661576
+            },
+            "state_bytes": 6996
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9736054036055208
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9736054036055208
+            },
+            "state_bytes": 6973
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.015839095548474888
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.015839095548474888
+            },
+            "state_bytes": 6973
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.008641339472527255
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.008641339472527255
+            },
+            "state_bytes": 6993
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 18.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 19.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            }
+          ]
+        }
+      },
+      "seed": 160003
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 33.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 62.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 74.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 84.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 85.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 91.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 100.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8819638560398175
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9788248665828185
+            },
+            "state_bytes": 7062
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8830186564408757
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.979690241415142
+            },
+            "state_bytes": 7118
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8763933008089844
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9716535163858139
+            },
+            "state_bytes": 7119
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11431157619434815
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.019051360617518616
+            },
+            "state_bytes": 7119
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10707577169580959
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010214761152808628
+            },
+            "state_bytes": 7062
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 18,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 14.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 15,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 14.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 27,
+              "reward": 14.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 24,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 26,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 27,
+              "reward": 87.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8819638560398175
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9788248665828185
+            },
+            "state_bytes": 7063
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8826963224937456
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9792815860564997
+            },
+            "state_bytes": 7116
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8756633455821645
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9707335041169545
+            },
+            "state_bytes": 7120
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11510207730384432
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.020031918769054323
+            },
+            "state_bytes": 7120
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10707577169580959
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010214761152808628
+            },
+            "state_bytes": 7063
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 16.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 9.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 79.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 84.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8593594110436436
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9520584550030662
+            },
+            "state_bytes": 7117
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6977
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 31.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 48.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 55.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 77.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 79.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9533030378072627
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9533030378072627
+            },
+            "state_bytes": 6975
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6900
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 27.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 59.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 75.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 94.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 90.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9788248665828185
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9788248665828185
+            },
+            "state_bytes": 6986
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9785934927673854
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9785934927673854
+            },
+            "state_bytes": 7007
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9643372498328691
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9643372498328691
+            },
+            "state_bytes": 6989
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.026828877979261884
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.026828877979261884
+            },
+            "state_bytes": 6989
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.010214761152808628
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010214761152808628
+            },
+            "state_bytes": 6986
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 4.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 20.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 29.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 19.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 19.0
+            }
+          ]
+        }
+      },
+      "seed": 160004
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 39.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 62.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 82.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 83.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 88.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 92.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 94.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 94.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8829383909862683
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9800694161912218
+            },
+            "state_bytes": 7079
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8847813148498138
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9819658172811649
+            },
+            "state_bytes": 7113
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8795508254229285
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9757377533043321
+            },
+            "state_bytes": 7095
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11005540237169933
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.01386847449029568
+            },
+            "state_bytes": 7095
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.1058901893466402
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.00875916414168671
+            },
+            "state_bytes": 7079
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 14,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 6.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 15.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 9.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 14,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 24,
+              "reward": 86.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8829383909862683
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9800694161912218
+            },
+            "state_bytes": 7080
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8843829935963708
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9814618522072655
+            },
+            "state_bytes": 7113
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8791802248688859
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9752729819925943
+            },
+            "state_bytes": 7092
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11043816787921902
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.014345410755510636
+            },
+            "state_bytes": 7092
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.1058901893466402
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.00875916414168671
+            },
+            "state_bytes": 7080
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 13,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 14.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 11.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8572561430473621
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9494834740046943
+            },
+            "state_bytes": 7111
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6956
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 30.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 53.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 73.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 12,
+              "reward": 73.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 10,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 83.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 79.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9550344492713159
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9550344492713159
+            },
+            "state_bytes": 6992
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6879
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 36.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 54.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 71.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 83.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9800694161912218
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9800694161912218
+            },
+            "state_bytes": 7003
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9795970404338253
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9795970404338253
+            },
+            "state_bytes": 6981
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9720750951880811
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9720750951880811
+            },
+            "state_bytes": 6981
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.016662553412536425
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.016662553412536425
+            },
+            "state_bytes": 6981
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.00875916414168671
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.00875916414168671
+            },
+            "state_bytes": 7003
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 100.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 22.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 20.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 19.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            }
+          ]
+        }
+      },
+      "seed": 160005
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 39.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 62.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 77.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 81.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 91.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 91.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 94.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 100.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 100.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 97.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8813786535459107
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9781257859409223
+            },
+            "state_bytes": 7091
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8819049600506634
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9783091536816284
+            },
+            "state_bytes": 7091
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8731887767619748
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9677198894482313
+            },
+            "state_bytes": 7100
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11693987527192319
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.022408762585666764
+            },
+            "state_bytes": 7100
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10740159438581784
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010654461990806257
+            },
+            "state_bytes": 7091
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 25,
+              "reward": 18.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 16,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 15.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 14,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 14,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 25,
+              "reward": 15.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 9.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 20,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 84.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 24,
+              "reward": 82.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8813786535459107
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9781257859409223
+            },
+            "state_bytes": 7092
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8819849447568734
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9784085028847858
+            },
+            "state_bytes": 7089
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.874056028736371
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.968808299079775
+            },
+            "state_bytes": 7100
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.1160378659891402
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.021285595645736344
+            },
+            "state_bytes": 7100
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10740159438581784
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010654461990806257
+            },
+            "state_bytes": 7092
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 15,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 9.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 14.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 7.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 14,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 23,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 85.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8579215279897558
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9501758088713304
+            },
+            "state_bytes": 7094
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6982
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 33.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 20,
+              "reward": 55.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 67.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 74.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 89.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 26,
+              "reward": 87.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9534385592163623
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9534385592163623
+            },
+            "state_bytes": 7014
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6905
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 62.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 75.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 94.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9781257859409223
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9781257859409223
+            },
+            "state_bytes": 7015
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.975894024385654
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.975894024385654
+            },
+            "state_bytes": 6984
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9588553126074852
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9588553126074852
+            },
+            "state_bytes": 6989
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.03020479969077671
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.03020479969077671
+            },
+            "state_bytes": 6989
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.010654461990806257
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.010654461990806257
+            },
+            "state_bytes": 7015
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 32.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 34.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 27.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 16.0
+            }
+          ]
+        }
+      },
+      "seed": 160006
+    },
+    {
+      "acquisition": [
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 35.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 69.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 72.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 84.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 91.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 90.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 93.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 91.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 95.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 96.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 99.0
+        },
+        {
+          "expected_probes": 0.0,
+          "n": 100,
+          "probes": 0,
+          "reward": 98.0
+        }
+      ],
+      "conditions": {
+        "adaptive": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8823313832435882
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9790503678906796
+            },
+            "state_bytes": 7056
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8830688730841534
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9796045140657942
+            },
+            "state_bytes": 7110
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8742021566710407
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9686313187090769
+            },
+            "state_bytes": 7106
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.11876886036675147
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.024339698328715333
+            },
+            "state_bytes": 7106
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10857950606685662
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.011860521419765221
+            },
+            "state_bytes": 7056
+          },
+          "blocks": [
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 20,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 23,
+              "reward": 16.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 17,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 15,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 19,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 27,
+              "reward": 18.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 12.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 26,
+              "reward": 18.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 20.00000000000002,
+              "n": 100,
+              "probes": 29,
+              "reward": 85.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 21,
+              "reward": 86.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 14,
+              "reward": 91.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 22,
+              "reward": 81.0
+            },
+            {
+              "expected_probes": 20.000000000000025,
+              "n": 100,
+              "probes": 18,
+              "reward": 87.0
+            }
+          ]
+        },
+        "fixed": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8823313832435882
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9790503678906796
+            },
+            "state_bytes": 7057
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.881546229450238
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9777000507200448
+            },
+            "state_bytes": 7110
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8717407732360724
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9655515118778096
+            },
+            "state_bytes": 7103
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.12125486410217443
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.027444125460437202
+            },
+            "state_bytes": 7103
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.10857950606685662
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.011860521419765221
+            },
+            "state_bytes": 7057
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 10.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 8.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 29,
+              "reward": 17.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 15.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 7.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 25,
+              "reward": 15.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 13.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 16,
+              "reward": 11.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 22,
+              "reward": 16.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 34,
+              "reward": 82.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 15,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 78.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 88.0
+            }
+          ]
+        },
+        "fresh_fixed": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.8583830536556531
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9507700887408352
+            },
+            "state_bytes": 7108
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6997
+          },
+          "blocks": [
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 38.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 53.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 72.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 24,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 21,
+              "reward": 76.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 77.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 27,
+              "reward": 78.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 18,
+              "reward": 87.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 19,
+              "reward": 88.0
+            },
+            {
+              "expected_probes": 19.99999999999996,
+              "n": 100,
+              "probes": 17,
+              "reward": 82.0
+            }
+          ]
+        },
+        "fresh_ordinary": {
+          "b_after": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9516381040538027
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9516381040538027
+            },
+            "state_bytes": 6982
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "policy": {
+              "greedy": 0.25,
+              "stochastic": 0.25
+            },
+            "state_bytes": 6920
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 33.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 67.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 72.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 80.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 90.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 93.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 92.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 96.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 95.0
+            }
+          ]
+        },
+        "ordinary": {
+          "a_before": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9790503678906796
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9790503678906796
+            },
+            "state_bytes": 6980
+          },
+          "a_recovered": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.9746001568900573
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.9746001568900573
+            },
+            "state_bytes": 6992
+          },
+          "a_return_zero": {
+            "behavior": {
+              "greedy": 1.0,
+              "stochastic": 0.955450335202451
+            },
+            "policy": {
+              "greedy": 1.0,
+              "stochastic": 0.955450335202451
+            },
+            "state_bytes": 7005
+          },
+          "b_after": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.03584631513629529
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.03584631513629529
+            },
+            "state_bytes": 7005
+          },
+          "b_before": {
+            "behavior": {
+              "greedy": 0.0,
+              "stochastic": 0.011860521419765221
+            },
+            "policy": {
+              "greedy": 0.0,
+              "stochastic": 0.011860521419765221
+            },
+            "state_bytes": 6980
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 0.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 1.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 2.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 3.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 4.0
+            }
+          ],
+          "recovery": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 94.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 99.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 98.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 97.0
+            }
+          ]
+        },
+        "uniform": {
+          "b_after": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "b_before": {
+            "greedy": null,
+            "stochastic": 0.25
+          },
+          "blocks": [
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 26.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 23.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 24.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 21.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 28.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 22.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 20.0
+            },
+            {
+              "expected_probes": 0.0,
+              "n": 100,
+              "probes": 0,
+              "reward": 29.0
+            }
+          ]
+        }
+      },
+      "seed": 160007
+    }
+  ],
+  "resources": {
+    "cpu_seconds": 0.25,
+    "energy": "NOT_MEASURED",
+    "peak_rss_bytes": 21078016,
+    "wall_seconds": 0.2519674000213854
+  },
+  "seeds": [
+    160000,
+    160001,
+    160002,
+    160003,
+    160004,
+    160005,
+    160006,
+    160007
+  ],
+  "summary": {
+    "early_adaptive_fixed": {
+      "by_life": [
+        -0.006666666666666675,
+        0.006666666666666682,
+        -0.006666666666666654,
+        0.013333333333333336,
+        -0.013333333333333322,
+        -0.02333333333333333,
+        0.006666666666666654,
+        -0.003333333333333341
+      ],
+      "high": 0.0037500000000000016,
+      "low": -0.011249999999999994,
+      "mean": -0.0033333333333333314
+    },
+    "gates": {
+      "early": false,
+      "majority": false,
+      "retention": true
+    },
+    "means": {
+      "adaptive": {
+        "a_before_greedy": 1.0,
+        "a_before_stochastic": 0.9796125518534418,
+        "a_recovered_greedy": 1.0,
+        "a_recovered_stochastic": 0.9802807844228578,
+        "a_return_zero_greedy": 1.0,
+        "a_return_zero_stochastic": 0.9726680544015432,
+        "b_after_greedy": 0.0,
+        "b_after_stochastic": 0.01834851741005448,
+        "early_auc": 0.10125,
+        "expected_probes": 200.00000000000026,
+        "probes": 189.5,
+        "total_auc": 0.10187500000000001
+      },
+      "fixed": {
+        "a_before_greedy": 1.0,
+        "a_before_stochastic": 0.9796125518534418,
+        "a_recovered_greedy": 1.0,
+        "a_recovered_stochastic": 0.9799215546183843,
+        "a_return_zero_greedy": 1.0,
+        "a_return_zero_stochastic": 0.9721330920313337,
+        "b_after_greedy": 0.0,
+        "b_after_stochastic": 0.018897002876234057,
+        "early_auc": 0.10458333333333333,
+        "expected_probes": 199.9999999999996,
+        "probes": 197.875,
+        "total_auc": 0.104875
+      },
+      "fresh_fixed": {
+        "b_after_greedy": 1.0,
+        "b_after_stochastic": 0.9505502848215449,
+        "early_auc": 0.5041666666666667,
+        "expected_probes": 199.9999999999996,
+        "probes": 207.375,
+        "total_auc": 0.718625
+      },
+      "fresh_ordinary": {
+        "b_after_greedy": 1.0,
+        "b_after_stochastic": 0.9543951373354201,
+        "early_auc": 0.5408333333333334,
+        "expected_probes": 0.0,
+        "probes": 0.0,
+        "total_auc": 0.801
+      },
+      "ordinary": {
+        "a_before_greedy": 1.0,
+        "a_before_stochastic": 0.9796125518534418,
+        "a_recovered_greedy": 1.0,
+        "a_recovered_stochastic": 0.9778349289776614,
+        "a_return_zero_greedy": 1.0,
+        "a_return_zero_stochastic": 0.9655069057010544,
+        "b_after_greedy": 0.0,
+        "b_after_stochastic": 0.024386223961749002,
+        "early_auc": 0.009583333333333334,
+        "expected_probes": 0.0,
+        "probes": 0.0,
+        "total_auc": 0.014499999999999999
+      },
+      "uniform": {
+        "b_after_stochastic": 0.25,
+        "early_auc": 0.2579166666666667,
+        "expected_probes": 0.0,
+        "probes": 0.0,
+        "total_auc": 0.2455
+      }
+    },
+    "pass_all": false,
+    "retention_adaptive_fixed": {
+      "by_life": [
+        0.0008485991711392193,
+        -3.7227310894616394e-05,
+        0.0001760056721185066,
+        -8.385935100752029e-05,
+        0.0009200122688594048,
+        0.0004647713117378327,
+        -0.001088409631543663,
+        0.0030798068312672955
+      ],
+      "high": 0.0013769550304043449,
+      "low": -0.00014463154546033585,
+      "mean": 0.0005349623702095574
+    }
+  }
+}
