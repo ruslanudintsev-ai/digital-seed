@@ -1,0 +1,1 @@
+{"status":"STOP_DEV_GATE","cpu":{"temporal":14.546875,"raw":6.1875,"whiten":9.21875,"exact":1.0625,"frequency":0.96875,"ridge":1.296875,"oracle":1.3125},"peak_rss":{"temporal":52023296,"raw":45674496,"whiten":46272512,"exact":42835968,"frequency":41869312,"ridge":42242048,"oracle":42049536},"wall":40.24155209999299,"energy":"NOT_MEASURED"}

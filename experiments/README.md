@@ -64,3 +64,5 @@ DS-B001: numerical default audit completed; human reference comparison provision
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
 
 No evidence of learning or intelligence is claimed from single-neuron dynamics.
+
+- **DS-CONTINUOUS-LIFE:** [report](DS-CONTINUOUS-LIFE/REPORT.ru.md), [independent POPPER audit](DS-CONTINUOUS-LIFE/POPPER.md). STOP_DEV_GATE; no heldout results. Actual synthetic persistent life and exact restart checked; continuous acquisition and transfer not established.
