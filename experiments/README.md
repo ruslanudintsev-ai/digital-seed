@@ -4,6 +4,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Latest benchmarks and audits
 
+- [EXPOSURE](DS-EXPOSURE/REPORT.md) · [independent audit](DS-EXPOSURE/POPPER.md): 100/1k/10k/100k varied pairs 23.44/90.23/99.28/99.87%; repeated 14.84% at 100k. GO bounded sensory transfer, REVISE exact checkpoint archival, no semantic transfer or integration.
+
 - [FIRST-LESSON](DS-FIRST-LESSON/REPORT.md) · [independent audit](DS-FIRST-LESSON/POPPER.md): exact synthetic associations and restart PASS; equivalent dictionary, no transfer or user readiness.
 
 - [LIFE006](DS-LIFE006/REPORT.md) · [independent audit](DS-LIFE006/POPPER.md): oracle-only temporal feasibility gate FAIL (0.026054 bits < 0.03); STOP, no learner/test run.

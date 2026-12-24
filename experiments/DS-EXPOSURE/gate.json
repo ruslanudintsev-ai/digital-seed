@@ -1,0 +1,25 @@
+{
+  "test_authorized": true,
+  "manifest_sha256": "b577ac1ee3e966e3d6b418f9180792df6ea702e26c8de29d04d6bce0a45fe557",
+  "methods": {
+    "temporal": {
+      "dev_cpu": 24.59375,
+      "forecast_total_cpu": 209.046875,
+      "peak_rss": 51789824,
+      "complete": true
+    },
+    "whiten": {
+      "dev_cpu": 18.6875,
+      "forecast_total_cpu": 158.84375,
+      "peak_rss": 50438144,
+      "complete": true
+    },
+    "raw": {
+      "dev_cpu": 9.265625,
+      "forecast_total_cpu": 78.7578125,
+      "peak_rss": 49614848,
+      "complete": true
+    }
+  },
+  "recommendation": "full test"
+}
