@@ -1,0 +1,10 @@
+{
+  "experiments/DS-LIFE001/experiment.py": "6119bf119ca1bdb6984f7a4c78d0cf05cf8e51c9066e2fdeca23c879678723fc",
+  "experiments/DS-LIFE001/config.json": "7daa6da5f5a9971e97dc795b6808e53943051585a884f5d41eb62160f3fdace0",
+  "experiments/DS-LIFE001/PROTOCOL.md": "93b89394a1dd7befefc5bb519ebabb122f6fababf5bef300f40e4019e72338c5",
+  "experiments/DS-LIFE001/test_experiment.py": "044dd4de16f56ebcae0726af6bc649a6a7371f7464f300c779219285e70801bd",
+  "experiments/DS-LIFE001/summarize.py": "c924579004b0b044077a701dcf6d8468e488caffea6bacaf7e97c2a6d419c98d",
+  "experiments/DS-LIFE001/lock.py": "547b7b99dd2850ca3ca5e4660291d68cb5ec2404d991357610ad418d2fa7b87d",
+  "digital_seed/local_mixture.py": "db8bbbd093c09019bb71d23f068dd639e811e5956ce4297156fcd00b0afc639e",
+  "digital_seed/lifelong.py": "7af7a8bb71ef8126faa5d78a3eb5ad6a5d9af364545f3cc9aceb77bdba177153"
+}
