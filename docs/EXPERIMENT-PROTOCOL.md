@@ -31,6 +31,10 @@ Thresholds below are design targets, not observed facts or promises. Freeze on d
 | H5 | Active queries | ≥20% fewer feedback interactions to the same ≥80% criterion vs passive/random, including query costs. |
 | H6 | Energy | ≥20% fewer measured joules per correct heldout response vs tiny neural baseline at accuracy within five pp. No meter → unavailable rather than estimated savings. |
 
+## Reproducibility and lifecycle records
+
+For new runs apply the laboratory's [three existing-record practices](../research/agents/README.md#воспроизводимость-каждого-нового-эксперимента-практики-olmo): lock the run passport (code/config/environment seeds and regeneration instructions) before held-out evaluation; record life checkpoints and validate exact restart on synthetic copies when continuity is claimed; report full cost and quality jointly, including unreached targets. No private learner state in Git. No additional approval stage. Historical runs remain as recorded; missing evidence is a limitation, not retroactive success.
+
 ## Measurement
 
 At turns 0, 100, 250, 500, 1,000 and 2,000: frozen-clone exact match, balanced accuracy, success/reward, regret where optimum is defined, prequential accuracy (predict → score → learn), learning curve area, time/turns to criterion, forgetting (max historical accuracy on task j minus final accuracy), backward transfer (final minus first post-task accuracy), correction latency, abstention/coverage and Brier score for distributions. Hash learner state before/after each frozen probe; no change allowed. Record seed-wise raw metrics and median, paired intervals; include failed/time-out and OOM runs. Treat seed, not individual turn, as independent unit. No H2–H6 confirmatory claims without preregistration and Holm adjustment where applicable.
