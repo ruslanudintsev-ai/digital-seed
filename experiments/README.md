@@ -4,6 +4,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Latest benchmarks and audits
 
+- [LIFE006](DS-LIFE006/REPORT.md) · [independent audit](DS-LIFE006/POPPER.md): oracle-only temporal feasibility gate FAIL (0.026054 bits < 0.03); STOP, no learner/test run.
+
 - [LIFE005](DS-LIFE005/REPORT.md) · [independent audit](DS-LIFE005/POPPER.md): unchanged learners, widened world, goal success 100% but reserved-path accuracy drops with coverage. No unseen-transition inference; STOP redundant equivalent controls.
 
 | Run | Result and limits |
