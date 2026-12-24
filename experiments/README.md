@@ -66,3 +66,5 @@ Definition and hypothesis; preregistration commit; seed/config and environment p
 No evidence of learning or intelligence is claimed from single-neuron dynamics.
 
 - **DS-CONTINUOUS-LIFE:** [report](DS-CONTINUOUS-LIFE/REPORT.ru.md), [independent POPPER audit](DS-CONTINUOUS-LIFE/POPPER.md). STOP_DEV_GATE; no heldout results. Actual synthetic persistent life and exact restart checked; continuous acquisition and transfer not established.
+
+- **DS-LIFE-EXPOSURE-FEASIBILITY:** [report](DS-LIFE-EXPOSURE-FEASIBILITY/REPORT.ru.md), [POPPER audit](DS-LIFE-EXPOSURE-FEASIBILITY/POPPER.md). 36 development lives; exposure improves temporal NN, joint gate FAIL, no heldout. Independent nine-combination repeat. Byte-hash newline portability caveat.
