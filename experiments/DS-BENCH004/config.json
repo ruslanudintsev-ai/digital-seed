@@ -1,0 +1,7 @@
+{
+  "mixture": {"batch": 16},
+  "flat": {"batch": 16},
+  "mlp": {"width": 32, "lr": 0.003, "steps": 8, "batch": 16},
+  "gru": {"width": 64, "lr": 0.005, "steps": 8, "batch": 16},
+  "transformer": {"width": 64, "lr": 0.005, "steps": 8, "batch": 16}
+}
