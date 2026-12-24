@@ -1,0 +1,129 @@
+{
+  "sources": {
+    "experiments/DS-NIGHT-PARAMETER-SEARCH/model.py": "376e97d2076a3629e96673207d5c04c524b362ad65e026eddcecd1635313819d",
+    "experiments/DS-NIGHT-PARAMETER-SEARCH/run.py": "1a0216c5cfb56ff7b8a1d93c9989d3bb9500b7166fa05f179e75f2c36f5da642",
+    "experiments/DS-NIGHT-PARAMETER-SEARCH/analyze.py": "7081a0399e7a09242a988d8198a23d95a540e3089058bba63a72476ed9618755",
+    "experiments/DS-NIGHT-PARAMETER-SEARCH/test_search.py": "fd3ca5d2ab5a337ea557a818d640a407cfa6212b12ae81739db547afe57524c9",
+    "experiments/DS-NIGHT-PARAMETER-SEARCH/PROTOCOL.md": "cb36317c26d5085c69daec6b55c5f354fc37d57ccb0cf0f3d237919fd7057a33",
+    "experiments/DS-E016-B/run.py": "f69b9d20fc0d83f7a78e7812149d9a5d6a99e5c4f5c7dd821602ac5fb1ac0545",
+    "experiments/DS-E016-C/run.py": "e08f064c84a308eeefadccd48bd55b62e6c6b3067b51818ad16b923eb5b7c886",
+    "experiments/DS-CONTINUOUS-LIFE/run.py": "67725155e36b7b1aa592eb7734ebc994d1e825e1d31c5bf65b9d3a42dd75ec21",
+    "experiments/DS-LIFE-EXPOSURE-FEASIBILITY/run.py": "6d2614c5cf192b9e7569ea3304e83b984ad7250dc69e174564ca681bc6a04efa",
+    "digital_seed/lifelong.py": "aa6a2e07422361597578bcb6515fa1cd9d725ef9da77f30be49637308cb4afc4"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "psutil": "7.2.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dev": [
+    124100,
+    124101
+  ],
+  "validation": [
+    124200,
+    124201,
+    124202,
+    124203
+  ],
+  "ranks": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "cpu_limit": 1800.0,
+  "rss_limit": 536870912,
+  "cutoff": "2026-12-25T07:25:00+05:00",
+  "blas_threads": 1,
+  "energy": "NOT_MEASURED",
+  "points": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "stage1": [
+    [
+      6,
+      0.1,
+      16,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      3,
+      0.1,
+      16,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      9,
+      0.1,
+      16,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      12,
+      0.1,
+      16,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      6,
+      0.01,
+      16,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      6,
+      1.0,
+      16,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      6,
+      0.1,
+      4,
+      0,
+      128,
+      "temporal"
+    ],
+    [
+      6,
+      0.1,
+      64,
+      0,
+      128,
+      "temporal"
+    ]
+  ],
+  "budgets": [
+    0,
+    128,
+    512,
+    2000,
+    10000
+  ],
+  "levels": [
+    32,
+    64,
+    128
+  ],
+  "ranking": "lexicographic worst endpoint minus max drop, worst endpoint, negative max drop, mean initial endpoints, negative pairs; string tie break"
+}
