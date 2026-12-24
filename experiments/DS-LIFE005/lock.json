@@ -1,0 +1,9 @@
+{
+  "life004_sha256": "7e28f0da665e1bd39b47b76bd691e5f9c3a4dd4b482dc53e0f7ea65634aed35b",
+  "sha256": {
+    "PROTOCOL.md": "c7e82ec6abeece81ed1fae1a6ac6fdacdbe7eab5a7c6df94c91168baeb511d19",
+    "run.py": "cb0537658bbc93b87ec8af43c6311a35c9801b432d07b431c768b04e0381e0b2",
+    "summarize.py": "6da70749d3c968e8f82b8e7776a29563d4d759d9031e743be21eb2759ffb6253",
+    "test_life005.py": "6bb154b0368831f8a4afe213edfd98811a9b938d1363fa0c428456a611042a8f"
+  }
+}
