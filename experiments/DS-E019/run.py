@@ -17,6 +17,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location("e018", ROOT.parent/"DS-E018"/"run.py")
 e = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = e
 spec.loader.exec_module(e)
 DEV = (101000, 101001, 101002)
 TEST = tuple(range(102000, 102006))
