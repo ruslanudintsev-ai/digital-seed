@@ -95,8 +95,9 @@ def run(seed):
         cases += [(q, "unknown") for q in uq]
         cases += [((0, 0, 0, [0]*D, [0]*D, [False]*D), "empty")]
         for (index, count, noise, target, values, mask), group in cases:
-            chance = set(rng.sample([i for i in range(D) if not mask[i]],
-                         min(K, sum(not m for m in mask))))
+            hidden_indices = [i for i in range(D) if not mask[i]]
+            need = max(0, min(len(hidden_indices), K - sum(v for v, m in zip(values, mask) if m)))
+            chance = set(rng.sample(hidden_indices, need)) if need else None
             predictions = {"correlation": learner.recall(values, mask),
                            "nearest": search(stored, values, mask),
                            "exact": search(stored, values, mask, True),
@@ -129,6 +130,31 @@ def aggregate(rows):
     return groups
 
 
+def peak_rss():
+    try:
+        import os
+        if os.name == 'nt':
+            import ctypes
+            from ctypes import wintypes
+            class Counters(ctypes.Structure):
+                _fields_ = [('cb', wintypes.DWORD), ('faults', wintypes.DWORD)] + [
+                    (name, ctypes.c_size_t) for name in ('peak', 'working', 'quota_peak_paged',
+                    'quota_paged', 'quota_peak_nonpaged', 'quota_nonpaged', 'pagefile', 'peak_pagefile')]
+            c = Counters()
+            c.cb = ctypes.sizeof(c)
+            kernel = ctypes.windll.kernel32
+            kernel.GetCurrentProcess.restype = wintypes.HANDLE
+            psapi = ctypes.windll.psapi
+            psapi.GetProcessMemoryInfo.argtypes = [wintypes.HANDLE, ctypes.c_void_p, wintypes.DWORD]
+            return c.peak if psapi.GetProcessMemoryInfo(kernel.GetCurrentProcess(), ctypes.byref(c), c.cb) else None
+        import resource
+        import sys
+        value = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        return value if sys.platform == 'darwin' else value * 1024
+    except (ImportError, AttributeError, OSError):
+        return None
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--split", choices=("dev", "test"), required=True)
@@ -143,7 +169,8 @@ def main():
         lives.append(dict(seed=seed, rows=rows, summary=aggregate(rows), state_json_bytes=size))
     _, peak = tracemalloc.get_traced_memory()
     result = dict(split=args.split, lives=lives, resources=dict(cpu_s=time.process_time()-cpu,
-                  wall_s=time.perf_counter()-wall, peak_python_bytes=peak, energy="not measured"))
+                  wall_s=time.perf_counter()-wall, peak_python_bytes=peak,
+                  peak_rss_bytes=peak_rss(), energy="not measured"))
     args.output.write_text(json.dumps(result, separators=(",", ":")), encoding="utf-8")
 
 
