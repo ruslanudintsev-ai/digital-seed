@@ -82,10 +82,14 @@ process at a time, max 512 MiB peak RSS and 64 MiB serialized model state.
 Learning timing includes evaluator loop and resource polling, excludes trace
 serialization/I/O measured separately, checkpoint copies, scoring and output.
 Wall includes trace I/O. Process totals include startup and output up to the
-final measurement. State is pickle size excluding the trace callback and
+final measurement. State is pickle size of instance fields excluding the trace callback and
 includes filter and instrumentation. Energy NOT_MEASURED. No GPU or paid work.
 
 STOP on any failed or unresolved criterion or resource limit. Preserve partial
 outputs on resource failure. No tuning after test, no LocalMixture tuning,
 no core integration. Passing only permits independent POPPER review and
 separate course consideration. No novelty or active-control claim.
+
+Revision 2 repairs state-size serialization after a failed dev attempt. The
+original registration and partial outputs remain in Git. Charge 10 CPU seconds
+per method for that attempt. No test results were available at revision.

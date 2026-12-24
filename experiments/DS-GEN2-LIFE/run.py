@@ -20,7 +20,7 @@ def main():
         dest = HERE / f"{args.split}-{name}.json"
         if dest.exists():
             raise SystemExit(f"Refusing to overwrite {dest.name}")
-        budget = CFG["cpu_limit"]
+        budget = CFG["cpu_limit"] - 10  # conservative charge for dev-attempt1
         if args.split == "test":
             dev = json.loads((HERE / f"dev-{name}.json").read_text(encoding="utf8"))
             if not dev["complete"]:

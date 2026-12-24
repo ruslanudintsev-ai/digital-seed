@@ -5,7 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-MANIFEST = HERE / "preregistration.json"
+MANIFEST = HERE / "preregistration-v2.json"
 FILES = ("experiments/DS-GEN2-LIFE/experiment.py",
          "experiments/DS-GEN2-LIFE/config.json",
          "experiments/DS-GEN2-LIFE/lock.py",

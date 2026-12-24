@@ -146,7 +146,7 @@ def state_bytes(m):
     if isinstance(m, Tables):
         m = copy.copy(m)
         m.trace = None
-    return len(pickle.dumps(m, protocol=5))
+    return len(pickle.dumps(m.__dict__, protocol=5))
 
 
 def worlds():
