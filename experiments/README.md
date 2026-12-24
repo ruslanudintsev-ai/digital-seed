@@ -4,6 +4,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Latest benchmarks and audits
 
+- [RANK](DS-RANK/REPORT.md) · [independent audit](DS-RANK/POPPER.md): SENSITIVE, fixed birth rank materially changes results; true rank changes nuisance dimensions and signal energy too. No automatic rank discovery.
+
 - [EXPOSURE](DS-EXPOSURE/REPORT.md) · [independent audit](DS-EXPOSURE/POPPER.md): 100/1k/10k/100k varied pairs 23.44/90.23/99.28/99.87%; repeated 14.84% at 100k. GO bounded sensory transfer, REVISE exact checkpoint archival, no semantic transfer or integration.
 
 - [FIRST-LESSON](DS-FIRST-LESSON/REPORT.md) · [independent audit](DS-FIRST-LESSON/POPPER.md): exact synthetic associations and restart PASS; equivalent dictionary, no transfer or user readiness.
