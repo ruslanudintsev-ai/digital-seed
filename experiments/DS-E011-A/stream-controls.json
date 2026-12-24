@@ -1,0 +1,858 @@
+{
+  "scope": "Environment validation only; known-dynamics Bayesian reference and state oracle have privileged generative information; online Markov has observations only. No Digital Seed learning experiment or biological claim. Shuffled observations invalidate oracle as a meaningful upper bound.",
+  "n": 10000,
+  "hazard": 0.01,
+  "seeds": [
+    104729,
+    104743,
+    104759,
+    104761,
+    104773,
+    104779,
+    104789,
+    104801,
+    104803,
+    104827
+  ],
+  "rows": [
+    {
+      "case": "identifiable",
+      "seed": 104729,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5077507750775078,
+          "logloss": 0.6937982936447425
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8135313531353136,
+          "logloss": 0.47318727946702
+        },
+        "state_oracle": {
+          "accuracy": 0.847084708470847,
+          "logloss": 0.42776595556924657
+        }
+      },
+      "filter_context_accuracy": 0.9634963496349634,
+      "context0_fraction": 0.5093509350935094,
+      "symbol1_fraction": 0.4912,
+      "switches": 123
+    },
+    {
+      "case": "identifiable",
+      "seed": 104743,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5162016201620162,
+          "logloss": 0.6933089218401239
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8203320332033204,
+          "logloss": 0.4626299293377253
+        },
+        "state_oracle": {
+          "accuracy": 0.8504850485048505,
+          "logloss": 0.42186772215757873
+        }
+      },
+      "filter_context_accuracy": 0.9663966396639664,
+      "context0_fraction": 0.5134513451345134,
+      "symbol1_fraction": 0.5005,
+      "switches": 99
+    },
+    {
+      "case": "identifiable",
+      "seed": 104759,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5146014601460146,
+          "logloss": 0.6933653515446507
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8230323032303231,
+          "logloss": 0.4580470719857778
+        },
+        "state_oracle": {
+          "accuracy": 0.8513851385138513,
+          "logloss": 0.42030642507802235
+        }
+      },
+      "filter_context_accuracy": 0.9661966196619662,
+      "context0_fraction": 0.4746474647464746,
+      "symbol1_fraction": 0.4998,
+      "switches": 91
+    },
+    {
+      "case": "identifiable",
+      "seed": 104761,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5143014301430143,
+          "logloss": 0.693309711655021
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.82003200320032,
+          "logloss": 0.4636183080625204
+        },
+        "state_oracle": {
+          "accuracy": 0.8505850585058505,
+          "logloss": 0.4216942447042959
+        }
+      },
+      "filter_context_accuracy": 0.9667966796679668,
+      "context0_fraction": 0.4683468346834683,
+      "symbol1_fraction": 0.4919,
+      "switches": 97
+    },
+    {
+      "case": "identifiable",
+      "seed": 104773,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5414041404140414,
+          "logloss": 0.6904739394671884
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8215321532153216,
+          "logloss": 0.46479717458983316
+        },
+        "state_oracle": {
+          "accuracy": 0.8446844684468446,
+          "logloss": 0.43192941444807015
+        }
+      },
+      "filter_context_accuracy": 0.9730973097309731,
+      "context0_fraction": 0.44744474447444743,
+      "symbol1_fraction": 0.5017,
+      "switches": 75
+    },
+    {
+      "case": "identifiable",
+      "seed": 104779,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5694069406940694,
+          "logloss": 0.6840649883757932
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.811931193119312,
+          "logloss": 0.47525212315613014
+        },
+        "state_oracle": {
+          "accuracy": 0.8444844484448445,
+          "logloss": 0.43227636935463654
+        }
+      },
+      "filter_context_accuracy": 0.9628962896289629,
+      "context0_fraction": 0.39163916391639164,
+      "symbol1_fraction": 0.4924,
+      "switches": 106
+    },
+    {
+      "case": "identifiable",
+      "seed": 104789,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5091009100910091,
+          "logloss": 0.693701966686182
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8203320332033204,
+          "logloss": 0.4605825508203424
+        },
+        "state_oracle": {
+          "accuracy": 0.851985198519852,
+          "logloss": 0.41926556035831636
+        }
+      },
+      "filter_context_accuracy": 0.9648964896489649,
+      "context0_fraction": 0.48324832483248326,
+      "symbol1_fraction": 0.4946,
+      "switches": 103
+    },
+    {
+      "case": "identifiable",
+      "seed": 104801,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5856585658565857,
+          "logloss": 0.6790170808041699
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8156315631563157,
+          "logloss": 0.4700787563435154
+        },
+        "state_oracle": {
+          "accuracy": 0.8463846384638464,
+          "logloss": 0.42898029774223634
+        }
+      },
+      "filter_context_accuracy": 0.9657965796579658,
+      "context0_fraction": 0.3787378737873787,
+      "symbol1_fraction": 0.5044,
+      "switches": 105
+    },
+    {
+      "case": "identifiable",
+      "seed": 104803,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5133013301330133,
+          "logloss": 0.6934892899832327
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8151315131513152,
+          "logloss": 0.47189607265129097
+        },
+        "state_oracle": {
+          "accuracy": 0.8455845584558456,
+          "logloss": 0.43036811736850755
+        }
+      },
+      "filter_context_accuracy": 0.9627962796279628,
+      "context0_fraction": 0.4803480348034804,
+      "symbol1_fraction": 0.5052,
+      "switches": 102
+    },
+    {
+      "case": "identifiable",
+      "seed": 104827,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5087508750875087,
+          "logloss": 0.6936344546727404
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.8189318931893189,
+          "logloss": 0.46564963069275056
+        },
+        "state_oracle": {
+          "accuracy": 0.846984698469847,
+          "logloss": 0.42793943302253284
+        }
+      },
+      "filter_context_accuracy": 0.9668966896689669,
+      "context0_fraction": 0.47834783478347837,
+      "symbol1_fraction": 0.5085,
+      "switches": 98
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104729,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5064006400640064,
+          "logloss": 0.6938264830066307
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.5093509350935094,
+      "symbol1_fraction": 0.4923,
+      "switches": 123
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104743,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5095509550955095,
+          "logloss": 0.6936109996070439
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.5134513451345134,
+      "symbol1_fraction": 0.497,
+      "switches": 99
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104759,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.49994999499949994,
+          "logloss": 0.6938360673269223
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.4746474647464746,
+      "symbol1_fraction": 0.4948,
+      "switches": 91
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104761,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5030503050305031,
+          "logloss": 0.6937854570817372
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.4683468346834683,
+      "symbol1_fraction": 0.5083,
+      "switches": 97
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104773,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.4997999799979998,
+          "logloss": 0.6938572287318935
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.44744474447444743,
+      "symbol1_fraction": 0.5001,
+      "switches": 75
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104779,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5067006700670067,
+          "logloss": 0.6937575375198909
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.39163916391639164,
+      "symbol1_fraction": 0.4906,
+      "switches": 106
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104789,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.49284928492849284,
+          "logloss": 0.6938427599611301
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.48324832483248326,
+      "symbol1_fraction": 0.4934,
+      "switches": 103
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104801,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5007000700070007,
+          "logloss": 0.6938543073479835
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.3787378737873787,
+      "symbol1_fraction": 0.4955,
+      "switches": 105
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104803,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.4956995699569957,
+          "logloss": 0.6939469922200024
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.4803480348034804,
+      "symbol1_fraction": 0.4999,
+      "switches": 102
+    },
+    {
+      "case": "indistinguishable",
+      "seed": 104827,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.4973497349734973,
+          "logloss": 0.693794025944913
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "state_oracle": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        }
+      },
+      "filter_context_accuracy": 0.5,
+      "context0_fraction": 0.47834783478347837,
+      "symbol1_fraction": 0.4933,
+      "switches": 98
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104729,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5053505350535054,
+          "logloss": 0.6937485411881168
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.4940994099409941,
+          "logloss": 0.872938109716368
+        },
+        "state_oracle": {
+          "accuracy": 0.5052505250525052,
+          "logloss": 1.0207118908944006
+        }
+      },
+      "filter_context_accuracy": 0.5156515651565157,
+      "context0_fraction": 0.5093509350935094,
+      "symbol1_fraction": 0.4912,
+      "switches": 123
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104743,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.4855985598559856,
+          "logloss": 0.6939534321513631
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.4944994499449945,
+          "logloss": 0.8706520089425084
+        },
+        "state_oracle": {
+          "accuracy": 0.5036503650365036,
+          "logloss": 1.0234875301469504
+        }
+      },
+      "filter_context_accuracy": 0.5077507750775078,
+      "context0_fraction": 0.5134513451345134,
+      "symbol1_fraction": 0.5005,
+      "switches": 99
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104759,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5044504450445044,
+          "logloss": 0.6937095756161656
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5021002100210021,
+          "logloss": 0.8668020617502388
+        },
+        "state_oracle": {
+          "accuracy": 0.4975497549754975,
+          "logloss": 1.0340696547972776
+        }
+      },
+      "filter_context_accuracy": 0.51005100510051,
+      "context0_fraction": 0.4746474647464746,
+      "symbol1_fraction": 0.4998,
+      "switches": 91
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104761,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.504000400040004,
+          "logloss": 0.6937110907049185
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5034003400340034,
+          "logloss": 0.8631516931872913
+        },
+        "state_oracle": {
+          "accuracy": 0.5076507650765076,
+          "logloss": 1.016548432015583
+        }
+      },
+      "filter_context_accuracy": 0.5196519651965197,
+      "context0_fraction": 0.4683468346834683,
+      "symbol1_fraction": 0.4919,
+      "switches": 97
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104773,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5021502150215021,
+          "logloss": 0.6938866606832595
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.4993999399939994,
+          "logloss": 0.8722600585895465
+        },
+        "state_oracle": {
+          "accuracy": 0.49874987498749873,
+          "logloss": 1.031987925357868
+        }
+      },
+      "filter_context_accuracy": 0.49934993499349933,
+      "context0_fraction": 0.44744474447444743,
+      "symbol1_fraction": 0.5017,
+      "switches": 75
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104779,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5019001900190019,
+          "logloss": 0.6938389350396591
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.4948994899489949,
+          "logloss": 0.8726996415547642
+        },
+        "state_oracle": {
+          "accuracy": 0.494949494949495,
+          "logloss": 1.0385800685826652
+        }
+      },
+      "filter_context_accuracy": 0.5009500950095009,
+      "context0_fraction": 0.39163916391639164,
+      "symbol1_fraction": 0.4924,
+      "switches": 106
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104789,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.49994999499949994,
+          "logloss": 0.6938942016581992
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5029002900290029,
+          "logloss": 0.8647881101508917
+        },
+        "state_oracle": {
+          "accuracy": 0.5010501050105011,
+          "logloss": 1.0279979439323392
+        }
+      },
+      "filter_context_accuracy": 0.5090509050905091,
+      "context0_fraction": 0.48324832483248326,
+      "symbol1_fraction": 0.4946,
+      "switches": 103
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104801,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.4956995699569957,
+          "logloss": 0.6938899057746282
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5065006500650066,
+          "logloss": 0.8601747632145512
+        },
+        "state_oracle": {
+          "accuracy": 0.5024502450245024,
+          "logloss": 1.0255692595863586
+        }
+      },
+      "filter_context_accuracy": 0.5057505750575058,
+      "context0_fraction": 0.3787378737873787,
+      "symbol1_fraction": 0.5044,
+      "switches": 105
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104803,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.49274927492749276,
+          "logloss": 0.6938861566729913
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.4915991599159916,
+          "logloss": 0.8758337028885335
+        },
+        "state_oracle": {
+          "accuracy": 0.49994999499949994,
+          "logloss": 1.0299061959184628
+        }
+      },
+      "filter_context_accuracy": 0.49854985498549853,
+      "context0_fraction": 0.4803480348034804,
+      "symbol1_fraction": 0.5052,
+      "switches": 102
+    },
+    {
+      "case": "shuffled_observations",
+      "seed": 104827,
+      "metrics": {
+        "chance": {
+          "accuracy": 0.5,
+          "logloss": 0.6931471805600546
+        },
+        "markov_online": {
+          "accuracy": 0.5048504850485048,
+          "logloss": 0.6937918835885964
+        },
+        "known_dynamics_filter": {
+          "accuracy": 0.5047004700470047,
+          "logloss": 0.8651633282643963
+        },
+        "state_oracle": {
+          "accuracy": 0.5017501750175017,
+          "logloss": 1.0267836017593484
+        }
+      },
+      "filter_context_accuracy": 0.5032503250325032,
+      "context0_fraction": 0.47834783478347837,
+      "symbol1_fraction": 0.5085,
+      "switches": 98
+    }
+  ],
+  "summary": {
+    "identifiable": {
+      "chance": {
+        "accuracy": 0.5,
+        "logloss": 0.6931471805600546
+      },
+      "markov_online": {
+        "accuracy": 0.5280478047804781,
+        "logloss": 0.6908163998673845
+      },
+      "known_dynamics_filter": {
+        "accuracy": 0.8180418041804179,
+        "logloss": 0.46657388971069064
+      },
+      "state_oracle": {
+        "accuracy": 0.847964796479648,
+        "logloss": 0.4262393539803443
+      },
+      "context_accuracy": 0.965926592659266
+    },
+    "indistinguishable": {
+      "chance": {
+        "accuracy": 0.5,
+        "logloss": 0.6931471805600546
+      },
+      "markov_online": {
+        "accuracy": 0.5012051205120511,
+        "logloss": 0.6938111858748148
+      },
+      "known_dynamics_filter": {
+        "accuracy": 0.5,
+        "logloss": 0.6931471805600546
+      },
+      "state_oracle": {
+        "accuracy": 0.5,
+        "logloss": 0.6931471805600546
+      },
+      "context_accuracy": 0.5
+    },
+    "shuffled_observations": {
+      "chance": {
+        "accuracy": 0.5,
+        "logloss": 0.6931471805600546
+      },
+      "markov_online": {
+        "accuracy": 0.4996699669966997,
+        "logloss": 0.6938310383077898
+      },
+      "known_dynamics_filter": {
+        "accuracy": 0.4994099409940994,
+        "logloss": 0.868446347825909
+      },
+      "state_oracle": {
+        "accuracy": 0.5013001300130012,
+        "logloss": 1.0275642502991253
+      },
+      "context_accuracy": 0.507000700070007
+    }
+  }
+}
