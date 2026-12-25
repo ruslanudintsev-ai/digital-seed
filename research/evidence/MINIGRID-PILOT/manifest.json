@@ -1,0 +1,13 @@
+{
+  "files": {
+    "v2/receipt.json": "8a4e869daec7312300ecf8d50d6ea3085db36ce06d3c96de4a6b39bc0f09a3af",
+    "v2/results.json": "c7d9b29dc29a9376a8031aab5e27f1666c00a9c8bc8a77e829d02ffe611a9d8c",
+    "v2/trace-manifest.json": "0ea106d7ea893139eec62ae462e852c04486350fdb49c579d6f8306e4cccbe05",
+    "v3/receipt.json": "736b81165293be3eb7c9010649036bd12955f2247d4ea1bf43d20d6eefd01850",
+    "v3/results.json": "5ccd497b7da57ab1471f97a805b39c9d2678864c810e60b0c931a0fd17dcc8e7",
+    "v3/trace.jsonl": "889d419a6318c70e33675ab03052830be751c52b6ca508a740485f87256aaf38"
+  },
+  "schema": 1,
+  "v2_trace": "local only, RGB omitted",
+  "v3_trace": "compact actions, rewards and flags only"
+}

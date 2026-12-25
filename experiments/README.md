@@ -75,6 +75,14 @@ DS-B001: numerical default audit completed; human reference comparison provision
 - [v1 registration](DS-CONTEXT-ABA/PROTOCOL.md) — not run.
 - [v2 protocol](DS-CONTEXT-ABA-V2/PROTOCOL.md) and [archive](../research/DS-CONTEXT-ABA-V2-ARCHIVE.ru.md) — protocol and numeric PASS, primary/retention/noise FAIL, integration STOP. [Independent POPPER](../research/POPPER-DS-CONTEXT-ABA-V2-RESULT.ru.md).
 
+## MiniGrid Empty Q baseline
+
+- [V1](minigrid_pilot/PROTOCOL.md) — DEV/TEST NOT_RUN.
+- [V2](minigrid_pilot_v2/PROTOCOL.md) — DEV PASS, TEST NOT_RUN after the binding review.
+- [V3](minigrid_pilot_v3/PROTOCOL.md) — DEV FAIL, TEST NOT_RUN.
+  [Archive and portable verification](../research/MINIGRID-PILOT-ARCHIVE.ru.md)
+  preserve the negative result. This is a Q baseline, separate from the DS core.
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.

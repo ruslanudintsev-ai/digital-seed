@@ -1,6 +1,13 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026, 15:55 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 17:00:28 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+
+**MiniGrid Q-базис.** [Архив](MINIGRID-PILOT-ARCHIVE.ru.md) и
+[POPPER](POPPER-MINIGRID-PILOT-V3-RESULT.ru.md) фиксируют V1 NOT_RUN,
+V2 DEV PASS (100%, TEST NOT_RUN из-за привязки разрешения),
+V3 DEV FAIL (66,7%, одна жизнь без успеха, TEST NOT_RUN). Q — контроль
+отдельно от DS core. Новые Q-запуски и настройка остановлены. План игровых
+проверок удержания и переноса сохранён в [backlog](EXPERIMENT-BACKLOG.ru.md).
 
 **DS-CONTEXT-EVIDENCE-GATE-V2.** [Архив](DS-CONTEXT-EVIDENCE-GATE-V2-ARCHIVE.ru.md) и [POPPER](POPPER-DS-CONTEXT-EVIDENCE-GATE-V2-RESULT.ru.md) подтверждают PASS протокола и доступных чисел, FAIL совокупной гипотезы. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. STOP интеграции и настройки на TEST. Приоритет — MiniGrid после подготовки адаптера.
 
