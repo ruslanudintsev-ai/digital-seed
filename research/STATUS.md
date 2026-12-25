@@ -1,6 +1,14 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026, 18:33:09 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 19:26:06 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+
+**MiniGrid Transformer control.** [Архив](MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md)
+и [POPPER](POPPER-MINIGRID-TRANSFORMER-CONTROL-RESULT.ru.md) фиксируют PASS
+описательного аудита. На 100k fixed 25% против E020 100%, varied 25,78125%
+против 100%. Устойчивый выигрыш над random не подтверждён. CPU E020 и random
+измерен совместно, сравнение при равном CPU — NOT_RUN. Новые запуски и
+настройка по результатам остановлены. Перенос и удержание между задачами
+остаются открытыми.
 
 **MiniGrid exposure scale.** [Архив](MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md) и
 [POPPER](POPPER-MINIGRID-EXPOSURE-SCALE-RESULT.ru.md) подтверждают описательный

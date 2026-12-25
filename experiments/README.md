@@ -116,3 +116,11 @@ DEV FEASIBLE, TEST primary FAIL и PASS независимой проверки 
 [POPPER](../research/POPPER-MINIGRID-EXPOSURE-SCALE-RESULT.ru.md) подтверждают
 описательную кривую до 100k. 1M — NOT_RUN, BUDGET_STOP.
 Проверка без обучения — `python scripts/verify_minigrid_exposure_scale_archive.py`.
+
+## MiniGrid Transformer control
+
+[Архив](../research/MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md) и
+[POPPER](../research/POPPER-MINIGRID-TRANSFORMER-CONTROL-RESULT.ru.md)
+фиксируют описательный аудит. На 100k fixed 25% против E020 100%,
+varied 25,78125% против 100%. Проверка без обучения —
+`python scripts/verify_minigrid_transformer_archive.py`.

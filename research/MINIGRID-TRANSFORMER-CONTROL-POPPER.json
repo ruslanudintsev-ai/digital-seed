@@ -1,0 +1,14 @@
+{
+  "reviewer": "POPPER",
+  "decision": "AUTHORIZE_TRANSFORMER",
+  "lock_sha256": "9cb740b336fa18bd20ccdbc861ba66ebb2c6b279690dce100b8b4d655207ee27",
+  "checks": [
+    "source_binding",
+    "seed_schedule",
+    "own_actions",
+    "frozen_probes",
+    "budget_watchdog",
+    "known_seed_boundary"
+  ],
+  "evidence": "research/POPPER-MINIGRID-TRANSFORMER-CONTROL.ru.md; registration PASS only for one isolated Transformer control through 100000, registered limits; scientific NOT_RUN"
+}
