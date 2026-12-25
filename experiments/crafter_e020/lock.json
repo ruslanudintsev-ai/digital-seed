@@ -1,0 +1,19 @@
+{
+  "bridge_sha256": "1f13d6125ee22a6ccb5a01fa01c3618e43e70a750e8cdbe0cce490137a31bc1a",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "PROTOCOL.md": "f2d568d6315ba23b986614fd2bbdd3e8dfb5b6452de2f65f154228bf92a85d63",
+    "REPORT.md": "1e1dedda732d168dc3c56c2d297c1c8b1f8be2836ba1d930c1efc3f328ef51ab",
+    "__init__.py": "4b18b62b8c85dfad0982527561cf2190a4f1b667a4b3a0b70efd7e9e67ae9d3c",
+    "adapter.py": "b3d6d3ff87a363ad82d3840eb09289cca1959dcb7cf3093f0babc15b260945e5",
+    "policy.py": "d30e2fbde5cd73663fe4d8631e725868f6707022e7ea4e8aab60a65872ceb147",
+    "requirements.txt": "e54afd081e10152f5d154c2a5abba32696476030e691f6062494a8ab8bce701c",
+    "runner.py": "e99251ff87c4553da0b554d69e27d691fd9948bbfa6843831c1cfcf4e47f39f3",
+    "runtime.py": "eb02a3052729780fc6566d827a5b5ca36b61dd39837ea57274c7a2101c80bccf",
+    "session.py": "4b808382332c24d57774482908de379c347c8494cc9e6aaf0d7c712cb49eeab3",
+    "state.py": "7951566f1b27a85eca860130c46037448cad8339fba881afd74812c1bfe3424e",
+    "test_fixtures.py": "5a3d204a96381b273bcd80366080c4ad705b91a83ad0f6d140ea43ad37987b8c",
+    "versions.json": "fc3eabcda0979768e02f081ebf43a4c115c5d2168b3032ec689334e5a645d0b0"
+  },
+  "schema": 1
+}
