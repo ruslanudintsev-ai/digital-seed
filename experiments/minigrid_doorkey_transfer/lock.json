@@ -1,0 +1,14 @@
+{
+  "files": {
+    "experiments/minigrid_doorkey_transfer/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "experiments/minigrid_doorkey_transfer/PROTOCOL.md": "5eef697bf346c0ce34f3f713cb19b0d1b65cf1afe68be4601e89bbe8200c6946",
+    "experiments/minigrid_doorkey_transfer/__init__.py": "060749ec152ce680e07a43eeb9507244f8ed2b757d66631b33f8c53ed9291fcc",
+    "experiments/minigrid_doorkey_transfer/engine.py": "fea0f896726e6a4e838c7b8f25ba7489cfa268bdbf941e178d835898d41fd339",
+    "experiments/minigrid_doorkey_transfer/runner.py": "aa2ac825ae42cc5873de9dc45a8baf755678cedd3a7bbeec6b77f6600f3c5137",
+    "experiments/minigrid_doorkey_transfer/spec.json": "b739655ada67b8eeef58523fc8aa5b427e07bbe3fb54c3cdfd447284c903245c",
+    "experiments/minigrid_doorkey_transfer/test_transfer.py": "c93f448ed48be59da3b8dbe9341ab53156d31c3e241cf24a18abc95cb800efb4"
+  },
+  "historical_scale_lock_sha256": "27067459f9c7e264453b9948eae923ca920a73e271bb850e65d69b4dac78db67",
+  "schema": 1,
+  "text_hash": "sha256-lf"
+}
