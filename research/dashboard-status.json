@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:33:09+05:00",
+  "updated_at": "2026-12-25T19:26:06+05:00",
   "owner": "Руслан",
   "tasks": [
     {
@@ -23,7 +23,7 @@
         "CODEX",
         "MENDEL"
       ],
-      "name": "MiniGrid exposure scale: POPPER PASS описательной кривой до 100k, 256/256; 1M NOT_RUN, BUDGET_STOP. Replay 41001 PASS. Q-базис архивирован, новые Q-запуски STOP"
+      "name": "MiniGrid Transformer control: POPPER PASS описательного аудита. На 100k fixed 25%, varied 25,78125% против E020 100%; сравнение при равном CPU NOT_RUN"
     },
     {
       "status": "работает",

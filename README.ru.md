@@ -22,6 +22,12 @@
 
 ## Состояние исследований — 25 декабря 2026
 
+[Архив Transformer](research/MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md) и
+[независимый аудит](research/POPPER-MINIGRID-TRANSFORMER-CONTROL-RESULT.ru.md)
+фиксируют на 100k fixed 25% и varied 25,78125% против E020 100% на обоих
+стартах. Универсальное превосходство архитектуры не установлено. CPU E020
+и random измерен совместно, сравнение при равном CPU — NOT_RUN.
+
 [Архив MiniGrid](research/MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md) фиксирует
 успех fixed 6,25→14,06→68,75→100% при 0/4096/10k/100k действиях на жизнь.
 На 100k получено 256/256 успехов на двух стартах вместе, средняя длина
