@@ -1,0 +1,17 @@
+{
+  "files": {
+    "experiments/minigrid_transformer_control/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "experiments/minigrid_transformer_control/PROTOCOL.md": "319d5f43b7ed563c3d2b6d4452fa78efb2ee6644f8b9900d609dd7ec62a5595b",
+    "experiments/minigrid_transformer_control/__init__.py": "a9a765260ad33896a8993a3610642c0ef366e7e718c34e61b59b608fbc299dda",
+    "experiments/minigrid_transformer_control/bench_synthetic.py": "0ab70a9b819daa39022397f13b00f988d2db4426de39454e0e6020a51aec2c1d",
+    "experiments/minigrid_transformer_control/engine.py": "36019d5b2413a24046acdefbb4519aaae3a3ca392e9f031400902758881a9e91",
+    "experiments/minigrid_transformer_control/model.py": "ec5f6f2c7c8fd400d6630ce180ac85bae0e79a1ca4af98eea7ea9df77d527ed4",
+    "experiments/minigrid_transformer_control/reference.json": "d1da8678b90e320af2ead51f2fa6aa4f515277d490f6e5d38ff35f75809a6c56",
+    "experiments/minigrid_transformer_control/runner.py": "7b81b75ad9316659f6ae49ad35f2491651b42e2582aab81cfcb780260c9f788c",
+    "experiments/minigrid_transformer_control/spec.json": "08bb93743afbe82ca45934ba26ab709ea7636b0ebe4447fc1fd4504760ef4753",
+    "experiments/minigrid_transformer_control/test_control.py": "66fcc9087f6f7dcf9f0a457dffbecf08c568f5bd7ad2bd815e12994f31175262",
+    "research/POPPER-MINIGRID-EXPOSURE-SCALE-RESULT.ru.md": "980463b0c931112ae09a20c817736ad90a1ea242917c4139feb88986f0114520"
+  },
+  "prior_scale_lock_sha256": "27067459f9c7e264453b9948eae923ca920a73e271bb850e65d69b4dac78db67",
+  "schema": 1
+}
