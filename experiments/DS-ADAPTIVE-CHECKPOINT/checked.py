@@ -16,6 +16,9 @@ import numpy as np
 
 VERSION = 2
 MAX_BYTES = 16 * 1024 * 1024
+# Generous bound for this finite synthetic run, including accumulated moments.
+# Reject extreme finite values before they can overflow during the next step.
+MAX_MAGNITUDE = 1_000_000
 END = 512 + 6 * 1024
 TYPES = {c.__name__: c for c in (Life, Stream, Learner, EqualOutcomes)}
 SHAPES = {(D,), (D, D), (D, 6), (512, D), (512,), (256, 2, D),
@@ -32,7 +35,8 @@ def integer(x, low, high):
 
 
 def number(x):
-    return type(x) in (float, int, np.float64) and math.isfinite(x)
+    return (type(x) in (float, int, np.float64) and abs(x) <= MAX_MAGNITUDE
+            and math.isfinite(x))
 
 
 def keys(x, expected):
@@ -115,7 +119,8 @@ def unpack(x):
 
 def array(x, shape):
     require(type(x) is np.ndarray and x.dtype == np.dtype("float64")
-            and x.shape == shape and np.isfinite(x).all(), "invalid array " + str(shape))
+            and x.shape == shape and np.isfinite(x).all()
+            and np.max(np.abs(x)) <= MAX_MAGNITUDE, "invalid array " + str(shape))
 
 
 def close(a, b):

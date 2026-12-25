@@ -10,7 +10,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from checked import END, Life, METHODS, configuration, decode, dumps, encode, load_checkpoint, pack, save_checkpoint
+from checked import END, MAX_BYTES, Life, METHODS, configuration, decode, dumps, encode, load_checkpoint, pack, save_checkpoint
 from model import digest
 
 LOCK = "synthetic-checkpoint-v2"
@@ -93,6 +93,33 @@ class CheckedTests(unittest.TestCase):
         for bad in (b"not json", b'{"version":2,"version":2}', b"\x80\x05pickle"):
             with self.assertRaises(ValueError):
                 decode(bad, LOCK)
+
+    def test_independent_hostile_fixtures(self):
+        original = json.loads(encode(self.life, LOCK))
+
+        def extreme_block(fields):
+            block = fields["stream"]["fields"]["blocks"][0]
+            block["data"] = base64.b64encode(__import__("struct").pack("<d", 1e308)).decode()
+
+        mutations = (
+            lambda f: f["stream"]["fields"].__setitem__("s", 1e308),
+            lambda f: f["equal_rng"]["fields"].__setitem__("s", -1e308),
+            extreme_block,
+            lambda f: f["models"]["full"]["fields"].__setitem__("labels", True),
+            lambda f: f["stream"]["fields"].__setitem__("nrng", {"$": "unknown"}),
+            lambda f: f["models"]["full"]["fields"].__setitem__("rng", {"$": "rng", "state": {}}),
+        )
+        for mutate in mutations:
+            with self.subTest(mutation=mutate):
+                env = original.copy()
+                payload = json.loads(env["payload"])
+                mutate(payload["fields"])
+                env["payload"] = json.dumps(payload)
+                env["sha256"] = hashlib.sha256(env["payload"].encode()).hexdigest()
+                with self.assertRaises(ValueError):
+                    decode(json.dumps(env).encode(), LOCK)
+        with self.assertRaises(ValueError):
+            decode(b" " * (MAX_BYTES + 1), LOCK)
 
     def test_refresh_and_cache_corruption(self):
         life = Life(918275, methods=("candidate",))
