@@ -1,5 +1,7 @@
 # Digital Seed research overview
 
+**Born without knowledge. Learning through life. Growing through experience.** 🌱
+
 [Русская версия](README.ru.md)
 
 **Mission: investigate intelligence that learns from its own experience rather than being pretrained.** We study acquisition, continual memory, self-organization and transfer through local learning and development. Biological mechanisms and evolution are candidate tools, not ends in themselves. This is a research project, not an established intelligent system.

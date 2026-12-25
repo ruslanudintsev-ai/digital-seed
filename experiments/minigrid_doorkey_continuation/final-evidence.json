@@ -1,0 +1,4634 @@
+{
+  "continuation_budget": {
+    "cpu_charged": 52.41249999999991,
+    "wall_charged": 53.59999999999991
+  },
+  "continuation_budget_sha256": "bd0a649f6e0d9d023d0eebdd2be5a5469ef34af96734b6d9138c33bb03d33fec",
+  "continuation_supervisor_sha256": "c23629b0b285aa55b47bc4b7de272b541c6af76dd60604e89a31a06b41f2b059",
+  "door_100k_training": [
+    {
+      "experienced": {
+        "episodes": 1016,
+        "first": {
+          "action_step": 3250,
+          "episode": 33
+        },
+        "second": {
+          "action_step": 4593,
+          "episode": 47
+        },
+        "wins": 51
+      },
+      "life_id": 61001,
+      "novice": {
+        "episodes": 1009,
+        "first": {
+          "action_step": 8480,
+          "episode": 85
+        },
+        "second": {
+          "action_step": 9579,
+          "episode": 96
+        },
+        "wins": 30
+      },
+      "random": {
+        "episodes": 1004,
+        "first": {
+          "action_step": 25644,
+          "episode": 257
+        },
+        "second": {
+          "action_step": 26625,
+          "episode": 267
+        },
+        "wins": 14
+      }
+    },
+    {
+      "experienced": {
+        "episodes": 1005,
+        "first": {
+          "action_step": 1358,
+          "episode": 14
+        },
+        "second": {
+          "action_step": 17857,
+          "episode": 179
+        },
+        "wins": 13
+      },
+      "life_id": 61002,
+      "novice": {
+        "episodes": 1005,
+        "first": {
+          "action_step": 13590,
+          "episode": 136
+        },
+        "second": {
+          "action_step": 23274,
+          "episode": 233
+        },
+        "wins": 14
+      },
+      "random": {
+        "episodes": 1002,
+        "first": {
+          "action_step": 18198,
+          "episode": 182
+        },
+        "second": {
+          "action_step": 30575,
+          "episode": 306
+        },
+        "wins": 9
+      }
+    },
+    {
+      "experienced": {
+        "episodes": 1003,
+        "first": {
+          "action_step": 140,
+          "episode": 2
+        },
+        "second": {
+          "action_step": 4733,
+          "episode": 48
+        },
+        "wins": 11
+      },
+      "life_id": 61003,
+      "novice": {
+        "episodes": 1010,
+        "first": {
+          "action_step": 11555,
+          "episode": 116
+        },
+        "second": {
+          "action_step": 14011,
+          "episode": 141
+        },
+        "wins": 35
+      },
+      "random": {
+        "episodes": 1003,
+        "first": {
+          "action_step": 14494,
+          "episode": 145
+        },
+        "second": {
+          "action_step": 20883,
+          "episode": 209
+        },
+        "wins": 11
+      }
+    },
+    {
+      "experienced": {
+        "episodes": 1012,
+        "first": {
+          "action_step": 5677,
+          "episode": 57
+        },
+        "second": {
+          "action_step": 8629,
+          "episode": 87
+        },
+        "wins": 44
+      },
+      "life_id": 61004,
+      "novice": {
+        "episodes": 1007,
+        "first": {
+          "action_step": 4557,
+          "episode": 46
+        },
+        "second": {
+          "action_step": 7044,
+          "episode": 71
+        },
+        "wins": 27
+      },
+      "random": {
+        "episodes": 1002,
+        "first": {
+          "action_step": 32136,
+          "episode": 322
+        },
+        "second": {
+          "action_step": 53317,
+          "episode": 534
+        },
+        "wins": 6
+      }
+    }
+  ],
+  "energy": "NOT_MEASURED",
+  "final_checkpoint_sha256": "01be31f0475a21db228da270b0a33da9938ac2e2477f10fae6eaf5c29465dbca",
+  "final_cursor": {
+    "budget_used": 2427959,
+    "evaluation_steps": 427959,
+    "layout": 0,
+    "mode": "complete",
+    "task": 128
+  },
+  "lock_sha256": "6c1de203768a18fe1547831085a13b96c95a842efe5aca2616e724be9c10b3ae",
+  "metrics": {
+    "door_100k": {
+      "mean_capped_steps": {
+        "experienced": {
+          "bootstrap_95": [
+            98.515625,
+            100.0
+          ],
+          "mean": 99.2578125,
+          "per_life": [
+            98.34375,
+            100.0,
+            100.0,
+            98.6875
+          ]
+        },
+        "experienced_minus_novice": {
+          "bootstrap_95": [
+            -0.9296875,
+            4.5859375
+          ],
+          "mean": 1.234375,
+          "per_life": [
+            -0.125,
+            0.21875,
+            6.15625,
+            -1.3125
+          ]
+        },
+        "experienced_minus_random": {
+          "bootstrap_95": [
+            -1.484375,
+            0.0
+          ],
+          "mean": -0.7421875,
+          "per_life": [
+            -1.65625,
+            0.0,
+            0.0,
+            -1.3125
+          ]
+        },
+        "novice": {
+          "bootstrap_95": [
+            95.328125,
+            99.890625
+          ],
+          "mean": 98.0234375,
+          "per_life": [
+            98.46875,
+            99.78125,
+            93.84375,
+            100.0
+          ]
+        },
+        "novice_minus_random": {
+          "bootstrap_95": [
+            -4.671875,
+            -0.109375
+          ],
+          "mean": -1.9765625,
+          "per_life": [
+            -1.53125,
+            -0.21875,
+            -6.15625,
+            0.0
+          ]
+        },
+        "random": {
+          "bootstrap_95": [
+            100.0,
+            100.0
+          ],
+          "mean": 100.0,
+          "per_life": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      },
+      "success_rate": {
+        "experienced": {
+          "bootstrap_95": [
+            0.0,
+            0.0625
+          ],
+          "mean": 0.03125,
+          "per_life": [
+            0.0625,
+            0.0,
+            0.0,
+            0.0625
+          ]
+        },
+        "experienced_minus_novice": {
+          "bootstrap_95": [
+            -0.140625,
+            0.0390625
+          ],
+          "mean": -0.0390625,
+          "per_life": [
+            0.0,
+            -0.03125,
+            -0.1875,
+            0.0625
+          ]
+        },
+        "experienced_minus_random": {
+          "bootstrap_95": [
+            0.0,
+            0.0625
+          ],
+          "mean": 0.03125,
+          "per_life": [
+            0.0625,
+            0.0,
+            0.0,
+            0.0625
+          ]
+        },
+        "novice": {
+          "bootstrap_95": [
+            0.015625,
+            0.1484375
+          ],
+          "mean": 0.0703125,
+          "per_life": [
+            0.0625,
+            0.03125,
+            0.1875,
+            0.0
+          ]
+        },
+        "novice_minus_random": {
+          "bootstrap_95": [
+            0.015625,
+            0.1484375
+          ],
+          "mean": 0.0703125,
+          "per_life": [
+            0.0625,
+            0.03125,
+            0.1875,
+            0.0
+          ]
+        },
+        "random": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "per_life": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "empty_after": {
+      "fixed": {
+        "mean_capped_steps": {
+          "experienced": {
+            "bootstrap_95": [
+              8.078125,
+              9.4375
+            ],
+            "mean": 8.765625,
+            "per_life": [
+              9.0625,
+              9.75,
+              7.75,
+              8.5
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              -78.71875,
+              -71.84375
+            ],
+            "mean": -75.28125,
+            "per_life": [
+              -71.15625,
+              -72.53125,
+              -80.6875,
+              -76.75
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              81.25,
+              86.8984375
+            ],
+            "mean": 84.046875,
+            "per_life": [
+              80.21875,
+              82.28125,
+              88.4375,
+              85.25
+            ]
+          }
+        },
+        "success_rate": {
+          "experienced": {
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ],
+            "mean": 1.0,
+            "per_life": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              0.5390625,
+              0.703125
+            ],
+            "mean": 0.6328125,
+            "per_life": [
+              0.5,
+              0.65625,
+              0.71875,
+              0.65625
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              0.296875,
+              0.4609375
+            ],
+            "mean": 0.3671875,
+            "per_life": [
+              0.5,
+              0.34375,
+              0.28125,
+              0.34375
+            ]
+          }
+        }
+      },
+      "varied_start_same_layout": {
+        "mean_capped_steps": {
+          "experienced": {
+            "bootstrap_95": [
+              11.859375,
+              13.84375
+            ],
+            "mean": 12.65625,
+            "per_life": [
+              14.46875,
+              11.75,
+              12.4375,
+              11.96875
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              -65.8203125,
+              -54.6875
+            ],
+            "mean": -60.1171875,
+            "per_life": [
+              -56.75,
+              -52.625,
+              -62.25,
+              -68.84375
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              66.953125,
+              78.4140625
+            ],
+            "mean": 72.7734375,
+            "per_life": [
+              71.21875,
+              64.375,
+              74.6875,
+              80.8125
+            ]
+          }
+        },
+        "success_rate": {
+          "experienced": {
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ],
+            "mean": 1.0,
+            "per_life": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              0.4140625,
+              0.6171875
+            ],
+            "mean": 0.515625,
+            "per_life": [
+              0.5,
+              0.375,
+              0.53125,
+              0.65625
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              0.3828125,
+              0.5859375
+            ],
+            "mean": 0.484375,
+            "per_life": [
+              0.5,
+              0.625,
+              0.46875,
+              0.34375
+            ]
+          }
+        }
+      }
+    },
+    "empty_before": {
+      "fixed": {
+        "mean_capped_steps": {
+          "experienced": {
+            "bootstrap_95": [
+              9.171875,
+              11.53125
+            ],
+            "mean": 10.2109375,
+            "per_life": [
+              10.21875,
+              9.28125,
+              9.0625,
+              12.28125
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              -77.7734375,
+              -70.75
+            ],
+            "mean": -73.8359375,
+            "per_life": [
+              -70.0,
+              -73.0,
+              -79.375,
+              -72.96875
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              81.25,
+              86.8984375
+            ],
+            "mean": 84.046875,
+            "per_life": [
+              80.21875,
+              82.28125,
+              88.4375,
+              85.25
+            ]
+          }
+        },
+        "success_rate": {
+          "experienced": {
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ],
+            "mean": 1.0,
+            "per_life": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              0.5390625,
+              0.703125
+            ],
+            "mean": 0.6328125,
+            "per_life": [
+              0.5,
+              0.65625,
+              0.71875,
+              0.65625
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              0.296875,
+              0.4609375
+            ],
+            "mean": 0.3671875,
+            "per_life": [
+              0.5,
+              0.34375,
+              0.28125,
+              0.34375
+            ]
+          }
+        }
+      },
+      "varied_start_same_layout": {
+        "mean_capped_steps": {
+          "experienced": {
+            "bootstrap_95": [
+              12.0625,
+              14.359375
+            ],
+            "mean": 13.2109375,
+            "per_life": [
+              14.28125,
+              11.375,
+              12.75,
+              14.4375
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              -64.15625,
+              -54.96875
+            ],
+            "mean": -59.5625,
+            "per_life": [
+              -56.9375,
+              -53.0,
+              -61.9375,
+              -66.375
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              66.953125,
+              78.4140625
+            ],
+            "mean": 72.7734375,
+            "per_life": [
+              71.21875,
+              64.375,
+              74.6875,
+              80.8125
+            ]
+          }
+        },
+        "success_rate": {
+          "experienced": {
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ],
+            "mean": 1.0,
+            "per_life": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "experienced_minus_random": {
+            "bootstrap_95": [
+              0.4140625,
+              0.6171875
+            ],
+            "mean": 0.515625,
+            "per_life": [
+              0.5,
+              0.375,
+              0.53125,
+              0.65625
+            ]
+          },
+          "random": {
+            "bootstrap_95": [
+              0.3828125,
+              0.5859375
+            ],
+            "mean": 0.484375,
+            "per_life": [
+              0.5,
+              0.625,
+              0.46875,
+              0.34375
+            ]
+          }
+        }
+      }
+    },
+    "evaluation_actions": 427959,
+    "retention": {
+      "fixed": {
+        "mean_capped_steps": {
+          "bootstrap_95": [
+            -3.125,
+            0.0234375
+          ],
+          "mean": -1.4453125,
+          "per_life": [
+            -1.15625,
+            0.46875,
+            -1.3125,
+            -3.78125
+          ]
+        },
+        "success_rate": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "per_life": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "varied_start_same_layout": {
+        "mean_capped_steps": {
+          "bootstrap_95": [
+            -1.8046875,
+            0.28125
+          ],
+          "mean": -0.5546875,
+          "per_life": [
+            0.1875,
+            0.375,
+            -0.3125,
+            -2.46875
+          ]
+        },
+        "success_rate": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "per_life": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "transfer_auc": {
+      "bootstrap_95": [
+        -0.041015625,
+        0.018430000000000002
+      ],
+      "mean": -0.0072265625,
+      "per_life": [
+        0.01171875,
+        -0.0071725,
+        -0.05859375,
+        0.02514125
+      ]
+    },
+    "transfer_verdict": "INCONCLUSIVE"
+  },
+  "peak_combined_rss_sample_bytes": 153690112,
+  "previous_checkpoint_sha256": "aa101884af3cfcd95a94de12b1820a431848eae31af90e03992c1b5d8ac56048",
+  "previous_cursor": {
+    "budget_used": 2425624,
+    "evaluation_steps": 425624,
+    "layout": 1,
+    "mode": "probe",
+    "task": 127
+  },
+  "review_sha256": "61cb46629764fa535497b2484b49b7d06a2f55b3bf8fadbd11734e3a26ce00e7",
+  "schema": 1,
+  "source_budget": {
+    "cpu_charged": 7200.0,
+    "wall_charged": 7200.0
+  },
+  "source_budget_sha256": "66e7e564423ac89270a2325b8ba7776ac2c61dcff66aa9f38d06ce7ad54d9ffd",
+  "source_checkpoint_sha256": "473579fbb8f112f824f72e27e082c8cff90aab3a80b2ad7e3b29fdfa6b1701bc",
+  "source_cursor": {
+    "budget_used": 2344628,
+    "evaluation_steps": 398744,
+    "layout": 0,
+    "mode": "train",
+    "task": 118
+  },
+  "source_lock_sha256": "264998b5f64339d76abed8a490e44657d584fe93224f24a99566e9b6e41ee870",
+  "source_previous_sha256": "b3641c939d90c5aa19e41fde7c94773d20f0b85bd819bf0192b6c966f9e8b3b2",
+  "source_stage_sha256": {
+    "stage-door-0.json": "910a3d05bb652e694ad8adccbef3b40b86873a5fac1e9ac3c7544fa4ec904c88",
+    "stage-door-10000.json": "a7591fc96e7931367ff32689ddf050e634797eefa64282cfaad25cafe84d55c6",
+    "stage-door-25000.json": "41fa4077f846e554135253581992883aa0271d824594d07f44725726dfd8948b",
+    "stage-door-4096.json": "b150cc4e8dd396024fce8ce708e69d435872eff144b21007c0d227ae5dda23fa",
+    "stage-door-50000.json": "a05a2bbeaed6f8c421b9360023d2a975deebab9c81870e34a9e32280880ed1b1",
+    "stage-empty-0.json": "bd74d186f46523e386a68b35012dafa4330304a677578dc21ff48a945fe0d2b8",
+    "stage-empty-10000.json": "f87e12f43e65eabb47eb500adcc4755effea35b1398e956168b281beb6856985",
+    "stage-empty-100000.json": "2ce83461442bb81b71e7048b75ee8a767d6bfd53bbc96fbb6497c286dd27ffcd",
+    "stage-empty-25000.json": "47f893da722d22f7e075d83bfa37e0f461bb11c00cf37d35c487365d7c7a5f66",
+    "stage-empty-4096.json": "4a5a8941b5dcc32ff20e8d5e4e7e4d8e5fd7ff7b5ea0466072df1606783f5ebd",
+    "stage-empty-50000.json": "bea716b23f8115f182a184b19e2ce95086514cd3f23899e456b60d9416e42b92"
+  },
+  "source_supervisor_sha256": "c3a335ac89f70cb90543708d8d37f3007b3d443b4881fd2231436bbf470534a4",
+  "stage_sha256": {
+    "stage-door-0.json": "910a3d05bb652e694ad8adccbef3b40b86873a5fac1e9ac3c7544fa4ec904c88",
+    "stage-door-10000.json": "a7591fc96e7931367ff32689ddf050e634797eefa64282cfaad25cafe84d55c6",
+    "stage-door-100000.json": "7f69ae0cccd11d83efde41c32e60c43f3c03e0e754ec0e181965e00aaaac142f",
+    "stage-door-25000.json": "41fa4077f846e554135253581992883aa0271d824594d07f44725726dfd8948b",
+    "stage-door-4096.json": "b150cc4e8dd396024fce8ce708e69d435872eff144b21007c0d227ae5dda23fa",
+    "stage-door-50000.json": "a05a2bbeaed6f8c421b9360023d2a975deebab9c81870e34a9e32280880ed1b1",
+    "stage-empty-0.json": "bd74d186f46523e386a68b35012dafa4330304a677578dc21ff48a945fe0d2b8",
+    "stage-empty-10000.json": "f87e12f43e65eabb47eb500adcc4755effea35b1398e956168b281beb6856985",
+    "stage-empty-100000.json": "2ce83461442bb81b71e7048b75ee8a767d6bfd53bbc96fbb6497c286dd27ffcd",
+    "stage-empty-25000.json": "47f893da722d22f7e075d83bfa37e0f461bb11c00cf37d35c487365d7c7a5f66",
+    "stage-empty-4096.json": "4a5a8941b5dcc32ff20e8d5e4e7e4d8e5fd7ff7b5ea0466072df1606783f5ebd",
+    "stage-empty-50000.json": "bea716b23f8115f182a184b19e2ce95086514cd3f23899e456b60d9416e42b92",
+    "stage-return-0.json": "5b254d936c9541ea4619bd12ac0ed221ac29b66c7cbf98ffd76fd76bff3ace74"
+  },
+  "stages": [
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  341,
+                  367,
+                  347,
+                  371,
+                  327,
+                  358,
+                  344
+                ],
+                "completed_steps": 2455,
+                "episodes": 32,
+                "mean_capped_steps": 76.71875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  373,
+                  354,
+                  329,
+                  349,
+                  349,
+                  377,
+                  351
+                ],
+                "completed_steps": 2482,
+                "episodes": 32,
+                "mean_capped_steps": 77.5625,
+                "success_rate": 0.4375,
+                "wins": 14
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  384,
+                  384,
+                  347,
+                  379,
+                  367,
+                  385,
+                  389
+                ],
+                "completed_steps": 2635,
+                "episodes": 32,
+                "mean_capped_steps": 82.34375,
+                "success_rate": 0.375,
+                "wins": 12
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  322,
+                  328,
+                  338,
+                  343,
+                  306,
+                  320,
+                  292
+                ],
+                "completed_steps": 2249,
+                "episodes": 32,
+                "mean_capped_steps": 70.28125,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  335,
+                  342,
+                  351,
+                  364,
+                  302,
+                  330,
+                  348
+                ],
+                "completed_steps": 2372,
+                "episodes": 32,
+                "mean_capped_steps": 74.125,
+                "success_rate": 0.5625,
+                "wins": 18
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  369,
+                  341,
+                  356,
+                  349,
+                  338,
+                  359,
+                  358
+                ],
+                "completed_steps": 2470,
+                "episodes": 32,
+                "mean_capped_steps": 77.1875,
+                "success_rate": 0.53125,
+                "wins": 17
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  320,
+                  335,
+                  324,
+                  328,
+                  335,
+                  300,
+                  344
+                ],
+                "completed_steps": 2286,
+                "episodes": 32,
+                "mean_capped_steps": 71.4375,
+                "success_rate": 0.5625,
+                "wins": 18
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  275,
+                  316,
+                  320,
+                  290,
+                  305,
+                  277,
+                  319
+                ],
+                "completed_steps": 2102,
+                "episodes": 32,
+                "mean_capped_steps": 65.6875,
+                "success_rate": 0.53125,
+                "wins": 17
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 0,
+      "phase": "empty"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  164,
+                  236,
+                  657,
+                  153,
+                  145,
+                  164,
+                  206
+                ],
+                "completed_steps": 1725,
+                "episodes": 32,
+                "mean_capped_steps": 53.90625,
+                "success_rate": 0.8125,
+                "wins": 26
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  207,
+                  271,
+                  721,
+                  187,
+                  171,
+                  191,
+                  239
+                ],
+                "completed_steps": 1987,
+                "episodes": 32,
+                "mean_capped_steps": 62.09375,
+                "success_rate": 0.75,
+                "wins": 24
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  141,
+                  238,
+                  572,
+                  128,
+                  106,
+                  176,
+                  106
+                ],
+                "completed_steps": 1467,
+                "episodes": 32,
+                "mean_capped_steps": 45.84375,
+                "success_rate": 0.84375,
+                "wins": 27
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  125,
+                  172,
+                  502,
+                  81,
+                  104,
+                  142,
+                  93
+                ],
+                "completed_steps": 1219,
+                "episodes": 32,
+                "mean_capped_steps": 38.09375,
+                "success_rate": 0.90625,
+                "wins": 29
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  183,
+                  232,
+                  533,
+                  209,
+                  248,
+                  177,
+                  212
+                ],
+                "completed_steps": 1794,
+                "episodes": 32,
+                "mean_capped_steps": 56.0625,
+                "success_rate": 0.78125,
+                "wins": 25
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  154,
+                  203,
+                  515,
+                  183,
+                  214,
+                  175,
+                  195
+                ],
+                "completed_steps": 1639,
+                "episodes": 32,
+                "mean_capped_steps": 51.21875,
+                "success_rate": 0.78125,
+                "wins": 25
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  82,
+                  110,
+                  660,
+                  114,
+                  95,
+                  70,
+                  111
+                ],
+                "completed_steps": 1242,
+                "episodes": 32,
+                "mean_capped_steps": 38.8125,
+                "success_rate": 0.9375,
+                "wins": 30
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  77,
+                  113,
+                  680,
+                  146,
+                  97,
+                  83,
+                  110
+                ],
+                "completed_steps": 1306,
+                "episodes": 32,
+                "mean_capped_steps": 40.8125,
+                "success_rate": 0.90625,
+                "wins": 29
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 4096,
+      "phase": "empty"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  46,
+                  86,
+                  461,
+                  44,
+                  27,
+                  62,
+                  44
+                ],
+                "completed_steps": 770,
+                "episodes": 32,
+                "mean_capped_steps": 24.0625,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  85,
+                  175,
+                  876,
+                  90,
+                  75,
+                  122,
+                  121
+                ],
+                "completed_steps": 1544,
+                "episodes": 32,
+                "mean_capped_steps": 48.25,
+                "success_rate": 0.8125,
+                "wins": 26
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  44,
+                  126,
+                  608,
+                  33,
+                  45,
+                  49,
+                  38
+                ],
+                "completed_steps": 943,
+                "episodes": 32,
+                "mean_capped_steps": 29.46875,
+                "success_rate": 0.9375,
+                "wins": 30
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  41,
+                  120,
+                  648,
+                  41,
+                  41,
+                  49,
+                  57
+                ],
+                "completed_steps": 997,
+                "episodes": 32,
+                "mean_capped_steps": 31.15625,
+                "success_rate": 0.9375,
+                "wins": 30
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  42,
+                  123,
+                  455,
+                  76,
+                  89,
+                  86,
+                  83
+                ],
+                "completed_steps": 954,
+                "episodes": 32,
+                "mean_capped_steps": 29.8125,
+                "success_rate": 0.96875,
+                "wins": 31
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  65,
+                  151,
+                  538,
+                  98,
+                  104,
+                  105,
+                  86
+                ],
+                "completed_steps": 1147,
+                "episodes": 32,
+                "mean_capped_steps": 35.84375,
+                "success_rate": 0.96875,
+                "wins": 31
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  30,
+                  103,
+                  813,
+                  42,
+                  56,
+                  54,
+                  51
+                ],
+                "completed_steps": 1149,
+                "episodes": 32,
+                "mean_capped_steps": 35.90625,
+                "success_rate": 0.9375,
+                "wins": 30
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  38,
+                  101,
+                  790,
+                  35,
+                  61,
+                  55,
+                  63
+                ],
+                "completed_steps": 1143,
+                "episodes": 32,
+                "mean_capped_steps": 35.71875,
+                "success_rate": 0.96875,
+                "wins": 31
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 10000,
+      "phase": "empty"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  22,
+                  74,
+                  481,
+                  17,
+                  12,
+                  22,
+                  17
+                ],
+                "completed_steps": 645,
+                "episodes": 32,
+                "mean_capped_steps": 20.15625,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  28,
+                  124,
+                  726,
+                  33,
+                  21,
+                  54,
+                  26
+                ],
+                "completed_steps": 1012,
+                "episodes": 32,
+                "mean_capped_steps": 31.625,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  30,
+                  196,
+                  474,
+                  45,
+                  41,
+                  50,
+                  25
+                ],
+                "completed_steps": 861,
+                "episodes": 32,
+                "mean_capped_steps": 26.90625,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  30,
+                  211,
+                  515,
+                  38,
+                  37,
+                  50,
+                  36
+                ],
+                "completed_steps": 917,
+                "episodes": 32,
+                "mean_capped_steps": 28.65625,
+                "success_rate": 0.96875,
+                "wins": 31
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  18,
+                  76,
+                  706,
+                  10,
+                  20,
+                  35,
+                  42
+                ],
+                "completed_steps": 907,
+                "episodes": 32,
+                "mean_capped_steps": 28.34375,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  24,
+                  94,
+                  834,
+                  36,
+                  31,
+                  27,
+                  35
+                ],
+                "completed_steps": 1081,
+                "episodes": 32,
+                "mean_capped_steps": 33.78125,
+                "success_rate": 0.9375,
+                "wins": 30
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  7,
+                  60,
+                  499,
+                  11,
+                  23,
+                  22,
+                  24
+                ],
+                "completed_steps": 646,
+                "episodes": 32,
+                "mean_capped_steps": 20.1875,
+                "success_rate": 0.96875,
+                "wins": 31
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  14,
+                  108,
+                  755,
+                  27,
+                  36,
+                  31,
+                  42
+                ],
+                "completed_steps": 1013,
+                "episodes": 32,
+                "mean_capped_steps": 31.65625,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 25000,
+      "phase": "empty"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  15,
+                  110,
+                  344,
+                  14,
+                  9,
+                  17,
+                  16
+                ],
+                "completed_steps": 525,
+                "episodes": 32,
+                "mean_capped_steps": 16.40625,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  21,
+                  130,
+                  375,
+                  23,
+                  11,
+                  30,
+                  25
+                ],
+                "completed_steps": 615,
+                "episodes": 32,
+                "mean_capped_steps": 19.21875,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  8,
+                  64,
+                  310,
+                  11,
+                  15,
+                  10,
+                  5
+                ],
+                "completed_steps": 423,
+                "episodes": 32,
+                "mean_capped_steps": 13.21875,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  10,
+                  94,
+                  467,
+                  6,
+                  23,
+                  18,
+                  14
+                ],
+                "completed_steps": 632,
+                "episodes": 32,
+                "mean_capped_steps": 19.75,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  15,
+                  110,
+                  336,
+                  11,
+                  15,
+                  15,
+                  25
+                ],
+                "completed_steps": 527,
+                "episodes": 32,
+                "mean_capped_steps": 16.46875,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  13,
+                  131,
+                  374,
+                  11,
+                  23,
+                  26,
+                  19
+                ],
+                "completed_steps": 597,
+                "episodes": 32,
+                "mean_capped_steps": 18.65625,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  7,
+                  75,
+                  534,
+                  18,
+                  17,
+                  25,
+                  24
+                ],
+                "completed_steps": 700,
+                "episodes": 32,
+                "mean_capped_steps": 21.875,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  6,
+                  84,
+                  497,
+                  14,
+                  15,
+                  27,
+                  23
+                ],
+                "completed_steps": 666,
+                "episodes": 32,
+                "mean_capped_steps": 20.8125,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 50000,
+      "phase": "empty"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  3,
+                  83,
+                  229,
+                  3,
+                  3,
+                  5,
+                  1
+                ],
+                "completed_steps": 327,
+                "episodes": 32,
+                "mean_capped_steps": 10.21875,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  2,
+                  125,
+                  300,
+                  13,
+                  4,
+                  4,
+                  9
+                ],
+                "completed_steps": 457,
+                "episodes": 32,
+                "mean_capped_steps": 14.28125,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  3,
+                  71,
+                  209,
+                  3,
+                  5,
+                  5,
+                  1
+                ],
+                "completed_steps": 297,
+                "episodes": 32,
+                "mean_capped_steps": 9.28125,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  1,
+                  108,
+                  241,
+                  1,
+                  3,
+                  7,
+                  3
+                ],
+                "completed_steps": 364,
+                "episodes": 32,
+                "mean_capped_steps": 11.375,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  1,
+                  64,
+                  204,
+                  3,
+                  5,
+                  2,
+                  11
+                ],
+                "completed_steps": 290,
+                "episodes": 32,
+                "mean_capped_steps": 9.0625,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  9,
+                  94,
+                  281,
+                  6,
+                  7,
+                  3,
+                  8
+                ],
+                "completed_steps": 408,
+                "episodes": 32,
+                "mean_capped_steps": 12.75,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  0,
+                  94,
+                  268,
+                  7,
+                  6,
+                  8,
+                  10
+                ],
+                "completed_steps": 393,
+                "episodes": 32,
+                "mean_capped_steps": 12.28125,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  6,
+                  112,
+                  307,
+                  8,
+                  8,
+                  7,
+                  14
+                ],
+                "completed_steps": 462,
+                "episodes": 32,
+                "mean_capped_steps": 14.4375,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 100000,
+      "phase": "empty"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  32,
+                  840,
+                  2157,
+                  55,
+                  24,
+                  43,
+                  49
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61001,
+          "novice": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  441,
+                  503,
+                  453,
+                  431,
+                  468,
+                  455,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  458,
+                  467,
+                  479,
+                  431,
+                  434,
+                  470,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  40,
+                  815,
+                  2116,
+                  39,
+                  60,
+                  52,
+                  28
+                ],
+                "completed_steps": 3150,
+                "episodes": 32,
+                "mean_capped_steps": 98.4375,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "life_id": 61002,
+          "novice": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  456,
+                  455,
+                  469,
+                  439,
+                  462,
+                  466,
+                  453
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  471,
+                  467,
+                  461,
+                  458,
+                  443,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  32,
+                  679,
+                  2321,
+                  27,
+                  54,
+                  39,
+                  48
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61003,
+          "novice": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  461,
+                  466,
+                  507,
+                  465,
+                  434,
+                  430,
+                  437
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  454,
+                  464,
+                  458,
+                  484,
+                  462,
+                  447,
+                  431
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  26,
+                  681,
+                  2210,
+                  71,
+                  63,
+                  56,
+                  93
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61004,
+          "novice": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  460,
+                  418,
+                  475,
+                  438,
+                  490,
+                  468,
+                  438
+                ],
+                "completed_steps": 3187,
+                "episodes": 32,
+                "mean_capped_steps": 99.59375,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 0,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  463,
+                  454,
+                  439,
+                  452,
+                  472,
+                  459,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 0,
+      "phase": "door"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  34,
+                  892,
+                  2101,
+                  61,
+                  25,
+                  47,
+                  40
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61001,
+          "novice": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  441,
+                  503,
+                  453,
+                  431,
+                  468,
+                  455,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  458,
+                  467,
+                  479,
+                  431,
+                  434,
+                  470,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  35,
+                  949,
+                  2070,
+                  32,
+                  50,
+                  37,
+                  27
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61002,
+          "novice": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  456,
+                  455,
+                  469,
+                  439,
+                  462,
+                  466,
+                  453
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  471,
+                  467,
+                  461,
+                  458,
+                  443,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  32,
+                  504,
+                  2500,
+                  29,
+                  55,
+                  34,
+                  46
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61003,
+          "novice": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  461,
+                  466,
+                  507,
+                  465,
+                  434,
+                  430,
+                  437
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  454,
+                  464,
+                  458,
+                  484,
+                  462,
+                  447,
+                  431
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  26,
+                  626,
+                  2241,
+                  76,
+                  52,
+                  67,
+                  112
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61004,
+          "novice": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  460,
+                  418,
+                  475,
+                  438,
+                  490,
+                  468,
+                  438
+                ],
+                "completed_steps": 3187,
+                "episodes": 32,
+                "mean_capped_steps": 99.59375,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 4096,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  463,
+                  454,
+                  439,
+                  452,
+                  472,
+                  459,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 4096,
+      "phase": "door"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  30,
+                  825,
+                  2177,
+                  57,
+                  25,
+                  47,
+                  39
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61001,
+          "novice": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  437,
+                  517,
+                  463,
+                  425,
+                  458,
+                  460,
+                  440
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  458,
+                  467,
+                  479,
+                  431,
+                  434,
+                  470,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  35,
+                  887,
+                  2138,
+                  25,
+                  53,
+                  35,
+                  27
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61002,
+          "novice": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  456,
+                  455,
+                  469,
+                  439,
+                  462,
+                  466,
+                  453
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  471,
+                  467,
+                  461,
+                  458,
+                  443,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  33,
+                  517,
+                  2483,
+                  29,
+                  57,
+                  31,
+                  50
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61003,
+          "novice": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  461,
+                  466,
+                  507,
+                  465,
+                  434,
+                  430,
+                  437
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  454,
+                  464,
+                  458,
+                  484,
+                  462,
+                  447,
+                  431
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  26,
+                  625,
+                  2241,
+                  75,
+                  53,
+                  69,
+                  111
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61004,
+          "novice": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  474,
+                  412,
+                  511,
+                  423,
+                  503,
+                  470,
+                  407
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 10000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  463,
+                  454,
+                  439,
+                  452,
+                  472,
+                  459,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 10000,
+      "phase": "door"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  33,
+                  849,
+                  2128,
+                  68,
+                  18,
+                  62,
+                  42
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61001,
+          "novice": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  421,
+                  522,
+                  492,
+                  395,
+                  471,
+                  442,
+                  457
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  458,
+                  467,
+                  479,
+                  431,
+                  434,
+                  470,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  35,
+                  841,
+                  2182,
+                  27,
+                  56,
+                  31,
+                  28
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61002,
+          "novice": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  454,
+                  495,
+                  441,
+                  455,
+                  452,
+                  452
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  471,
+                  467,
+                  461,
+                  458,
+                  443,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  33,
+                  525,
+                  2475,
+                  26,
+                  61,
+                  32,
+                  48
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61003,
+          "novice": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  412,
+                  502,
+                  583,
+                  431,
+                  437,
+                  386,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  454,
+                  464,
+                  458,
+                  484,
+                  462,
+                  447,
+                  431
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  27,
+                  605,
+                  2265,
+                  71,
+                  58,
+                  65,
+                  109
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61004,
+          "novice": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  480,
+                  406,
+                  569,
+                  361,
+                  446,
+                  540,
+                  398
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 25000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  463,
+                  454,
+                  439,
+                  452,
+                  472,
+                  459,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 25000,
+      "phase": "door"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  38,
+                  878,
+                  2057,
+                  75,
+                  25,
+                  79,
+                  45
+                ],
+                "completed_steps": 3197,
+                "episodes": 32,
+                "mean_capped_steps": 99.90625,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "life_id": 61001,
+          "novice": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  380,
+                  541,
+                  597,
+                  370,
+                  445,
+                  437,
+                  430
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  458,
+                  467,
+                  479,
+                  431,
+                  434,
+                  470,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  36,
+                  864,
+                  2146,
+                  29,
+                  52,
+                  44,
+                  29
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61002,
+          "novice": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  405,
+                  452,
+                  551,
+                  440,
+                  413,
+                  476,
+                  463
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  471,
+                  467,
+                  461,
+                  458,
+                  443,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  35,
+                  537,
+                  2454,
+                  27,
+                  57,
+                  42,
+                  48
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61003,
+          "novice": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  383,
+                  467,
+                  634,
+                  431,
+                  406,
+                  363,
+                  452
+                ],
+                "completed_steps": 3136,
+                "episodes": 32,
+                "mean_capped_steps": 98.0,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  454,
+                  464,
+                  458,
+                  484,
+                  462,
+                  447,
+                  431
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  26,
+                  451,
+                  2373,
+                  80,
+                  49,
+                  71,
+                  105
+                ],
+                "completed_steps": 3155,
+                "episodes": 32,
+                "mean_capped_steps": 98.59375,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "life_id": 61004,
+          "novice": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  460,
+                  424,
+                  625,
+                  364,
+                  420,
+                  528,
+                  379
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 50000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  463,
+                  454,
+                  439,
+                  452,
+                  472,
+                  459,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 50000,
+      "phase": "door"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  33,
+                  766,
+                  2089,
+                  78,
+                  21,
+                  123,
+                  37
+                ],
+                "completed_steps": 3147,
+                "episodes": 32,
+                "mean_capped_steps": 98.34375,
+                "success_rate": 0.0625,
+                "wins": 2
+              }
+            }
+          },
+          "life_id": 61001,
+          "novice": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  316,
+                  468,
+                  1027,
+                  324,
+                  287,
+                  404,
+                  325
+                ],
+                "completed_steps": 3151,
+                "episodes": 32,
+                "mean_capped_steps": 98.46875,
+                "success_rate": 0.0625,
+                "wins": 2
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  458,
+                  467,
+                  479,
+                  431,
+                  434,
+                  470,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  41,
+                  852,
+                  2131,
+                  42,
+                  51,
+                  54,
+                  29
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61002,
+          "novice": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  414,
+                  511,
+                  627,
+                  451,
+                  347,
+                  472,
+                  371
+                ],
+                "completed_steps": 3193,
+                "episodes": 32,
+                "mean_capped_steps": 99.78125,
+                "success_rate": 0.03125,
+                "wins": 1
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  451,
+                  471,
+                  467,
+                  461,
+                  458,
+                  443,
+                  449
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  35,
+                  526,
+                  2462,
+                  24,
+                  62,
+                  42,
+                  49
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "life_id": 61003,
+          "novice": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  257,
+                  427,
+                  1124,
+                  270,
+                  267,
+                  297,
+                  361
+                ],
+                "completed_steps": 3003,
+                "episodes": 32,
+                "mean_capped_steps": 93.84375,
+                "success_rate": 0.1875,
+                "wins": 6
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  454,
+                  464,
+                  458,
+                  484,
+                  462,
+                  447,
+                  431
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  23,
+                  502,
+                  2304,
+                  70,
+                  66,
+                  92,
+                  101
+                ],
+                "completed_steps": 3158,
+                "episodes": 32,
+                "mean_capped_steps": 98.6875,
+                "success_rate": 0.0625,
+                "wins": 2
+              }
+            }
+          },
+          "life_id": 61004,
+          "novice": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  388,
+                  429,
+                  868,
+                  379,
+                  324,
+                  481,
+                  331
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          },
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "doorkey": {
+                "actions": [
+                  463,
+                  454,
+                  439,
+                  452,
+                  472,
+                  459,
+                  461
+                ],
+                "completed_steps": 3200,
+                "episodes": 32,
+                "mean_capped_steps": 100.0,
+                "success_rate": 0.0,
+                "wins": 0
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 100000,
+      "phase": "door"
+    },
+    {
+      "lives": [
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  3,
+                  63,
+                  204,
+                  8,
+                  2,
+                  10,
+                  0
+                ],
+                "completed_steps": 290,
+                "episodes": 32,
+                "mean_capped_steps": 9.0625,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  1,
+                  120,
+                  303,
+                  11,
+                  4,
+                  14,
+                  10
+                ],
+                "completed_steps": 463,
+                "episodes": 32,
+                "mean_capped_steps": 14.46875,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61001,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  374,
+                  374,
+                  381,
+                  392,
+                  359,
+                  352,
+                  335
+                ],
+                "completed_steps": 2567,
+                "episodes": 32,
+                "mean_capped_steps": 80.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  324,
+                  315,
+                  348,
+                  340,
+                  308,
+                  321,
+                  323
+                ],
+                "completed_steps": 2279,
+                "episodes": 32,
+                "mean_capped_steps": 71.21875,
+                "success_rate": 0.5,
+                "wins": 16
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  3,
+                  75,
+                  220,
+                  3,
+                  1,
+                  9,
+                  1
+                ],
+                "completed_steps": 312,
+                "episodes": 32,
+                "mean_capped_steps": 9.75,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  1,
+                  116,
+                  245,
+                  2,
+                  2,
+                  8,
+                  2
+                ],
+                "completed_steps": 376,
+                "episodes": 32,
+                "mean_capped_steps": 11.75,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61002,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  394,
+                  394,
+                  359,
+                  370,
+                  375,
+                  365,
+                  376
+                ],
+                "completed_steps": 2633,
+                "episodes": 32,
+                "mean_capped_steps": 82.28125,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  301,
+                  315,
+                  296,
+                  299,
+                  281,
+                  280,
+                  288
+                ],
+                "completed_steps": 2060,
+                "episodes": 32,
+                "mean_capped_steps": 64.375,
+                "success_rate": 0.625,
+                "wins": 20
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  1,
+                  48,
+                  185,
+                  0,
+                  5,
+                  3,
+                  6
+                ],
+                "completed_steps": 248,
+                "episodes": 32,
+                "mean_capped_steps": 7.75,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  10,
+                  79,
+                  280,
+                  6,
+                  11,
+                  3,
+                  9
+                ],
+                "completed_steps": 398,
+                "episodes": 32,
+                "mean_capped_steps": 12.4375,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61003,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  413,
+                  409,
+                  421,
+                  404,
+                  415,
+                  401,
+                  367
+                ],
+                "completed_steps": 2830,
+                "episodes": 32,
+                "mean_capped_steps": 88.4375,
+                "success_rate": 0.28125,
+                "wins": 9
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  350,
+                  343,
+                  333,
+                  354,
+                  341,
+                  323,
+                  346
+                ],
+                "completed_steps": 2390,
+                "episodes": 32,
+                "mean_capped_steps": 74.6875,
+                "success_rate": 0.46875,
+                "wins": 15
+              }
+            }
+          }
+        },
+        {
+          "experienced": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  0,
+                  47,
+                  204,
+                  2,
+                  4,
+                  5,
+                  10
+                ],
+                "completed_steps": 272,
+                "episodes": 32,
+                "mean_capped_steps": 8.5,
+                "success_rate": 1.0,
+                "wins": 32
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  4,
+                  81,
+                  265,
+                  7,
+                  7,
+                  8,
+                  11
+                ],
+                "completed_steps": 383,
+                "episodes": 32,
+                "mean_capped_steps": 11.96875,
+                "success_rate": 1.0,
+                "wins": 32
+              }
+            }
+          },
+          "life_id": 61004,
+          "random": {
+            "phase_actions": 100000,
+            "probes": {
+              "fixed": {
+                "actions": [
+                  392,
+                  377,
+                  395,
+                  404,
+                  387,
+                  392,
+                  381
+                ],
+                "completed_steps": 2728,
+                "episodes": 32,
+                "mean_capped_steps": 85.25,
+                "success_rate": 0.34375,
+                "wins": 11
+              },
+              "varied_start_same_layout": {
+                "actions": [
+                  358,
+                  366,
+                  384,
+                  356,
+                  388,
+                  377,
+                  357
+                ],
+                "completed_steps": 2586,
+                "episodes": 32,
+                "mean_capped_steps": 80.8125,
+                "success_rate": 0.34375,
+                "wins": 11
+              }
+            }
+          }
+        }
+      ],
+      "own_actions_in_phase": 0,
+      "phase": "return"
+    }
+  ],
+  "training_actions": 2000000,
+  "unchanged_completed_lives": 10,
+  "worker_cpu_seconds": 51.84375,
+  "worker_exitcode": 0,
+  "worker_final_sha256": "133af36c6f91d2e7dec20509877051c1542fcd12e12c3d9fc46187a8c00f63a2",
+  "worker_status": "COMPLETE"
+}
