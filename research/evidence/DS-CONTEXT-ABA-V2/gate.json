@@ -1,0 +1,1 @@
+{"dev_sha256":"bb614ee8c702ccf730ea6dd7641a4077a1e0f26079cbe371469f3aab19acdfb8","forecast":{"cpu_s":20.96875,"rss_bytes":58455040.0,"state_bytes":5757.5,"wall_s":21.19740700017428},"limits":{"cpu_s":300,"rss_bytes":536870912,"state_bytes":1048576,"wall_s":300},"pass":true,"registration_sha256":"db53cc3635119203a7a7bab8f2928c4dac3418a010a6283da16a8361143fc65e"}

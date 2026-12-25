@@ -33,11 +33,6 @@ experiments/DS-LIFE005/*.py text eol=lf
 experiments/DS-LIFE005/*.md text eol=lf
 experiments/DS-LIFE005/lock.json text eol=lf
 experiments/DS-RANK-SNR-DIAGNOSTIC/*.jsonl -text
-experiments/DS-ONLINE-PAIR/*.py text eol=lf
-experiments/DS-ONLINE-PAIR/*.json text eol=lf
-experiments/DS-ONLINE-PAIR/*.md text eol=lf
-research/POPPER-ONLINE-PAIR.ru.md text eol=lf
-research/MENDEL-ONLINE-PAIR.ru.md text eol=lf
 
 # Preserve the exported A2 archive bytes on every checkout.
 experiments/DS-R6-PLATEAU-A2/* -text
@@ -49,3 +44,11 @@ research/POPPER-R6-PLATEAU-REPAIR.ru.md -text
 # Preserve frozen online-pair source and public evidence bytes.
 experiments/DS-ONLINE-PAIR/** -text
 experiments/DS-ONLINE-PAIR/evidence/** whitespace=cr-at-eol
+
+# Preserve registered context ABA bytes.
+experiments/DS-CONTEXT-ABA/* -text
+experiments/DS-CONTEXT-ABA-V2/* -text
+
+# Preserve exact audited context ABA evidence bytes.
+research/evidence/DS-CONTEXT-ABA-V2/** -text
+research/evidence/DS-CONTEXT-ABA-V2/**/rows.jsonl whitespace=cr-at-eol

@@ -1,0 +1,8 @@
+{
+  "role": "POPPER",
+  "reviewer": "Independent POPPER Codex review, 2026-12-25",
+  "independent": true,
+  "decision": "PASS",
+  "scope": "DEV",
+  "registration_sha256": "db53cc3635119203a7a7bab8f2928c4dac3418a010a6283da16a8361143fc65e"
+}
