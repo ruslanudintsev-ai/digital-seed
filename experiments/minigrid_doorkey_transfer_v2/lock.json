@@ -1,0 +1,16 @@
+{
+  "checkpoint_lock_sha256": "bcc93c916ef3f0b1d7acd2c94355cd83542d48eaa8b23a3b5019731dbce5fce8",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "PROTOCOL.md": "c0743bc11760654f24272f45853574459935c03310886fb8c4f23e682575ff07",
+    "__init__.py": "49af9c547e94c564a35c9cf97df6abc1d2ec9a2fcc1bca46ed3a54747e4a5352",
+    "runner.py": "f06e907195ffe97609c923484ddf470629940c36c153389ac04115e420ae36e8",
+    "spec.json": "3cbb170c9d44d2d400f3b408345cbd32855d251032fbe97fe0fb0fc96b74ab66",
+    "state.py": "a561e0cc348d019d7796d1fc673d4b254b7e1b2d6cde1307e1fe328e24a1ea06",
+    "storage.py": "f00bf05ad2164429c6d255e638d576483b8647bba3844890a8eb5e29d8fdd12c",
+    "test_resume.py": "6f152326d8cdc63cdabae4f923f15d06a3646f28a50e260cd0547408c3e61624"
+  },
+  "historical_transfer_lock_sha256": "5d8e794186fccc4407168f70f5a9d5a04a073b5e3716a21e9e163cae6ab40213",
+  "schema": 2,
+  "text_hash": "sha256-lf"
+}
