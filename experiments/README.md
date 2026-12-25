@@ -76,3 +76,5 @@ No evidence of learning or intelligence is claimed from single-neuron dynamics.
 - **DS-CATCH-GAME:** [report](DS-CATCH-GAME/REPORT.md), [POPPER](DS-CATCH-GAME/POPPER.md). Playable coordinate-input Catch, from-scratch unchanged LIFE003 Model/Q/random. Acquisition and short mean return PASS; model 59.77%, Q 100%, random 20.70%. No transfer claim.
 
 - **DS-ADAPTIVE-REPRESENTATION:** [report](DS-ADAPTIVE-REPRESENTATION/REPORT.ru.md), [POPPER audit](DS-ADAPTIVE-REPRESENTATION/POPPER.md). Dev PASS; 16 heldout worlds, no window-metric advantage, retention 16/16, resource gate PASS, REVISE nested checkpoint validation; STOP integration.
+
+- **DS-ADAPTIVE-CHECKPOINT:** [report](DS-ADAPTIVE-CHECKPOINT/REPORT.ru.md), [POPPER](DS-ADAPTIVE-CHECKPOINT/POPPER.md). Separate synthetic JSON checkpoint v2; independent 64/64 exact restart and 7+5 tests; no historical changes.
