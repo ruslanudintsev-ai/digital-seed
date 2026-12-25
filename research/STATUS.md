@@ -1,6 +1,13 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026, 15:55 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 17:32:56 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+
+**MiniGrid Q-базис.** [Архив](MINIGRID-PILOT-ARCHIVE.ru.md) и
+[POPPER](POPPER-MINIGRID-PILOT-V3-RESULT.ru.md) фиксируют V1 NOT_RUN,
+V2 DEV PASS (100%, TEST NOT_RUN из-за привязки разрешения),
+V3 DEV FAIL (66,7%, одна жизнь без успеха, TEST NOT_RUN). Q — контроль
+отдельно от DS core. Новые Q-запуски и настройка остановлены. План игровых
+проверок удержания и переноса сохранён в [backlog](EXPERIMENT-BACKLOG.ru.md).
 
 **DS-CONTEXT-EVIDENCE-GATE-V2.** [Архив](DS-CONTEXT-EVIDENCE-GATE-V2-ARCHIVE.ru.md) и [POPPER](POPPER-DS-CONTEXT-EVIDENCE-GATE-V2-RESULT.ru.md) подтверждают PASS протокола и доступных чисел, FAIL совокупной гипотезы. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. STOP интеграции и настройки на TEST. Приоритет — MiniGrid после подготовки адаптера.
 
@@ -23,6 +30,14 @@
 | 4. Непрерывность и память | PASS на A/B | MENDEL | A→B→A: 91,02% / 90,04% frozen после ориентации; возврат лучше новичка на 18,75 / 16,02 п.п.; точный перезапуск на синтетике. |
 | 5. Перенос и эффективность | Активно | JOULE, MENDEL | [DS-E014-C](../experiments/DS-E014-C/REPORT.md): перенос FAIL (38,76% warm / 40,71% fresh), рост PASS; независимая проверка. Энергия не измерена. |
 | 6. Более сложные миры | Позже | ARGON | Усложнять задачи только после доказанного предыдущего рубежа. |
+
+**MiniGrid E020 eligibility v2.** [Архив](MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md)
+и [POPPER](POPPER-MINIGRID-ELIGIBILITY-V2-TEST.ru.md) подтверждают PASS
+свидетельств и повтора 29001, FAIL первичного критерия. Fixed 21,875%
+против random 6,25% и TableQ 50%. Перенос и удержание между задачами
+NOT_RUN. Seed 17001 — NOT_REGISTERED. STOP настройки по TEST и интеграции.
+Следующий долгий эксперимент — отдельный worktree и неизменный протокол
+после регистрации. Новые миры не запускались.
 
 ## Текущий результат и следующий шаг
 

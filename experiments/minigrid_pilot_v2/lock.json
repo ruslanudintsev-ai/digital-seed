@@ -1,0 +1,25 @@
+{
+  "files": {
+    "experiments/minigrid_pilot/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "experiments/minigrid_pilot/PROTOCOL.md": "770995187fae54bf8a36091b42a2103ccddc3056b41f80f26a7afbc3d1de3ed1",
+    "experiments/minigrid_pilot/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "experiments/minigrid_pilot/fixture.py": "252572af0b8ade9f3e8435885ce7113760af9e9d4d05fb2a2a10b2290012807a",
+    "experiments/minigrid_pilot/learners.py": "2bb9c704c31942666141d02f3532e6c8a166a3543b7b1a304ba8a97d7626a28c",
+    "experiments/minigrid_pilot/lock.json": "8ebd25b67b4f404ef739a245e4a74135f9b2374b5ed320c04fc821bc6246d6b6",
+    "experiments/minigrid_pilot/runner.py": "e2f0ac88fa6c20909d8bc1b3b3ccacf621cdc05612ee8f00db02d36d6a0ac0a2",
+    "experiments/minigrid_pilot/spec.json": "62d811ded980a214a6e45d984e5659098e0fda123df331d93a93a0865c5c2400",
+    "experiments/minigrid_pilot/test_pilot.py": "379e62a2bc2065b9b125b7cd0b5a9968d30a401e606b2214318ed92538a18a94",
+    "experiments/minigrid_pilot_v2/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "experiments/minigrid_pilot_v2/PROTOCOL.md": "c95cdbef50ecaad9e50105016476a583b00f6aac49a49bcd19ff30f87fb3c7e3",
+    "experiments/minigrid_pilot_v2/__init__.py": "c4bce6e1175b727f669d96433652a9371191dddd45df57e4e84ac7dddae39791",
+    "experiments/minigrid_pilot_v2/runner.py": "bd381655f2212cd73ff2b0b9c5f6c9a91c6680a951209a0d5befe80ad82ae3bd",
+    "experiments/minigrid_pilot_v2/spec.json": "8a18f1176946abd2b6082e5add7b125dcb8e3ba6774d1978e0966501ce986a33",
+    "experiments/minigrid_pilot_v2/test_pilot.py": "c8c10ae52399bd0399e94f603de7429d2c61c0574dbc285205e8194cd5be4ae4",
+    "experiments/minigrid_pilot_v2/viewer.py": "da21b3fcba7e9bd0dc8609a349807021d07f2ec508b64fd930cbe6888ff8d7ba",
+    "experiments/minigrid_preparation/__init__.py": "2d922353e67586450ba6fa928657321523872ccf9875e5e5a48957f7672701a4",
+    "experiments/minigrid_preparation/adapter.py": "4a5c3eaa00b0631a20508ec8352d55bff9349ea83be3d2380070cf8fd744912f",
+    "experiments/minigrid_preparation/requirements.txt": "fdda818f6c9e3dbf9f22bd2e7cd67b0b9efcd120f62e9491f4b1d6607ca33310"
+  },
+  "schema": 2,
+  "text_hash": "sha256-lf"
+}
