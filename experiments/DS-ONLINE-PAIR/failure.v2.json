@@ -1,0 +1,21 @@
+{
+  "registration_sha256_lf": "96e7e0cde83a5d0f86cea3ab9d5cb560c42111c0cdc737e8e3d26f4f7c5ea6b3",
+  "status": "UNRESOLVED",
+  "phase": "DEV",
+  "error_type": "IndexError",
+  "completed_worlds": 0,
+  "completed_records": 0,
+  "worker_cpu_s": 3.609375,
+  "worker_peak_rss_bytes": 569090048,
+  "supervised_spent_cpu_wall_s": [
+    6.490625,
+    8.174297000013757
+  ],
+  "supervised_peak_rss_bytes": 1071333376,
+  "diagnosis": "run.life unpacked the second stream result as an example: first[3] indexed a two-element (key, example) tuple. The protocol requires the example in the first stream result.",
+  "evidence": "Code inspection and local failure/budget receipts; no traceback was retained. Synthetic contract fixture reproduces the tuple indexing failure.",
+  "test": "NOT_RUN",
+  "world_results": "NONE",
+  "energy": "NOT_MEASURED",
+  "private_artifacts": "Retained locally; no raw paths or data included."
+}

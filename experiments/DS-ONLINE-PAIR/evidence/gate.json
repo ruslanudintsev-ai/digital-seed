@@ -1,0 +1,13 @@
+{
+  "decision": "PASS",
+  "registration": "6c2056d67d9b90d21e01ccf4ebdd2463ebf4627568cfee43e1587711c825855f",
+  "dev_receipt": "77718dfb91f0b8739b196678e13bd07f35d01a3db6f383525b49b4d5812c2fb7",
+  "projected_cpu_wall_s": [
+    2846.53984375,
+    2894.0504308004192
+  ],
+  "projected_rss": 1390725120.0,
+  "fixed_report_reserve_s": 60,
+  "gate_tail_reserve_s": 1,
+  "energy": "NOT_MEASURED"
+}

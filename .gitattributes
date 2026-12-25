@@ -41,6 +41,10 @@ research/MENDEL-R6-PLATEAU.ru.md -text
 research/POPPER-R6-PLATEAU.ru.md -text
 research/POPPER-R6-PLATEAU-REPAIR.ru.md -text
 
-# Registration hashes cover the exact bytes of these files.
-experiments/DS-CONTEXT-ABA/* text eol=lf
-experiments/DS-CONTEXT-ABA-V2/* text eol=lf
+# Preserve frozen online-pair source and public evidence bytes.
+experiments/DS-ONLINE-PAIR/** -text
+experiments/DS-ONLINE-PAIR/evidence/** whitespace=cr-at-eol
+
+# Preserve registered context ABA bytes.
+experiments/DS-CONTEXT-ABA/* -text
+experiments/DS-CONTEXT-ABA-V2/* -text

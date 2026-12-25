@@ -1,6 +1,8 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026, 12:09 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 14:21 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+
+**DS-ONLINE-PAIR v5.** [Архив](../experiments/DS-ONLINE-PAIR/ARCHIVE.ru.md) и [POPPER](../experiments/DS-ONLINE-PAIR/POPPER.md) фиксируют REVISE протокола, PASS численного пересчёта и STOP интеграции. Разрешение TEST отсутствует. Диагностический выигрыш R6-cum при 100 составляет +4,06/+3,39 п.п. для b/m, при 10k +0,15/−0,05 п.п. Удержание прошло на заданных пробах k1/k2. Преимущество сверх SNR не доказано. Следующий вопрос — минимальный A → B → A, NOT_RUN.
 
 **Архив R6 plateau.** [A2 POPPER](../experiments/DS-R6-PLATEAU-A2/POPPER.md) подтверждает узкую офлайн-диагностику на 3 DEV и 8 TEST. Полная история даёт +1,039 п.п., два кадра +1,767 п.п. Усреднение шума остаётся возможным объяснением. [Архив](../experiments/DS-R6-PLATEAU-A2/ARCHIVE.ru.md) содержит переносимую проверку файлов и ограничения исторического происхождения. Попытка 1 UNRESOLVED, TEST NOT_RUN. Цена A2 45,141 CPU-с, энергия NOT_MEASURED. Следующий вопрос — контроль равного шума; новые миры и интеграция не запускались.
 

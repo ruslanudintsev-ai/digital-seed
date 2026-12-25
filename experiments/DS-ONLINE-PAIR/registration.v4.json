@@ -1,0 +1,92 @@
+{
+  "revision": 4,
+  "history": {
+    "previous": "registration.v3.json",
+    "previous_sha256_lf": "b68bad52ff2381b27eddb44344f494dc4a7ed6b6aa8ed7a1cdbe0d91720ec713",
+    "code_commit": "7e87b23fb589ba30f5a648d732289454d6b99c63",
+    "failure": "failure.v3.json",
+    "reason": "Normalize reservoir label sum type for checkpoint restoration; retain protocol and prior supervised cost."
+  },
+  "manifest": {
+    "local": {
+      "checkpoint.py": "25c11da8b85b8a672f390e5710f10253d15a718b774c4612edb0f91811182987",
+      "learners.py": "bb76f8c8d86ce5ddef456f562f9aa091d6c0447e96a6588dc30b12bc2a78d3ac",
+      "metrics.py": "d03415bf7ae3d9293ff82242e1653b560f6bb4fae586a2aaf79aaf45e7038f91",
+      "register.py": "d31cef74b6ffec23c13fbf2b8fabc3df576623fce3b8a76b60ef504f539fa1ec",
+      "run.py": "19ef306253af3f2ec30a6d789391b5a253b16ae3807de3cd71bf2bea35c6143c",
+      "test_fixtures.py": "50663e4d4d3eab9742af8272087c5bc2a7c3a9184d89501eab10c85fa515c97f",
+      "test_review.py": "8f9c4703fd02ca4f47c2d1249dacb534065c1f87682208bcad604b079f751b02",
+      "config.json": "b03d61d24a071d8cd55696a29e14a7dfd734724a0f1bf30569b29342c2afc8db",
+      "README.ru.md": "7d876cee3bc0b08a4d0cab32095e1e1515d418d40bdd54e67ad4c80488b6627e",
+      "registration.v1.json": "f02e2ccf864422aff4b697b1cb388ee8c9eed71885d2b14bf639c51589477f29",
+      "registration.v2.json": "96e7e0cde83a5d0f86cea3ab9d5cb560c42111c0cdc737e8e3d26f4f7c5ea6b3",
+      "config.v2.json": "9c4957cc29227cdc530675c97193e5c64f0848176b46bbed113b0835423d28e8",
+      "failure.v2.json": "9fa80c0e9013300bb2caf2a9b7858bc8d909b9dd4a639ad401afbc115663bad9",
+      "registration.v3.json": "b68bad52ff2381b27eddb44344f494dc4a7ed6b6aa8ed7a1cdbe0d91720ec713",
+      "config.v3.json": "02e7367fdcb5010e781db942b1ea058676364c2be0de8229414b0ef1e49b5160",
+      "failure.v3.json": "96e60de1581267b0d9a985b9cdd6428099fa72d8c606fe38262c5ba80106ca4e"
+    },
+    "historical": {
+      "experiments/DS-EXPOSURE-FRONTIER/world.py": "ae3f47c449e7bb315f842c559a918db4b8124b375a1e2ef7ec5047c347cfd6f1",
+      "experiments/DS-EXPOSURE-FRONTIER/models.py": "86c2e6402e596fc87016f2df77d958da514c15ccedfde55f6f57df800728dada",
+      "experiments/DS-ADAPTIVE-REPRESENTATION/model.py": "dbde3d9a847312223c2969d896d620ce3ec2543639a0b1b5a734d5250a92479f"
+    },
+    "protocols": {
+      "research/POPPER-ONLINE-PAIR.ru.md": "07ec9996560d4fa45bdd4f4afe247938ed35c8c00c4bf1ccb4d8b805a11c7ed2",
+      "research/MENDEL-ONLINE-PAIR.ru.md": "b29dffe37226a9aa85aafacdc41cc3ce51cb1ee735709fbd1461bef96d415ab5"
+    },
+    "dependencies": {
+      "numpy": {
+        "version": "2.5.4",
+        "record_sha256": "88cb5d496d22ede106836f33c99e63d65e3a36b20d8482f4044244e703235eb0"
+      },
+      "torch": {
+        "version": "2.11.0+cu128",
+        "record_sha256": "e2e14085adc361e84d5c688874edb0424824a3cdf36579cf090903bb794969d3"
+      },
+      "psutil": {
+        "version": "7.2.2",
+        "record_sha256": "481092a857176c1a8b92b473aba538340d6ed8cd47bd806bd64b8cc91d55766f"
+      }
+    },
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "dev_seeds": [
+    202612250501,
+    202612250502,
+    202612250503
+  ],
+  "test_seeds": [
+    202612250601,
+    202612250602,
+    202612250603,
+    202612250604,
+    202612250605,
+    202612250606,
+    202612250607,
+    202612250608
+  ],
+  "prior_spent_cpu_wall_s": [
+    6.490625,
+    8.174297000013757
+  ],
+  "seed_audit": {
+    "origin": "New reserved date-prefixed integers after synthetic v3 review",
+    "scope": "Local Git refs and working tree experiments/research/docs; external runs unknown",
+    "pattern": "20261225050[1-3]|20261225060[1-8]",
+    "commands": [
+      "git log --all --format= --name-only -G '20261225050[1-3]|20261225060[1-8]' -- experiments research docs",
+      "git grep -n -E '20261225050[1-3]|20261225060[1-8]' -- experiments research docs"
+    ],
+    "result": "No matches before revision 4"
+  },
+  "commands": {
+    "fixtures": "python experiments/DS-ONLINE-PAIR/test_fixtures.py",
+    "verify": "python experiments/DS-ONLINE-PAIR/register.py --check",
+    "dev": "python experiments/DS-ONLINE-PAIR/run.py dev --out <LOCAL_OUT> --review <POPPER_REVIEW>",
+    "gate": "python experiments/DS-ONLINE-PAIR/run.py gate --out <LOCAL_OUT>",
+    "test": "python experiments/DS-ONLINE-PAIR/run.py test --out <LOCAL_OUT> --review <POPPER_REVIEW>",
+    "report": "python experiments/DS-ONLINE-PAIR/run.py report --out <LOCAL_OUT>"
+  }
+}
