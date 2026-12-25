@@ -1,0 +1,3 @@
+# Preserve byte hashes of the manifest and run artifacts across checkouts.
+*.json -text
+*.gz -text

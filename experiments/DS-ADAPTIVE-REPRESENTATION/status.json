@@ -1,0 +1,16 @@
+{
+  "checkpoint": true,
+  "complete": true,
+  "cpu_ratio": 1.1406408094435077,
+  "decision": "STOP",
+  "dev_gate": "PASS",
+  "dev_sha256": "243d8c3ae340b4e0866d2e1a00e41cf356f8e80084419b3298799736821b7504",
+  "ledger_sha256": "f6939330ad28b06c93dd03b8ede43b28d3ee08bcebe93fb33dad4dcd50b6c5a0",
+  "lock_sha256": "13c21e3bc433c933e7cdc45f9a8c8e7f399c0ff21098e8f2e927ab5f257b5940",
+  "quality": false,
+  "resources": true,
+  "retention": true,
+  "rss_ratio": 1.0241953385127636,
+  "stage": "test",
+  "test_sha256": "3b8eed2b862430e791779df1c78cdf3975d2d8763188d872292594d5c5f63f2f"
+}
