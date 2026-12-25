@@ -18,6 +18,13 @@ The biology-first experiments are retained as a research foundation. Current pri
 
 ## Research status — 25 December 2026
 
+The [Transformer control archive](research/MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md)
+and [independent audit](research/POPPER-MINIGRID-TRANSFORMER-CONTROL-RESULT.ru.md)
+record 25% fixed and 25.78125% varied at 100k actions per life, versus E020
+at 100% on both starts. Four lives on one layout do not establish universal
+architectural superiority. E020 and random CPU costs were measured together,
+so an equal-CPU comparison remains NOT_RUN.
+
 The [MiniGrid exposure archive](research/MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md)
 records fixed-start success of 6.25→14.06→68.75→100% at 0/4096/10k/100k
 actions per life. At 100k, both starts totalled 256/256 successes and mean

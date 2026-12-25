@@ -1,0 +1,1 @@
+{"completed_stages":[0,4096,10000,100000],"reason":"registered stages reached","resources":{"cpu_seconds":492.8125,"energy":"NOT_MEASURED","peak_worker_rss_bytes":134619136,"wall_seconds":497.9529999999795},"resume":"NOT_SUPPORTED","stages":{"0":"PASS","10000":"PASS","100000":"PASS","4096":"PASS"},"status":"COMPLETE"}
