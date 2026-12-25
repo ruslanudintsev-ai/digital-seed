@@ -1,0 +1,84 @@
+{
+  "protocol": "39090d9",
+  "base_commit": "39090d92f78495eb0c1342548720058b3057cb17",
+  "normalized_sha256": {
+    "config.json": "23ff68a5ce7a6e8d27b1f1feb54fe5ab5c378e2cbf207e1f2466736cf53a785f",
+    "world.py": "ae3f47c449e7bb315f842c559a918db4b8124b375a1e2ef7ec5047c347cfd6f1",
+    "models.py": "86c2e6402e596fc87016f2df77d958da514c15ccedfde55f6f57df800728dada",
+    "checkpoint.py": "a2edbe6cd7bfb6a51c0cbbdc338356aa5c5017874db702c3f339099b64b1df60",
+    "run.py": "6464ac6a1013c0e3fc1c9a8c332c29c58eb5d9d6bf7b1367ac2e6ee08e55e0f6",
+    "test_frontier.py": "449e8a09e439418c5c9f84e3f3b9c1a3f050172f0adccdd0ec900d8ff41465f8",
+    "summarize.py": "e9b121731459d0b272319a887b0a151b7c7b7f1dcdb5e6235f9f556a04257b8c",
+    "register.py": "b0231a943389607c7f28e6ad4e63d958cfaf769f1bd51e38187aed62d80acf25",
+    "README.ru.md": "da6278b439ff2dbd38a10897da8730bc3cf5720556ba53f98f8a8dea51b4af17"
+  },
+  "repository_normalized_sha256": {
+    "experiments/DS-ADAPTIVE-REPRESENTATION/model.py": "dbde3d9a847312223c2969d896d620ce3ec2543639a0b1b5a734d5250a92479f",
+    "research/POPPER-EXPOSURE-FRONTIER.ru.md": "8e56db364f4dd716e80b783dccd616fa689adf47b3829de588ef5292916ea987",
+    "docs/RESEARCH-ROADMAP-2026-12-24.ru.md": "c806f2c4e0852988033124de3bc6623bdb37ba69a4937231396c4262bf79531d",
+    "research/agents/CODEX.md": "7c56ea70e31deeb3086bbe6d28b343c22a579b8783867a40e0d647819c41f70e",
+    "research/agents/MENDEL.md": "d55a58736206680d36387c126c4c490415b0af42a0dac7d30444892820f7c083"
+  },
+  "seed_history_scan": {
+    "command": [
+      "git",
+      "log",
+      "--all",
+      "--format=%H",
+      "-G",
+      "13870[0-3]|13880[0-7]",
+      "--",
+      "*.py",
+      "*.toml",
+      "*.md",
+      "*manifest*.json",
+      "*lock*.json",
+      "*config*.json",
+      ":!research/POPPER-EXPOSURE-FRONTIER.ru.md",
+      ":!research/MENDEL-EXPOSURE-FRONTIER.ru.md",
+      ":!experiments/DS-EXPOSURE-FRONTIER/**"
+    ],
+    "matching_commits": [],
+    "scope": "literal seeds in source, Markdown, TOML and named manifest/lock/config JSON; plan excluded"
+  },
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.4",
+    "torch": "2.11.0+cu128",
+    "psutil": "7.2.2"
+  },
+  "platform": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 33719484416
+  },
+  "execution": {
+    "device": "cpu",
+    "blas_threads": 1,
+    "torch_intra": 1,
+    "torch_inter": 1,
+    "methods": [
+      "r6",
+      "ridge",
+      "gru",
+      "transformer"
+    ],
+    "arms": [
+      "diverse",
+      "limited"
+    ],
+    "worlds": "seed ascending, sequential",
+    "rng": "PCG64 SeedSequence([seed,tag]); Q 1, primitives 2, w/u 3, keys 4, signs 5, noise 6, limited 7; neural 80/81, R6 30; probes 100..103/110..113/120..123",
+    "draw_order": "key rejection, signs in slot order, frame a background/noise then frame b background/noise; shared draws across arms",
+    "commands": [
+      "python -B run.py check",
+      "python -B run.py dev",
+      "commit decision and dev results",
+      "python -B run.py test",
+      "python -B run.py report"
+    ],
+    "checkpoint": "atomic JSON/NPZ outside Git, allow_pickle=False, 64-step new-process comparison",
+    "energy": "NOT_MEASURED"
+  }
+}

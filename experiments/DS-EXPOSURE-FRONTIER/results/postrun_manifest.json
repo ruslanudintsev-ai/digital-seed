@@ -1,0 +1,21 @@
+{
+  "scope": "Post-run verification and interpretation only; excluded from pre-DEV lock; registered training code unchanged",
+  "registered_commit": "210b51a",
+  "dev_decision_commit": "e999ae0",
+  "lock_sha256_normalized": "d5dae11478072bf15428880eff052c26e838a808d07b4faaf298bd7642966914",
+  "decision_sha256_normalized": "b256ce769026a1d65e386b1b81b1cee20d3e37e4715fbd6e42b6d1b068697bc9",
+  "normalized_sha256": {
+    "checkpoint_strict.py": "2e3c542d9f2a70062500761f7d274200dbb8686f2b617b3131f2081534e4d4bc",
+    "checkpoint_dual.py": "1de79c74e0c15b7407cb94e85f0e53f870b6e33a7140d58fb9ce55b2c0a5739f",
+    "test_checkpoint_strict.py": "2dac47788c1cc949f951a061a173d988b02e9d4ab8e1c8af470d6bf5aac53eac",
+    "test_checkpoint_dual.py": "3cf5d6e13ad6ba24a5abad43324903c09da003b20bd48ced85c2d6a026e72484",
+    "verify_results.py": "e4027a100deaddc164aa2a3051aacee4474af40aeb0cd1fbadd3134141c31ae3",
+    "INTERPRETATION.ru.md": "5bf9895b1bbd0b8291a5db8146783f37eb180a22ffe4f0857f3fa8896bdd0c9a"
+  },
+  "commands": [
+    "python -B verify_results.py",
+    "python -B test_checkpoint_strict.py",
+    "python -B test_checkpoint_dual.py"
+  ],
+  "status": "PASS"
+}
