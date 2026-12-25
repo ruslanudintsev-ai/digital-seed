@@ -211,3 +211,15 @@ SHA-256 точных байтов lock
 100% для Q и 20,70% для RandomPolicy. После B средняя успешность A сохранилась
 для обоих обучаемых методов. Перенос B против нового ученика не проверялся.
 Независимый POPPER ожидается. Интеграция не разрешена.
+
+
+### MiniGrid Empty v3 · привязка разрешения TEST
+
+[Протокол](../experiments/minigrid_pilot_v3/PROTOCOL.md) и
+[lock](../experiments/minigrid_pilot_v3/lock.json) фиксируют новый чистый
+повтор после замечания [POPPER](../research/POPPER-MINIGRID-PILOT-V2-TEST.ru.md).
+SHA-256 lock: `18cce7b2d7aa459adbba6eef99f86bec083b01f1fea78d9dd321822d02a85434`. V2 DEV прошёл критерий, TEST — NOT_RUN
+из-за отсутствия точной привязки DEV к разрешению TEST. V3 требует три
+хеша в отдельном TEST-review до создания среды. Критерии, обучение и бюджет
+сохранены. Проверены синтетические фикстуры; зарегистрированные DEV/TEST —
+NOT_RUN. Энергия NOT_MEASURED. Следующий шаг — независимый POPPER для V3 lock.
