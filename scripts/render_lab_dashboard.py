@@ -113,7 +113,7 @@ def build(root=ROOT):
     status_iso = datetime.strptime(" ".join(status_date.groups()), "%d.%m.%Y %H:%M").isoformat() + "+05:00"
 
     reports = []
-    for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md"), *(root / "experiments").glob("DS-E016-*/REPORT.md"), *(root / "experiments").glob("DS-E017-*/REPORT.md")]):
+    for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md"), *(root / "experiments").glob("DS-E016-*/REPORT.md"), *(root / "experiments").glob("DS-E017-*/REPORT.md"), *(root / "experiments").glob("DS-R6-PLATEAU-A2/results/REPORT.ru.md")]):
         source = path.read_text(encoding="utf-8-sig")
         summary = paragraphs(source)[0]
         if len(summary) > 400:
@@ -121,6 +121,8 @@ def build(root=ROOT):
         review = re.search(r"(?im)^## Независимая проверка POPPER[^\n]*\n\s*(PASS|FAIL|REVISE)", source)
         review_badge = badge("POPPER · " + review.group(1),
                              "done" if review.group(1) == "PASS" else "failed") if review else ""
+        if path.parent.parent.name == "DS-R6-PLATEAU-A2":
+            review_badge = badge("POPPER · PASS / REVISE", "waiting")
         measurements = ""
         rows = tables(source)
         if len(rows) > 1:
@@ -133,6 +135,7 @@ def build(root=ROOT):
         reports.append(f'<li><div><a href="{escape(url)}"><strong>{escape(path.parent.name)}</strong></a>'
                        f' {review_badge}<p>{inline(summary)}</p>{measurements}</div></li>')
     latest_resources = "Нет документированных замеров."
+    archive = research.parent / "experiments/DS-R6-PLATEAU-A2/ARCHIVE.ru.md"
     for path in sorted((root / "experiments").glob("DS-E014-*/REPORT.md"), reverse=True):
         source = path.read_text(encoding="utf-8-sig")
         section = re.search(r"(?im)^## [^\n]*ресурс[^\n]*\n([\s\S]*?)(?=^## |\Z)", source)
@@ -147,6 +150,11 @@ def build(root=ROOT):
             if table_rows and any("CPU" in cell for cell in table_rows[0]):
                 latest_resources = f'{path.parent.name}: ' + " · ".join(table_rows[0]) + " | " + " · ".join(table_rows[1])
                 break
+    if archive.is_file():
+        source = archive.read_text(encoding="utf-8")
+        measured = next((p for p in paragraphs(source) if "CPU-с" in p and "RSS" in p), None)
+        if measured:
+            latest_resources = "R6 plateau A2: " + measured
     priorities = re.findall(r"(?m)^\d+\.\s+(.+)$", backlog)
     priority_html = "".join(f"<li>{inline(p)}</li>" for p in priorities)
     snapshot_label = updated.strftime("%d.%m.%Y %H:%M")

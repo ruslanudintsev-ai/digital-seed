@@ -1,0 +1,96 @@
+{
+  "protocol_commit": "79f733d",
+  "repair_review_commit": "d663da5",
+  "original_registration": "3c71cc8",
+  "original_stop": "4e29dfc",
+  "base_commit": "d663da5d118fad6473354be1dcb2f34dc68eb643",
+  "sources": {
+    "experiments/DS-R6-PLATEAU-A2/diagnostic.py": "5b319d89ce6fbfae4935b1f1bd7906bff7b75186be415c92fa8f14193f559d56",
+    "experiments/DS-R6-PLATEAU-A2/report.py": "9c62137e7acebbb017dad4a7ee3ac260adbb73117700921c71cba0b150e05b04",
+    "experiments/DS-R6-PLATEAU-A2/run.py": "220a87aa33dc0f85ef939dff218d4b51da13af038d66bcd787345ad5e305d78e",
+    "experiments/DS-R6-PLATEAU-A2/register.py": "3e4f59b8c39c4a2ae3cc185778e0db82410e6e5aa1cb8cb3ce3fe314d7480890",
+    "experiments/DS-R6-PLATEAU-A2/safety.py": "0e6eb077a6bc21c755f52778aa5fd4f5a0fc5097c5e1bb846fee450b1b9868f0",
+    "experiments/DS-R6-PLATEAU-A2/test_plateau.py": "762a9e2d9452cabd8444ee14f2cc570cda4fb4a3f24f8a5077ba901731f0b07c",
+    "experiments/DS-R6-PLATEAU-A2/config.json": "abcc7a721481b33fc23ae5da787db12d067d86ecfc09b391e79019ae4a57def3",
+    "experiments/DS-R6-PLATEAU-A2/README.ru.md": "3a437e5b45092fc15ce5ca446ad125014859a51a2019b197719c691395c5f1a7",
+    "experiments/DS-EXPOSURE-FRONTIER/world.py": "ae3f47c449e7bb315f842c559a918db4b8124b375a1e2ef7ec5047c347cfd6f1",
+    "experiments/DS-EXPOSURE-FRONTIER/models.py": "86c2e6402e596fc87016f2df77d958da514c15ccedfde55f6f57df800728dada",
+    "experiments/DS-EXPOSURE-FRONTIER/lock.json": "d5dae11478072bf15428880eff052c26e838a808d07b4faaf298bd7642966914",
+    "experiments/DS-ADAPTIVE-REPRESENTATION/model.py": "dbde3d9a847312223c2969d896d620ce3ec2543639a0b1b5a734d5250a92479f",
+    "research/POPPER-R6-PLATEAU.ru.md": "a3cae682b5a77775415e25da456e699153b29f2a42fc6d1c0bea4e82a2551a19",
+    "research/POPPER-R6-PLATEAU-REPAIR.ru.md": "9eae31fe3b7c53f3966adf52cf1f460e478013850c95faae77e28e60422f98d8",
+    "docs/RESEARCH-ROADMAP-2026-12-24.ru.md": "c806f2c4e0852988033124de3bc6623bdb37ba69a4937231396c4262bf79531d"
+  },
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.4",
+    "psutil": "7.2.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "numpy_build_sha256": "7a0bffde6d2e3fbe35032d2d92756ae3375f008256dfc6f4f42a28f37c271abf"
+  },
+  "historical_checks": {
+    "exposure_lock": "PASS",
+    "original_3c71cc8": "PASS",
+    "repair_4e29dfc": "PASS"
+  },
+  "freshness": {
+    "current_collisions": [],
+    "history_commits": [],
+    "attempt1_overlap": [],
+    "scope": "tracked and new source files; reachable Git history; literal digit-boundary search, history digit-boundary search; no external launch logs",
+    "exceptions": [
+      "config.json dev/test declarations",
+      "repair decision document"
+    ]
+  },
+  "config": {
+    "dev": [
+      8747100,
+      8747101,
+      8747102
+    ],
+    "test": [
+      8747200,
+      8747201,
+      8747202,
+      8747203,
+      8747204,
+      8747205,
+      8747206,
+      8747207
+    ],
+    "points": [
+      100,
+      300,
+      1000,
+      5000,
+      10000
+    ],
+    "cpu_seconds": 600,
+    "wall_seconds": 600,
+    "rss_bytes": 2147483648,
+    "forecast_factor": 1.25,
+    "bootstrap_seed": 96199,
+    "bootstrap_repeats": 10000,
+    "device": "cpu",
+    "blas_threads": 1,
+    "penalty": 1,
+    "rank": 6,
+    "random_features": 32,
+    "energy": "NOT_MEASURED"
+  },
+  "rng_order": "Historical World unchanged; reservoir tag 30; probes 100-103/110-113/120-123; random maps 200-203 R then c; H 204; bootstrap 96199",
+  "commands": [
+    "python -B -m unittest discover -s tests",
+    "python -B -m unittest discover -s experiments/DS-R6-PLATEAU-A2",
+    "python -B experiments/DS-R6-PLATEAU-A2/register.py",
+    "commit registration before DEV",
+    "python -B experiments/DS-R6-PLATEAU-A2/run.py dev",
+    "python -B experiments/DS-R6-PLATEAU-A2/run.py gate",
+    "commit DEV and gate before TEST",
+    "python -B experiments/DS-R6-PLATEAU-A2/run.py test"
+  ],
+  "controls": "POPPER-R6-PLATEAU.ru.md and repair review, unchanged",
+  "checkpoint": "trained field serialization tested on non-world fixtures; no lifelong continuation claim"
+}
