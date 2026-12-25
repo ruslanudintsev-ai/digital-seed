@@ -107,10 +107,12 @@ def build(root=ROOT):
                               f'{badge(state, stage_style(state))}</li>')
     if not stage_rows or not roles:
         raise ValueError("Expected stage and role tables were not found")
-    status_date = re.search(r"Обновлено:\s*(\d{2}\.\d{2}\.\d{4}),\s*(\d{2}:\d{2})", status)
+    status_date = re.search(r"Обновлено:\s*(\d{2}\.\d{2}\.\d{4}),\s*(\d{2}:\d{2}(?::\d{2})?)(?![\d:])", status)
     if not status_date:
         raise ValueError("STATUS update timestamp was not found")
-    status_iso = datetime.strptime(" ".join(status_date.groups()), "%d.%m.%Y %H:%M").isoformat() + "+05:00"
+    status_format = "%d.%m.%Y %H:%M:%S" if len(status_date.group(2)) == 8 else "%d.%m.%Y %H:%M"
+    status_iso = datetime.strptime(" ".join(status_date.groups()), status_format).replace(
+        tzinfo=updated.tzinfo).isoformat()
 
     reports = []
     for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md"), *(root / "experiments").glob("DS-E016-*/REPORT.md"), *(root / "experiments").glob("DS-E017-*/REPORT.md"), *(root / "experiments").glob("DS-R6-PLATEAU-A2/results/REPORT.ru.md")]):
