@@ -39,7 +39,7 @@ def tick(): return np.array([time.process_time(),time.perf_counter()])
 def elapsed(t): return (tick()-t).tolist()
 def ledger(out):
     p=out/"budget.json"
-    return read(p) if p.exists() else {"spent_cpu_wall_s":[0.,0.],"phases":{}}
+    return read(p) if p.exists() else {"spent_cpu_wall_s":read(HERE/"config.json")["prior_spent_cpu_wall_s"],"phases":{}}
 def verify():
     import register
     reg=read(REG)
@@ -140,7 +140,7 @@ def life(seed,out,registration,guard,fixed_cost):
         for i in range(10000):
             guard()
             t=tick()
-            _,first=world.step()
+            (_,first),_=world.step()
             a,b=first[0],first[1]
             h=half(world,first[3],hg)
             costs["generation"]+=tick()-t

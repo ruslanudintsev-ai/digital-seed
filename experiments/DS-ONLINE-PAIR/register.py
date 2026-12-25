@@ -15,7 +15,8 @@ def manifest():
     local={p.name:filehash(p) for p in sorted(HERE.glob("*.py"))}
     local["config.json"]=filehash(HERE/"config.json")
     local["README.ru.md"]=filehash(HERE/"README.ru.md")
-    local["registration.v1.json"]=filehash(HERE/"registration.v1.json")
+    for name in ("registration.v1.json","registration.v2.json","config.v2.json","failure.v2.json"):
+        local[name]=filehash(HERE/name)
     sources=["experiments/DS-EXPOSURE-FRONTIER/world.py",
              "experiments/DS-EXPOSURE-FRONTIER/models.py",
              "experiments/DS-ADAPTIVE-REPRESENTATION/model.py"]
@@ -36,32 +37,30 @@ def main():
         if reg["manifest"]!=manifest() or any(reg[k]!=cfg[k] for k in ("dev_seeds","test_seeds")):
             raise SystemExit("manifest mismatch")
         print("registration verified"); return
-    if sys.argv[1:] not in (["--create"],["--revise"]):
-        raise SystemExit("use --create, --revise or --check")
-    if sys.argv[1:]==["--revise"]:
-        if not REG.exists() or filehash(REG)!=filehash(HERE/"registration.v1.json"):
-            raise SystemExit("revision requires exact archived predecessor")
-    elif REG.exists(): raise SystemExit("registration already exists")
+    if sys.argv[1:]!=["--revise"]:
+        raise SystemExit("use --revise or --check")
+    if not REG.exists() or filehash(REG)!=filehash(HERE/"registration.v2.json"):
+        raise SystemExit("revision requires exact archived v2 predecessor")
     cfg=json.loads((HERE/"config.json").read_text(encoding="utf-8"))
-    REG.write_text(json.dumps({"revision":2,"history":{
-        "previous":"registration.v1.json",
-        "previous_sha256_lf":filehash(HERE/"registration.v1.json"),
-        "code_commit":"7fa69a728e0ed13aff3a1ea95b69995d1d98ec43",
-        "protocol_commit":"ff20ff1f95f43ac4191df3b3400c0173ea9fc083",
-        "reason":"Pre-world POPPER audit: measured quality costs, cumulative budget supervision, strict checkpoint restoration and independent fixtures. No world runs."},
-        "manifest":manifest(),"dev_seeds":cfg["dev_seeds"],
-        "test_seeds":cfg["test_seeds"],"seed_audit":{
-        "origin":"reserved date-prefixed integers, selected before any world",
-        "scope":"all locally available Git refs and working tree experiments/research/docs; external runs unknown",
-        "pattern":"20261225010[1-3]|20261225020[1-8]",
-        "commands":["git log --all --format= --name-only -G '20261225010[1-3]|20261225020[1-8]' -- experiments research docs",
-                    "git grep -n -E '20261225010[1-3]|20261225020[1-8]' -- experiments research docs"],
-        "result":"no matches before registration"},
-        "commands":{"fixtures":"python experiments/DS-ONLINE-PAIR/test_fixtures.py",
-        "verify":"python experiments/DS-ONLINE-PAIR/register.py --check",
-        "dev":"python experiments/DS-ONLINE-PAIR/run.py dev --out <LOCAL_OUT> --review <POPPER_REVIEW>",
-        "gate":"python experiments/DS-ONLINE-PAIR/run.py gate --out <LOCAL_OUT>",
-        "test":"python experiments/DS-ONLINE-PAIR/run.py test --out <LOCAL_OUT> --review <POPPER_REVIEW>",
-        "report":"python experiments/DS-ONLINE-PAIR/run.py report --out <LOCAL_OUT>"}},indent=2)+"\n",encoding="utf-8")
+    previous=json.loads((HERE/"registration.v2.json").read_text(encoding="utf-8"))
+    old=set(previous["dev_seeds"]+previous["test_seeds"])
+    new=cfg["dev_seeds"]+cfg["test_seeds"]
+    if len(set(new))!=len(new) or old.intersection(new):
+        raise SystemExit("seed overlap")
+    reg={"revision":3,"history":{
+        "previous":"registration.v2.json",
+        "previous_sha256_lf":filehash(HERE/"registration.v2.json"),
+        "code_commit":"03aac91a6d7e188027240b5644259078dde2c2a2",
+        "failure":"failure.v2.json",
+        "reason":"Repair first-stream unpacking only; retain protocol and charge prior supervised cost."},
+        "manifest":manifest(),"dev_seeds":cfg["dev_seeds"],"test_seeds":cfg["test_seeds"],
+        "prior_spent_cpu_wall_s":cfg["prior_spent_cpu_wall_s"],
+        "seed_audit":{"origin":"New reserved date-prefixed integers after failed v2",
+            "scope":"Local Git refs and working tree experiments/research/docs; external runs unknown",
+            "pattern":"20261225030[1-3]|20261225040[1-8]",
+            "commands":["git log --all --format= --name-only -G '20261225030[1-3]|20261225040[1-8]' -- experiments research docs",
+                        "git grep -n -E '20261225030[1-3]|20261225040[1-8]' -- experiments research docs"],
+            "result":"No matches before revision 3"},
+        "commands":previous["commands"]}
+    REG.write_text(json.dumps(reg,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__": main()
-

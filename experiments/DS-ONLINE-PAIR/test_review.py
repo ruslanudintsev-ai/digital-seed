@@ -57,6 +57,49 @@ class Review(unittest.TestCase):
         self.assertEqual(y, -1)
         self.assertEqual(list(p.values()), [1, 1])
 
+    def test_life_uses_first_stream_example(self):
+        # Match World.step's two (key, example) results without a World.
+        class SyntheticStream:
+            def __init__(self, seed):
+                self.q=np.eye(32)
+                self.pos=0
+            def probes(self, test):
+                a=np.arange(32, dtype=float)
+                rows=[(a,a,1,np.ones(6),1.),(a,a,-1,np.ones(6),-1.)]
+                return {k:([],rows) for k in ("combination","primitive","k1","k2")}
+            def step(self):
+                self.pos+=1
+                a=np.arange(32, dtype=float)
+                first=(a,a+1,1,np.ones(6),1.)
+                second=(a+10,a+11,-1,np.ones(6),-1.)
+                return (((0,1),),first), (((0,2),),second)
+        calls=[]
+        def guard():
+            calls.append(1)
+            if len(calls)==2: raise RuntimeError("fixture stop")
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)
+            with patch.object(run.worldmod,"World",SyntheticStream):
+                with self.assertRaisesRegex(RuntimeError,"fixture stop"):
+                    run.life(17,out,"synthetic",guard,np.zeros(2))
+            self.assertEqual(run.read(out/"progress.json")["n"],1)
+            with np.load(out/"raw.npz") as raw:
+                np.testing.assert_array_equal(raw["online_y"],[1])
+
+    def test_prior_failure_cost_is_carried(self):
+        failure=run.read(run.HERE/"failure.v2.json")
+        with tempfile.TemporaryDirectory() as tmp:
+            book=run.ledger(Path(tmp))
+            self.assertEqual(book["spent_cpu_wall_s"],
+                             failure["supervised_spent_cpu_wall_s"])
+            self.assertEqual(book["phases"],{})
+        old=run.read(run.HERE/"registration.v2.json")
+        new=run.read(run.REG)
+        old_seeds=set(old["dev_seeds"]+old["test_seeds"])
+        new_seeds=new["dev_seeds"]+new["test_seeds"]
+        self.assertEqual(len(new_seeds),len(set(new_seeds)))
+        self.assertTrue(old_seeds.isdisjoint(new_seeds))
+
     def test_noise_control(self):
         g = np.random.default_rng(714)
         q, _ = np.linalg.qr(g.normal(size=(32, 32)))

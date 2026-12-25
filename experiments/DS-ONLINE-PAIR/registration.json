@@ -1,24 +1,27 @@
 {
-  "revision": 2,
+  "revision": 3,
   "history": {
-    "previous": "registration.v1.json",
-    "previous_sha256_lf": "f02e2ccf864422aff4b697b1cb388ee8c9eed71885d2b14bf639c51589477f29",
-    "code_commit": "7fa69a728e0ed13aff3a1ea95b69995d1d98ec43",
-    "protocol_commit": "ff20ff1f95f43ac4191df3b3400c0173ea9fc083",
-    "reason": "Pre-world POPPER audit: measured quality costs, cumulative budget supervision, strict checkpoint restoration and independent fixtures. No world runs."
+    "previous": "registration.v2.json",
+    "previous_sha256_lf": "96e7e0cde83a5d0f86cea3ab9d5cb560c42111c0cdc737e8e3d26f4f7c5ea6b3",
+    "code_commit": "03aac91a6d7e188027240b5644259078dde2c2a2",
+    "failure": "failure.v2.json",
+    "reason": "Repair first-stream unpacking only; retain protocol and charge prior supervised cost."
   },
   "manifest": {
     "local": {
       "checkpoint.py": "25c11da8b85b8a672f390e5710f10253d15a718b774c4612edb0f91811182987",
       "learners.py": "76e29cafe575b804fff60ce82185404ac887f3937cf6be43586a8205bfd13432",
       "metrics.py": "d03415bf7ae3d9293ff82242e1653b560f6bb4fae586a2aaf79aaf45e7038f91",
-      "register.py": "b6f3b33859e7371cf09667c6c302df284eb08c1a627931374de54bd05981642b",
-      "run.py": "a040de79e9c68e2f4767e9c86b027057eeafd9bd141c217da6fbe886a00b19ce",
+      "register.py": "f4b162a7c6e243bfb77496cf50b35c1dc594659d4df0e7779a7ac490060c6bc2",
+      "run.py": "19ef306253af3f2ec30a6d789391b5a253b16ae3807de3cd71bf2bea35c6143c",
       "test_fixtures.py": "50663e4d4d3eab9742af8272087c5bc2a7c3a9184d89501eab10c85fa515c97f",
-      "test_review.py": "c8e8113aa6437fcfd8abc588939d73fa1b06f2733372c3f15aaf650c2c55c73e",
-      "config.json": "9c4957cc29227cdc530675c97193e5c64f0848176b46bbed113b0835423d28e8",
-      "README.ru.md": "553b7dee4c46bc956ec6cf3ebbdca2a6d68e3910b9fd7de20e29b70b7b63f7de",
-      "registration.v1.json": "f02e2ccf864422aff4b697b1cb388ee8c9eed71885d2b14bf639c51589477f29"
+      "test_review.py": "e9a50f84d92f8017a5070ab16e94e041809107065363a16efda673a7bff50066",
+      "config.json": "02e7367fdcb5010e781db942b1ea058676364c2be0de8229414b0ef1e49b5160",
+      "README.ru.md": "294969fdd1e56ec00443f1edc27df2dfdb78249a09caf65b8decd66333280e47",
+      "registration.v1.json": "f02e2ccf864422aff4b697b1cb388ee8c9eed71885d2b14bf639c51589477f29",
+      "registration.v2.json": "96e7e0cde83a5d0f86cea3ab9d5cb560c42111c0cdc737e8e3d26f4f7c5ea6b3",
+      "config.v2.json": "9c4957cc29227cdc530675c97193e5c64f0848176b46bbed113b0835423d28e8",
+      "failure.v2.json": "9fa80c0e9013300bb2caf2a9b7858bc8d909b9dd4a639ad401afbc115663bad9"
     },
     "historical": {
       "experiments/DS-EXPOSURE-FRONTIER/world.py": "ae3f47c449e7bb315f842c559a918db4b8124b375a1e2ef7ec5047c347cfd6f1",
@@ -47,29 +50,33 @@
     "platform": "Windows-11-10.0.26300-SP0"
   },
   "dev_seeds": [
-    202612250101,
-    202612250102,
-    202612250103
+    202612250301,
+    202612250302,
+    202612250303
   ],
   "test_seeds": [
-    202612250201,
-    202612250202,
-    202612250203,
-    202612250204,
-    202612250205,
-    202612250206,
-    202612250207,
-    202612250208
+    202612250401,
+    202612250402,
+    202612250403,
+    202612250404,
+    202612250405,
+    202612250406,
+    202612250407,
+    202612250408
+  ],
+  "prior_spent_cpu_wall_s": [
+    6.490625,
+    8.174297000013757
   ],
   "seed_audit": {
-    "origin": "reserved date-prefixed integers, selected before any world",
-    "scope": "all locally available Git refs and working tree experiments/research/docs; external runs unknown",
-    "pattern": "20261225010[1-3]|20261225020[1-8]",
+    "origin": "New reserved date-prefixed integers after failed v2",
+    "scope": "Local Git refs and working tree experiments/research/docs; external runs unknown",
+    "pattern": "20261225030[1-3]|20261225040[1-8]",
     "commands": [
-      "git log --all --format= --name-only -G '20261225010[1-3]|20261225020[1-8]' -- experiments research docs",
-      "git grep -n -E '20261225010[1-3]|20261225020[1-8]' -- experiments research docs"
+      "git log --all --format= --name-only -G '20261225030[1-3]|20261225040[1-8]' -- experiments research docs",
+      "git grep -n -E '20261225030[1-3]|20261225040[1-8]' -- experiments research docs"
     ],
-    "result": "no matches before registration"
+    "result": "No matches before revision 3"
   },
   "commands": {
     "fixtures": "python experiments/DS-ONLINE-PAIR/test_fixtures.py",
