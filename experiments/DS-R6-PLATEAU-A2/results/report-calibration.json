@@ -1,0 +1,11 @@
+{
+  "archive_reads": 8,
+  "audit_cpu_wall_s": [
+    0.734375,
+    0.7701898000086658
+  ],
+  "aggregate_output_cpu_wall_s": [
+    0.25,
+    0.24385849997634068
+  ]
+}

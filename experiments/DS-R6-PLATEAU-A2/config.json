@@ -1,0 +1,36 @@
+{
+  "dev": [
+    8747100,
+    8747101,
+    8747102
+  ],
+  "test": [
+    8747200,
+    8747201,
+    8747202,
+    8747203,
+    8747204,
+    8747205,
+    8747206,
+    8747207
+  ],
+  "points": [
+    100,
+    300,
+    1000,
+    5000,
+    10000
+  ],
+  "cpu_seconds": 600,
+  "wall_seconds": 600,
+  "rss_bytes": 2147483648,
+  "forecast_factor": 1.25,
+  "bootstrap_seed": 96199,
+  "bootstrap_repeats": 10000,
+  "device": "cpu",
+  "blas_threads": 1,
+  "penalty": 1,
+  "rank": 6,
+  "random_features": 32,
+  "energy": "NOT_MEASURED"
+}

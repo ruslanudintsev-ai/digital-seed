@@ -1,0 +1,35 @@
+{
+  "decision": "PASS",
+  "forecast": {
+    "cpu_s": 51.75390625,
+    "wall_s": 55.06356777498149,
+    "rss_bytes": 204625920.0
+  },
+  "report_calibration": {
+    "archive_reads": 8,
+    "audit_cpu_wall_s": [
+      0.734375,
+      0.7701898000086658
+    ],
+    "aggregate_output_cpu_wall_s": [
+      0.25,
+      0.24385849997634068
+    ]
+  },
+  "spent_cpu_s": 12.90625,
+  "spent_wall_s": 14.209351899975445,
+  "dev_artifacts": {
+    "dev/8747100/predictions.npz": "2973755604f17cb8fb8154ac195b0647d01df5e726c87fad7a5f3cd30a37365d",
+    "dev/8747100/result.json": "b40e1d523c2959e69fe1f1b921f2f451aa8eb374b97b855cbb9f26818455c270",
+    "dev/8747101/predictions.npz": "916dfc3c535496966cfd9cd475736b12217e491a9c665b83ed6be40fa15a7673",
+    "dev/8747101/result.json": "541be2f7d16ec33a2e17618c6242f4f725328431494d6b6d27595e19cc7606ff",
+    "dev/8747102/predictions.npz": "1f09758088b6d71a86a8d859a1f774f9438c94eadc0c1c283e6c5c26bb4f91b5",
+    "dev/8747102/result.json": "1b8ac141f78179643de6622b50c563b930d5075412d44d327c947f5195183c52",
+    "dev/phase.json": "5c7cd6117436739be3fc868f2608d978688b03689e827269adf526eb4c11d917",
+    "dev/report-claim.json": "6f5d3909f5c5b0a3f966ec3a1fe151e3c8b3c1b0cf95d6da9a942312971ce1be",
+    "resources-dev.json": "2840cb5ca2de4d5998996919ea4ffac1cdbd3e6e7234f672fae1294bdef432cc",
+    "report-calibration.json": "2bf176d8a1667f42964f85a7bd7320e48cee31efb519285bf8fbbd286a61078b"
+  },
+  "lock_sha256": "0f7d3204b0642a9f22acf85054c0992f1520309cdc0ebb482555b25cc5a0d49e",
+  "energy": "NOT_MEASURED"
+}

@@ -38,3 +38,13 @@ experiments/DS-ONLINE-PAIR/*.json text eol=lf
 experiments/DS-ONLINE-PAIR/*.md text eol=lf
 research/POPPER-ONLINE-PAIR.ru.md text eol=lf
 research/MENDEL-ONLINE-PAIR.ru.md text eol=lf
+
+# Preserve the exported A2 archive bytes on every checkout.
+experiments/DS-R6-PLATEAU-A2/* -text
+experiments/DS-R6-PLATEAU-A2/results/** -text
+research/MENDEL-R6-PLATEAU.ru.md -text
+research/POPPER-R6-PLATEAU.ru.md -text
+research/POPPER-R6-PLATEAU-REPAIR.ru.md -text
+
+# Preserve frozen online-pair source and public evidence bytes.
+experiments/DS-ONLINE-PAIR/** -text
