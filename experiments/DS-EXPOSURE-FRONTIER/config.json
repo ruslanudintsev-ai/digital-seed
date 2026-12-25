@@ -1,0 +1,21 @@
+{
+  "protocol": "39090d9",
+  "historical_sha256_normalized": "dbde3d9a847312223c2969d896d620ce3ec2543639a0b1b5a734d5250a92479f",
+  "dev_seeds": [138700, 138701, 138702, 138703],
+  "test_seeds": [138800, 138801, 138802, 138803, 138804, 138805, 138806, 138807],
+  "methods": ["r6", "ridge", "gru", "transformer"],
+  "points": [100, 300, 1000, 2000, 5000, 10000, 15000, 30000],
+  "timing_points": [128, 512, 1000],
+  "dev_cpu_s": 2400,
+  "dev_wall_s": 2400,
+  "total_cpu_s": 7200,
+  "total_wall_s": 7200,
+  "rss_bytes": 2147483648,
+  "reserve": 1.25,
+  "bootstrap_seed": 96199,
+  "bootstrap_repeats": 10000,
+  "numpy": "2.5.4",
+  "torch": "2.11.0+cu128",
+  "python": "3.12.10",
+  "psutil": "7.2.2"
+}
