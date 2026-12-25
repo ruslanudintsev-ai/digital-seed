@@ -1,0 +1,25 @@
+{
+  "spent_cpu_wall_s": [
+    2055.984375,
+    2080.8941705999896
+  ],
+  "phases": {
+    "dev": {
+      "status": "PASS",
+      "peak_rss": 1112580096
+    },
+    "gate": {
+      "status": "PASS",
+      "peak_rss": 999022592,
+      "sha256": "e1cba35a7f7b0508cdd7912b6a678a2e7ee13de60992e3908372883a1d282403"
+    },
+    "test": {
+      "status": "PASS",
+      "peak_rss": 1114816512
+    },
+    "report": {
+      "status": "PASS",
+      "peak_rss": 1007665152
+    }
+  }
+}

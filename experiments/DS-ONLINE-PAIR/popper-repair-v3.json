@@ -1,0 +1,7 @@
+{
+  "reviewer": "POPPER",
+  "decision": "REVISE",
+  "registration_sha256": "b68bad52ff2381b27eddb44344f494dc4a7ed8a1cdbe0d91720ec713",
+  "scope": "Executable preregistration only; DEV and TEST not permitted for v3.",
+  "review": "POPPER-REPAIR-v3.md"
+}
