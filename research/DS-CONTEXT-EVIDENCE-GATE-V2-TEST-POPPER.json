@@ -1,0 +1,9 @@
+{
+  "role": "POPPER",
+  "reviewer": "POPPER independent Codex review at c76e48d",
+  "independent": true,
+  "decision": "PASS",
+  "scope": "TEST",
+  "registration_sha256": "fd8b1a126aac99648e01874acb9c9a9a0058e6b1b5e0e48eb21826288dc56b1e",
+  "gate_sha256": "ad13db023fc8a9be69f438906ce474ab2e7b798d7bb4a292176b1c0e38d95129"
+}
