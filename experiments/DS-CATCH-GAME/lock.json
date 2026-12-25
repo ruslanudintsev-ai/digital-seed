@@ -1,0 +1,11 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sha256_lf": {
+    "experiments/DS-CATCH-GAME/game.py": "6133bcbe39ac8267b396fe3079ddc4078691cc1efe2cb27a6abad1810a12f225",
+    "experiments/DS-CATCH-GAME/check_game.py": "b7194c082d6c99233f263a403467399ae8d4cd21de0bcba1a9db24d092af8356",
+    "experiments/DS-CATCH-GAME/run.py": "0a8058eb5f7e0ccce2f46e79ca362fb828227e8381c5ab05d2ff9269e40e6159",
+    "experiments/DS-CATCH-GAME/audit.py": "a3c656d05b03315207834e14bd650c4e95a6b168bea021dacb2b33edaa10a822",
+    "experiments/DS-CATCH-GAME/PROTOCOL.md": "6000d0e9f12b81542a7361824a5d6de8a2cef6444bf65407a36eb4e839a47162",
+    "experiments/DS-LIFE003/learners.py": "6ba51951fea05476f777c551b9cc1c53df45bfc93ca6e0957b5d3231bc94d810"
+  }
+}
