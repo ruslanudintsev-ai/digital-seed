@@ -65,6 +65,11 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 DS-B001: numerical default audit completed; human reference comparison provisional; biological validation not passed. [Protocol](DS-B001-PROTOCOL.md) and [report](DS-B001/REPORT.ru.md). See [biological reference methodology](../docs/BIOLOGY-FIRST.md) and [research decisions](../docs/RESEARCH-DECISIONS-2026-12-22.ru.md). Legacy experiments remain unchanged.
 
+## DS-CONTEXT-EVIDENCE-GATE
+
+- [v1 registration](DS-CONTEXT-EVIDENCE-GATE/PROTOCOL.md) — not run.
+- [v2 protocol](DS-CONTEXT-EVIDENCE-GATE-V2/PROTOCOL.md), [archive](../research/DS-CONTEXT-EVIDENCE-GATE-V2-ARCHIVE.ru.md), [POPPER](../research/POPPER-DS-CONTEXT-EVIDENCE-GATE-V2-RESULT.ru.md) — protocol and available numerics PASS, overall hypothesis FAIL, integration STOP.
+
 ## DS-CONTEXT-ABA
 
 - [v1 registration](DS-CONTEXT-ABA/PROTOCOL.md) — not run.

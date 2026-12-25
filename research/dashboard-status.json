@@ -1,13 +1,15 @@
 {
-  "updated_at": "2026-12-25T15:05:00+05:00",
+  "updated_at": "2026-12-25T15:55:18+05:00",
   "owner": "Руслан",
   "tasks": [
     {
       "status": "завершено",
       "roles": [
-        "ARGON"
+        "ARGON",
+        "CODEX",
+        "POPPER"
       ],
-      "name": "CONTEXT-ABA v2: PASS протокола и чисел, FAIL гипотезы и шума, STOP интеграции. Следующая гипотеза NOT_RUN"
+      "name": "CONTEXT EVIDENCE GATE V2: PASS протокола и доступных чисел, FAIL совокупной гипотезы, STOP интеграции и настройки на TEST. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. Энергия NOT_MEASURED"
     },
     {
       "status": "завершено",
@@ -19,9 +21,10 @@
     {
       "status": "завершено",
       "roles": [
-        "DARWIN"
+        "DARWIN",
+        "MENDEL"
       ],
-      "name": "Протокол масштаба опыта подготовлен"
+      "name": "MiniGrid: подготовка адаптера завершена (PR46), игровой пилот NOT_RUN"
     },
     {
       "status": "завершено",
@@ -29,20 +32,6 @@
         "JOULE"
       ],
       "name": "OLMo: воспроизводимость и измерения ресурсов"
-    },
-    {
-      "status": "завершено",
-      "roles": [
-        "POPPER"
-      ],
-      "name": "ONLINE-PAIR: PASS пересчёта, REVISE протокола из-за отсутствия разрешения TEST"
-    },
-    {
-      "status": "завершено",
-      "roles": [
-        "CODEX"
-      ],
-      "name": "Архив ONLINE-PAIR: 3 DEV и 8 TEST, публичная проверка evidence"
     },
     {
       "status": "завершено",
@@ -57,13 +46,6 @@
         "CAJAL"
       ],
       "name": "Гипотеза выбора временно устойчивых направлений"
-    },
-    {
-      "status": "завершено",
-      "roles": [
-        "MENDEL"
-      ],
-      "name": "ONLINE-PAIR: ранний выигрыш, поздние различия близки к нулю; вывод диагностический"
     }
   ]
 }
