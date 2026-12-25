@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "dev_seeds": [3101, 3102, 3103],
+  "test_seeds": [4201, 4202, 4203, 4204, 4205],
+  "horizon": 24,
+  "checkpoints": [0, 1024, 4096],
+  "probe_episodes": 8
+}

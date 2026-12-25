@@ -53,6 +53,13 @@ class LabDashboardTest(unittest.TestCase):
             self.assertIn("Новая запись отчёта.", changed)
             self.assertNotIn("<проверка>", changed)
             self.assertNotEqual(rendered, changed)
+            status_path = research / "STATUS.md"
+            status = status_path.read_text(encoding="utf-8")
+            import re
+            status = re.sub(r"Обновлено:\s*\d{2}\.\d{2}\.\d{4},\s*\d{2}:\d{2}(?::\d{2})?",
+                            "Обновлено: 25.12.2026, 17:00:28", status, count=1)
+            status_path.write_text(status, encoding="utf-8")
+            self.assertIn('data-updated="2026-12-25T17:00:28+05:00"', build(root))
 
 
 if __name__ == "__main__":

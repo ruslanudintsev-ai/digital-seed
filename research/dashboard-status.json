@@ -1,12 +1,11 @@
 {
-  "updated_at": "2026-12-25T15:55:18+05:00",
+  "updated_at": "2026-12-25T18:33:09+05:00",
   "owner": "Руслан",
   "tasks": [
     {
       "status": "завершено",
       "roles": [
         "ARGON",
-        "CODEX",
         "POPPER"
       ],
       "name": "CONTEXT EVIDENCE GATE V2: PASS протокола и доступных чисел, FAIL совокупной гипотезы, STOP интеграции и настройки на TEST. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. Энергия NOT_MEASURED"
@@ -21,10 +20,17 @@
     {
       "status": "завершено",
       "roles": [
-        "DARWIN",
+        "CODEX",
         "MENDEL"
       ],
-      "name": "MiniGrid: подготовка адаптера завершена (PR46), игровой пилот NOT_RUN"
+      "name": "MiniGrid exposure scale: POPPER PASS описательной кривой до 100k, 256/256; 1M NOT_RUN, BUDGET_STOP. Replay 41001 PASS. Q-базис архивирован, новые Q-запуски STOP"
+    },
+    {
+      "status": "работает",
+      "roles": [
+        "DARWIN"
+      ],
+      "name": "DoorKey и полная контрольная точка в работе. Перенос между задачами ещё не проверен"
     },
     {
       "status": "завершено",
