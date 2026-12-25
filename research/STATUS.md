@@ -1,6 +1,6 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026 15:55 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 15:55 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
 
 **DS-CONTEXT-EVIDENCE-GATE-V2.** [Архив](DS-CONTEXT-EVIDENCE-GATE-V2-ARCHIVE.ru.md) и [POPPER](POPPER-DS-CONTEXT-EVIDENCE-GATE-V2-RESULT.ru.md) подтверждают PASS протокола и доступных чисел, FAIL совокупной гипотезы. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. STOP интеграции и настройки на TEST. Приоритет — MiniGrid после подготовки адаптера.
 
