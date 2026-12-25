@@ -66,3 +66,8 @@ research/MINIGRID-PILOT-V3-DEV-POPPER.json -text
 research/evidence/MINIGRID-ELIGIBILITY-V2/** -text
 research/MINIGRID-ELIGIBILITY-V2-DEV-POPPER.json -text
 research/MINIGRID-ELIGIBILITY-V2-TEST-POPPER.json -text
+research/MINIGRID-ELIGIBILITY-V2-TEST-POPPER.json whitespace=cr-at-eol
+
+# Preserve exact MiniGrid exposure evidence and external attestation bytes.
+research/evidence/MINIGRID-EXPOSURE-SCALE/** -text
+research/MINIGRID-EXPOSURE-SCALE-POPPER.json -text

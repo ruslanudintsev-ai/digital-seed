@@ -18,6 +18,14 @@ The biology-first experiments are retained as a research foundation. Current pri
 
 ## Research status — 25 December 2026
 
+The [MiniGrid exposure archive](research/MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md)
+records fixed-start success of 6.25→14.06→68.75→100% at 0/4096/10k/100k
+actions per life. At 100k, both starts totalled 256/256 successes and mean
+fixed episode length fell from 23.64 to 5.42 steps. POPPER confirmed the
+descriptive result and replayed life 41001 in 130.531 s. The 1M endpoint
+remains NOT_RUN after BUDGET_STOP. Cross-task transfer and retention remain
+untested. DoorKey and full checkpoint work are in progress.
+
 The [R6 plateau A2 audit](experiments/DS-R6-PLATEAU-A2/POPPER.md) supports a 1.039 pp full-history readout gain and a 1.767 pp two-frame gain on eight synthetic test worlds. These are offline diagnostics; noise averaging remains an explanation. [Archive and provenance](experiments/DS-R6-PLATEAU-A2/ARCHIVE.ru.md) describe verification limits and cost.
 
 In the latest [independently audited four-learner comparison](experiments/DS-EXPOSURE-FRONTIER/POPPER.md), eight synthetic test worlds yielded 88.57/83.38/82.35/79.18% for R6/ridge/GRU/Transformer at 100 observations; 91.66/92.11/93.51/93.39% at 10k. R6 had a strong early start in this setup but the diversity target was not met, its fixed rank matches the world latent dimension, and late learning plateaued. General intelligence, energy efficiency and readiness of a personal learner are not established.

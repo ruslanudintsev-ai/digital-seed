@@ -1,6 +1,14 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026, 17:32:56 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 18:33:09 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+
+**MiniGrid exposure scale.** [Архив](MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md) и
+[POPPER](POPPER-MINIGRID-EXPOSURE-SCALE-RESULT.ru.md) подтверждают описательный
+результат до 100k. Fixed 6,25→14,06→68,75→100%, 256/256 успехов на двух
+стартах вместе, средняя длина fixed 23,64→5,42 шага. 1M — NOT_RUN,
+BUDGET_STOP. Replay 41001 совпал за 130,531 с. Worker 533,515625 CPU-с,
+пик RSS 102 105 088 байт, энергия NOT_MEASURED. DoorKey и полная контрольная
+точка в работе. Перенос и удержание между задачами не проверены.
 
 **MiniGrid Q-базис.** [Архив](MINIGRID-PILOT-ARCHIVE.ru.md) и
 [POPPER](POPPER-MINIGRID-PILOT-V3-RESULT.ru.md) фиксируют V1 NOT_RUN,
