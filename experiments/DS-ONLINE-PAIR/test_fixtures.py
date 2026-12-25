@@ -56,6 +56,8 @@ class Fixtures(unittest.TestCase):
         for i in range(540):
             a,b=g.normal(size=(2,32)); y=1 if i%2 else -1
             self.assertEqual(native.predict(a,b),old.predict(b))
+            if old.n:
+                self.assertAlmostEqual(native.score(a,b),b@old.weight+old.bias,delta=1e-8)
             if i<512: self.assertAlmostEqual(native.score(a,b),cum.score(a,b),delta=1e-8)
             native.observe(a,b,y); old.observe(a,b,y); cum.observe(a,b,y); raw.observe(a,b,y)
             np.testing.assert_array_equal(native.x,raw.x)

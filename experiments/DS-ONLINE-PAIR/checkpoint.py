@@ -40,6 +40,8 @@ def checked(template,value):
             raise ValueError("generator type")
     elif type(template)!=type(value):
         raise ValueError("state type")
+    elif isinstance(value,float) and not np.isfinite(value):
+        raise ValueError("nonfinite scalar")
 
 def load_models(models,state):
     if set(state)!=set(models.items):
@@ -52,8 +54,11 @@ def load_models(models,state):
             checked(vars(obj.m),s["m"])
             if s["m"]["cache"] is not None or not 0<=s["m"]["n"]<=s["labels"]<=MAX:
                 raise ValueError("moment count")
+            expected=min(s["labels"],512) if obj.x is not None else s["labels"]
+            if s["m"]["n"]!=expected: raise ValueError("moment capacity")
             for k in ("x","y"):
                 checked(getattr(obj,k),s[k])
+                setattr(obj,k,s[k])
             if obj.basis is None:
                 if s["basis"] is not None: raise ValueError("unexpected basis")
             else:
@@ -67,10 +72,41 @@ def load_models(models,state):
             if set(s)!={"view","n","neural"} or s["view"]!=obj.view or not 0<=s["n"]<=MAX:
                 raise ValueError("network identity")
             if s["neural"]["updates"]!=s["n"]: raise ValueError("network count")
+            neural=s["neural"]
+            template=obj.obj.net.state_dict()
+            if set(neural["net"])!=set(template): raise ValueError("network fields")
+            for k,v in neural["net"].items():
+                t=template[k]
+                if not isinstance(v,torch.Tensor) or v.shape!=t.shape or v.dtype!=t.dtype:
+                    raise ValueError("network tensor")
+                # The causal mask legitimately contains negative infinity.
+                if k=="mask":
+                    if not torch.equal(v,t): raise ValueError("network mask")
+                elif not torch.isfinite(v).all(): raise ValueError("nonfinite network")
+            groups=neural["opt"]["param_groups"]
+            if groups!=obj.obj.opt.state_dict()["param_groups"]:
+                raise ValueError("optimizer configuration")
+            for slot in neural["opt"]["state"].values():
+                if any(not isinstance(v,torch.Tensor) or not torch.isfinite(v).all()
+                       for v in slot.values()):
+                    raise ValueError("optimizer tensor")
+                if slot["step"].shape!=torch.Size([]) or slot["step"].dtype!=torch.float32:
+                    raise ValueError("optimizer step type")
+                if float(slot["step"])!=s["n"]: raise ValueError("optimizer step")
+            ids=neural["opt"]["param_groups"][0]["params"]
+            for idx,param in zip(ids,obj.obj.net.parameters()):
+                if s["n"]:
+                    slot=neural["opt"]["state"][idx]
+                    if any(slot[k].shape!=param.shape or slot[k].dtype!=param.dtype
+                           for k in ("exp_avg","exp_avg_sq")):
+                        raise ValueError("optimizer tensor shape or dtype")
             obj.obj.load(s["neural"])
             obj.n=s["n"]
 
 def save(path,models,stream,half_rng,registration):
+    if any((v.labels if isinstance(v,Linear) else v.n)!=stream.pos
+           for v in models.items.values()):
+        raise ValueError("stream and model counts differ")
     body=pickle.dumps({"version":VERSION,"registration":registration,
         "models":model_state(models),"stream":copy.deepcopy(vars(stream)),
         "half_rng":copy.deepcopy(half_rng.bit_generator.state),
@@ -93,8 +129,28 @@ def load(path,models,stream,half_rng,registration):
         raise ValueError("stream identity")
     if set(s["stream"])!=set(vars(stream)): raise ValueError("stream fields")
     for k,v in vars(stream).items():
-        if isinstance(v,(np.ndarray,np.random.Generator)): checked(v,s["stream"][k])
+        if isinstance(v,(np.ndarray,np.random.Generator,int,float)):
+            checked(v,s["stream"][k])
     if len(s["stream"].get("prefix_keys",[]))>1000: raise ValueError("stream bound")
+    def key_ok(key):
+        return (isinstance(key,tuple) and 1<=len(key)<=3 and
+                all(isinstance(p,tuple) and len(p)==2 and
+                    all(type(v) is int for v in p) and 0<=p[0]<3 and 0<=p[1]<128
+                    for p in key))
+    if "prefix_keys" in s["stream"]:
+        keys=s["stream"]["prefix_keys"]
+        if not isinstance(keys,list) or not all(key_ok(k) for k in keys):
+            raise ValueError("stream keys")
+    if "early" in s["stream"]:
+        early=s["stream"]["early"]
+        if (not isinstance(early,dict) or set(early)!={1,2} or
+            any(not isinstance(v,set) or len(v)>300 or not all(key_ok(k) for k in v)
+                for v in early.values())): raise ValueError("early keys")
+    checked(torch.get_rng_state().numpy(),s["torch_rng"].numpy())
+    for name,obj in models.items.items():
+        count=(s["models"][name]["labels"] if isinstance(obj,Linear)
+               else s["models"][name]["n"])
+        if count!=s["stream"]["pos"]: raise ValueError("stream and model counts differ")
     load_models(models,s["models"])
     vars(stream).update(s["stream"])
     half_rng.bit_generator.state=s["half_rng"]

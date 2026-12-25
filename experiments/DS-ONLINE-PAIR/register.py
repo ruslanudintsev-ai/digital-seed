@@ -15,6 +15,7 @@ def manifest():
     local={p.name:filehash(p) for p in sorted(HERE.glob("*.py"))}
     local["config.json"]=filehash(HERE/"config.json")
     local["README.ru.md"]=filehash(HERE/"README.ru.md")
+    local["registration.v1.json"]=filehash(HERE/"registration.v1.json")
     sources=["experiments/DS-EXPOSURE-FRONTIER/world.py",
              "experiments/DS-EXPOSURE-FRONTIER/models.py",
              "experiments/DS-ADAPTIVE-REPRESENTATION/model.py"]
@@ -24,17 +25,31 @@ def manifest():
         record=d.read_text("RECORD")
         if record is None: raise RuntimeError("missing distribution RECORD: "+name)
         deps[name]={"version":d.version,"record_sha256":digest(record.encode())}
+    protocols=["research/POPPER-ONLINE-PAIR.ru.md","research/MENDEL-ONLINE-PAIR.ru.md"]
     return {"local":local,"historical":{p:filehash(ROOT/p) for p in sources},
+            "protocols":{p:filehash(ROOT/p) for p in protocols},
             "dependencies":deps,"python":sys.version,"platform":platform.platform()}
 def main():
     if sys.argv[1:]==["--check"]:
-        if json.loads(REG.read_text(encoding="utf-8"))["manifest"]!=manifest():
+        reg=json.loads(REG.read_text(encoding="utf-8"))
+        cfg=json.loads((HERE/"config.json").read_text(encoding="utf-8"))
+        if reg["manifest"]!=manifest() or any(reg[k]!=cfg[k] for k in ("dev_seeds","test_seeds")):
             raise SystemExit("manifest mismatch")
         print("registration verified"); return
-    if sys.argv[1:]!=["--create"]: raise SystemExit("use --create or --check")
-    if REG.exists(): raise SystemExit("registration already exists")
+    if sys.argv[1:] not in (["--create"],["--revise"]):
+        raise SystemExit("use --create, --revise or --check")
+    if sys.argv[1:]==["--revise"]:
+        if not REG.exists() or filehash(REG)!=filehash(HERE/"registration.v1.json"):
+            raise SystemExit("revision requires exact archived predecessor")
+    elif REG.exists(): raise SystemExit("registration already exists")
     cfg=json.loads((HERE/"config.json").read_text(encoding="utf-8"))
-    REG.write_text(json.dumps({"manifest":manifest(),"dev_seeds":cfg["dev_seeds"],
+    REG.write_text(json.dumps({"revision":2,"history":{
+        "previous":"registration.v1.json",
+        "previous_sha256_lf":filehash(HERE/"registration.v1.json"),
+        "code_commit":"7fa69a728e0ed13aff3a1ea95b69995d1d98ec43",
+        "protocol_commit":"ff20ff1f95f43ac4191df3b3400c0173ea9fc083",
+        "reason":"Pre-world POPPER audit: measured quality costs, cumulative budget supervision, strict checkpoint restoration and independent fixtures. No world runs."},
+        "manifest":manifest(),"dev_seeds":cfg["dev_seeds"],
         "test_seeds":cfg["test_seeds"],"seed_audit":{
         "origin":"reserved date-prefixed integers, selected before any world",
         "scope":"all locally available Git refs and working tree experiments/research/docs; external runs unknown",

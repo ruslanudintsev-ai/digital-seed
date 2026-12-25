@@ -1,19 +1,33 @@
 {
+  "revision": 2,
+  "history": {
+    "previous": "registration.v1.json",
+    "previous_sha256_lf": "f02e2ccf864422aff4b697b1cb388ee8c9eed71885d2b14bf639c51589477f29",
+    "code_commit": "7fa69a728e0ed13aff3a1ea95b69995d1d98ec43",
+    "protocol_commit": "ff20ff1f95f43ac4191df3b3400c0173ea9fc083",
+    "reason": "Pre-world POPPER audit: measured quality costs, cumulative budget supervision, strict checkpoint restoration and independent fixtures. No world runs."
+  },
   "manifest": {
     "local": {
-      "checkpoint.py": "0166d310735ba942217d152abcd563a21e5c41f9e65a4e63ef8c199927dd10d4",
+      "checkpoint.py": "25c11da8b85b8a672f390e5710f10253d15a718b774c4612edb0f91811182987",
       "learners.py": "76e29cafe575b804fff60ce82185404ac887f3937cf6be43586a8205bfd13432",
       "metrics.py": "d03415bf7ae3d9293ff82242e1653b560f6bb4fae586a2aaf79aaf45e7038f91",
-      "register.py": "08a5e7cb835f89f210cd7cc4d047a21886463d60818824848a2a861510486266",
-      "run.py": "2c105299af980be23275556c5a65fca4255ae4847ff5a508ee23e9313fec223f",
-      "test_fixtures.py": "694024ce7745bb51e49f5d1c4f7c82c0b363df34beee0420cf6b15eb3e66b5f9",
+      "register.py": "b6f3b33859e7371cf09667c6c302df284eb08c1a627931374de54bd05981642b",
+      "run.py": "a040de79e9c68e2f4767e9c86b027057eeafd9bd141c217da6fbe886a00b19ce",
+      "test_fixtures.py": "50663e4d4d3eab9742af8272087c5bc2a7c3a9184d89501eab10c85fa515c97f",
+      "test_review.py": "c8e8113aa6437fcfd8abc588939d73fa1b06f2733372c3f15aaf650c2c55c73e",
       "config.json": "9c4957cc29227cdc530675c97193e5c64f0848176b46bbed113b0835423d28e8",
-      "README.ru.md": "6fe06b061b0cc1c46434299a1d2ed68f53834d3188d386d19fffd650d373112a"
+      "README.ru.md": "553b7dee4c46bc956ec6cf3ebbdca2a6d68e3910b9fd7de20e29b70b7b63f7de",
+      "registration.v1.json": "f02e2ccf864422aff4b697b1cb388ee8c9eed71885d2b14bf639c51589477f29"
     },
     "historical": {
       "experiments/DS-EXPOSURE-FRONTIER/world.py": "ae3f47c449e7bb315f842c559a918db4b8124b375a1e2ef7ec5047c347cfd6f1",
       "experiments/DS-EXPOSURE-FRONTIER/models.py": "86c2e6402e596fc87016f2df77d958da514c15ccedfde55f6f57df800728dada",
       "experiments/DS-ADAPTIVE-REPRESENTATION/model.py": "dbde3d9a847312223c2969d896d620ce3ec2543639a0b1b5a734d5250a92479f"
+    },
+    "protocols": {
+      "research/POPPER-ONLINE-PAIR.ru.md": "07ec9996560d4fa45bdd4f4afe247938ed35c8c00c4bf1ccb4d8b805a11c7ed2",
+      "research/MENDEL-ONLINE-PAIR.ru.md": "b29dffe37226a9aa85aafacdc41cc3ce51cb1ee735709fbd1461bef96d415ab5"
     },
     "dependencies": {
       "numpy": {
