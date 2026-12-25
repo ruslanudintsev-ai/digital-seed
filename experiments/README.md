@@ -65,6 +65,11 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 DS-B001: numerical default audit completed; human reference comparison provisional; biological validation not passed. [Protocol](DS-B001-PROTOCOL.md) and [report](DS-B001/REPORT.ru.md). See [biological reference methodology](../docs/BIOLOGY-FIRST.md) and [research decisions](../docs/RESEARCH-DECISIONS-2026-12-22.ru.md). Legacy experiments remain unchanged.
 
+## DS-CONTEXT-ABA
+
+- [v1 registration](DS-CONTEXT-ABA/PROTOCOL.md) — not run.
+- [v2 protocol](DS-CONTEXT-ABA-V2/PROTOCOL.md) and [archive](../research/DS-CONTEXT-ABA-V2-ARCHIVE.ru.md) — protocol and numeric PASS, primary/retention/noise FAIL, integration STOP. [Independent POPPER](../research/POPPER-DS-CONTEXT-ABA-V2-RESULT.ru.md).
+
 ## Required per-experiment report
 
 Definition and hypothesis; preregistration commit; seed/config and environment provenance; all baseline and candidate runs; raw metrics and hashes; resource use; failure/timeout/OOM reasons; deviations and limitations; conclusion linked to the original criterion; reproducibility command once implementation exists.
