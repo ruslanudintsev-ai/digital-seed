@@ -16,7 +16,11 @@
 
 The biology-first experiments are retained as a research foundation. Current priority: a persistent local instance foundation and controlled checks of learnable environments; evolutionary selection is not yet running. No paid computation without approval; CPU-first on Ryzen 7 5800H, RTX 3060 6 GB and 32 GB RAM.
 
-## Research status — 23 December 2026
+## Research status — 25 December 2026
+
+In the latest [independently audited four-learner comparison](experiments/DS-EXPOSURE-FRONTIER/POPPER.md), eight synthetic test worlds yielded 88.57/83.38/82.35/79.18% for R6/ridge/GRU/Transformer at 100 observations; 91.66/92.11/93.51/93.39% at 10k. R6 had a strong early start in this setup but the diversity target was not met, its fixed rank matches the world latent dimension, and late learning plateaued. General intelligence, energy efficiency and readiness of a personal learner are not established.
+
+### Biological foundation (23 December)
 
 DS-E001–E009 explored spiking, recurrent activity, local plasticity, association and context. They identified interference and unstable retention; general learning has not been demonstrated.
 

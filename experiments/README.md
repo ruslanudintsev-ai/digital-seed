@@ -4,6 +4,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Latest benchmarks and audits
 
+- [EXPOSURE FRONTIER](DS-EXPOSURE-FRONTIER/results/REPORT.ru.md) · [independent audit](DS-EXPOSURE-FRONTIER/POPPER.md): 4 DEV + 8 TEST, 100 labels R6/ridge/GRU/Transformer 88.57/83.38/82.35/79.18%; 10k 91.66/92.11/93.51/93.39%. R6 diverse−limited +0.56 pp, below 5 pp goal. Local plateau, no integration; CPU timing approximate, no energy claim. Checkpoint original REVISE, separate strict post-run adapters PASS.
+
 - [RANK](DS-RANK/REPORT.md) · [independent audit](DS-RANK/POPPER.md): SENSITIVE, fixed birth rank materially changes results; true rank changes nuisance dimensions and signal energy too. No automatic rank discovery.
 
 - [EXPOSURE](DS-EXPOSURE/REPORT.md) · [independent audit](DS-EXPOSURE/POPPER.md): 100/1k/10k/100k varied pairs 23.44/90.23/99.28/99.87%; repeated 14.84% at 100k. GO bounded sensory transfer, REVISE exact checkpoint archival, no semantic transfer or integration.
