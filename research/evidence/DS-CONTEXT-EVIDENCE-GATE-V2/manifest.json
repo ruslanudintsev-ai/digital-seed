@@ -1,0 +1,13 @@
+{
+  "files": {
+    "dev/result.json": "0a3f461e7ef4344838a4ca836228b62886ba44e2b93ae6b19bd2ddb7be757c18",
+    "dev/rows.jsonl": "5f1f1516f7c73824f796a5f385786bfe9aa37c033257cd6dbd8767931535a486",
+    "dev/summary.json": "505e7fd6ead2ef8b533ea8e4717db4c68276f68aae3db3b134d6940941dc3afa",
+    "gate.json": "ad13db023fc8a9be69f438906ce474ab2e7b798d7bb4a292176b1c0e38d95129",
+    "test/result.json": "f31952e2d68ea6f314129481c40e444bf200fdd2e7b390b429e529cad80c388c",
+    "test/rows.jsonl": "a30008e915e51cbcf264103c0e78301a07573c32fe85a4cf3ad840517e5eefc0",
+    "test/summary.json": "1bebd4bedd3b712bd71bbf239ba02abfa8e130bf7fcc706c68db6d721cba9b7c"
+  },
+  "registration_sha256": "fd8b1a126aac99648e01874acb9c9a9a0058e6b1b5e0e48eb21826288dc56b1e",
+  "version": 2
+}
