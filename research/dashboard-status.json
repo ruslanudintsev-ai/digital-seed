@@ -1,12 +1,11 @@
 {
-  "updated_at": "2026-12-25T15:55:18+05:00",
+  "updated_at": "2026-12-25T17:32:56+05:00",
   "owner": "Руслан",
   "tasks": [
     {
       "status": "завершено",
       "roles": [
         "ARGON",
-        "CODEX",
         "POPPER"
       ],
       "name": "CONTEXT EVIDENCE GATE V2: PASS протокола и доступных чисел, FAIL совокупной гипотезы, STOP интеграции и настройки на TEST. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. Энергия NOT_MEASURED"
@@ -21,10 +20,17 @@
     {
       "status": "завершено",
       "roles": [
-        "DARWIN",
+        "CODEX",
         "MENDEL"
       ],
-      "name": "MiniGrid: подготовка адаптера завершена (PR46), игровой пилот NOT_RUN"
+      "name": "MiniGrid Q-базис архивирован: V1 NOT_RUN, V2 DEV PASS, V3 DEV FAIL, TEST NOT_RUN; новые Q-запуски STOP"
+    },
+    {
+      "status": "ожидает",
+      "roles": [
+        "DARWIN"
+      ],
+      "name": "Игровая программа MiniGrid → DoorKey → Crafter: следующая проверка требует отдельной регистрации"
     },
     {
       "status": "завершено",

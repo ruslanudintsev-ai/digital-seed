@@ -56,3 +56,13 @@ research/evidence/DS-CONTEXT-ABA-V2/**/rows.jsonl whitespace=cr-at-eol
 # Preserve exact audited context evidence gate bytes.
 research/evidence/DS-CONTEXT-EVIDENCE-GATE-V2/** -text
 research/evidence/DS-CONTEXT-EVIDENCE-GATE-V2/**/rows.jsonl whitespace=cr-at-eol
+
+# Preserve exact released MiniGrid evidence and review bytes.
+research/evidence/MINIGRID-PILOT/** -text
+research/MINIGRID-PILOT-V2-DEV-POPPER.json -text
+research/MINIGRID-PILOT-V3-DEV-POPPER.json -text
+
+# Preserve exact audited eligibility evidence and attestations.
+research/evidence/MINIGRID-ELIGIBILITY-V2/** -text
+research/MINIGRID-ELIGIBILITY-V2-DEV-POPPER.json -text
+research/MINIGRID-ELIGIBILITY-V2-TEST-POPPER.json -text
