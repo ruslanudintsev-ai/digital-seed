@@ -117,6 +117,7 @@ def build(root=ROOT):
     reports = []
     paths = [*research.glob("MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md"),
              *research.glob("MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md"),
+             *research.glob("MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md"),
              *(root / "experiments").glob("DS-E014-*/REPORT.md"),
              *(root / "experiments").glob("DS-BENCH*/REPORT.md"),
              *(root / "experiments").glob("DS-E015-*/REPORT.md"),
@@ -146,6 +147,9 @@ def build(root=ROOT):
         if path.name == "MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md":
             label = "MiniGrid exposure scale"
             review_badge = badge("POPPER · PASS / BUDGET_STOP", "done")
+        if path.name == "MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md":
+            label = "MiniGrid Transformer control"
+            review_badge = badge("POPPER · PASS / descriptive", "done")
         reports.append(f'<li><div><a href="{escape(url)}"><strong>{escape(label)}</strong></a>'
                        f' {review_badge}<p>{inline(summary)}</p>{measurements}</div></li>')
     latest_resources = "Нет документированных замеров."
@@ -181,6 +185,12 @@ def build(root=ROOT):
         measured = next((p for p in paragraphs(source) if "CPU-с" in p and "Supervisor" in p), None)
         if measured:
             latest_resources = "MiniGrid exposure scale: " + measured
+    transformer_archive = research / "MINIGRID-TRANSFORMER-CONTROL-ARCHIVE.ru.md"
+    if transformer_archive.is_file():
+        source = transformer_archive.read_text(encoding="utf-8-sig")
+        measured = next((p for p in paragraphs(source) if "CPU-с" in p and "RSS" in p), None)
+        if measured:
+            latest_resources = "MiniGrid Transformer control: " + measured
     priorities = re.findall(r"(?m)^\d+\.\s+(.+)$", backlog)
     priority_html = "".join(f"<li>{inline(p)}</li>" for p in priorities)
     snapshot_label = updated.strftime("%d.%m.%Y %H:%M")

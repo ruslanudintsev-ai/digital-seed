@@ -71,3 +71,7 @@ research/MINIGRID-ELIGIBILITY-V2-TEST-POPPER.json whitespace=cr-at-eol
 # Preserve exact MiniGrid exposure evidence and external attestation bytes.
 research/evidence/MINIGRID-EXPOSURE-SCALE/** -text
 research/MINIGRID-EXPOSURE-SCALE-POPPER.json -text
+
+# Preserve the exact audited Transformer evidence and authorization bytes.
+research/evidence/MINIGRID-TRANSFORMER-CONTROL/** -text
+research/MINIGRID-TRANSFORMER-CONTROL-POPPER.json -text
