@@ -218,15 +218,36 @@ V1 и мост сохранены. В v2 используются новые DEV
 3.12.10. Научные DEV и TEST — NOT_RUN. Следующий шаг — независимый POPPER
 для нового lock. Интеграция ядра не разрешена.
 
-### MiniGrid Empty — масштаб собственного опыта E020
+### MiniGrid Empty v3 · привязка разрешения TEST
 
-[Отдельная регистрация](../experiments/minigrid_exposure_scale/PROTOCOL.md) фиксирует непрерывные жизни до 1M действий, парный random и замороженные пробы. Кандидат, мост и v1/v2 сохранены. Научный запуск NOT_RUN; требуются независимый POPPER и проверка точного lock. Продолжение после завершения процесса не поддерживается. Интеграция ядра не разрешена.
+[Протокол](../experiments/minigrid_pilot_v3/PROTOCOL.md) и
+[lock](../experiments/minigrid_pilot_v3/lock.json) фиксируют новый чистый
+повтор после замечания [POPPER](../research/POPPER-MINIGRID-PILOT-V2-TEST.ru.md).
+SHA-256 lock: `18cce7b2d7aa459adbba6eef99f86bec083b01f1fea78d9dd321822d02a85434`. V2 DEV прошёл критерий, TEST — NOT_RUN
+из-за отсутствия точной привязки DEV к разрешению TEST. V3 требует три
+хеша в отдельном TEST-review до создания среды. Критерии, обучение и бюджет
+сохранены. Проверены синтетические фикстуры; зарегистрированные DEV/TEST —
+NOT_RUN. Энергия NOT_MEASURED. Следующий шаг — независимый POPPER для V3 lock.
 
-### MiniGrid Empty — контроль Transformer с нуля
+### MiniGrid E020 eligibility v2 · завершённый TEST
 
-[Протокол](../experiments/minigrid_transformer_control/PROTOCOL.md) фиксирует
-отдельный малый Transformer и сравнение с E020 и random на этапах до 100k.
-Seeds уже известны, независимое подтверждение E020 не заявляется. Проверки
-проводятся на синтетических данных. Научный запуск NOT_RUN до независимого
-POPPER для точного lock. Следующий шаг — проверка регистрации и ограниченный
-запуск без изменения прежних архитектур.
+[Архив](../research/MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md) и
+[POPPER](../research/POPPER-MINIGRID-ELIGIBILITY-V2-TEST.ru.md) фиксируют
+PASS свидетельств и повтора жизни 29001, FAIL первичного критерия.
+Eligibility 21,875% против random 6,25% и TableQ 50% на fixed.
+Выигрыш +15,625 п.п. прошёл порог, обязательные 50% не достигнуты.
+Перенос и удержание между задачами NOT_RUN. Диагностика 17001 —
+NOT_REGISTERED, исключена из вывода. Цена worker DEV/TEST 28,859/46,125
+CPU-с, энергия NOT_MEASURED. STOP настройки по TEST и интеграции.
+Следующий долгий эксперимент требует отдельного worktree и регистрации
+неизменного протокола до открытия новых seed.
+
+### MiniGrid Empty · масштаб собственного опыта
+
+[Архив](../research/MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md) и
+[POPPER](../research/POPPER-MINIGRID-EXPOSURE-SCALE-RESULT.ru.md) подтверждают
+описательную кривую fixed 6,25→14,06→68,75→100% до 100k действий на жизнь.
+На 100k — 256/256 успехов на двух стартах одной раскладки. Средняя длина
+fixed снизилась с 23,64 до 5,42 шага. 1M — NOT_RUN после BUDGET_STOP.
+Независимый replay 41001 совпал за 130,531 с. Перенос и удержание между
+задачами не проверены. DoorKey и полная контрольная точка в работе.

@@ -1,0 +1,7 @@
+{
+  "reviewer": "POPPER",
+  "decision": "PASS",
+  "lock_sha256": "18cce7b2d7aa459adbba6eef99f86bec083b01f1fea78d9dd321822d02a85434",
+  "phases": ["dev"],
+  "evidence": "research/POPPER-MINIGRID-PILOT-V3-PREREG.ru.md; registration commit 68a23df60167803bd8efcca6f5c2db16104164cc"
+}
