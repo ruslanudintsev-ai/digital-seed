@@ -200,6 +200,38 @@ class Review(unittest.TestCase):
             checkpoint.load(path, restored, other, rng, "synthetic")
             equal(self, checkpoint.model_state(models), checkpoint.model_state(restored))
 
+    def test_report_includes_reference_prequential(self):
+        names=list(Models(21).items)
+        y=np.array([1,-1],dtype=np.int8)
+        arrays={"online_y":np.tile(y,5000),
+                "online_pred":np.tile(y,5000)[:,None]*np.ones((1,len(names)),dtype=np.int8)}
+        for point in run.POINTS:
+            for probe in run.PROBES:
+                if probe=="k2" and point<300: continue
+                arrays[f"{point}_{probe}_y"]=y
+                for name in names:
+                    arrays[f"{point}_{probe}_{name}"]=y
+                    if name.startswith("r6cum"):
+                        for diag in ("u","scaled","scaled_u"):
+                            arrays[f"{point}_{probe}_{name}_{diag}"]=y
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)
+            reg=out/"registration.json"
+            run.write(reg,{"test_seeds":[11]})
+            d=out/"test"/"11"
+            d.mkdir(parents=True)
+            np.savez_compressed(d/"raw.npz",**arrays)
+            run.write(d/"complete.json",{"registration":run.sha(reg)})
+            run.write(d/"progress.json",{"methods":names,
+                "quality_costs_cpu_wall_s":{str(p):{k:[1.,1.] for k in names}
+                                            for p in run.POINTS}})
+            with patch.object(run,"REG",reg), patch.object(run,"verify",lambda:run.read(reg)):
+                run.report(out)
+            result=run.read(out/"report.json")
+            self.assertEqual(set(result["prequential"]),set(names))
+            self.assertEqual(set(result["retention"]),set(names))
+            self.assertEqual(len(result["primary"]),4)
+
     def test_diagnostics_against_batch(self):
         g = np.random.default_rng(81)
         obj = Linear("r6cum", "m", 12)

@@ -308,6 +308,7 @@ def report(out):
                 else None for a,b in zip(left,right)]
         result["paired_quality_cost"][name]={"reference":ref,"world_ratios":ratios,
             "interpretation":"conditional on both reaching target; null means censored"}
+    for name in names:
         intervals=[]
         for z,_ in data:
             j=names.index(name); y=z["online_y"]; pred=z["online_pred"][:,j]
