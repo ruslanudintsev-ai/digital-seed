@@ -115,7 +115,7 @@ def build(root=ROOT):
         tzinfo=updated.tzinfo).isoformat()
 
     reports = []
-    for path in sorted([*(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md"), *(root / "experiments").glob("DS-E016-*/REPORT.md"), *(root / "experiments").glob("DS-E017-*/REPORT.md"), *(root / "experiments").glob("DS-R6-PLATEAU-A2/results/REPORT.ru.md")]):
+    for path in sorted([*research.glob("MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md"), *(root / "experiments").glob("DS-E014-*/REPORT.md"), *(root / "experiments").glob("DS-BENCH*/REPORT.md"), *(root / "experiments").glob("DS-E015-*/REPORT.md"), *(root / "experiments").glob("DS-E016-*/REPORT.md"), *(root / "experiments").glob("DS-E017-*/REPORT.md"), *(root / "experiments").glob("DS-R6-PLATEAU-A2/results/REPORT.ru.md")]):
         source = path.read_text(encoding="utf-8-sig")
         summary = paragraphs(source)[0]
         if len(summary) > 400:
@@ -134,7 +134,8 @@ def build(root=ROOT):
             measurements = (f'<details><summary>Выдержка измерений</summary><div class="scroll">'
                             f'<table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></details>')
         url = GITHUB + quote(path.relative_to(root).as_posix())
-        reports.append(f'<li><div><a href="{escape(url)}"><strong>{escape(path.parent.name)}</strong></a>'
+        label = "MiniGrid E020 eligibility v2" if path.name == "MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md" else path.parent.name
+        reports.append(f'<li><div><a href="{escape(url)}"><strong>{escape(label)}</strong></a>'
                        f' {review_badge}<p>{inline(summary)}</p>{measurements}</div></li>')
     latest_resources = "Нет документированных замеров."
     archive = research.parent / "experiments/DS-R6-PLATEAU-A2/ARCHIVE.ru.md"
@@ -157,6 +158,12 @@ def build(root=ROOT):
         measured = next((p for p in paragraphs(source) if "CPU-с" in p and "RSS" in p), None)
         if measured:
             latest_resources = "R6 plateau A2: " + measured
+    eligibility_archive = research / "MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md"
+    if eligibility_archive.is_file():
+        source = eligibility_archive.read_text(encoding="utf-8-sig")
+        measured = next((p for p in paragraphs(source) if "CPU-с" in p and "RSS" in p), None)
+        if measured:
+            latest_resources = "MiniGrid eligibility v2: " + measured
     priorities = re.findall(r"(?m)^\d+\.\s+(.+)$", backlog)
     priority_html = "".join(f"<li>{inline(p)}</li>" for p in priorities)
     snapshot_label = updated.strftime("%d.%m.%Y %H:%M")

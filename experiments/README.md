@@ -102,3 +102,10 @@ No evidence of learning or intelligence is claimed from single-neuron dynamics.
 - **DS-ADAPTIVE-REPRESENTATION:** [report](DS-ADAPTIVE-REPRESENTATION/REPORT.ru.md), [POPPER audit](DS-ADAPTIVE-REPRESENTATION/POPPER.md). Dev PASS; 16 heldout worlds, no window-metric advantage, retention 16/16, resource gate PASS, REVISE nested checkpoint validation; STOP integration.
 
 - **DS-ADAPTIVE-CHECKPOINT:** [report](DS-ADAPTIVE-CHECKPOINT/REPORT.ru.md), [POPPER](DS-ADAPTIVE-CHECKPOINT/POPPER.md). Separate synthetic JSON checkpoint v2; independent 64/64 exact restart and 7+5 tests; no historical changes.
+
+## MiniGrid E020 eligibility v2
+
+[Протокол](minigrid_eligibility_v2/PROTOCOL.md) и
+[архив](../research/MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md) сохраняют
+DEV FEASIBLE, TEST primary FAIL и PASS независимой проверки свидетельств.
+Проверка архива без обучения — `python scripts/verify_minigrid_eligibility_v2_archive.py`.

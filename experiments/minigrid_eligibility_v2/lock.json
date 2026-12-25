@@ -1,0 +1,24 @@
+{
+  "files": {
+    "experiments/minigrid_eligibility_v2/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "experiments/minigrid_eligibility_v2/PROTOCOL.md": "c560145acc9445f49c2c82598362d86c520987b82ebcc879f43bb6e3e8e300b5",
+    "experiments/minigrid_eligibility_v2/REGISTRATION-DIFF.md": "11ce5fe07f7bcc69f156f07e961af3ea7eb6c3d4595adc1db69a074e716fa56a",
+    "experiments/minigrid_eligibility_v2/__init__.py": "b82ed459fd33c75c2c9ed67697dda3e92c1f933b0025890b0092bf5157d3ca34",
+    "experiments/minigrid_eligibility_v2/engine.py": "bdbff3da7e23e0aefc444a24ac637d647900806adc9a6a7f5fd8432eb0f80cbf",
+    "experiments/minigrid_eligibility_v2/metrics.py": "0534ec61dcba4adcdd7ff64847c2f26ed532440e5cf7e4cbd9a4708ba585a576",
+    "experiments/minigrid_eligibility_v2/q_control.py": "2bb9c704c31942666141d02f3532e6c8a166a3543b7b1a304ba8a97d7626a28c",
+    "experiments/minigrid_eligibility_v2/runner.py": "1eeebe58efc2ecc14d6a711ccfa421e0edd82b0940079aa76035922afe9011d8",
+    "experiments/minigrid_eligibility_v2/runtime.py": "66ecc3802cc2ec97fef6bcda6c21a17103cb84b11b7de1314b09c3730ae0dc76",
+    "experiments/minigrid_eligibility_v2/scope.py": "279ad54df8381a7f49bede0cc6d25cda071a58756fe414a5ce72c0c52c4d724b",
+    "experiments/minigrid_eligibility_v2/spec.json": "c302be29a3414ddfbdd049a88f2d59fbf4fd8142622d1fc1a5a074a0cec3805e",
+    "experiments/minigrid_eligibility_v2/test_experiment.py": "5b4221ae0eff33b2c01cead6b432ec537d470df333a62dae6af7afdfd271c430",
+    "experiments/minigrid_preparation/__init__.py": "2d922353e67586450ba6fa928657321523872ccf9875e5e5a48957f7672701a4",
+    "experiments/minigrid_preparation/adapter.py": "4a5c3eaa00b0631a20508ec8352d55bff9349ea83be3d2380070cf8fd744912f",
+    "experiments/minigrid_preparation/requirements.txt": "fdda818f6c9e3dbf9f22bd2e7cd67b0b9efcd120f62e9491f4b1d6607ca33310",
+    "experiments/minigrid_seed_bridge/__init__.py": "5a2fd17428b5c31ecd0b671080bff2067c5a6c4866ef08d6f1ab124bfa25e57b",
+    "experiments/minigrid_seed_bridge/bridge.py": "817e23bd229620447a7b5edd812e68b6f2541d7e0940ca5f26f838dcdbc40ac7",
+    "experiments/minigrid_seed_bridge/policy.py": "1f13d6125ee22a6ccb5a01fa01c3618e43e70a750e8cdbe0cce490137a31bc1a"
+  },
+  "schema": 1,
+  "text_hash": "sha256-lf"
+}

@@ -1,0 +1,19 @@
+{
+  "reviewer": "POPPER",
+  "decision": "AUTHORIZE_TEST",
+  "lock_sha256": "7c26b00560836a18c427bc0d9fa39a5a513ff06a95ae3c0c9183a5d43d331eef",
+  "phase": "test",
+  "checks": [
+    "protocol",
+    "source_and_controls",
+    "seed_separation",
+    "budget",
+    "boundary",
+    "dev_feasibility",
+    "exact_dev_bytes"
+  ],
+  "evidence": "research/POPPER-MINIGRID-ELIGIBILITY-V2-DEV.ru.md",
+  "dev_receipt_sha256": "444e6e95a728a31d835350a3ed8bff17bdd8d2051bbafac776caa5ef248d0d3a",
+  "results_sha256": "ec208f705272f07d4a40c418169885cc05a8a168f914f6f2cb2ceb0f727cce63",
+  "trace_sha256": "ebbd5e114035cfd2f08438d4b251782d8df88be948ab08c113b9aa528e1afc20"
+}

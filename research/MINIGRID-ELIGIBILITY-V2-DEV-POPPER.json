@@ -1,0 +1,14 @@
+{
+  "reviewer": "POPPER",
+  "decision": "AUTHORIZE_DEV",
+  "lock_sha256": "7c26b00560836a18c427bc0d9fa39a5a513ff06a95ae3c0c9183a5d43d331eef",
+  "phase": "dev",
+  "checks": [
+    "protocol",
+    "source_and_controls",
+    "seed_separation",
+    "budget",
+    "boundary"
+  ],
+  "evidence": "research/POPPER-MINIGRID-ELIGIBILITY-V2-PREREG.ru.md"
+}

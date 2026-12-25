@@ -1,0 +1,23 @@
+{
+  "files": {
+    "experiments/minigrid_eligibility_v1/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "experiments/minigrid_eligibility_v1/PROTOCOL.md": "65e0a9bdb0491711c87e4529b7cfe7bcfd433ca9fdfe479b6634c852c98d4675",
+    "experiments/minigrid_eligibility_v1/__init__.py": "b82ed459fd33c75c2c9ed67697dda3e92c1f933b0025890b0092bf5157d3ca34",
+    "experiments/minigrid_eligibility_v1/engine.py": "bdbff3da7e23e0aefc444a24ac637d647900806adc9a6a7f5fd8432eb0f80cbf",
+    "experiments/minigrid_eligibility_v1/metrics.py": "0534ec61dcba4adcdd7ff64847c2f26ed532440e5cf7e4cbd9a4708ba585a576",
+    "experiments/minigrid_eligibility_v1/q_control.py": "2bb9c704c31942666141d02f3532e6c8a166a3543b7b1a304ba8a97d7626a28c",
+    "experiments/minigrid_eligibility_v1/runner.py": "8533e1e9e43e12469f4332e745679ae119d3cbb04a290eef9abe0a5b4ea52d6d",
+    "experiments/minigrid_eligibility_v1/runtime.py": "543b071f64347eca07a2e0488a1a08fbb8cbf890c637ba02f7d857d6a034a13b",
+    "experiments/minigrid_eligibility_v1/scope.py": "279ad54df8381a7f49bede0cc6d25cda071a58756fe414a5ce72c0c52c4d724b",
+    "experiments/minigrid_eligibility_v1/spec.json": "4848cc16da90ad8b924a1a0b3025382232fed9ebc1a5a3f0d8f70fa1e77d5775",
+    "experiments/minigrid_eligibility_v1/test_experiment.py": "eee0c58e095e6c0908086e5a99daf41c7f8a18d90d61520d6eb81d2e4a010e6b",
+    "experiments/minigrid_preparation/__init__.py": "2d922353e67586450ba6fa928657321523872ccf9875e5e5a48957f7672701a4",
+    "experiments/minigrid_preparation/adapter.py": "4a5c3eaa00b0631a20508ec8352d55bff9349ea83be3d2380070cf8fd744912f",
+    "experiments/minigrid_preparation/requirements.txt": "fdda818f6c9e3dbf9f22bd2e7cd67b0b9efcd120f62e9491f4b1d6607ca33310",
+    "experiments/minigrid_seed_bridge/__init__.py": "5a2fd17428b5c31ecd0b671080bff2067c5a6c4866ef08d6f1ab124bfa25e57b",
+    "experiments/minigrid_seed_bridge/bridge.py": "817e23bd229620447a7b5edd812e68b6f2541d7e0940ca5f26f838dcdbc40ac7",
+    "experiments/minigrid_seed_bridge/policy.py": "1f13d6125ee22a6ccb5a01fa01c3618e43e70a750e8cdbe0cce490137a31bc1a"
+  },
+  "schema": 1,
+  "text_hash": "sha256-lf"
+}
