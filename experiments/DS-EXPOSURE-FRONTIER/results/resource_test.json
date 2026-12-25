@@ -1,0 +1,15 @@
+{
+  "phase": "test",
+  "status": "PASS",
+  "exit_code": 0,
+  "cpu_s": 1132.09375,
+  "wall_s": 1074.366859700007,
+  "peak_worker_rss_bytes": 622239744,
+  "prior_cpu_wall_s": [
+    759.375,
+    723.5536783999996
+  ],
+  "stop_reason": null,
+  "worker_status": "PASS",
+  "lock_sha256": "d5dae11478072bf15428880eff052c26e838a808d07b4faaf298bd7642966914"
+}

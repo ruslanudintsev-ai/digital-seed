@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "tests": 2,
+  "nested_corruptions": 4,
+  "continuation_steps": 64,
+  "arms": 2,
+  "cpu_s": 60.59375,
+  "wall_s": 61.96036050003022,
+  "scope": "Post-run synthetic two-arm checkpoint validation; no DEV/TEST retraining",
+  "rss_bytes": 615591936
+}
