@@ -43,3 +43,4 @@ research/POPPER-R6-PLATEAU-REPAIR.ru.md -text
 
 # Registration hashes cover the exact bytes of these files.
 experiments/DS-CONTEXT-ABA/* text eol=lf
+experiments/DS-CONTEXT-ABA-V2/* text eol=lf
