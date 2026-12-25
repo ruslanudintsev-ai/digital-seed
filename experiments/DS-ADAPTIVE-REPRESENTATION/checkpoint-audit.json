@@ -1,0 +1,7 @@
+{
+  "case": "missing nested learner.x, valid envelope checksum",
+  "incomplete_accepted": true,
+  "pilot_replayed": false,
+  "protocol_compliance": "REVISE",
+  "scope": "post-run synthetic structural audit"
+}

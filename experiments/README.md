@@ -74,3 +74,5 @@ No evidence of learning or intelligence is claimed from single-neuron dynamics.
 - **DS-RANK-SNR-DIAGNOSTIC:** [report](DS-RANK-SNR-DIAGNOSTIC/REPORT.md), [POPPER audit](DS-RANK-SNR-DIAGNOSTIC/POPPER.md). 240 paired dev lives, 36 independent repeated. Matching total signal and nuisance power did not rescue low-rank performance. Privileged projection helps, but confounds true rank and nuisance removal. STOP tuning/integration.
 
 - **DS-CATCH-GAME:** [report](DS-CATCH-GAME/REPORT.md), [POPPER](DS-CATCH-GAME/POPPER.md). Playable coordinate-input Catch, from-scratch unchanged LIFE003 Model/Q/random. Acquisition and short mean return PASS; model 59.77%, Q 100%, random 20.70%. No transfer claim.
+
+- **DS-ADAPTIVE-REPRESENTATION:** [report](DS-ADAPTIVE-REPRESENTATION/REPORT.ru.md), [POPPER audit](DS-ADAPTIVE-REPRESENTATION/POPPER.md). Dev PASS; 16 heldout worlds, no window-metric advantage, retention 16/16, resource gate PASS, REVISE nested checkpoint validation; STOP integration.

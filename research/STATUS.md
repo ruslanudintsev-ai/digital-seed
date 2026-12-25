@@ -1,6 +1,6 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 24.12.2026, 17:39 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 09:42 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
 
 **Главная цель:** один локальный, постоянно обучающийся экземпляр без предобучения, с сохраняемым опытом и измеримой эффективностью.
 
@@ -130,3 +130,5 @@ ARGON читает эту панель перед постановкой зад�
 - [CATCH POPPER](../experiments/DS-CATCH-GAME/POPPER.md): PASS приобретения навыка и среднего удержания, REVISE учёта ресурсов. При 10k эпизодов Model 59,77%, Q 100%, random 20,70%; 168576 записей воспроизведены. B: изменение ширины без явной ширины в наблюдении, нет fresh B, перенос не доказан. Двухшаговый Model не видит награду в первых трёх шагах, причинный вклад не измерен. Это обычная табличная политика, не Temporal, не распознавание пикселей и не язык. Личный экземпляр STOP.
 
 - [CAJAL](CAJAL-ADAPTIVE-REPRESENTATION.ru.md), [DARWIN](DARWIN-ADAPTIVE-REPRESENTATION.ru.md), [POPPER protocol](POPPER-ADAPTIVE-REPRESENTATION-PROTOCOL.ru.md): REVISE; GO только после dev-gate. Простое оконное полноранговое временное представление (не заранее заданный ранг), matched cumulative/Raw/ridge controls, общий фактор и неизвестные семейства. Без costly permutation selection; не доказано, что временная устойчивость означает полезность. Эксперимент NOT_RUN. Основатель выключает ноутбук, запуск отложен.
+
+- [ADAPTIVE REPRESENTATION POPPER](../experiments/DS-ADAPTIVE-REPRESENTATION/POPPER.md): REVISE протокола, STOP интеграции. 4 dev + 16 test; первые 256 меток C/D: candidate/full 87,17%, R6 89,76%. Удержание A/B 16/16, warm C 88,82% vs fresh 84,06%, эффект аналогичен full. Ресурсный порог PASS, 203,97 CPU-с всего. Независимый повтор и метрики подтверждены. Реальное восстановление 64 шагов PASS, неполная вложенная структура снимка ошибочно принимается. Отдельное исправление checkpoint; test не подбираем, ядро и личное рождение STOP.

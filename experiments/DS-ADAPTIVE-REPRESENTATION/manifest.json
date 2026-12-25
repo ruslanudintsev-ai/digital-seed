@@ -1,0 +1,102 @@
+{
+  "command": "python run.py dev; if PASS: python run.py test",
+  "config": {
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 91377,
+    "cpu_per_method_s": 300,
+    "dev": [
+      126900,
+      126901,
+      126902,
+      126903
+    ],
+    "dimension": 32,
+    "methods": [
+      "candidate",
+      "full",
+      "r6",
+      "raw",
+      "white"
+    ],
+    "passive": 512,
+    "phase_pairs": 1024,
+    "phases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "points": [
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "refresh": 16,
+    "regularization": 0.1,
+    "reservoir": 512,
+    "ridge": 1,
+    "rss_bytes": 536870912,
+    "streams": {
+      "blocks": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "equal": 41,
+      "equal_initial": 40,
+      "map": 1,
+      "probes": [
+        100,
+        101
+      ],
+      "reservoir": 30,
+      "s": 3,
+      "s_initial": 2,
+      "sensor": 20
+    },
+    "stress": "C coordinate 0 rho=0.95 only",
+    "test": [
+      127000,
+      127001,
+      127002,
+      127003,
+      127004,
+      127005,
+      127006,
+      127007,
+      127008,
+      127009,
+      127010,
+      127011,
+      127012,
+      127013,
+      127014,
+      127015
+    ],
+    "total_cpu_s": 1800,
+    "version": 1,
+    "window": 256
+  },
+  "environment": {
+    "blas": "scipy-openblas",
+    "blas_threads": 1,
+    "blas_version": "0.3.34.106.0",
+    "machine": "AMD64",
+    "numpy": "2.5.4",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10"
+  },
+  "sources": {
+    "PREREG.ru.md": "61399b35a1aec3c91d5305c16cb3aff4400e3eb3fd6e02edadaed544e34027b6",
+    "analyze.py": "bb6b4c569095487d45a5bff04b3d2353410daef145eddeea08764a89b45baf8b",
+    "model.py": "dbde3d9a847312223c2969d896d620ce3ec2543639a0b1b5a734d5250a92479f",
+    "run.py": "d31422d1a309697b1d7a86eb6e095ea20f4774760e18b0f61a23d87cbea0c370",
+    "test_pilot.py": "1f6af9ab4b779bc8bb50aff5c56121cd5d4c94f743b75232ce63a5b838542abe"
+  }
+}

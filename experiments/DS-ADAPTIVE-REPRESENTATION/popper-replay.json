@@ -1,0 +1,63 @@
+{
+  "independent_streams": [
+    {
+      "seed": 126900,
+      "stress": false,
+      "sha256": "927788d3a4f529dc4bf6a61fba88c909ea9c309e327b805d0cb86e14c005a5fe"
+    },
+    {
+      "seed": 126900,
+      "stress": true,
+      "sha256": "e57c428dd44f69e75d5dae4700dd56aacde4e07b88636364a9c05a10b7129963"
+    },
+    {
+      "seed": 127000,
+      "stress": false,
+      "sha256": "af24e22b9c56dd6077f8ad9a259fdc57e2ca217d21e9ad7b6352a5a322a91e85"
+    },
+    {
+      "seed": 127015,
+      "stress": false,
+      "sha256": "ee4e6827a9d5c497549ae0dd5b0cbc64e7a0baa0e268071b330ca8ee6e840202"
+    }
+  ],
+  "replays": [
+    {
+      "seed": 126900,
+      "method": "candidate",
+      "steps": 6656,
+      "direct_reservoir_checks": 4,
+      "checkpoint": {
+        "steps": 64,
+        "trace_sha256": "d7a148c895b32db19b1140d4d4c1e107b05a4d77f4f14bd4bb7704f48cc73b94",
+        "child_cpu_reported": 0.234375,
+        "child_rss": 34955264
+      }
+    },
+    {
+      "seed": 127000,
+      "method": "candidate",
+      "steps": 6656,
+      "direct_reservoir_checks": 4,
+      "checkpoint": null
+    },
+    {
+      "seed": 127000,
+      "method": "full",
+      "steps": 6656,
+      "direct_reservoir_checks": 4,
+      "checkpoint": null
+    },
+    {
+      "seed": 127000,
+      "method": "r6",
+      "steps": 6656,
+      "direct_reservoir_checks": 4,
+      "checkpoint": null
+    }
+  ],
+  "parent_cpu_s": 9.0,
+  "child_cpu_note": "resume process CPU reported since process start; OS startup/exit overhead not measured",
+  "blas_threads": 1,
+  "execution": "sequential"
+}
