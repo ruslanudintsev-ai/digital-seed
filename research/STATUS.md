@@ -1,6 +1,8 @@
 # Digital Seed — рабочая панель ARGON
 
-Обновлено: 25.12.2026, 15:05 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+Обновлено: 25.12.2026, 15:55 (Екатеринбург). [Канонический курс](../docs/RESEARCH-ROADMAP-2026-12-24.ru.md) · [Роли](agents/README.md) · [Штаб](https://github.com/users/ruslanudintsev-ai/projects/1).
+
+**DS-CONTEXT-EVIDENCE-GATE-V2.** [Архив](DS-CONTEXT-EVIDENCE-GATE-V2-ARCHIVE.ru.md) и [POPPER](POPPER-DS-CONTEXT-EVIDENCE-GATE-V2-RESULT.ru.md) подтверждают PASS протокола и доступных чисел, FAIL совокупной гипотезы. Noise 0,78% против CUSUM 6,05%, stationary 0%; адаптация медленнее CUSUM. STOP интеграции и настройки на TEST. Приоритет — MiniGrid после подготовки адаптера.
 
 **DS-CONTEXT-ABA v2.** [Архив](DS-CONTEXT-ABA-V2-ARCHIVE.ru.md) и [POPPER](POPPER-DS-CONTEXT-ABA-V2-RESULT.ru.md) подтверждают PASS протокола и чисел. Первичная гипотеза, совокупное удержание и шумовой контроль FAIL. Интеграция STOP. В cue возврат select 32 события против 48 у fresh, sign также 32. В ambiguous select хуже fresh. TEST — 16 независимых seed на режим, 48 связанных строк. Цена DEV+TEST 18,74 с wall, состояние 4,6 КБ, энергия NOT_MEASURED. Следующая гипотеза требует отдельной регистрации.
 

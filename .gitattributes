@@ -52,3 +52,7 @@ experiments/DS-CONTEXT-ABA-V2/* -text
 # Preserve exact audited context ABA evidence bytes.
 research/evidence/DS-CONTEXT-ABA-V2/** -text
 research/evidence/DS-CONTEXT-ABA-V2/**/rows.jsonl whitespace=cr-at-eol
+
+# Preserve exact audited context evidence gate bytes.
+research/evidence/DS-CONTEXT-EVIDENCE-GATE-V2/** -text
+research/evidence/DS-CONTEXT-EVIDENCE-GATE-V2/**/rows.jsonl whitespace=cr-at-eol
