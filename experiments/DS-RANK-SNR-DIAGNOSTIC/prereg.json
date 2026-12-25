@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "experiments/DS-RANK-SNR-DIAGNOSTIC/diagnostic.py": "32fbce3ed054b7e9291dde167623f1c4d6eeace62427501a8f4d932d448bb61b",
+    "experiments/DS-RANK-SNR-DIAGNOSTIC/run.py": "b61190985519c3bab926808e5548d587b414677e1839eed485e81b3d60a1d1dc",
+    "experiments/DS-RANK-SNR-DIAGNOSTIC/PROTOCOL.md": "ad9f9c476b1fcc1042cad882566d497093c7a14384d1ae90356be3c9e77ae09f",
+    "experiments/DS-NIGHT-PARAMETER-SEARCH/model.py": "68aa16e017e42dda105f07e92a7b58bef265cf0d9a89481bdc7b46173bc42c4b"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "psutil": "7.2.2",
+  "seeds": [
+    125100,
+    125101,
+    125102,
+    125103,
+    125104,
+    125105,
+    125106,
+    125107
+  ],
+  "methods": [
+    "nn",
+    "ridge",
+    "oracle_nn",
+    "oracle_ridge"
+  ],
+  "cpu": 300,
+  "rss": 536870912,
+  "blas": 1,
+  "energy": "NOT_MEASURED"
+}

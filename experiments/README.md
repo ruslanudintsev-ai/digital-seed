@@ -70,3 +70,5 @@ No evidence of learning or intelligence is claimed from single-neuron dynamics.
 - **DS-LIFE-EXPOSURE-FEASIBILITY:** [report](DS-LIFE-EXPOSURE-FEASIBILITY/REPORT.ru.md), [POPPER audit](DS-LIFE-EXPOSURE-FEASIBILITY/POPPER.md). 36 development lives; exposure improves temporal NN, joint gate FAIL, no heldout. Independent nine-combination repeat. Byte-hash newline portability caveat.
 
 - **DS-NIGHT-PARAMETER-SEARCH:** [report](DS-NIGHT-PARAMETER-SEARCH/REPORT.ru.md), [independent POPPER audit](DS-NIGHT-PARAMETER-SEARCH/POPPER.md). 328 synthetic lives, selected configuration 8/16 validation gate, equal-exposure baseline identical endpoints. Strict FAIL; CPU median correction and source-hash portability caveat in audit.
+
+- **DS-RANK-SNR-DIAGNOSTIC:** [report](DS-RANK-SNR-DIAGNOSTIC/REPORT.md), [POPPER audit](DS-RANK-SNR-DIAGNOSTIC/POPPER.md). 240 paired dev lives, 36 independent repeated. Matching total signal and nuisance power did not rescue low-rank performance. Privileged projection helps, but confounds true rank and nuisance removal. STOP tuning/integration.
