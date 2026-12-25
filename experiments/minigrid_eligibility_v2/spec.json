@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "dev_seeds": [28001, 28002, 28003],
+  "test_seeds": [29001, 29002, 29003, 29004],
+  "horizon": 24,
+  "checkpoints": [0, 1024, 4096],
+  "probe_episodes": 8,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.1,
+  "epsilon_decay_steps": 3072
+}
