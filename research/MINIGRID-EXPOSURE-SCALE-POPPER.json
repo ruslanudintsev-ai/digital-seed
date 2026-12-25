@@ -1,0 +1,7 @@
+{
+  "reviewer": "POPPER",
+  "decision": "AUTHORIZE_SCALE",
+  "lock_sha256": "27067459f9c7e264453b9948eae923ca920a73e271bb850e65d69b4dac78db67",
+  "checks": ["unchanged_sources", "seed_separation", "continuity", "frozen_probes", "budget_and_stopping", "scientific_boundary"],
+  "evidence": "research/POPPER-MINIGRID-EXPOSURE-SCALE.ru.md. Prereg 8922e15. Seven synthetic tests PASS. Scope is one isolated MiniGrid Empty continuous run through 1000000, max 7200 seconds, new external output. No resume or core integration."
+}

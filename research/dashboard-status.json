@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:32:56+05:00",
+  "updated_at": "2026-12-25T18:33:09+05:00",
   "owner": "Руслан",
   "tasks": [
     {
@@ -23,14 +23,14 @@
         "CODEX",
         "MENDEL"
       ],
-      "name": "MiniGrid Q-базис архивирован: V1 NOT_RUN, V2 DEV PASS, V3 DEV FAIL, TEST NOT_RUN; новые Q-запуски STOP"
+      "name": "MiniGrid exposure scale: POPPER PASS описательной кривой до 100k, 256/256; 1M NOT_RUN, BUDGET_STOP. Replay 41001 PASS. Q-базис архивирован, новые Q-запуски STOP"
     },
     {
-      "status": "ожидает",
+      "status": "работает",
       "roles": [
         "DARWIN"
       ],
-      "name": "Игровая программа MiniGrid → DoorKey → Crafter: следующая проверка требует отдельной регистрации"
+      "name": "DoorKey и полная контрольная точка в работе. Перенос между задачами ещё не проверен"
     },
     {
       "status": "завершено",

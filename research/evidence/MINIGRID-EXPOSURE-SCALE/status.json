@@ -1,0 +1,1 @@
+{"completed_stages":[0,4096,10000,100000],"primary_criterion":"NOT_RUN","reason":"next stage exceeds conservative wall forecast","resources":{"cpu_seconds":533.515625,"energy":"NOT_MEASURED","peak_worker_rss_bytes":102105088,"wall_seconds":536.375},"resume":"NOT_SUPPORTED","status":"BUDGET_STOP"}

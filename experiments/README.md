@@ -109,3 +109,10 @@ No evidence of learning or intelligence is claimed from single-neuron dynamics.
 [архив](../research/MINIGRID-ELIGIBILITY-V2-ARCHIVE.ru.md) сохраняют
 DEV FEASIBLE, TEST primary FAIL и PASS независимой проверки свидетельств.
 Проверка архива без обучения — `python scripts/verify_minigrid_eligibility_v2_archive.py`.
+
+## MiniGrid exposure scale
+
+[Архив](../research/MINIGRID-EXPOSURE-SCALE-ARCHIVE.ru.md) и
+[POPPER](../research/POPPER-MINIGRID-EXPOSURE-SCALE-RESULT.ru.md) подтверждают
+описательную кривую до 100k. 1M — NOT_RUN, BUDGET_STOP.
+Проверка без обучения — `python scripts/verify_minigrid_exposure_scale_archive.py`.
