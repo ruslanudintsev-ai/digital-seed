@@ -4,6 +4,8 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 
 ## Latest benchmarks and audits
 
+- [DS-ONLINE-PAIR v5 archive](DS-ONLINE-PAIR/ARCHIVE.ru.md) · [POPPER](DS-ONLINE-PAIR/POPPER.md): early R6-cum advantage, late near equality. Diagnostic only. Protocol REVISE, numerical PASS, integration STOP. TEST approval missing.
+
 - [R6 plateau A2](DS-R6-PLATEAU-A2/results/REPORT.ru.md) · [POPPER](DS-R6-PLATEAU-A2/POPPER.md) · [archive provenance](DS-R6-PLATEAU-A2/ARCHIVE.ru.md): 3 DEV + 8 TEST. Full-history readout +1.039 pp over native, two frames +1.767 pp over one. Offline diagnostic only; no learner integration. Attempt 1 UNRESOLVED, TEST NOT_RUN.
 
 - [EXPOSURE FRONTIER](DS-EXPOSURE-FRONTIER/results/REPORT.ru.md) · [independent audit](DS-EXPOSURE-FRONTIER/POPPER.md): 4 DEV + 8 TEST, 100 labels R6/ridge/GRU/Transformer 88.57/83.38/82.35/79.18%; 10k 91.66/92.11/93.51/93.39%. R6 diverse−limited +0.56 pp, below 5 pp goal. Local plateau, no integration; CPU timing approximate, no energy claim. Checkpoint original REVISE, separate strict post-run adapters PASS.
@@ -62,6 +64,11 @@ A private exploratory exact-pair chat was tried; it is not DS-E001 or scientific
 ## Biology-first programme
 
 DS-B001: numerical default audit completed; human reference comparison provisional; biological validation not passed. [Protocol](DS-B001-PROTOCOL.md) and [report](DS-B001/REPORT.ru.md). See [biological reference methodology](../docs/BIOLOGY-FIRST.md) and [research decisions](../docs/RESEARCH-DECISIONS-2026-12-22.ru.md). Legacy experiments remain unchanged.
+
+## DS-CONTEXT-ABA
+
+- [v1 registration](DS-CONTEXT-ABA/PROTOCOL.md) — not run.
+- [v2 protocol](DS-CONTEXT-ABA-V2/PROTOCOL.md) and [archive](../research/DS-CONTEXT-ABA-V2-ARCHIVE.ru.md) — protocol and numeric PASS, primary/retention/noise FAIL, integration STOP. [Independent POPPER](../research/POPPER-DS-CONTEXT-ABA-V2-RESULT.ru.md).
 
 ## Required per-experiment report
 

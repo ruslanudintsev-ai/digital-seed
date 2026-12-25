@@ -1,0 +1,7 @@
+{
+  "reviewer": "POPPER",
+  "decision": "PASS",
+  "registration_sha256": "96e7e0cde83a5d0f86cea3ab9d5cb560c42111c0cdc737e8e3d26f4f7c5ea6b3",
+  "scope": "Executable preregistration only. DEV permitted; TEST requires a measured PASS gate.",
+  "review": "POPPER-PREREG.md"
+}

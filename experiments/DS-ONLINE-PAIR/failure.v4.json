@@ -1,0 +1,16 @@
+{
+  "registration_sha256_lf": "b9688f6db2419b3a85b0687219808b1f7f4db2226ee7b73c7d251496c9547395",
+  "status": "REVISE",
+  "phase": "SYNTHETIC_REVIEW",
+  "error_type": "AssertionError",
+  "diagnosis": "Report prequential metrics omitted rawcum_b because the reference method was skipped in the paired quality cost loop.",
+  "evidence": "Fabricated full life, checkpoint restore, gate and report completed; completeness assertion failed.",
+  "registered_dev": "NOT_RUN",
+  "registered_test": "NOT_RUN",
+  "pilot_spent_cpu_wall_s": [
+    6.490625,
+    8.174297000013757
+  ],
+  "review_cost": "Synthetic review ran separately; CPU and energy not measured.",
+  "energy": "NOT_MEASURED"
+}

@@ -1,0 +1,17 @@
+{
+  "registration_sha256_lf": "b68bad52ff2381b27eddb44344f494dc4a7ed6b6aa8ed7a1cdbe0d91720ec713",
+  "status": "REVISE",
+  "phase": "SYNTHETIC_REVIEW",
+  "error_type": "ValueError",
+  "error": "checkpoint state type",
+  "diagnosis": "Reservoir replacement adds a NumPy scalar to the Python float label sum; strict checkpoint restoration rejects its type after 512 observations.",
+  "evidence": "Fabricated 10000-step stream completed life and failed checkpoint.load; no registered worlds opened.",
+  "registered_dev": "NOT_RUN",
+  "registered_test": "NOT_RUN",
+  "pilot_spent_cpu_wall_s": [
+    6.490625,
+    8.174297000013757
+  ],
+  "review_cost": "Synthetic review ran separately; CPU and energy not measured.",
+  "energy": "NOT_MEASURED"
+}
