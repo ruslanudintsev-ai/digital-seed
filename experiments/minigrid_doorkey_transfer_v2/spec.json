@@ -1,0 +1,16 @@
+{
+  "schema": 2,
+  "life_ids": [61001, 61002, 61003, 61004],
+  "train_seed_base": 2100000000,
+  "train_stride": 100001,
+  "probe_seed_base": 2110000000,
+  "probe_stride": 1000,
+  "checkpoints": [0, 4096, 10000, 25000, 50000, 100000],
+  "horizon": 100,
+  "probe_episodes": 32,
+  "bootstrap_seed": 77191,
+  "bootstrap_samples": 2000,
+  "cpu_wall_limit_seconds": 7200,
+  "rss_limit_bytes": 536870912,
+  "output_limit_bytes": 16777216
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "digital_seed/__init__.py": "d7c0381827b34d4e7e893c1265d8607de39fea933f30cb665443841e083e5744",
+    "digital_seed/lifelong.py": "7af7a8bb71ef8126faa5d78a3eb5ad6a5d9af364545f3cc9aceb77bdba177153",
+    "digital_seed/neuron.py": "4c8ae15dd05ada36495645c185c6590cfe38c8ad6e8a0eb2e2c6298ab4522739",
+    "digital_seed/plasticity.py": "eaa604c6a1d8ff86cd45cdde5f8b5f055ebe5d75d4ad2638edbd56af67a55f0f",
+    "digital_seed/synapse.py": "0e562e51111e86222c71ebf0d3bc0ec287a41221ec6582c03c15627b94d3ac74",
+    "experiments/minigrid_eligibility_v2/runtime.py": "66ecc3802cc2ec97fef6bcda6c21a17103cb84b11b7de1314b09c3730ae0dc76",
+    "experiments/minigrid_life_checkpoint/__init__.py": "98b294ae211e12aa1b34ab35dbaaf3fb73a4900c7f033001ebfdc2a3374fcc63",
+    "experiments/minigrid_life_checkpoint/codec.py": "f83039c14cb735ac0f5b481e4589e783bc3be8d8fd2f547a273091a8e2a4012a",
+    "experiments/minigrid_life_checkpoint/environment.py": "30214398f81ee84e362ed4e7456bd03d0e4889bbcbd21edd49e29cf1aae19f9e",
+    "experiments/minigrid_life_checkpoint/life.py": "e51351ed179213181ef362a4273048e733400d782db1c9741140f8c3bae79b8c",
+    "experiments/minigrid_life_checkpoint/runner_state.py": "5772e2d062e35de30bc27cb36bc33eef9b06cbc443e8db78e398b5b56081315c",
+    "experiments/minigrid_life_checkpoint/storage.py": "dd6300ebee38a3e83de8951c07bbbe76483727bfdf3caad1799b0fad4bcd7880",
+    "experiments/minigrid_preparation/__init__.py": "2d922353e67586450ba6fa928657321523872ccf9875e5e5a48957f7672701a4",
+    "experiments/minigrid_preparation/adapter.py": "4a5c3eaa00b0631a20508ec8352d55bff9349ea83be3d2380070cf8fd744912f",
+    "experiments/minigrid_preparation/requirements.txt": "fdda818f6c9e3dbf9f22bd2e7cd67b0b9efcd120f62e9491f4b1d6607ca33310",
+    "experiments/minigrid_seed_bridge/__init__.py": "5a2fd17428b5c31ecd0b671080bff2067c5a6c4866ef08d6f1ab124bfa25e57b",
+    "experiments/minigrid_seed_bridge/policy.py": "1f13d6125ee22a6ccb5a01fa01c3618e43e70a750e8cdbe0cce490137a31bc1a"
+  },
+  "schema": 1,
+  "text_hash": "sha256-lf"
+}

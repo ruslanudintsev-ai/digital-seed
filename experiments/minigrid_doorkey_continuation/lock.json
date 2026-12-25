@@ -1,0 +1,15 @@
+{
+  "audit_sha256": "24f64d084085159799887a654942bccbc9570b7e791a6415243c79f872e94042",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "PROTOCOL.md": "0c75f0607ddc745eacc9aa326acc23b79a76690cffc4bb12af604aea2fa22703",
+    "__init__.py": "9bde9c51bb4f5d6224259e6175cf28464a93c5827246f1c1006e7403d7d58734",
+    "continuation.json": "758c6004800ff9d26832fa936a552cec1f03a7fc72a1d19c01d76c5d8e3d014e",
+    "runner.py": "905320eeacdad775bdc0e2ed5c5ba15502efff831d87929b24c6001b3ef3c555",
+    "storage.py": "55d968ecdcc6791b21dc905797d6e48528e99a38a973449947604f0ef767358a",
+    "test_continuation.py": "61fb6c2a867678ef024be66fa8c42709ffeaf7739d13f2c2dc78da44753625f4"
+  },
+  "schema": 1,
+  "source_lock_sha256": "264998b5f64339d76abed8a490e44657d584fe93224f24a99566e9b6e41ee870",
+  "text_hash": "sha256-lf"
+}
