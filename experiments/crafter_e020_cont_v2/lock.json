@@ -1,0 +1,28 @@
+{
+  "anchors": {
+    "budget.json": "e460165b932aab9a331a20f6d3349e84f34f6b44f2619d6df98851a2fda8d25a",
+    "life-0-eligibility.json": "620ec60828bf95ac431e4990d616aeb88f175db072c48b81b41297b70764b551",
+    "life-0-random.json": "a502f39e05700a60e65d486c0821089ee0e45b580f77c6e3712d6254522b21b6",
+    "life-1-eligibility.json": "7561ff2c96046c1c0ba625db818da7d468df9080e3feb251978f1c99de68ca6e",
+    "life-1-random.json": "ee3fba83bcfd9663c8ce199959449f354fb92fa7957b8650481c4298115422b0",
+    "life-2-eligibility.json": "371fb3b42ec1ac811a64527085973891f61dbd3b727385c125eaed56b5599b3e",
+    "life-2-random.json": "367734541e73f36bfc0c05328ee8534f73b8784b9fdf7214d464fe1728f12f6a",
+    "manifest.json": "c9241a8b5b1af725e650af96a76d2ddebe079799a5c74601751404ab3c84f0ee"
+  },
+  "continuation_v1_lock": "5f4241dd6b8c9993a65c92c9ca7ccfc30484d57a2c29a5dc5f358780e5a62e83",
+  "cumulative_limit_seconds": 7200,
+  "files": {
+    "README.ru.md": "00dd5ddc15dea617b4032b75b22a13be2fe86e71771c2a2a28fc48fb1e1927ee",
+    "__init__.py": "0400188d2d0664f7f806ff40a2d842ec4a45f4cb21c633c086f7768abcb39c2c",
+    "benchmark.py": "5a643d07eb37799379c0463e16d3bca3964a644409b811be05f2a1bd1040b539",
+    "monitor.py": "d0beae33b730bce696e5f633f6d6606fe5fb671f6cd2a3ec2675a06ec594c16a",
+    "runner.py": "13f287b7d4cfc234c72d3b11103d1f30ed854e22d5e48ee0f081c10ceea9102a",
+    "test_continuation.py": "bedadc2370141874045eaa6d48e68e3e104818589de97f0746ddd28de1e600b8"
+  },
+  "original_charge": 2378.5939999999246,
+  "original_lock": "09c597a4f4e48b5fed775989b7023ba95ed7a93816b8e5b0835a00460682dfa7",
+  "original_review": "8a244ce5ea4c0503abbd7c0dffeafa40bf973428272c5a0b6266f8e453688364",
+  "original_rss_limit_bytes": 536870912,
+  "rss_limit_bytes": 5368709120,
+  "schema": 2
+}

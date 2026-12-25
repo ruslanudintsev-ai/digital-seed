@@ -1,0 +1,7 @@
+crafter==1.8.3
+imageio==2.39.0
+numpy==2.5.5
+opensimplex==0.4.5.1
+packaging==26.4
+pillow==13.0.0
+ruamel.yaml==0.19.1
