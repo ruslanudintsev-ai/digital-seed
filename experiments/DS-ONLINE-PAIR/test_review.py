@@ -180,6 +180,26 @@ class Review(unittest.TestCase):
                 rejected_refresh = True
         self.assertTrue(rejected_refresh)
 
+    def test_checkpoint_after_reservoir_replacement(self):
+        def linear_models():
+            models = Models(21)
+            models.items = {k:v for k,v in models.items.items() if isinstance(v, Linear)}
+            return models
+        models = linear_models()
+        stream = StreamFixture()
+        half_rng = np.random.default_rng(13)
+        for i in range(540):
+            a, b = stream.step()
+            models.observe(a, b, 1 if i % 2 else -1, half_rng.normal(size=32))
+        for obj in models.items.values():
+            self.assertIs(type(obj.m.q), float)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/"fixture"
+            checkpoint.save(path, models, stream, half_rng, "synthetic")
+            restored, other, rng = linear_models(), StreamFixture(), np.random.default_rng(13)
+            checkpoint.load(path, restored, other, rng, "synthetic")
+            equal(self, checkpoint.model_state(models), checkpoint.model_state(restored))
+
     def test_diagnostics_against_batch(self):
         g = np.random.default_rng(81)
         obj = Linear("r6cum", "m", 12)

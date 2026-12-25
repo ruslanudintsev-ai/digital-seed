@@ -1,0 +1,55 @@
+{
+  "protocol": "POPPER-ONLINE-PAIR ff20ff1",
+  "dev_seeds": [
+    202612250301,
+    202612250302,
+    202612250303
+  ],
+  "test_seeds": [
+    202612250401,
+    202612250402,
+    202612250403,
+    202612250404,
+    202612250405,
+    202612250406,
+    202612250407,
+    202612250408
+  ],
+  "points": [
+    100,
+    300,
+    1000,
+    5000,
+    10000
+  ],
+  "cpu_wall_limit_s": 3600,
+  "rss_bytes": 2147483648,
+  "reserve": 1.25,
+  "report_reserve_s": 60,
+  "bootstrap_seed": 9619925,
+  "bootstrap_repeats": 10000,
+  "threads": 1,
+  "device": "cpu",
+  "primary": "R6cum minus rawcum on combination, b/m at 100/10000",
+  "practical_gain": 0.01,
+  "primary_alpha": 0.0125,
+  "equivalence_margin": 0.01,
+  "equivalence_alpha": 0.025,
+  "retention_loss": 0.05,
+  "quality_target": 0.9,
+  "refresh": 16,
+  "rank": 6,
+  "reservoir": 512,
+  "lambda": 1,
+  "noise_tags": [
+    140,
+    150,
+    151,
+    152,
+    153
+  ],
+  "prior_spent_cpu_wall_s": [
+    6.490625,
+    8.174297000013757
+  ]
+}

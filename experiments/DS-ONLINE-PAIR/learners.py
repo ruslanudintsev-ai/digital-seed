@@ -42,7 +42,7 @@ class Moments:
     def add(self,x,y,sign=1):
         self.n=increment(self.n) if sign==1 else self.n-1
         self.s += sign*x
-        self.q += sign*y
+        self.q = float(self.q + sign*y)
         self.M += sign*np.outer(x,x)
         self.v += sign*x*y
         self.cache=None

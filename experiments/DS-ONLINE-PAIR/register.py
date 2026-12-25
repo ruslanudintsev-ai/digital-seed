@@ -15,7 +15,8 @@ def manifest():
     local={p.name:filehash(p) for p in sorted(HERE.glob("*.py"))}
     local["config.json"]=filehash(HERE/"config.json")
     local["README.ru.md"]=filehash(HERE/"README.ru.md")
-    for name in ("registration.v1.json","registration.v2.json","config.v2.json","failure.v2.json"):
+    for name in ("registration.v1.json","registration.v2.json","config.v2.json","failure.v2.json",
+                 "registration.v3.json","config.v3.json","failure.v3.json"):
         local[name]=filehash(HERE/name)
     sources=["experiments/DS-EXPOSURE-FRONTIER/world.py",
              "experiments/DS-EXPOSURE-FRONTIER/models.py",
@@ -39,28 +40,31 @@ def main():
         print("registration verified"); return
     if sys.argv[1:]!=["--revise"]:
         raise SystemExit("use --revise or --check")
-    if not REG.exists() or filehash(REG)!=filehash(HERE/"registration.v2.json"):
-        raise SystemExit("revision requires exact archived v2 predecessor")
+    if not REG.exists() or filehash(REG)!=filehash(HERE/"registration.v3.json"):
+        raise SystemExit("revision requires exact archived v3 predecessor")
     cfg=json.loads((HERE/"config.json").read_text(encoding="utf-8"))
-    previous=json.loads((HERE/"registration.v2.json").read_text(encoding="utf-8"))
+    previous=json.loads((HERE/"registration.v3.json").read_text(encoding="utf-8"))
     old=set(previous["dev_seeds"]+previous["test_seeds"])
+    for name in ("registration.v1.json","registration.v2.json"):
+        earlier=json.loads((HERE/name).read_text(encoding="utf-8"))
+        old.update(earlier["dev_seeds"]+earlier["test_seeds"])
     new=cfg["dev_seeds"]+cfg["test_seeds"]
     if len(set(new))!=len(new) or old.intersection(new):
         raise SystemExit("seed overlap")
-    reg={"revision":3,"history":{
-        "previous":"registration.v2.json",
-        "previous_sha256_lf":filehash(HERE/"registration.v2.json"),
-        "code_commit":"03aac91a6d7e188027240b5644259078dde2c2a2",
-        "failure":"failure.v2.json",
-        "reason":"Repair first-stream unpacking only; retain protocol and charge prior supervised cost."},
+    reg={"revision":4,"history":{
+        "previous":"registration.v3.json",
+        "previous_sha256_lf":filehash(HERE/"registration.v3.json"),
+        "code_commit":"7e87b23fb589ba30f5a648d732289454d6b99c63",
+        "failure":"failure.v3.json",
+        "reason":"Normalize reservoir label sum type for checkpoint restoration; retain protocol and prior supervised cost."},
         "manifest":manifest(),"dev_seeds":cfg["dev_seeds"],"test_seeds":cfg["test_seeds"],
         "prior_spent_cpu_wall_s":cfg["prior_spent_cpu_wall_s"],
-        "seed_audit":{"origin":"New reserved date-prefixed integers after failed v2",
+        "seed_audit":{"origin":"New reserved date-prefixed integers after synthetic v3 review",
             "scope":"Local Git refs and working tree experiments/research/docs; external runs unknown",
-            "pattern":"20261225030[1-3]|20261225040[1-8]",
-            "commands":["git log --all --format= --name-only -G '20261225030[1-3]|20261225040[1-8]' -- experiments research docs",
-                        "git grep -n -E '20261225030[1-3]|20261225040[1-8]' -- experiments research docs"],
-            "result":"No matches before revision 3"},
+            "pattern":"20261225050[1-3]|20261225060[1-8]",
+            "commands":["git log --all --format= --name-only -G '20261225050[1-3]|20261225060[1-8]' -- experiments research docs",
+                        "git grep -n -E '20261225050[1-3]|20261225060[1-8]' -- experiments research docs"],
+            "result":"No matches before revision 4"},
         "commands":previous["commands"]}
     REG.write_text(json.dumps(reg,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__": main()
